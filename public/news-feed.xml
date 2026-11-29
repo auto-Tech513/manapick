@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 27 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>最上位の標準トークン価格の5分の1で、最上位に迫る性能。OpenAIがGPT-6.1 Solを発表、キャッシュ入力は0.10ドルに</title>
+      <link>https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/</guid>
+      <description>OpenAIは、GPT-6 Solの改良版「GPT-6.1 Sol」を発表しました。エージェント型コーディングや業務ワークフローで最上位のGPT-6 Astraにほぼ並ぶ性能を、標準価格の5分の1で提供し、APIのキャッシュ入力は100万トークンあたり0.10ドルに下がりました。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AIにコマンドを任せる前に、触れる範囲を決めておく。OpenAIがCodexサンドボックスの設計を公開、既定ではネットワーク無効</title>
+      <link>https://manapick.app/news/2026-11-29-openai-codex-sandbox/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-codex-sandbox/</guid>
+      <description>OpenAIは、コーディングエージェントCodexがコマンドを実行する際の制限の仕組み「Codexサンドボックス」の設計を解説しました。既定ではワークスペース外への書き込みとネットワークを止め、macOSやLinux、Windowsの標準の仕組みで制限を効かせます。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>性能低下の調査はAIが1日17件。OpenAIがCodexで回す「Performance Factory」の中身を公開、診断には反証役も</title>
+      <link>https://manapick.app/news/2026-11-29-openai-performance-factory/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-performance-factory/</guid>
+      <description>OpenAIは、ChatGPTの性能低下を自動で調べ直す自律システム「Performance Factory」の中身を公開しました。Codexエージェントが調査から修正案、回復確認までを担い、3か月余りで1,700件超の調査と600件超の原因特定をこなしたとしています。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>ファイルは丸ごと渡さなくていい。Gemini APIがページやセル範囲だけを指定して読ませる「スライシング」に対応</title>
       <link>https://manapick.app/news/2026-11-28-gemini-api-file-slicing/</link>
