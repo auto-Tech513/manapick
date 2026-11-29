@@ -1,7 +1,7 @@
 const capcutGuide = {
 slug: "capcut",
 genre: "video",
-title: "CapCutは、無料版から始められてProは月額19.99ドル。PC版とスマホ版の基本操作からテキスト編集・リール作成まで学ぶ無料動画ロードマップ",
+title: "CapCutは、無料版から始められてProは月額19.99ドル。PC版とスマホ版の基本操作からリール作成まで学ぶ無料動画ロードマップ",
 description:
 "CapCutはByteDanceの動画編集アプリで、無料版（USD 0）から始められます。有料のCapCut Proは月額19.99ドルで、毎月1200のAIクレジットと1TBのストレージが含まれます。Proの特典はモバイル・デスクトップ・Webのすべてで使えます（CapCut、2026-11-28確認）。無料YouTube動画4本の学習順です。",
 publishedAt: "2026-11-28",

@@ -7,7 +7,7 @@
     <language>ja</language>
     <lastBuildDate>Sat, 28 Nov 2026 15:00:00 GMT</lastBuildDate>
     <item>
-      <title>最上位の標準トークン価格の5分の1で、最上位に迫る性能。OpenAIがGPT-6.1 Solを発表、キャッシュ入力は0.10ドルに</title>
+      <title>最上位の標準価格の5分の1で、最上位に迫る性能。GPT-6.1 Sol発表、キャッシュ入力0.10ドル</title>
       <link>https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/</guid>
       <description>OpenAIは、GPT-6 Solの改良版「GPT-6.1 Sol」を発表しました。エージェント型コーディングや業務ワークフローで最上位のGPT-6 Astraにほぼ並ぶ性能を、標準価格の5分の1で提供し、APIのキャッシュ入力は100万トークンあたり0.10ドルに下がりました。</description>
@@ -15,7 +15,7 @@
       <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AIにコマンドを任せる前に、触れる範囲を決めておく。OpenAIがCodexサンドボックスの設計を公開、既定ではネットワーク無効</title>
+      <title>コマンド実行の範囲を制限。OpenAIがCodexサンドボックスの設計を公開、既定でネットワーク無効</title>
       <link>https://manapick.app/news/2026-11-29-openai-codex-sandbox/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-codex-sandbox/</guid>
       <description>OpenAIは、コーディングエージェントCodexがコマンドを実行する際の制限の仕組み「Codexサンドボックス」の設計を解説しました。既定ではワークスペース外への書き込みとネットワークを止め、macOSやLinux、Windowsの標準の仕組みで制限を効かせます。</description>
@@ -23,7 +23,7 @@
       <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>性能低下の調査はAIが1日17件。OpenAIがCodexで回す「Performance Factory」の中身を公開、診断には反証役も</title>
+      <title>性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開</title>
       <link>https://manapick.app/news/2026-11-29-openai-performance-factory/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-performance-factory/</guid>
       <description>OpenAIは、ChatGPTの性能低下を自動で調べ直す自律システム「Performance Factory」の中身を公開しました。Codexエージェントが調査から修正案、回復確認までを担い、3か月余りで1,700件超の調査と600件超の原因特定をこなしたとしています。</description>
@@ -31,7 +31,7 @@
       <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ファイルは丸ごと渡さなくていい。Gemini APIがページやセル範囲だけを指定して読ませる「スライシング」に対応</title>
+      <title>丸ごと渡さなくていい。Gemini API、ページやセル範囲だけ読ませる「スライシング」に対応</title>
       <link>https://manapick.app/news/2026-11-28-gemini-api-file-slicing/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-28-gemini-api-file-slicing/</guid>
       <description>Googleは、Gemini APIにファイルの必要な部分だけをモデルへ渡す「ファイルスライシング」を追加しました。PDFやOfficeファイル、音声、動画について、ページ範囲やシートのセル範囲、時間区間を指定でき、課金されるトークンはモデルが実際に確認した部分だけになります。</description>
@@ -39,7 +39,7 @@
       <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>止められないシステムを、止めずに守る。OpenAIとCiscoがLinux防護ランタイム「Shirudo」をオープンソースで公開</title>
+      <title>止めずに守るLinux防護「Shirudo」。OpenAIとCiscoがオープンソースで公開</title>
       <link>https://manapick.app/news/2026-11-28-openai-cisco-shirudo/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-28-openai-cisco-shirudo/</guid>
       <description>OpenAIとCiscoは、Linuxシステムを稼働させたまま一時的な防護策を適用できるオープンソースのランタイム「Shirudo」を公開しました。パッチの検証と適用に日数や週数がかかる間も、サービスを止めずに脆弱な動作だけを遮ることを狙います。</description>
@@ -47,7 +47,7 @@
       <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案し、自社の測定値も開示</title>
+      <title>AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案</title>
       <link>https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/</guid>
       <description>OpenAIは、AIモデルの進歩を測る共通の物差しとして「パープレキシティ」（次に来る単語の予測の損失）を据えることを提案する論考を公開しました。GPT-3.5で約0.99、GPT-4で約0.91という自社の対数パープレキシティの測定値も示されています。</description>
@@ -55,7 +55,7 @@
       <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで、作り手の使い方を見せる</title>
+      <title>Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで</title>
       <link>https://manapick.app/news/2026-11-27-gemini-4-hydrogen-builders/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-27-gemini-4-hydrogen-builders/</guid>
       <description>Googleは、最新モデルGemini 4 Hydrogenで作られた6件のプロジェクトを公式ブログで紹介しました。雨のSF都市の3D映像、対話できる蛾のアニメーション、モデル同士の比較まで、作り手が実際にどう使ったかを見せる内容です。</description>
@@ -63,7 +63,7 @@
       <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AIエージェントが系外惑星の「候補」探し。天文ファン2人の探索と、専門家による独立確認をOpenAIが紹介</title>
+      <title>AIエージェントが系外惑星の「候補」探し。天文ファン2人の探索と専門家の独立確認をOpenAIが紹介</title>
       <link>https://manapick.app/news/2026-11-27-astra-exoplanet-search/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-27-astra-exoplanet-search/</guid>
       <description>OpenAIは、AIエージェントのAstraやCodexを使って系外惑星の候補を探した天文ファン2人の取り組みを紹介しました。約10万個の星のデータから200件超の信号を見つけた例や、専門家が同じ信号を独立に確認した経過まで含む内容です。候補はまだ惑星と確定したものではありません。</description>
@@ -87,7 +87,7 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AIエージェントがGmailやドライブを直接触る時代へ。WorkspaceのMCPサーバーとCLIが正式提供、利用枠の新体系も開始</title>
+      <title>WorkspaceのMCPサーバーとCLIが正式提供。AIエージェントがGmailやドライブを直接触る</title>
       <link>https://manapick.app/news/2026-11-25-workspace-mcp-servers-cli-ga/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-25-workspace-mcp-servers-cli-ga/</guid>
       <description>Googleは、AIエージェントをGoogle Workspaceにつなぐ公式のMCPサーバーとコマンドライン（CLI）を正式提供しました。あわせてAPI利用枠の2段階体系が始まり、エージェントへの管理者向けの統制も広がっています。</description>
@@ -95,7 +95,7 @@
       <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>簡単なはずの問題を、AIは毎回正解できるか。Googleが「Humanity&apos;s First Exam」をKaggleで公開</title>
+      <title>簡単な問題を、AIは毎回正解できるか。Googleが「Humanity&apos;s First Exam」を公開</title>
       <link>https://manapick.app/news/2026-11-25-humanitys-first-exam-kaggle/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-25-humanitys-first-exam-kaggle/</guid>
       <description>Google DeepMindが、LLMの「信頼性」を測るベンチマークHumanity&apos;s First ExamをKaggleで公開しました。難しい問題ではなく、日常の平易な問題を毎回安定して解けるかを544問で測ります。</description>
@@ -103,7 +103,7 @@
       <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>炎のシェーダーは5分未満で生まれた。開発者がGemini 4 Neonで作った5つの作例をGoogleが紹介</title>
+      <title>開発者がGemini 4 Neonで作った5つの作例をGoogleが紹介。炎のシェーダーは5分未満</title>
       <link>https://manapick.app/news/2026-11-25-gemini-4-neon-builders/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-25-gemini-4-neon-builders/</guid>
       <description>Googleは、Gemini 4 Neonを使って開発者が作った5つの作例を紹介しました。光る3D地球やThree.jsの蝶、ブラックホールのシェーダーなど、対話型の3D表現が中心です。Neonを試せる場所もあわせて整理しました。</description>
@@ -119,7 +119,7 @@
       <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>検索が「自分の財布」を読んで答える。Google検索のPersonal IntelligenceにWalletが接続可能に、Driveは今後数週間で対応</title>
+      <title>Google検索が財布を読んで答える。Personal IntelligenceにWallet接続可能に</title>
       <link>https://manapick.app/news/2026-11-23-google-search-personal-intelligence-wallet-drive/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-23-google-search-personal-intelligence-wallet-drive/</guid>
       <description>Google検索のAIモードで、自分専用の文脈を使う「Personal Intelligence」にGoogle Walletを接続できるようになりました。支出の傾向を踏まえた回答が返ります。Google Driveの接続は今後数週間で対応予定です。接続は任意で、いつでも切れます。</description>
@@ -127,7 +127,7 @@
       <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>「有料版だけの特権」が終わった。Google Meetの1080p送信が全ユーザーに開放、対応パソコンではデフォルトでオン</title>
+      <title>「有料版だけの特権」が終わった。Google Meetの1080p送信が全ユーザーに開放</title>
       <link>https://manapick.app/news/2026-11-23-google-meet-1080p-all-users/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-23-google-meet-1080p-all-users/</guid>
       <description>Google MeetのWeb版で、1080p（フルHD）映像の送信が全ユーザーに広がりました。これまで一部の有料エディション限定だった機能で、対応するパソコンではデフォルトでオンになります。条件と設定の変え方を整理しました。</description>
@@ -135,7 +135,7 @@
       <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AIエージェントの長文が、やっと区切って読める。Google Chatのアプリ投稿に「表」と「見出し」が対応</title>
+      <title>AIエージェントの長文が区切って読める。Google Chatのアプリ投稿に「表」と「見出し」対応</title>
       <link>https://manapick.app/news/2026-11-23-google-chat-tables-headings/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-23-google-chat-tables-headings/</guid>
       <description>Google Chatで、アプリやAIエージェントが「表」と「見出し」を使ったメッセージを送れるようになりました。長い要約や報告が区切って読めるようになります。開発者はChat APIから標準のMarkdownで指定できます。</description>
@@ -143,7 +143,7 @@
       <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>自動化の実行・保存もリージョン管理下に。Workspace StudioがData Regionsに正式対応</title>
+      <title>実行・保存もリージョン管理下に。Workspace StudioがData Regionsに正式対応</title>
       <link>https://manapick.app/news/2026-11-20-workspace-studio-data-regions-ga/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-20-workspace-studio-data-regions-ga/</guid>
       <description>Google Workspace StudioがData Regionsに正式対応しました。フローの実行・保存が米国／EUのデータリージョンポリシーに従うようになり、管理コンソールに専用の制御項目も追加。2026年11月10日から段階的に展開されています。</description>
@@ -271,7 +271,7 @@
       <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>「直したくない所まで変わる」問題に。Google PicsがNano Banana 2.1で編集の忠実度アップ</title>
+      <title>直したくない所まで変わる問題。Google PicsがNano Banana 2.1で編集の忠実度アップ</title>
       <link>https://manapick.app/news/2026-11-16-google-pics-nano-banana-2-1/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-16-google-pics-nano-banana-2-1/</guid>
       <description>Google Picsの画像生成・編集モデルがNano Banana 2.1にアップグレード。画質と編集の忠実度、画像内テキストの描画が改善され、DocsやSlides内の画像編集にも同じモデルが使われます。2026年11月16日から1〜3日で全展開されます。</description>
@@ -287,7 +287,7 @@
       <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>会議の連続で休めない問題に。Googleカレンダーが「5分遅く始める／5分早く終わる」をカレンダーごとに設定可能に</title>
+      <title>会議の連続で休めない。Googleカレンダーに「5分遅く始める／5分早く終わる」設定、カレンダーごとに</title>
       <link>https://manapick.app/news/2026-11-16-google-calendar-event-buffer/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-16-google-calendar-event-buffer/</guid>
       <description>Googleカレンダーの「Speedy meetings」が、カレンダーごとに設定できる「予定の長さとバッファ」に拡張されました。新しい予定を自動で5分遅く始めるか、5分早く終わらせるかを選べます。2026年11月16日から段階的に展開されています。</description>
@@ -399,7 +399,7 @@
       <pubDate>Sun, 18 Oct 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>BigQueryのデータを「会話」で分析。Google SheetsのGeminiがダッシュボードまで作成</title>
+      <title>「会話」でBigQueryデータを分析。Google SheetsのGeminiがダッシュボードまで作成</title>
       <link>https://manapick.app/news/2026-10-19-gemini-sheets-bigquery-natural-language/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-10-19-gemini-sheets-bigquery-natural-language/</guid>
       <description>Google Sheetsで、Connected SheetsでつないだBigQueryのデータを、Geminiに話しかけて分析できるようになりました。質問はBigQueryの全データに対して実行され、集計表やグラフを含むダッシュボードも作れます。</description>
@@ -567,7 +567,7 @@
       <pubDate>Tue, 08 Sep 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Google Sheetsのグラフ、フォントが自由に。Google Fonts対応でExcelとやり取りしても保持</title>
+      <title>Google SheetsのグラフでGoogle Fonts対応。Excelとの読み書きでもフォント保持</title>
       <link>https://manapick.app/news/2026-09-08-google-sheets-chart-custom-web-fonts/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-09-08-google-sheets-chart-custom-web-fonts/</guid>
       <description>Google Sheetsのグラフで、Google Fontsのウェブフォントをすべて使えるようになりました。グラフのタイトル、軸、データラベル、凡例の文字に好きなフォントを設定できます。Excelとの読み書きでもフォントが保たれやすくなります。</description>
@@ -591,7 +591,7 @@
       <pubDate>Tue, 01 Sep 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>文体の指示は一度だけ。WorkspaceのGemini、カスタム指示がGmailやスプレッドシートにも拡大</title>
+      <title>文体の指示は一度だけ。WorkspaceのGemini、カスタム指示がGmailやスプレッドシートにも</title>
       <link>https://manapick.app/news/2026-09-02-gemini-workspace-custom-instructions-more-apps/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-09-02-gemini-workspace-custom-instructions-more-apps/</guid>
       <description>Googleドキュメントで使えていたGeminiのカスタム指示が、ドライブとChatの「Ask Gemini」、Gmail・スプレッドシート・スライドのGeminiサイドパネルでも使えるようになりました。文体や形式の好みを毎回伝える必要がなくなります。</description>
@@ -631,7 +631,7 @@
       <pubDate>Wed, 19 Aug 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>メールもドライブも横断検索。Google Chatに「Ask Gemini」、予定やタスク管理まで1か所で</title>
+      <title>メールもドライブも横断検索。Google Chatに「Ask Gemini」、予定やタスクも1か所で</title>
       <link>https://manapick.app/news/2026-08-19-ask-gemini-in-google-chat/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-08-19-ask-gemini-in-google-chat/</guid>
       <description>Google Chatに、Workspace全体のデータを使える「Ask Gemini」が8月26日から加わります。Gmailやドライブ、カレンダーを横断した検索、文章や画像の作成、会話の要約、予定やタスクの管理を1か所で行えます。</description>
@@ -671,7 +671,7 @@
       <pubDate>Mon, 10 Aug 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ノートブックへの資料追加を自動化。Workspace StudioでGemini Notebookを常に最新に</title>
+      <title>資料追加を自動化。Workspace StudioでGemini Notebookを常に最新に</title>
       <link>https://manapick.app/news/2026-08-07-workspace-studio-add-source-gemini-notebook/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-08-07-workspace-studio-add-source-gemini-notebook/</guid>
       <description>Google Workspace Studioに、Gemini Notebookへ資料を追加する新しい手順が加わりました。文章、ドライブのファイルのリンク、YouTubeやウェブのURLを、繰り返し実行する作業の流れの中で自動で追加できます。</description>

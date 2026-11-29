@@ -1,7 +1,7 @@
 [
   {
     "id": "2026-11-25-workspace-mcp-servers-cli-ga",
-    "headline": "AIエージェントがGmailやドライブを直接触る時代へ。WorkspaceのMCPサーバーとCLIが正式提供、利用枠の新体系も開始",
+    "headline": "WorkspaceのMCPサーバーとCLIが正式提供。AIエージェントがGmailやドライブを直接触る",
     "description": "Googleは、AIエージェントをGoogle Workspaceにつなぐ公式のMCPサーバーとコマンドライン（CLI）を正式提供しました。あわせてAPI利用枠の2段階体系が始まり、エージェントへの管理者向けの統制も広がっています。",
     "category": "work",
     "categoryLabel": "仕事・整理",
@@ -64,7 +64,7 @@
   },
   {
     "id": "2026-11-25-humanitys-first-exam-kaggle",
-    "headline": "簡単なはずの問題を、AIは毎回正解できるか。Googleが「Humanity's First Exam」をKaggleで公開",
+    "headline": "簡単な問題を、AIは毎回正解できるか。Googleが「Humanity's First Exam」を公開",
     "description": "Google DeepMindが、LLMの「信頼性」を測るベンチマークHumanity's First ExamをKaggleで公開しました。難しい問題ではなく、日常の平易な問題を毎回安定して解けるかを544問で測ります。",
     "category": "ai",
     "categoryLabel": "生成AI",
@@ -125,7 +125,7 @@
   },
   {
     "id": "2026-11-25-gemini-4-neon-builders",
-    "headline": "炎のシェーダーは5分未満で生まれた。開発者がGemini 4 Neonで作った5つの作例をGoogleが紹介",
+    "headline": "開発者がGemini 4 Neonで作った5つの作例をGoogleが紹介。炎のシェーダーは5分未満",
     "description": "Googleは、Gemini 4 Neonを使って開発者が作った5つの作例を紹介しました。光る3D地球やThree.jsの蝶、ブラックホールのシェーダーなど、対話型の3D表現が中心です。Neonを試せる場所もあわせて整理しました。",
     "category": "ai",
     "categoryLabel": "生成AI",
@@ -265,7 +265,7 @@
       "提供地域や言語の条件は、公式記事には明記されていない。",
       "今後、パーソナライズされた回答の下に表示される「Personalization」アイコンから、AIモードが使った文脈を確認できるようになる。文脈の修正は、その場でAIモードに伝えて直すこともできる。"
     ],
-    "headline": "検索が「自分の財布」を読んで答える。Google検索のPersonal IntelligenceにWalletが接続可能に、Driveは今後数週間で対応",
+    "headline": "Google検索が財布を読んで答える。Personal IntelligenceにWallet接続可能に",
     "id": "2026-11-23-google-search-personal-intelligence-wallet-drive",
     "lastChecked": "2026-11-24",
     "publishedAt": "2026-11-23",
@@ -329,7 +329,7 @@
       "展開は即時・計画的の両ドメインとも拡張ロールアウトで、2026年11月11日に開始された。表示まで15日を超える場合がある。",
       "対象はすべてのGoogle Workspace顧客、Workspace Individual契約者、個人のGoogleアカウント利用者。"
     ],
-    "headline": "「有料版だけの特権」が終わった。Google Meetの1080p送信が全ユーザーに開放、対応パソコンではデフォルトでオン",
+    "headline": "「有料版だけの特権」が終わった。Google Meetの1080p送信が全ユーザーに開放",
     "id": "2026-11-23-google-meet-1080p-all-users",
     "lastChecked": "2026-11-24",
     "publishedAt": "2026-11-23",
@@ -393,7 +393,7 @@
       "管理者側のコントロールはなく、利用者側の設定もない。展開は即時・計画的の両ドメインとも提供開始済み。",
       "対象はすべてのGoogle Workspace顧客、Workspace Individual契約者、個人のGoogleアカウント利用者。"
     ],
-    "headline": "AIエージェントの長文が、やっと区切って読める。Google Chatのアプリ投稿に「表」と「見出し」が対応",
+    "headline": "AIエージェントの長文が区切って読める。Google Chatのアプリ投稿に「表」と「見出し」対応",
     "id": "2026-11-23-google-chat-tables-headings",
     "lastChecked": "2026-11-24",
     "publishedAt": "2026-11-23",
@@ -455,7 +455,7 @@
       "展開は即時・計画的の両ドメインで2026年11月10日から段階的展開（反映まで最大15日）。",
       "Business Standard/Plus、Enterprise Standard、Education Standard/Plusは「リージョン内での保存のみ」、Enterprise PlusとFrontline Plusは「保存と処理の両方」が対象。"
     ],
-    "headline": "自動化の実行・保存もリージョン管理下に。Workspace StudioがData Regionsに正式対応",
+    "headline": "実行・保存もリージョン管理下に。Workspace StudioがData Regionsに正式対応",
     "id": "2026-11-20-workspace-studio-data-regions-ga",
     "lastChecked": "2026-11-24",
     "publishedAt": "2026-11-20",
@@ -1492,7 +1492,7 @@
       "対象はBusiness Standard/Plus、Enterprise Standard/Plus、個人向けGoogle AI Plus/Pro/Ultra、教育アドオンなど。",
       "公式記事に利用回数の上限や価格の記載はなく、上限は公表されていない。"
     ],
-    "headline": "「直したくない所まで変わる」問題に。Google PicsがNano Banana 2.1で編集の忠実度アップ",
+    "headline": "直したくない所まで変わる問題。Google PicsがNano Banana 2.1で編集の忠実度アップ",
     "id": "2026-11-16-google-pics-nano-banana-2-1",
     "lastChecked": "2026-11-24",
     "publishedAt": "2026-11-16",
@@ -1627,7 +1627,7 @@
       "利用者向けの設定は即時リリースドメインで2026年11月16日から、計画的リリースドメインで12月11日から展開する。管理者向けの設定は12月11日から。",
       "対象は全てのGoogle Workspace顧客、Workspace Individual、個人のGoogleアカウント。"
     ],
-    "headline": "会議の連続で休めない問題に。Googleカレンダーが「5分遅く始める／5分早く終わる」をカレンダーごとに設定可能に",
+    "headline": "会議の連続で休めない。Googleカレンダーに「5分遅く始める／5分早く終わる」設定、カレンダーごとに",
     "id": "2026-11-16-google-calendar-event-buffer",
     "lastChecked": "2026-11-22",
     "publishedAt": "2026-11-16",
@@ -2554,7 +2554,7 @@
   },
   {
     "id": "2026-10-19-gemini-sheets-bigquery-natural-language",
-    "headline": "BigQueryのデータを「会話」で分析。Google SheetsのGeminiがダッシュボードまで作成",
+    "headline": "「会話」でBigQueryデータを分析。Google SheetsのGeminiがダッシュボードまで作成",
     "description": "Google Sheetsで、Connected SheetsでつないだBigQueryのデータを、Geminiに話しかけて分析できるようになりました。質問はBigQueryの全データに対して実行され、集計表やグラフを含むダッシュボードも作れます。",
     "category": "ai",
     "categoryLabel": "生成AI",
@@ -3941,7 +3941,7 @@
   },
   {
     "id": "2026-09-08-google-sheets-chart-custom-web-fonts",
-    "headline": "Google Sheetsのグラフ、フォントが自由に。Google Fonts対応でExcelとやり取りしても保持",
+    "headline": "Google SheetsのグラフでGoogle Fonts対応。Excelとの読み書きでもフォント保持",
     "description": "Google Sheetsのグラフで、Google Fontsのウェブフォントをすべて使えるようになりました。グラフのタイトル、軸、データラベル、凡例の文字に好きなフォントを設定できます。Excelとの読み書きでもフォントが保たれやすくなります。",
     "category": "data",
     "categoryLabel": "Excel・データ",
@@ -4136,7 +4136,7 @@
   },
   {
     "id": "2026-09-02-gemini-workspace-custom-instructions-more-apps",
-    "headline": "文体の指示は一度だけ。WorkspaceのGemini、カスタム指示がGmailやスプレッドシートにも拡大",
+    "headline": "文体の指示は一度だけ。WorkspaceのGemini、カスタム指示がGmailやスプレッドシートにも",
     "description": "Googleドキュメントで使えていたGeminiのカスタム指示が、ドライブとChatの「Ask Gemini」、Gmail・スプレッドシート・スライドのGeminiサイドパネルでも使えるようになりました。文体や形式の好みを毎回伝える必要がなくなります。",
     "category": "ai",
     "categoryLabel": "生成AI",
@@ -4461,7 +4461,7 @@
   },
   {
     "id": "2026-08-19-ask-gemini-in-google-chat",
-    "headline": "メールもドライブも横断検索。Google Chatに「Ask Gemini」、予定やタスク管理まで1か所で",
+    "headline": "メールもドライブも横断検索。Google Chatに「Ask Gemini」、予定やタスクも1か所で",
     "description": "Google Chatに、Workspace全体のデータを使える「Ask Gemini」が8月26日から加わります。Gmailやドライブ、カレンダーを横断した検索、文章や画像の作成、会話の要約、予定やタスクの管理を1か所で行えます。",
     "category": "work",
     "categoryLabel": "仕事・整理",
@@ -4786,7 +4786,7 @@
   },
   {
     "id": "2026-08-07-workspace-studio-add-source-gemini-notebook",
-    "headline": "ノートブックへの資料追加を自動化。Workspace StudioでGemini Notebookを常に最新に",
+    "headline": "資料追加を自動化。Workspace StudioでGemini Notebookを常に最新に",
     "description": "Google Workspace Studioに、Gemini Notebookへ資料を追加する新しい手順が加わりました。文章、ドライブのファイルのリンク、YouTubeやウェブのURLを、繰り返し実行する作業の流れの中で自動で追加できます。",
     "category": "work",
     "categoryLabel": "仕事・整理",
@@ -5951,7 +5951,7 @@
   },
   {
     "id": "2026-11-27-gemini-4-hydrogen-builders",
-    "headline": "Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで、作り手の使い方を見せる",
+    "headline": "Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで",
     "description": "Googleは、最新モデルGemini 4 Hydrogenで作られた6件のプロジェクトを公式ブログで紹介しました。雨のSF都市の3D映像、対話できる蛾のアニメーション、モデル同士の比較まで、作り手が実際にどう使ったかを見せる内容です。",
     "category": "ai",
     "categoryLabel": "生成AI",
@@ -6013,7 +6013,7 @@
   },
   {
     "id": "2026-11-27-astra-exoplanet-search",
-    "headline": "AIエージェントが系外惑星の「候補」探し。天文ファン2人の探索と、専門家による独立確認をOpenAIが紹介",
+    "headline": "AIエージェントが系外惑星の「候補」探し。天文ファン2人の探索と専門家の独立確認をOpenAIが紹介",
     "description": "OpenAIは、AIエージェントのAstraやCodexを使って系外惑星の候補を探した天文ファン2人の取り組みを紹介しました。約10万個の星のデータから200件超の信号を見つけた例や、専門家が同じ信号を独立に確認した経過まで含む内容です。候補はまだ惑星と確定したものではありません。",
     "category": "ai",
     "categoryLabel": "生成AI",
@@ -6151,7 +6151,7 @@
       "Vercelの検証では、文書ページをテキスト抽出で流し読みする方法は、PDF全体を描画するより14倍少ないトークンで済んだ",
       "LiteLLMの検証では、スライスによってPDFでプロンプトトークンが67%、ワークブックで33%削減された"
     ],
-    "headline": "ファイルは丸ごと渡さなくていい。Gemini APIがページやセル範囲だけを指定して読ませる「スライシング」に対応",
+    "headline": "丸ごと渡さなくていい。Gemini API、ページやセル範囲だけ読ませる「スライシング」に対応",
     "id": "2026-11-28-gemini-api-file-slicing",
     "lastChecked": "2026-11-28",
     "publishedAt": "2026-11-28",
@@ -6214,7 +6214,7 @@
       "ライセンスはBSD 2-Clauseで、BPFプログラムはBSDとGPLのデュアルライセンスとされた",
       "12月15日に技術的な詳細を扱うウェビナーが予定されている"
     ],
-    "headline": "止められないシステムを、止めずに守る。OpenAIとCiscoがLinux防護ランタイム「Shirudo」をオープンソースで公開",
+    "headline": "止めずに守るLinux防護「Shirudo」。OpenAIとCiscoがオープンソースで公開",
     "id": "2026-11-28-openai-cisco-shirudo",
     "lastChecked": "2026-11-28",
     "publishedAt": "2026-11-28",
@@ -6277,7 +6277,7 @@
       "課題として、研究機関ごとに評価データが異なり比較が難しいこと、思考の連鎖のような事後の工夫の進歩はパープレキシティに反映されないことが挙げられた",
       "開発者間で共有する透明性の基準や、指標に基づく共通の上限を設ける枠組みづくりが提案された"
     ],
-    "headline": "AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案し、自社の測定値も開示",
+    "headline": "AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案",
     "id": "2026-11-28-openai-perplexity-intelligence",
     "lastChecked": "2026-11-28",
     "publishedAt": "2026-11-28",
@@ -6342,7 +6342,7 @@
       "提供はChatGPT WorkとCodexで、Plus、Pro、Business、Enterprise、Eduの利用者向けに開始された。通常のChatではまだ利用できない",
       "開発者はOpenAI APIから「gpt-6.1-sol」として利用でき、近日中にCodexで標準の最大8倍速くトークンを生成する「Ultrafast」も提供される"
     ],
-    "headline": "最上位の標準トークン価格の5分の1で、最上位に迫る性能。OpenAIがGPT-6.1 Solを発表、キャッシュ入力は0.10ドルに",
+    "headline": "最上位の標準価格の5分の1で、最上位に迫る性能。GPT-6.1 Sol発表、キャッシュ入力0.10ドル",
     "id": "2026-11-29-openai-gpt-6-1-sol",
     "lastChecked": "2026-11-29",
     "publishedAt": "2026-11-29",
@@ -6407,7 +6407,7 @@
       "企業向けには、別の設定ファイルrequirements.tomlの管理要件で、利用できる権限プロファイルを制限できる",
       "限界も明記された。node_modules内のパッケージに悪意あるコードが仕込まれると、エディタの保存時などにサンドボックスの外で実行され得るため、サンドボックス単独ではなく多層防御が前提とされた"
     ],
-    "headline": "AIにコマンドを任せる前に、触れる範囲を決めておく。OpenAIがCodexサンドボックスの設計を公開、既定ではネットワーク無効",
+    "headline": "コマンド実行の範囲を制限。OpenAIがCodexサンドボックスの設計を公開、既定でネットワーク無効",
     "id": "2026-11-29-openai-codex-sandbox",
     "lastChecked": "2026-11-29",
     "publishedAt": "2026-11-29",
@@ -6471,7 +6471,7 @@
       "修正はエージェントがプルリクエストを作り、エンジニアがレビューして採否を決める。デプロイ後は別のエージェントが性能が元に戻ったかを確認する",
       "エージェント自身の道具の故障や権限不足も毎日点検され、繰り返し作業を妨げる問題はPerformance Factory自身が直す仕組みになっている"
     ],
-    "headline": "性能低下の調査はAIが1日17件。OpenAIがCodexで回す「Performance Factory」の中身を公開、診断には反証役も",
+    "headline": "性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開",
     "id": "2026-11-29-openai-performance-factory",
     "lastChecked": "2026-11-29",
     "publishedAt": "2026-11-29",

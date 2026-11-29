@@ -1,7 +1,7 @@
 const claudeGuide = {
   slug: "claude",
   genre: "ai",
-  title: "ChatGPTしか使っていない人へ。Claudeを「話す→任せる→作らせる」の3段階で仕事に使い倒す無料動画ロードマップ【YouTube12本】",
+  title: "ChatGPTしか使っていない人へ。Claudeを「話す→任せる→作らせる」の3段階で仕事に使う無料動画ロードマップ【YouTube12本】",
   description:
     "AnthropicのClaudeは、チャットで相談するだけでなく、作業を任せたりコードを書かせたりもできます。「知る → 仕事で使う → 任せる → 作らせる」の順に、無料YouTube動画12本で学ぶ順番です。",
   publishedAt: "2026-11-17",

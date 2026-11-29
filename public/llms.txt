@@ -27,15 +27,15 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
-- [2026-11-29 性能低下の調査はAIが1日17件。OpenAIがCodexで回す「Performance Factory」の中身を公開、診断には反証役も](https://manapick.app/news/2026-11-29-openai-performance-factory/): 出典 OpenAI公式ブログ
-- [2026-11-29 最上位の標準トークン価格の5分の1で、最上位に迫る性能。OpenAIがGPT-6.1 Solを発表、キャッシュ入力は0.10ドルに](https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/): 出典 OpenAI公式ブログ
-- [2026-11-29 AIにコマンドを任せる前に、触れる範囲を決めておく。OpenAIがCodexサンドボックスの設計を公開、既定ではネットワーク無効](https://manapick.app/news/2026-11-29-openai-codex-sandbox/): 出典 OpenAI公式ブログ
-- [2026-11-28 AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案し、自社の測定値も開示](https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/): 出典 OpenAI公式ブログ
-- [2026-11-28 止められないシステムを、止めずに守る。OpenAIとCiscoがLinux防護ランタイム「Shirudo」をオープンソースで公開](https://manapick.app/news/2026-11-28-openai-cisco-shirudo/): 出典 OpenAI公式ブログ
-- [2026-11-28 ファイルは丸ごと渡さなくていい。Gemini APIがページやセル範囲だけを指定して読ませる「スライシング」に対応](https://manapick.app/news/2026-11-28-gemini-api-file-slicing/): 出典 Google公式ブログ
+- [2026-11-29 性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開](https://manapick.app/news/2026-11-29-openai-performance-factory/): 出典 OpenAI公式ブログ
+- [2026-11-29 最上位の標準価格の5分の1で、最上位に迫る性能。GPT-6.1 Sol発表、キャッシュ入力0.10ドル](https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/): 出典 OpenAI公式ブログ
+- [2026-11-29 コマンド実行の範囲を制限。OpenAIがCodexサンドボックスの設計を公開、既定でネットワーク無効](https://manapick.app/news/2026-11-29-openai-codex-sandbox/): 出典 OpenAI公式ブログ
+- [2026-11-28 AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案](https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/): 出典 OpenAI公式ブログ
+- [2026-11-28 止めずに守るLinux防護「Shirudo」。OpenAIとCiscoがオープンソースで公開](https://manapick.app/news/2026-11-28-openai-cisco-shirudo/): 出典 OpenAI公式ブログ
+- [2026-11-28 丸ごと渡さなくていい。Gemini API、ページやセル範囲だけ読ませる「スライシング」に対応](https://manapick.app/news/2026-11-28-gemini-api-file-slicing/): 出典 Google公式ブログ
 - [2026-11-27 会議室のMeet端末、操作パネルの並びが12月から変わる。よく使う操作を前へ、管理者の設定は不要](https://manapick.app/news/2026-11-27-meet-hardware-panel-reorder/): 出典 Google Workspace Updates
-- [2026-11-27 Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで、作り手の使い方を見せる](https://manapick.app/news/2026-11-27-gemini-4-hydrogen-builders/): 出典 Google公式ブログ
-- [2026-11-27 AIエージェントが系外惑星の「候補」探し。天文ファン2人の探索と、専門家による独立確認をOpenAIが紹介](https://manapick.app/news/2026-11-27-astra-exoplanet-search/): 出典 OpenAI公式ブログ
+- [2026-11-27 Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで](https://manapick.app/news/2026-11-27-gemini-4-hydrogen-builders/): 出典 Google公式ブログ
+- [2026-11-27 AIエージェントが系外惑星の「候補」探し。天文ファン2人の探索と専門家の独立確認をOpenAIが紹介](https://manapick.app/news/2026-11-27-astra-exoplanet-search/): 出典 OpenAI公式ブログ
 - [2026-11-26 汎用AIがタンパク質の設計者に。GPT-6が専門モデルなしで設計し、結合を実験で確認](https://manapick.app/news/2026-11-26-gpt6-protein-design/): 出典 OpenAI公式ブログ
 
 ## ジャンル別AEOインデックス
