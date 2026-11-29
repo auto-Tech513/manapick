@@ -2260,5 +2260,35 @@
    "name": "所得税法",
    "url": "https://politics.manapick.app/law/income-tax-act/"
   }
+ ],
+ "V4NBzm47lQw": [
+  {
+   "site": "license",
+   "slug": "biz-accounting-3",
+   "name": "ビジネス会計検定3級",
+   "url": "https://license.manapick.app/license/biz-accounting-3/"
+  },
+  {
+   "site": "license",
+   "slug": "biz-accounting-2",
+   "name": "ビジネス会計検定2級",
+   "url": "https://license.manapick.app/license/biz-accounting-2/"
+  }
+ ],
+ "Zpv3CyLGehM": [
+  {
+   "site": "ai",
+   "slug": "deepseek",
+   "name": "DeepSeek",
+   "url": "https://ai.manapick.app/tool/deepseek/"
+  }
+ ],
+ "fVSXBbH4x0A": [
+  {
+   "site": "ai",
+   "slug": "notta",
+   "name": "Notta",
+   "url": "https://ai.manapick.app/tool/notta/"
+  }
  ]
 }

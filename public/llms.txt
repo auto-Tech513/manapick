@@ -4,7 +4,7 @@
 > 動画はYouTube上で公開されているものを掲載し、YouTubeへのリンクまたはYouTube公式プレーヤーで紹介します。ダウンロードや再配布は扱いません。
 
 ## 公開中の10ジャンル
-- [生成AI（223本）](https://manapick.app/genre/ai/)
+- [生成AI（225本）](https://manapick.app/genre/ai/)
 - [プログラミング・IT（74本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
@@ -12,7 +12,7 @@
 - [Webマーケ・SNS運用（38本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（39本）](https://manapick.app/genre/biz/)
 - [資格・検定（257本）](https://manapick.app/genre/shikaku/)
-- [会計・経営系資格（58本）](https://manapick.app/genre/kaikei/)
+- [会計・経営系資格（59本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（30本）](https://manapick.app/genre/money/)
 
 ## 採点方法
@@ -39,7 +39,7 @@
 - [2026-11-25 炎のシェーダーは5分未満で生まれた。開発者がGemini 4 Neonで作った5つの作例をGoogleが紹介](https://manapick.app/news/2026-11-25-gemini-4-neon-builders/): 出典 Google公式ブログ
 
 ## ジャンル別AEOインデックス
-### 生成AI（223本）
+### 生成AI（225本）
 - [ジャンルページ](https://manapick.app/genre/ai/)
 - [ガイド](https://manapick.app/guide/generative-ai/)
 - 主なトピック: AI資格 / Adobe Firefly / Bolt.new / ChatGPT / Claude / Cline / ComfyUI / Copilot / Cursor / DeepL / DeepSeek / ElevenLabs / Figma(Figma AI) / Gamma / Gemini / Gemma / GitHub Copilot / Google AI Mode / Google AI Studio / Google Veo / Google翻訳 / Grok / Hailuo AI / HeyGen / Kling AI / LM Studio / Lovable / Manus / Midjourney / Notion AI / Notta / Ollama / OpenAI Codex / OpenClaw / Perplexity / PixVerse / Qwen / Replit Agent / Runway / Siri AI / Stable Diffusion / Suno / Supabase / VOICEVOX / Vrew / Zapier / プロンプト / 画像生成 / 自動化
@@ -159,7 +159,7 @@
 4. 【CCNA 200-301】CCNA 認定 出題範囲の総まとめ｜6分野を例題つきで解説（v1.1）（資格・検定 / CCNA / 32/35 / 16分 / publishedAt=2026-10-28T11:00:19Z） https://manapick.app/video/IQGI_Zjzbhs/
 5. 会社を守るために知っておくべき労働条件の基礎（資格・検定 / 社労士 / 32/35 / 26分 / publishedAt=2026-11-01T09:39:16Z） https://manapick.app/video/KctXjEWLvVA/
 
-### 会計・経営系資格（58本）
+### 会計・経営系資格（59本）
 - [ジャンルページ](https://manapick.app/genre/kaikei/)
 - [ガイド](https://manapick.app/guide/bookkeeping/)
 - 主なトピック: FP / USCPA / ビジネス会計検定試験 / 中小企業診断士 / 公認会計士 / 税理士 / 簿記
@@ -221,7 +221,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画885本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画888本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
