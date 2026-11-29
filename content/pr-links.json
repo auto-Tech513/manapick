@@ -74,7 +74,8 @@
         }
       ],
       "subs": [
-        "Python"
+        "Python",
+        "Python3エンジニア認定基礎試験"
       ]
     },
     {
@@ -96,7 +97,8 @@
         }
       ],
       "subs": [
-        "Python"
+        "Python",
+        "Python3エンジニア認定基礎試験"
       ]
     },
     {
@@ -109,7 +111,8 @@
         "Python",
         "Web開発",
         "JavaScript",
-        "Java"
+        "Java",
+        "Python3エンジニア認定基礎試験"
       ],
       "cta": "無料カウンセリングを申し込む"
     },
@@ -120,7 +123,8 @@
       "kind": "course",
       "store": "course",
       "subs": [
-        "Python"
+        "Python",
+        "Python3エンジニア認定基礎試験"
       ],
       "cta": "コースの詳細を見る"
     }
@@ -626,7 +630,8 @@
       "store": "course",
       "subs": [
         "簿記",
-        "税理士"
+        "税理士",
+        "中小企業診断士"
       ],
       "cta": "無料で資料請求する"
     },
