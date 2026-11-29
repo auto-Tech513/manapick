@@ -8,12 +8,12 @@
 - [プログラミング・IT（74本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
-- [データ分析・DX（37本）](https://manapick.app/genre/data/)
-- [Webマーケ・SNS運用（38本）](https://manapick.app/genre/marke/)
-- [Office・資料作成（39本）](https://manapick.app/genre/biz/)
+- [データ分析・DX（38本）](https://manapick.app/genre/data/)
+- [Webマーケ・SNS運用（40本）](https://manapick.app/genre/marke/)
+- [Office・資料作成（40本）](https://manapick.app/genre/biz/)
 - [資格・検定（257本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（59本）](https://manapick.app/genre/kaikei/)
-- [お金・投資（30本）](https://manapick.app/genre/money/)
+- [お金・投資（32本）](https://manapick.app/genre/money/)
 
 ## 採点方法
 - Manapickスコアは7軸×5点=35点満点です。
@@ -99,10 +99,10 @@
 4. TOEIC完全初心者が2ヶ月で600点を取るための勉強ロードマップ【2024最新版】（語学・英語 / TOEIC / 32/35 / 23分 / publishedAt=2024-02-28T11:00:02Z） https://manapick.app/video/aRKYpz19vPE/
 5. 【TOEIC完全ロードマップ】これで伸びなかったら諦めてください。推奨教材と勉強方法を全て解説します（語学・英語 / TOEIC / 32/35 / 21分 / publishedAt=2026-04-28T09:31:55Z） https://manapick.app/video/yZBvdoTDjBE/
 
-### データ分析・DX（37本）
+### データ分析・DX（38本）
 - [ジャンルページ](https://manapick.app/genre/data/)
 - [ガイド](https://manapick.app/guide/excel-data/)
-- 主なトピック: BI / Excel / データサイエンス / 統計
+- 主なトピック: BI / Excel / スプレッドシート / データサイエンス / 統計
 - ロードマップ: データ分析・DXロードマップ
   - STEP1（初級）: Excelでデータ分析の入口を体験し、分析の考え方をつかむ。｜動画: 【40分で学習】Excel基本操作でこんなに分析できるって知ってた？｜Excelでデータ分析 / 【驚きのスピード】20分でExcelダッシュボード作成！初心者でも簡単！（エクセル/資料作成） / 【Excel講座】スタイリッシュなダッシュボードのかんたん作成★初心者でもサクッと作れる！
   - STEP2（中級）: Excel/BIの基本を体系化し、実務に転用する土台を作る。｜動画: 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで / ＜リメイク＞【Power BI入門】30分で分かる！Power BIとは？基本的な使い方「５ステップ」 / Power BI 使い方の基礎を解説します！Excelの次にはコレ！？無料で使えるMicrosoft社のデータ分析ツール『Power BI』の基礎を徹底解説します！Excelにも繋がるスキルです！
@@ -114,25 +114,25 @@
 4. 【40分で学習】Excel基本操作でこんなに分析できるって知ってた？｜Excelでデータ分析（データ分析・DX / Excel / 31/35 / 40分 / publishedAt=2022-05-22T12:05:54Z） https://manapick.app/video/ok8-ekot_dc/
 5. 【エクセル初心者】VLOOKUP関数①(基本のしくみと使い方)（データ分析・DX / Excel / 30/35 / 15分 / publishedAt=2023-06-03T01:00:24Z） https://manapick.app/video/x1hpSd-vqYo/
 
-### Webマーケ・SNS運用（38本）
+### Webマーケ・SNS運用（40本）
 - [ジャンルページ](https://manapick.app/genre/marke/)
 - [ガイド](https://manapick.app/guide/web-marketing/)
-- 主なトピック: SEO / SNS / Webマーケ
+- 主なトピック: SEO / SNS / Webマーケ / Web広告 / アクセス解析
 - ロードマップ: Webマーケ・SNS運用ロードマップ
   - STEP1（初級）: Webマーケティングの全体像を短時間でつかみ、学ぶ順番を決める。｜動画: Webマーケティングとは？初心者がまず学ぶべき全体像をプロがわかりやすく紹介【9分で理解】 / 【マーケティングとは？】ＵＳＪを劇的に変えた、たった１つの考え方｜日本一わかりやすい「マーケティング講座」です。 / 【神授業】Webマーケティングなんて初心者でも楽勝！この1本で基礎をマスターせよ
   - STEP2（中級）: SEOの基本と具体策を押さえ、AI時代の集客を理解する。｜動画: SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】 / SEOの初心者が始める前に知るべきこと / GA4（Googleアナリティクス4）の見るべき指標や使い方を完全解説！
   - STEP3（中〜上級）: SNS運用と計測を組み合わせ、継続的に改善する型を作る。｜動画: 【最新版】超初心者OK! Instagram（インスタグラム）の始め方・基礎講座【登録/プロフィール書き方/投稿のコツ/リールのコツ/ストーリーズ活用法/リール】 / Xエックス（旧ツイッター）アプリの使い方解説。初心者入門者向け。【Twitter / iPhone・iPad】 / 【初心者向け】Web広告の基礎用語／30分で徹底解説します【事例解説つき】
 - 代表動画:
 1. 【最新】超初心者さんOK！Canva使い方入門・基礎をわかりやすく解説（Webマーケ・SNS運用 / SNS / 33/35 / 23分 / publishedAt=2025-06-10T10:19:44Z） https://manapick.app/video/wVf1wuIFH3A/
-2. Xエックス（旧ツイッター）アプリの使い方解説。初心者入門者向け。【Twitter / iPhone・iPad】（Webマーケ・SNS運用 / SNS / 32/35 / 16分 / publishedAt=2023-08-03T11:00:13Z） https://manapick.app/video/Ju0w7JxgMc8/
-3. 【最新版】超初心者OK! Instagram（インスタグラム）の始め方・基礎講座【登録/プロフィール書き方/投稿のコツ/リールのコツ/ストーリーズ活用法/リール】（Webマーケ・SNS運用 / SNS / 32/35 / 25分 / publishedAt=2025-08-24T10:30:09Z） https://manapick.app/video/HCTLLBpY3qQ/
-4. SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】（Webマーケ・SNS運用 / SEO / 32/35 / 72分 / publishedAt=2026-01-27T03:01:10Z） https://manapick.app/video/vn1BTbqlvY4/
-5. GA4（Googleアナリティクス4）の見るべき指標や使い方を完全解説！（Webマーケ・SNS運用 / SEO / 31/35 / 13分 / publishedAt=2023-06-29T11:00:33Z） https://manapick.app/video/hWVqaNkmHzE/
+2. GA4×生成AI活用｜データ接続から分析・改善まで実例で徹底解説【2026年版】（Webマーケ・SNS運用 / アクセス解析 / 33/35 / 37分 / publishedAt=2026-03-03） https://manapick.app/video/QnMsbHUrE78/
+3. Xエックス（旧ツイッター）アプリの使い方解説。初心者入門者向け。【Twitter / iPhone・iPad】（Webマーケ・SNS運用 / SNS / 32/35 / 16分 / publishedAt=2023-08-03T11:00:13Z） https://manapick.app/video/Ju0w7JxgMc8/
+4. 【最新版】超初心者OK! Instagram（インスタグラム）の始め方・基礎講座【登録/プロフィール書き方/投稿のコツ/リールのコツ/ストーリーズ活用法/リール】（Webマーケ・SNS運用 / SNS / 32/35 / 25分 / publishedAt=2025-08-24T10:30:09Z） https://manapick.app/video/HCTLLBpY3qQ/
+5. SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】（Webマーケ・SNS運用 / SEO / 32/35 / 72分 / publishedAt=2026-01-27T03:01:10Z） https://manapick.app/video/vn1BTbqlvY4/
 
-### Office・資料作成（39本）
+### Office・資料作成（40本）
 - [ジャンルページ](https://manapick.app/genre/biz/)
 - [ガイド](https://manapick.app/guide/office-skills/)
-- 主なトピック: Excel / Word / プレゼン / 資料作成
+- 主なトピック: Excel / Word / プレゼン / 会議 / 資料作成
 - ロードマップ: Office・資料作成ロードマップ
   - STEP1（初級）: PowerPointの基本操作を押さえ、資料作成の不安を減らす。｜動画: 【初心者・自己流さん必見！】Word文書の基本（最適な作り方） / 【Wordの使い方】初心者のためのワード講座　Word文書作成の超入門 / 【2023年最新版】Excel初心者向け超入門講座！30分完全ガイド - 最も大事なエクセル基本知識を手に入れよう
   - STEP2（中級）: 伝わる資料の型と見やすくするコツを使い、実務資料を磨く。｜動画: 【資料の垢抜け】文字だけで見やすい！資料の作り方｜10分でわかる【パワポ】 / 【初心者脱却】キレイな資料の作り方！【パワポ】 / 【Excel基本】初心者が最初に覚える関数12選｜社会人の常識！
@@ -174,10 +174,10 @@
 4. 【2025.5｜3級学科】CBT公表分　読み上げと解答動画です。聞き流しもOK！2級勉強中の方にも基礎のおさらいにオススメ！　FP技能士3級　ファイナンシャルプランナー　過去問実践（会計・経営系資格 / FP / 30/35 / 31分 / publishedAt=2025-06-20T14:22:27Z） https://manapick.app/video/5SUv1DVJzdc/
 5. 【超入門】簿記の基本を25分で完全理解！初心者でも全体の流れと基礎がスッキリ理解できる【日商簿記3級対策】（会計・経営系資格 / 簿記 / 30/35 / 26分 / publishedAt=2025-09-01T09:01:17Z） https://manapick.app/video/reHqDGh4r2Y/
 
-### お金・投資（30本）
+### お金・投資（32本）
 - [ジャンルページ](https://manapick.app/genre/money/)
 - [ガイド](https://manapick.app/guide/money-basics/)
-- 主なトピック: NISA / 家計 / 投資
+- 主なトピック: NISA / iDeCo / 家計 / 投資
 - ロードマップ: お金・投資ロードマップ
   - STEP1（初級）: 家計管理の型と、新NISA・iDeCoの制度の仕組みがわかる。｜動画: 【家計管理】80万回以上再生された家計簿の書き方の徹底解説 【保存版】 / 【2026年決定版】これ一本でわかる！知識ゼロからNISAを始める完全ガイド｜投資の基本から買い方まで解説 / 【アニメで解説】iDeCo(イデコ)を初心者にもわかりやすく！～基礎編～
   - STEP2（中級）: 投資信託・インデックス投資の仕組みとリスクを理解する。｜動画: 【再放送】【初心者向け】投資信託とETFの違いを分かりやすく解説。高配当株好きはETFがおすすめ！【株式投資編】：（アニメ動画）第100回 / 【完全ガイド】eMAXIS Slim全世界株式(オールカントリー)の入門知識を総まとめ！“なんとなくオルカン投資”は卒業しよう / 【初心者向け】投資信託の買い方！仕組みと始め方を分かりやすく解説
@@ -187,7 +187,7 @@
 2. 【これ一本でわかる】完全投資初心者が知識ゼロから新NISAを始められる入門動画！2024年版（お金・投資 / NISA / 32/35 / 28分 / publishedAt=2024-01-02T10:00:08Z） https://manapick.app/video/64sjQHaRj9I/
 3. 【完全図解】投資初心者のための新NISA活用術！知らないとヤバい理由をわかりやすく解説します（お金・投資 / NISA / 32/35 / 20分 / publishedAt=2023-07-08T10:00:31Z） https://manapick.app/video/VTbepCbuFwc/
 4. 【これ一本でわかる！】投資初心者でもスグに新NISAを始められる超入門動画！2025年版（お金・投資 / NISA / 32/35 / 28分 / publishedAt=2025-01-02T08:00:17Z） https://manapick.app/video/J7MqGeEJFoM/
-5. 初心者必見！来月スタートの新NISA「始め方」「投資枠の違い」「毎月いくら投資する？」気になる疑問を聞いた【Nスタ解説】｜TBS NEWS DIG（お金・投資 / NISA / 31/35 / 11分 / publishedAt=2023-12-20T13:05:34Z） https://manapick.app/video/I4zjE8wUME0/
+5. 【世界一やさしい】iDeCoの入門知識や知っておくべき情報を解説！NISAとの比較、おすすめ銘柄、受け取り方の出口戦略も完全ガイド（お金・投資 / iDeCo / 32/35 / 31分 / publishedAt=2024-03-28） https://manapick.app/video/EOeNtyNdLVw/
 
 ## 検索意図別の主要導線
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
@@ -221,7 +221,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画888本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画894本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
