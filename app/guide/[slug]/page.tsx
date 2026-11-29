@@ -313,6 +313,11 @@ export default async function GuidePage({ params }: GuidePageProps) {
           </div>
         </section>
 
+        {/* PRセクションは 2026-11-29 に記事末尾からここ（STEP一覧の直後）へ移動。末尾では最初の
+            アフィリエイトリンクがページの75〜84%の深さにあり、読了前に離脱する読者に届いていなかった
+            （2026-11-29 実測、オーナー指摘）。部品・見た目・件数は不変で、広告枠の位置は動かしていない */}
+        <GuidePrSection guide={guide} />
+
         <AdSlot slot="1438236565" placement="guide-after-steps" />
         <FoldSection className="guide-section" titleId="guide-next-title" title="つまずきポイントと回避策" hint={`${stumbleRows.length}項目`}>
           <div className="guide-table-wrap">
@@ -422,8 +427,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
         {/* 手動枠（2026-11-19 上部アンカー広告をやめた分の補い）：記事を読み終えた位置。直前の枠（STEP 4つ以上のガイドは
             guide-after-roadmap、それ以外は guide-after-steps）との間に、関連情報・ネットワークの帯をはさむ */}
         <AdSlot slot="1438236565" placement="guide-before-pr" />
-
-        <GuidePrSection guide={guide} />
       </article>
     </main>
   );

@@ -8,11 +8,11 @@
 - [プログラミング・IT（74本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
-- [データ分析・DX（38本）](https://manapick.app/genre/data/)
+- [データ分析・DX（39本）](https://manapick.app/genre/data/)
 - [Webマーケ・SNS運用（40本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（40本）](https://manapick.app/genre/biz/)
 - [資格・検定（257本）](https://manapick.app/genre/shikaku/)
-- [会計・経営系資格（59本）](https://manapick.app/genre/kaikei/)
+- [会計・経営系資格（70本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（32本）](https://manapick.app/genre/money/)
 
 ## 採点方法
@@ -99,10 +99,10 @@
 4. TOEIC完全初心者が2ヶ月で600点を取るための勉強ロードマップ【2024最新版】（語学・英語 / TOEIC / 32/35 / 23分 / publishedAt=2024-02-28T11:00:02Z） https://manapick.app/video/aRKYpz19vPE/
 5. 【TOEIC完全ロードマップ】これで伸びなかったら諦めてください。推奨教材と勉強方法を全て解説します（語学・英語 / TOEIC / 32/35 / 21分 / publishedAt=2026-04-28T09:31:55Z） https://manapick.app/video/yZBvdoTDjBE/
 
-### データ分析・DX（38本）
+### データ分析・DX（39本）
 - [ジャンルページ](https://manapick.app/genre/data/)
 - [ガイド](https://manapick.app/guide/excel-data/)
-- 主なトピック: BI / Excel / スプレッドシート / データサイエンス / 統計
+- 主なトピック: BI / Excel / SQL / スプレッドシート / データサイエンス / 統計
 - ロードマップ: データ分析・DXロードマップ
   - STEP1（初級）: Excelでデータ分析の入口を体験し、分析の考え方をつかむ。｜動画: 【40分で学習】Excel基本操作でこんなに分析できるって知ってた？｜Excelでデータ分析 / 【驚きのスピード】20分でExcelダッシュボード作成！初心者でも簡単！（エクセル/資料作成） / 【Excel講座】スタイリッシュなダッシュボードのかんたん作成★初心者でもサクッと作れる！
   - STEP2（中級）: Excel/BIの基本を体系化し、実務に転用する土台を作る。｜動画: 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで / ＜リメイク＞【Power BI入門】30分で分かる！Power BIとは？基本的な使い方「５ステップ」 / Power BI 使い方の基礎を解説します！Excelの次にはコレ！？無料で使えるMicrosoft社のデータ分析ツール『Power BI』の基礎を徹底解説します！Excelにも繋がるスキルです！
@@ -159,7 +159,7 @@
 4. 【CCNA 200-301】CCNA 認定 出題範囲の総まとめ｜6分野を例題つきで解説（v1.1）（資格・検定 / CCNA / 32/35 / 16分 / publishedAt=2026-10-28T11:00:19Z） https://manapick.app/video/IQGI_Zjzbhs/
 5. 会社を守るために知っておくべき労働条件の基礎（資格・検定 / 社労士 / 32/35 / 26分 / publishedAt=2026-11-01T09:39:16Z） https://manapick.app/video/KctXjEWLvVA/
 
-### 会計・経営系資格（59本）
+### 会計・経営系資格（70本）
 - [ジャンルページ](https://manapick.app/genre/kaikei/)
 - [ガイド](https://manapick.app/guide/bookkeeping/)
 - 主なトピック: FP / USCPA / ビジネス会計検定試験 / 中小企業診断士 / 公認会計士 / 税理士 / 簿記
@@ -168,11 +168,11 @@
   - STEP2（中級）: 簿記2級・FP3級へ進み、ビジネスとお金の知識を体系化する。｜動画: 【初心者も必見】簿記3級の次に「簿記2級・1級」を学ぶ5つのメリット【お金の勉強初級編】：（アニメ動画）第358回 / FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ） / 【FP2級】ここからFP2級に簡単合格！FPの職業倫理と関連法規から始まるNo.1FP講師のプロ講義（完全A01）
   - STEP3（上級）: FP2級や上位資格を視野に、実務・キャリアへ応用する。｜動画: 【FP3級解説】 FP3級のライフ分野をたった1時間で完全攻略！【FP3級勝組道場 (ライフプランニングと資金計画編)】 / 【2025.5｜3級学科】CBT公表分　読み上げと解答動画です。聞き流しもOK！2級勉強中の方にも基礎のおさらいにオススメ！　FP技能士3級　ファイナンシャルプランナー　過去問実践 / 【税理士試験】簿記論合格までにやったこと全部公開！格安通信講座と独学で挑む社会人受験生
 - 代表動画:
-1. FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ）（会計・経営系資格 / FP / 30/35 / 13分 / publishedAt=2025-09-01T07:00:13Z） https://manapick.app/video/n3STyxX_Ixg/
-2. 初心者向けに徹底解説！FP3級おすすめ参考書の選び方【CBT対応】（会計・経営系資格 / FP / 30/35 / 28分 / publishedAt=2025-05-22T10:00:33Z） https://manapick.app/video/FTi2C9IicTg/
-3. 【FP3級解説】 FP3級のライフ分野をたった1時間で完全攻略！【FP3級勝組道場 (ライフプランニングと資金計画編)】（会計・経営系資格 / FP / 30/35 / 76分 / publishedAt=2026-04-06T22:32:00Z） https://manapick.app/video/2s4LHNuVhaU/
-4. 【2025.5｜3級学科】CBT公表分　読み上げと解答動画です。聞き流しもOK！2級勉強中の方にも基礎のおさらいにオススメ！　FP技能士3級　ファイナンシャルプランナー　過去問実践（会計・経営系資格 / FP / 30/35 / 31分 / publishedAt=2025-06-20T14:22:27Z） https://manapick.app/video/5SUv1DVJzdc/
-5. 【超入門】簿記の基本を25分で完全理解！初心者でも全体の流れと基礎がスッキリ理解できる【日商簿記3級対策】（会計・経営系資格 / 簿記 / 30/35 / 26分 / publishedAt=2025-09-01T09:01:17Z） https://manapick.app/video/reHqDGh4r2Y/
+1. 簿記3級　決算整理仕訳完全攻略【コツ5つ】【第3問】（会計・経営系資格 / 簿記 / 32/35 / 70分 / publishedAt=2024-02-17） https://manapick.app/video/f4tubok-wzs/
+2. 【簿記3級】第2問　完全攻略【コツ3つ】【勘定記入】（会計・経営系資格 / 簿記 / 32/35 / 50分 / publishedAt=2024-07-21） https://manapick.app/video/kbgcILxToks/
+3. 【日商簿記3級】 第17回 帳簿②(補助簿について)『現金出納帳・当座預金出納帳・小口現金出納帳・仕入帳・買掛金元帳・売上帳・売掛金元帳・手形記入帳・商品有高帳』（会計・経営系資格 / 簿記 / 31/35 / 28分 / publishedAt=2020-02-22） https://manapick.app/video/bZziHAUFe3w/
+4. FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ）（会計・経営系資格 / FP / 30/35 / 13分 / publishedAt=2025-09-01T07:00:13Z） https://manapick.app/video/n3STyxX_Ixg/
+5. 初心者向けに徹底解説！FP3級おすすめ参考書の選び方【CBT対応】（会計・経営系資格 / FP / 30/35 / 28分 / publishedAt=2025-05-22T10:00:33Z） https://manapick.app/video/FTi2C9IicTg/
 
 ### お金・投資（32本）
 - [ジャンルページ](https://manapick.app/genre/money/)
@@ -221,7 +221,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画894本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画906本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)

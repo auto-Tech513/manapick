@@ -19,6 +19,8 @@ import gitGithubGuide from "@/content/guides/git-github";
 import claudeGuide from "@/content/guides/claude";
 import tourokuHanbaishaGuide from "@/content/guides/touroku-hanbaisha";
 import itPassportGuide from "@/content/guides/it-passport";
+import feGuide from "@/content/guides/fe";
+import copilotGuide from "@/content/guides/copilot";
 import kaigoFukushishiGuide from "@/content/guides/kaigo-fukushishi";
 import sqlGuide from "@/content/guides/sql";
 import powerBiGuide from "@/content/guides/power-bi";
@@ -112,6 +114,8 @@ export const guides: readonly Guide[] = [
   moneyBasicsGuide,
   tourokuHanbaishaGuide,
   itPassportGuide,
+  feGuide,
+  copilotGuide,
   kaigoFukushishiGuide,
   sqlGuide,
   powerBiGuide,

@@ -564,6 +564,28 @@ export default async function VideoPage({ params }: VideoPageProps) {
       </div>
 
       <div className="vd-wide">
+          {/* PRセクションは 2026-11-29 に姉妹リンク・末尾帯より後ろから、この広幅ブロックの先頭へ移動。
+              末尾寄りでは最初のリンクがページの約50%の深さにあり届きにくかった（2026-11-29 実測、オーナー指摘）。部品・見た目・件数は不変 */}
+          {prOrdered.length > 0 ? (
+            <section className="guide-pr-section vd-pr" aria-labelledby="video-pr-title">
+              <div className="guide-pr-heading">
+                <div>
+                  <p className="section-eyebrow">【PR】広告</p>
+                  <h2 id="video-pr-title">あわせて使いたい教材・講座(PR)</h2>
+                  <p className="guide-pr-disclosure">本ページにはアフィリエイト広告（PR）を含みます。</p>
+                  <p className="guide-pr-lead">動画で要点が見えたら、あとは実践あるのみです。この動画の内容に関連する講座と教材を集めました。</p>
+                </div>
+                <span className="guide-pr-badge">PR</span>
+              </div>
+              <div className="guide-pr-grid">
+                {prOrdered.map((item) => (
+                  <GuidePrCard key={item.url} genre={video.genre} item={item} placement="video" />
+                ))}
+              </div>
+              {video.genre === "money" ? (
+                <p className="guide-pr-note">※教材・講座の紹介です。特定の金融商品の推奨ではありません。</p>
+              ) : null}
+
         <div id="vd-network" className="vd-anchor">
           <NetworkContextBand genreKey={video.genre} sub={video.sub} skipHrefs={linkedSisterHrefs} />
         </div>
@@ -591,25 +613,6 @@ export default async function VideoPage({ params }: VideoPageProps) {
             </section>
           ) : null}
 
-          {prOrdered.length > 0 ? (
-            <section className="guide-pr-section vd-pr" aria-labelledby="video-pr-title">
-              <div className="guide-pr-heading">
-                <div>
-                  <p className="section-eyebrow">【PR】広告</p>
-                  <h2 id="video-pr-title">あわせて使いたい教材・講座(PR)</h2>
-                  <p className="guide-pr-disclosure">本ページにはアフィリエイト広告（PR）を含みます。</p>
-                  <p className="guide-pr-lead">動画で要点が見えたら、あとは実践あるのみです。この動画の内容に関連する講座と教材を集めました。</p>
-                </div>
-                <span className="guide-pr-badge">PR</span>
-              </div>
-              <div className="guide-pr-grid">
-                {prOrdered.map((item) => (
-                  <GuidePrCard key={item.url} genre={video.genre} item={item} placement="video" />
-                ))}
-              </div>
-              {video.genre === "money" ? (
-                <p className="guide-pr-note">※教材・講座の紹介です。特定の金融商品の推奨ではありません。</p>
-              ) : null}
             </section>
           ) : null}
 

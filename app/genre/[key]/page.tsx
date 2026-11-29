@@ -501,6 +501,27 @@ export default async function GenrePage({ params }: GenrePageProps) {
         ) : null}
       </section>
 
+      {/* PRセクションは 2026-11-29 にFAQの後ろ（ページ最下部）から動画一覧の直後へ移動。
+          最下部では最初のリンクがページの約76%の深さにあり届きにくかった（2026-11-29 実測、オーナー指摘）。部品・見た目・件数は不変 */}
+      {prCourseItems.length > 0 ? (
+        <section className="genre-hub-pr guide-pr-section" aria-labelledby="genre-hub-pr-title">
+          <div className="guide-pr-heading">
+            <div>
+              <p className="section-eyebrow">【PR】広告</p>
+              <h2 id="genre-hub-pr-title">{label}を本格的に学べる講座・スクール（PR）</h2>
+              <p className="guide-pr-disclosure">本ページにはアフィリエイト広告（PR）を含みます。</p>
+              <p className="guide-pr-lead">動画で「面白そう」が見えたら、次は体系立てて学ぶ番です。{label}の学習を本格化するための講座・スクールを、関連するものだけ集めました。まずは無料体験や資料請求で、進め方が自分に合うか確かめるのがおすすめです。</p>
+            </div>
+            <span className="guide-pr-badge">PR</span>
+          </div>
+          <div className="guide-pr-grid">
+            {prCourseItems.map((item) => (
+              <GuidePrCard key={item.url} genre={key} item={item} placement="genre-hub" />
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       <AdSlot slot="1438236565" placement="genre-after-videos" />
 
       {channelStats.length > 0 ? (
@@ -553,24 +574,6 @@ export default async function GenrePage({ params }: GenrePageProps) {
         </section>
       ) : null}
 
-      {prCourseItems.length > 0 ? (
-        <section className="genre-hub-pr guide-pr-section" aria-labelledby="genre-hub-pr-title">
-          <div className="guide-pr-heading">
-            <div>
-              <p className="section-eyebrow">【PR】広告</p>
-              <h2 id="genre-hub-pr-title">{label}を本格的に学べる講座・スクール（PR）</h2>
-              <p className="guide-pr-disclosure">本ページにはアフィリエイト広告（PR）を含みます。</p>
-              <p className="guide-pr-lead">動画で「面白そう」が見えたら、次は体系立てて学ぶ番です。{label}の学習を本格化するための講座・スクールを、関連するものだけ集めました。まずは無料体験や資料請求で、進め方が自分に合うか確かめるのがおすすめです。</p>
-            </div>
-            <span className="guide-pr-badge">PR</span>
-          </div>
-          <div className="guide-pr-grid">
-            {prCourseItems.map((item) => (
-              <GuidePrCard key={item.url} genre={key} item={item} placement="genre-hub" />
-            ))}
-          </div>
-        </section>
-      ) : null}
 
       <p className="genre-hub-back">
         <Link href="/">← すべてのジャンルを見る</Link>
