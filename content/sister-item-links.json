@@ -2298,5 +2298,13 @@
    "name": "Faber Company",
    "url": "https://company.manapick.app/company/faber-company/"
   }
+ ],
+ "zFNPZ3cmJlE": [
+  {
+   "site": "career",
+   "slug": "data-analyst",
+   "name": "データアナリスト",
+   "url": "https://career.manapick.app/career/data-analyst/"
+  }
  ]
 }
