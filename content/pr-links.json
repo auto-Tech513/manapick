@@ -127,6 +127,160 @@
         "Python3エンジニア認定基礎試験"
       ],
       "cta": "コースの詳細を見る"
+    },
+    {
+      "label": "改訂2版 わかばちゃんと学ぶ Git使い方入門",
+      "note": "Git・GitHub入門",
+      "kind": "book",
+      "subs": [
+        "Git"
+      ],
+      "url": "https://a.r10.to/hP2xcG",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hP2xcG",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E6%94%B9%E8%A8%822%E7%89%88%20%E3%82%8F%E3%81%8B%E3%81%B0%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E5%AD%A6%E3%81%B6%20Git%E4%BD%BF%E3%81%84%E6%96%B9%E5%85%A5%E9%96%80&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "スッキリわかるSQL入門 第4版 ドリル256問付き！",
+      "note": "SQL入門の定番書",
+      "kind": "book",
+      "subs": [
+        "SQL"
+      ],
+      "url": "https://a.r10.to/h88DXo",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h88DXo",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA%E3%82%8F%E3%81%8B%E3%82%8BSQL%E5%85%A5%E9%96%80%20%E7%AC%AC4%E7%89%88%20%E3%83%89%E3%83%AA%E3%83%AB256%E5%95%8F%E4%BB%98%E3%81%8D%EF%BC%81&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "徹底攻略 AWS認定 クラウドプラクティショナー教科書 第2版［CLF-C02］対応",
+      "note": "AWS認定対策",
+      "kind": "book",
+      "subs": [
+        "AWS認定 クラウドプラクティショナー"
+      ],
+      "url": "https://a.r10.to/hP2tqZ",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hP2tqZ",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E5%BE%B9%E5%BA%95%E6%94%BB%E7%95%A5%20AWS%E8%AA%8D%E5%AE%9A%20%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%BC%E6%95%99%E7%A7%91%E6%9B%B8%20%E7%AC%AC2%E7%89%88%EF%BC%BBCLF-C02%EF%BC%BD%E5%AF%BE%E5%BF%9C&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "徹底攻略 AWS認定 ソリューションアーキテクト - アソシエイト教科書 第3版［SAA-C03］対応",
+      "note": "AWS認定対策",
+      "kind": "book",
+      "subs": [
+        "AWS認定 ソリューションアーキテクト"
+      ],
+      "url": "https://a.r10.to/h9nVtX",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h9nVtX",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E5%BE%B9%E5%BA%95%E6%94%BB%E7%95%A5%20AWS%E8%AA%8D%E5%AE%9A%20%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%88%20-%20%E3%82%A2%E3%82%BD%E3%82%B7%E3%82%A8%E3%82%A4%E3%83%88%E6%95%99%E7%A7%91%E6%9B%B8%20%E7%AC%AC3%E7%89%88%EF%BC%BBSAA-C03%EF%BC%BD%E5%AF%BE%E5%BF%9C&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "インフラ／ネットワークエンジニアのためのネットワーク技術＆設計入門 第2版",
+      "note": "ネットワーク入門",
+      "kind": "book",
+      "subs": [
+        "インフラ"
+      ],
+      "url": "https://a.r10.to/hPoLtG",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hPoLtG",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%EF%BC%8F%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%8A%80%E8%A1%93%EF%BC%86%E8%A8%AD%E8%A8%88%E5%85%A5%E9%96%80%20%E7%AC%AC2%E7%89%88&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "徹底攻略 情報セキュリティマネジメント教科書 令和8年度",
+      "note": "情報セキュリティマネジメント対策",
+      "kind": "book",
+      "subs": [
+        "情報セキュリティマネジメント試験"
+      ],
+      "url": "https://a.r10.to/hPVCRc",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hPVCRc",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E5%BE%B9%E5%BA%95%E6%94%BB%E7%95%A5%20%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E6%95%99%E7%A7%91%E6%9B%B8%20%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "キタミ式イラストIT塾 基本情報技術者 令和08年",
+      "note": "基本情報技術者対策",
+      "kind": "book",
+      "subs": [
+        "基本情報技術者"
+      ],
+      "url": "https://a.r10.to/h5nItp",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h5nItp",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%82%BF%E3%83%9F%E5%BC%8F%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88IT%E5%A1%BE%20%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1%E6%8A%80%E8%A1%93%E8%80%85%20%E4%BB%A4%E5%92%8C08%E5%B9%B4&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
     }
   ],
   "data": [
@@ -172,6 +326,116 @@
       ],
       "subs": [
         "Excel"
+      ]
+    },
+    {
+      "label": "スッキリわかるSQL入門 第4版 ドリル256問付き！",
+      "note": "SQL入門の定番書",
+      "kind": "book",
+      "subs": [
+        "SQL"
+      ],
+      "url": "https://a.r10.to/h88DXo",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h88DXo",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA%E3%82%8F%E3%81%8B%E3%82%8BSQL%E5%85%A5%E9%96%80%20%E7%AC%AC4%E7%89%88%20%E3%83%89%E3%83%AA%E3%83%AB256%E5%95%8F%E4%BB%98%E3%81%8D%EF%BC%81&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "できるPower BI データ集計・分析・可視化ノウハウが身に付く本 改訂版",
+      "note": "Power BI入門",
+      "kind": "book",
+      "subs": [
+        "BI"
+      ],
+      "url": "https://a.r10.to/hPFGFG",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hPFGFG",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%81%A7%E3%81%8D%E3%82%8BPower%20BI%20%E3%83%87%E3%83%BC%E3%82%BF%E9%9B%86%E8%A8%88%E3%83%BB%E5%88%86%E6%9E%90%E3%83%BB%E5%8F%AF%E8%A6%96%E5%8C%96%E3%83%8E%E3%82%A6%E3%83%8F%E3%82%A6%E3%81%8C%E8%BA%AB%E3%81%AB%E4%BB%98%E3%81%8F%E6%9C%AC%20%E6%94%B9%E8%A8%82%E7%89%88&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "完全独習 統計学入門",
+      "note": "統計学入門",
+      "kind": "book",
+      "subs": [
+        "統計"
+      ],
+      "url": "https://a.r10.to/hgUr0a",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hgUr0a",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E5%AE%8C%E5%85%A8%E7%8B%AC%E7%BF%92%20%E7%B5%B1%E8%A8%88%E5%AD%A6%E5%85%A5%E9%96%80&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "東京大学のデータサイエンティスト育成講座",
+      "note": "データサイエンス入門",
+      "kind": "book",
+      "subs": [
+        "データサイエンス"
+      ],
+      "url": "https://a.r10.to/hPmKmK",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hPmKmK",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E8%82%B2%E6%88%90%E8%AC%9B%E5%BA%A7&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "できるGoogleスプレッドシート",
+      "note": "スプレッドシート入門",
+      "kind": "book",
+      "subs": [
+        "スプレッドシート"
+      ],
+      "url": "https://a.r10.to/hFUE0g",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hFUE0g",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%81%A7%E3%81%8D%E3%82%8BGoogle%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
       ]
     }
   ],
@@ -318,6 +582,72 @@
         "英会話"
       ],
       "cta": "無料体験を申し込む"
+    },
+    {
+      "label": "改訂3版 英語耳 発音ができるとリスニングができる",
+      "note": "発音学習の定番",
+      "kind": "book",
+      "subs": [
+        "発音"
+      ],
+      "url": "https://a.r10.to/hPc0WM",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hPc0WM",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E6%94%B9%E8%A8%823%E7%89%88%20%E8%8B%B1%E8%AA%9E%E8%80%B3%20%E7%99%BA%E9%9F%B3%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%A8%E3%83%AA%E3%82%B9%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "英検2級 でる順パス単（新装5訂版）",
+      "note": "英検2級単語集",
+      "kind": "book",
+      "subs": [
+        "英検"
+      ],
+      "url": "https://a.r10.to/hFUEIH",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hFUEIH",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E8%8B%B1%E6%A4%9C2%E7%B4%9A%20%E3%81%A7%E3%82%8B%E9%A0%86%E3%83%91%E3%82%B9%E5%8D%98%EF%BC%88%E6%96%B0%E8%A3%855%E8%A8%82%E7%89%88%EF%BC%89&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "改訂新版 ハングル能力検定試験5級 実戦問題集",
+      "note": "ハングル検定5級対策",
+      "kind": "book",
+      "subs": [
+        "「ハングル」能力検定"
+      ],
+      "url": "https://a.r10.to/hYABwr",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hYABwr",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E6%94%B9%E8%A8%82%E6%96%B0%E7%89%88%20%E3%83%8F%E3%83%B3%E3%82%B0%E3%83%AB%E8%83%BD%E5%8A%9B%E6%A4%9C%E5%AE%9A%E8%A9%A6%E9%A8%935%E7%B4%9A%20%E5%AE%9F%E6%88%A6%E5%95%8F%E9%A1%8C%E9%9B%86&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
     }
   ],
   "marke": [
@@ -376,6 +706,72 @@
         "Webマーケ"
       ],
       "cta": "無料の個別相談を申し込む"
+    },
+    {
+      "label": "SNSマーケティング図鑑",
+      "note": "SNSマーケティング実務",
+      "kind": "book",
+      "subs": [
+        "SNS"
+      ],
+      "url": "https://a.r10.to/hFZSIL",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hFZSIL",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=SNS%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%9B%B3%E9%91%91&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "いちばんやさしいはじめてのGoogle広告の教本 人気講師が教える運用型広告の基礎と実践",
+      "note": "Web広告入門",
+      "kind": "book",
+      "subs": [
+        "Web広告"
+      ],
+      "url": "https://a.r10.to/hPLZkn",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hPLZkn",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AEGoogle%E5%BA%83%E5%91%8A%E3%81%AE%E6%95%99%E6%9C%AC%20%E4%BA%BA%E6%B0%97%E8%AC%9B%E5%B8%AB%E3%81%8C%E6%95%99%E3%81%88%E3%82%8B%E9%81%8B%E7%94%A8%E5%9E%8B%E5%BA%83%E5%91%8A%E3%81%AE%E5%9F%BA%E7%A4%8E%E3%81%A8%E5%AE%9F%E8%B7%B5&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "2026年版 ウェブ解析士認定試験 公式問題集",
+      "note": "ウェブ解析士公式問題集",
+      "kind": "book",
+      "subs": [
+        "アクセス解析"
+      ],
+      "url": "https://a.r10.to/hPcIZa",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hPcIZa",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=2026%E5%B9%B4%E7%89%88%20%E3%82%A6%E3%82%A7%E3%83%96%E8%A7%A3%E6%9E%90%E5%A3%AB%E8%AA%8D%E5%AE%9A%E8%A9%A6%E9%A8%93%20%E5%85%AC%E5%BC%8F%E5%95%8F%E9%A1%8C%E9%9B%86&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
     }
   ],
   "biz": [
@@ -423,6 +819,72 @@
       "subs": [
         "資料作成",
         "プレゼン"
+      ]
+    },
+    {
+      "label": "Excel 最強の教科書［完全版］【2nd Edition】",
+      "note": "Excel実務入門",
+      "kind": "book",
+      "subs": [
+        "Excel"
+      ],
+      "url": "https://a.r10.to/h8IBMJ",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h8IBMJ",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=Excel%20%E6%9C%80%E5%BC%B7%E3%81%AE%E6%95%99%E7%A7%91%E6%9B%B8%EF%BC%BB%E5%AE%8C%E5%85%A8%E7%89%88%EF%BC%BD%E3%80%902nd%20Edition%E3%80%91&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "できるWord 2024 Copilot対応 Office 2024&Microsoft 365版",
+      "note": "Word入門",
+      "kind": "book",
+      "subs": [
+        "Word"
+      ],
+      "url": "https://a.r10.to/h5MgIF",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h5MgIF",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%81%A7%E3%81%8D%E3%82%8BWord%202024%20Copilot%E5%AF%BE%E5%BF%9C%20Office%202024%26Microsoft%20365%E7%89%88&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "ファシリテーション入門〈第2版〉",
+      "note": "会議ファシリテーション",
+      "kind": "book",
+      "subs": [
+        "会議"
+      ],
+      "url": "https://a.r10.to/hghWHi",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hghWHi",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A1%E3%82%B7%E3%83%AA%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%85%A5%E9%96%80%E3%80%88%E7%AC%AC2%E7%89%88%E3%80%89&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
       ]
     }
   ],
@@ -575,6 +1037,28 @@
       "subs": [
         "生成AIパスポート"
       ]
+    },
+    {
+      "label": "キタミ式イラストIT塾 基本情報技術者 令和08年",
+      "note": "基本情報技術者対策",
+      "kind": "book",
+      "subs": [
+        "基本情報技術者"
+      ],
+      "url": "https://a.r10.to/h5nItp",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h5nItp",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%82%BF%E3%83%9F%E5%BC%8F%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88IT%E5%A1%BE%20%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1%E6%8A%80%E8%A1%93%E8%80%85%20%E4%BB%A4%E5%92%8C08%E5%B9%B4&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
     }
   ],
   "kaikei": [
@@ -655,6 +1139,72 @@
       ],
       "subs": [
         "FP"
+      ]
+    },
+    {
+      "label": "ビジネス会計検定試験Ⓡ公式テキスト2級〈第6版〉",
+      "note": "ビジネス会計検定公式テキスト",
+      "kind": "book",
+      "subs": [
+        "ビジネス会計検定試験"
+      ],
+      "url": "https://a.r10.to/h5eSJc",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/h5eSJc",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E4%BC%9A%E8%A8%88%E6%A4%9C%E5%AE%9A%E8%A9%A6%E9%A8%93%E2%93%87%E5%85%AC%E5%BC%8F%E3%83%86%E3%82%AD%E3%82%B9%E3%83%882%E7%B4%9A%E3%80%88%E7%AC%AC6%E7%89%88%E3%80%89&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "財務会計講義〈第27版〉",
+      "note": "財務会計の基本書",
+      "kind": "book",
+      "subs": [
+        "公認会計士"
+      ],
+      "url": "https://a.r10.to/hFtOl9",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hFtOl9",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=%E8%B2%A1%E5%8B%99%E4%BC%9A%E8%A8%88%E8%AC%9B%E7%BE%A9%E3%80%88%E7%AC%AC27%E7%89%88%E3%80%89&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "USCPA（米国公認会計士）になりたいと思ったら読む本〈改訂版〉",
+      "note": "USCPA入門",
+      "kind": "book",
+      "subs": [
+        "USCPA"
+      ],
+      "url": "https://a.r10.to/hg7Ad4",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://a.r10.to/hg7Ad4",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/s?k=USCPA%EF%BC%88%E7%B1%B3%E5%9B%BD%E5%85%AC%E8%AA%8D%E4%BC%9A%E8%A8%88%E5%A3%AB%EF%BC%89%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F%E3%82%89%E8%AA%AD%E3%82%80%E6%9C%AC%E3%80%88%E6%94%B9%E8%A8%82%E7%89%88%E3%80%89&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
       ]
     }
   ],
