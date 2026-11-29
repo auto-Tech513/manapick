@@ -7,6 +7,7 @@ import officeSkillsGuide from "@/content/guides/office-skills";
 import pythonGuide from "@/content/guides/python";
 import certificationGuide from "@/content/guides/certification";
 import bookkeepingGuide from "@/content/guides/bookkeeping";
+import boki3PlanGuide from "@/content/guides/boki3-plan";
 import moneyBasicsGuide from "@/content/guides/money-basics";
 import takkenGuide from "@/content/guides/takken";
 import fp3Guide from "@/content/guides/fp3";
@@ -107,6 +108,7 @@ export const guides: readonly Guide[] = [
   officeSkillsGuide,
   certificationGuide,
   bookkeepingGuide,
+  boki3PlanGuide,
   moneyBasicsGuide,
   tourokuHanbaishaGuide,
   itPassportGuide,
