@@ -1672,7 +1672,8 @@
   ],
   "viewCount": 713657,
   "publishedAt": "2025-10-18T10:00:09Z",
-  "scoreStatus": "confirmed"
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -3954,7 +3955,7 @@
   "viewCount": 224676,
   "publishedAt": "2025-11-14T10:26:14Z",
   "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-15"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "video",
@@ -9709,7 +9710,8 @@
   ],
   "viewCount": 41235,
   "publishedAt": "2025-10-25T11:01:52Z",
-  "scoreStatus": "confirmed"
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "video",
@@ -10385,7 +10387,8 @@
   ],
   "viewCount": 18168,
   "publishedAt": "2025-09-17T09:15:01Z",
-  "scoreStatus": "confirmed"
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "data",
@@ -11674,7 +11677,8 @@
   ],
   "scoreStatus": "confirmed",
   "viewCount": 133641,
-  "publishedAt": "2025-11-01T10:00:11Z"
+  "publishedAt": "2025-11-01T10:00:11Z",
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -12974,50 +12978,50 @@
  {
   "genre": "ai",
   "sub": "画像生成",
-  "ytid": "zmIuwSo7mEA",
+  "ytid": "QFGUnRiBx7s",
   "level": "初級",
-  "minutes": 15,
-  "channel": "AIマスターラボ",
+  "minutes": 17,
+  "channel": "AI&Web活用術 WEBST8 ウェブストエイトチャンネル",
   "score": 31,
   "axisScores": [
    {
     "axis": "実用性",
     "score": 5,
-    "note": "タイトル上は実務・手順に結びつきやすい"
+    "note": "バナー・図解・編集・レイアウト変更など業務活用を手順付きで実演"
    },
    {
     "axis": "正確性・鮮度",
-    "score": 5,
-    "note": "公開から約1年半以内で鮮度が高い"
+    "score": 4,
+    "note": "現行世代のNano Banana Proが前提。2026-01公開で、その後にNano Banana 2（2026-05 GA）も出ているため満点にしない"
    },
    {
     "axis": "分かりやすさ",
     "score": 5,
-    "note": "初心者向けの説明が期待できる"
+    "note": "チャプターが細かく、基本手順から段階的に進む"
    },
    {
     "axis": "体系性",
-    "score": 3,
-    "note": "単発Tipsの可能性があり要確認"
+    "score": 4,
+    "note": "概要→基本→応用→プロンプト→Gem→規約注意まで一通り揃う"
    },
    {
     "axis": "信頼性",
-    "score": 3,
-    "note": "一定の視聴実績がある"
+    "score": 4,
+    "note": "Web制作スクール事業者のチャンネルで、公式ポリシー・公式ブログへの参照あり。透かし・規約にも言及"
    },
    {
     "axis": "視聴体験",
-    "score": 5,
-    "note": "社会人が見切りやすい長さ"
+    "score": 4,
+    "note": "実演中心で約17分、章立てあり"
    },
    {
     "axis": "規約・権利",
     "score": 5,
-    "note": "YouTubeへの標準リンクまたは公式プレーヤーで視聴できることを前提に紹介"
+    "note": "YouTube標準リンクのみで権利上の問題なし"
    }
   ],
-  "title": "【無料】Nano-bananaの使い方とできること10選｜Gemini画像生成AIを初心者向けに解説【Gemini 2.5 Flash Image】",
-  "url": "https://www.youtube.com/watch?v=zmIuwSo7mEA",
+  "title": "【プロンプト＆Gem付】Gemini 3 画像生成・バナーも図解も作れるNano Banana Pro！ #webst8",
+  "url": "https://www.youtube.com/watch?v=QFGUnRiBx7s",
   "tags": [
    "画像生成",
    "画像生成AI",
@@ -13025,13 +13029,13 @@
    "使い方"
   ],
   "review": [
-   "最新のGeminiモデルを用いた画像生成技術を基礎から体系的に解説しています。",
-   "Nano-bananaの具体的な操作方法と、応用可能な活用例を10選で紹介。",
-   "画像生成AIの仕組みを理解しながら、実用的な機能を順序立てて学べます。"
+   "Nano Banana Pro（Gemini 3 Pro Image）の実力と文字認識の進化、ビジネス活用例、基本生成手順、既存画像の編集、箇条書きの図解化までを画面実演で解説する",
+   "プロンプトの3大要素、画像生成専用Gemの作成、メタデータとデジタル透かし、利用規約と商用利用の注意まで扱う",
+   "画像生成を仕事に使う人が、現行世代の機能と注意点を1本で押さえるのに向く"
   ],
+  "publishedAt": "2026-01-10",
   "scoreStatus": "confirmed",
-  "viewCount": 112610,
-  "publishedAt": "2025-09-09T10:15:57Z"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -14570,62 +14574,62 @@
  {
   "genre": "ai",
   "sub": "ChatGPT",
-  "ytid": "tZLBaiN1EZg",
+  "ytid": "CPO8YdunVFc",
   "level": "初級",
-  "minutes": 30,
-  "channel": "本気AI(MAJI AI)",
-  "score": 30,
+  "minutes": 18,
+  "channel": "AIやってみる課",
+  "score": 32,
   "axisScores": [
    {
     "axis": "実用性",
     "score": 5,
-    "note": "タイトル上は実務・手順に結びつきやすい"
+    "note": "仕事の実践4件を実演し、実践ステップで締める"
    },
    {
     "axis": "正確性・鮮度",
     "score": 5,
-    "note": "公開から約1年半以内で鮮度が高い"
+    "note": "GPT-6.1世代の新アプリ前提、2026-10公開"
    },
    {
     "axis": "分かりやすさ",
-    "score": 3,
-    "note": "説明の分かりやすさは要確認"
+    "score": 5,
+    "note": "超入門を掲げ、モードの違いから段階的に解説"
    },
    {
     "axis": "体系性",
-    "score": 3,
-    "note": "単発Tipsの可能性があり要確認"
+    "score": 4,
+    "note": "全体像→モード→実践→料金まで揃う"
    },
    {
     "axis": "信頼性",
     "score": 4,
-    "note": "視聴実績があり候補として有望"
+    "note": "実演ベースで、承認機能やハルシネーション対策などの注意点にも触れる"
    },
    {
     "axis": "視聴体験",
-    "score": 5,
-    "note": "社会人が見切りやすい長さ"
+    "score": 4,
+    "note": "18分、チャプターが明快"
    },
    {
     "axis": "規約・権利",
     "score": 5,
-    "note": "YouTubeへの標準リンクまたは公式プレーヤーで視聴できることを前提に紹介"
+    "note": "YouTube標準リンクのみで権利上の問題なし"
    }
   ],
-  "title": "【厳選】知らないともったいない！ChatGPTの便利な使い方 TOP10",
-  "url": "https://www.youtube.com/watch?v=tZLBaiN1EZg",
+  "title": "【超入門】新しくなったChatGPTの使い方｜Chat・Work・Codexの違いと仕事で使える基本を初心者向けに徹底解説",
+  "url": "https://www.youtube.com/watch?v=CPO8YdunVFc",
   "tags": [
    "ChatGPT",
    "使い方"
   ],
   "review": [
-   "実用的な活用術を10個の具体例として厳選し、初心者向けに構成されています。",
-   "プロンプトの工夫による出力の変化を提示し、操作の幅を広げる内容です。",
-   "AIへの指示の出し方に関する基礎知識を、体系的に整理して解説しています。"
+   "新しくなったChatGPT（GPT-6.1世代）の使い方を、Chat／Work／Codexの3モードの違いと使い分けから解説する超入門",
+   "商談準備メール、売上データ分析とExcel作成、PowerPoint提案資料、Sites機能での商品紹介ページの実践4件を画面実演で見せる",
+   "料金プラン別の利用制限とモデルの違い、ハルシネーション対策まで含み、今日からできる実践ステップで締める"
   ],
+  "publishedAt": "2026-10-18",
   "scoreStatus": "confirmed",
-  "viewCount": 287459,
-  "publishedAt": "2025-11-21T09:01:35Z"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "prog",
@@ -15433,7 +15437,8 @@
   ],
   "scoreStatus": "confirmed",
   "viewCount": 77792,
-  "publishedAt": "2025-10-10T08:00:42Z"
+  "publishedAt": "2025-10-10T08:00:42Z",
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -18701,7 +18706,8 @@
   ],
   "scoreStatus": "confirmed",
   "viewCount": 66989,
-  "publishedAt": "2025-10-12T01:15:38Z"
+  "publishedAt": "2025-10-12T01:15:38Z",
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "english",
@@ -38524,7 +38530,7 @@
   "scoreStatus": "confirmed",
   "viewCount": 76591,
   "publishedAt": "2025-11-15T04:30:07Z",
-  "scoreConfirmedAt": "2026-11-14"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -40607,7 +40613,7 @@
   "scoreStatus": "confirmed",
   "viewCount": 21437,
   "publishedAt": "2025-09-21T10:00:06Z",
-  "scoreConfirmedAt": "2026-07-12"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -49339,7 +49345,7 @@
   ],
   "publishedAt": "2025-10-21T09:06:33Z",
   "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-17"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -49405,63 +49411,63 @@
  {
   "genre": "ai",
   "sub": "Manus",
-  "ytid": "xuMG7wImdZg",
+  "ytid": "XjF4DQhrVRw",
   "level": "初級",
-  "minutes": 21,
-  "channel": "のAIでええやん。",
-  "score": 28,
+  "minutes": 10,
+  "channel": "AI活用総研 by AiPHA",
+  "score": 30,
   "axisScores": [
    {
     "axis": "実用性",
-    "score": 4,
-    "note": "基本→特徴→活用方法→便利機能の章立てで手順を追え、Manus公式サイトへのリンクもある"
+    "score": 5,
+    "note": "仕事の自動化事例15件を実演付きで提示"
    },
    {
     "axis": "正確性・鮮度",
-    "score": 4,
-    "note": "2025-11-15公開で約1年前の内容。Manusの基礎として扱いやすい"
+    "score": 5,
+    "note": "Manus 2.0世代の画面・提供形態が前提、2026-11公開"
    },
    {
     "axis": "分かりやすさ",
     "score": 4,
-    "note": "初心者向けと明記され、基本→特徴→活用方法の5章立てで追いやすい"
+    "note": "事例ごとに短く区切られ、チャプターあり"
    },
    {
     "axis": "体系性",
-    "score": 4,
-    "note": "基本・特徴・活用方法・便利機能の4段でManusを一通り追える"
+    "score": 3,
+    "note": "事例列挙型で、基礎操作の体系解説ではない"
    },
    {
     "axis": "信頼性",
-    "score": 3,
-    "note": "概要欄の大半が企業向け研修の問い合わせとLINE特典・勉強会の誘導で、内容の裏付けは章立てとManus公式リンクのみ"
+    "score": 4,
+    "note": "実演で結果の推移まで見せる構成"
    },
    {
     "axis": "視聴体験",
     "score": 4,
-    "note": "21分で5章立て。短く要点を追える"
+    "note": "10分に15事例でテンポが速い"
    },
    {
     "axis": "規約・権利",
     "score": 5,
-    "note": "YouTube標準リンクで紹介可能。Manus公式へのリンクがあり権利問題はない"
+    "note": "YouTube標準リンクのみで権利上の問題なし"
    }
   ],
-  "title": "難しいプロンプトは不要！全部勝手にやってくれるAIエージェントManusの基礎的な使い方を徹底解説するで",
-  "url": "https://www.youtube.com/watch?v=xuMG7wImdZg",
+  "title": "仕事で使えるManus活用事例15選｜アプリ開発・ブラウザー操作・業務の自動化まで",
+  "url": "https://www.youtube.com/watch?v=XjF4DQhrVRw",
   "tags": [
    "Manus",
    "AIエージェント",
    "使い方"
   ],
   "review": [
-   "Manusの基本から特徴、活用方法、便利機能まで、初心者向けに章立てで追える。",
-   "公開は2025年11月で約1年前のため、最新の仕様は公式で確かめながら使うとよい。",
-   "21分の短さで、AIエージェントをまず試したい人の最初の1本に。"
+   "Manus 2.0／Manus Studioの活用事例15選を、各事例の入力画面と実行結果の実演付きで紹介する",
+   "競合調査、売上データ分析、問い合わせ管理アプリの開発、Web管理画面への入力、メールからの案件登録、日程調整、請求書保存など業務の自動化が中心",
+   "基礎操作の解説ではなく、仕事への当てはめ方を知りたい人向けの事例集"
   ],
-  "publishedAt": "2025-11-15T10:01:27Z",
+  "publishedAt": "2026-11-11",
   "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-18"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -49644,7 +49650,7 @@
   ],
   "publishedAt": "2025-11-15T05:49:22Z",
   "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-19"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -49888,67 +49894,67 @@
   ],
   "publishedAt": "2025-11-08T11:00:06Z",
   "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-19"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
   "sub": "Suno",
-  "ytid": "_AC4G6519A8",
+  "ytid": "dP1xrOvx-jQ",
   "level": "初級",
-  "minutes": 10,
-  "channel": "SLEEP FREAKS",
-  "score": 28,
+  "minutes": 31,
+  "channel": "とらネコみぃTigerCatMii",
+  "score": 32,
   "axisScores": [
    {
     "axis": "実用性",
-    "score": 4,
-    "note": "歌入り・ジャンル指定・プロンプト入力など、実際の作曲手順に沿った解説"
+    "score": 5,
+    "note": "1曲完成までの全工程に加え、つまずきどころをQ&Aで解決"
    },
    {
     "axis": "正確性・鮮度",
     "score": 5,
-    "note": "2025年11月公開で、現行バージョンを扱う復習記事へのリンクもある"
+    "note": "Suno V6前提、2026-11公開で最新"
    },
    {
     "axis": "分かりやすさ",
     "score": 4,
-    "note": "DTM教育の専門チャンネルで、初心者向けに噛み砕いた解説"
+    "note": "Q&A形式で拾い読みしやすいが、順序立てた講座形式ではない"
    },
    {
     "axis": "体系性",
-    "score": 3,
-    "note": "概要欄にチャプターがなく、単発解説のため構成の全体像は掴みにくい"
+    "score": 5,
+    "note": "登録から商用利用・著作権注意まで全範囲をカバー"
    },
    {
     "axis": "信頼性",
     "score": 4,
-    "note": "DTMスクールとして継続的にチュートリアルを出す専門チャンネルで、公式サイトへのリンクを明示"
+    "note": "実演ベース。商用ライセンス取得済みAIで制作している旨の注記あり"
    },
    {
     "axis": "視聴体験",
     "score": 4,
-    "note": "10分に要点が凝縮され視聴負担が小さい"
+    "note": "31分と長めだがチャプターで分割できる"
    },
    {
     "axis": "規約・権利",
-    "score": 4,
-    "note": "自社コースへの誘導はあるが適正な範囲"
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
    }
   ],
-  "title": "SUNO AIの使い方｜初心者でも無料で曲が作れるAI作曲ツール解説！【DTM】",
-  "url": "https://www.youtube.com/watch?v=_AC4G6519A8",
+  "title": "【Suno v6 使い方】Q&Aで徹底解決！作曲の悩み・歌詞・音質改善のすべて",
+  "url": "https://www.youtube.com/watch?v=dP1xrOvx-jQ",
   "tags": [
    "使い方",
    "AI作曲"
   ],
   "review": [
-   "歌入りの曲をジャンル指定やプロンプト入力で作る、Sunoの基本的な作曲の流れが分かる。",
-   "DTMスクールの講師が、初心者のつまずきを避けながら機能を順に紹介する。",
-   "AI作曲を初めて触る人や、DTMの補助に使いたい人向け。"
+   "Suno V6の使い方をQ&A 21問形式で扱う完全ガイド。登録手順からSimpleモードでの1曲完成、Advancedモード、歌詞・スタイル指定、リマスター、ダウンロード・公開までを実演する",
+   "ジャンル変更や音質調整、著作権・商用利用の注意まで含み、同じ歌詞でJ-POP／ロック／昭和歌謡風への変換実演もある",
+   "初心者が1曲作るまでの流れと、作曲の悩みの解き方をまとめて学べる1本"
   ],
-  "publishedAt": "2025-11-13T09:00:26Z",
+  "publishedAt": "2026-11-07",
   "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-19"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
@@ -50130,7 +50136,7 @@
   ],
   "publishedAt": "2025-09-09T02:07:29Z",
   "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-19"
+  "scoreConfirmedAt": "2026-11-29"
  },
  {
   "genre": "ai",
