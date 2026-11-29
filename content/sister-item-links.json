@@ -363,6 +363,12 @@
    "slug": "sharoshi",
    "name": "社会保険労務士（社労士）",
    "url": "https://license.manapick.app/license/sharoshi/"
+  },
+  {
+   "site": "politics",
+   "slug": "industrial-safety-health-act",
+   "name": "労働安全衛生法",
+   "url": "https://politics.manapick.app/law/industrial-safety-health-act/"
   }
  ],
  "DjC1h5FHc_I": [
@@ -793,6 +799,12 @@
    "slug": "sharoshi",
    "name": "社会保険労務士（社労士）",
    "url": "https://license.manapick.app/license/sharoshi/"
+  },
+  {
+   "site": "politics",
+   "slug": "labor-standards-act",
+   "name": "労働基準法",
+   "url": "https://politics.manapick.app/law/labor-standards-act/"
   }
  ],
  "jpSqsLlJAU0": [
@@ -817,6 +829,12 @@
    "slug": "fp-3",
    "name": "FP技能検定 3級（ファイナンシャル・プランニング技能士）",
    "url": "https://license.manapick.app/license/fp-3/"
+  },
+  {
+   "site": "politics",
+   "slug": "inheritance-and-wills",
+   "name": "相続と遺言の全体地図",
+   "url": "https://politics.manapick.app/law/inheritance-and-wills/"
   }
  ],
  "ba14VBjmvOo": [
@@ -921,6 +939,12 @@
    "site": "license",
    "slug": "kaigo-fukushi",
    "url": "https://license.manapick.app/license/kaigo-fukushi/"
+  },
+  {
+   "site": "politics",
+   "slug": "shakai-kaigo-fukushishi-act",
+   "name": "社会福祉士及び介護福祉士法",
+   "url": "https://politics.manapick.app/law/shakai-kaigo-fukushishi-act/"
   }
  ],
  "_RvytXBYJY0": [
@@ -2171,6 +2195,70 @@
    "slug": "manus",
    "name": "Manus",
    "url": "https://ai.manapick.app/tool/manus/"
+  }
+ ],
+ "u_OrkAEbkjg": [
+  {
+   "site": "politics",
+   "slug": "employment-insurance-act",
+   "name": "雇用保険法",
+   "url": "https://politics.manapick.app/law/employment-insurance-act/"
+  }
+ ],
+ "nGY_lIMdG2o": [
+  {
+   "site": "politics",
+   "slug": "workers-compensation-act",
+   "name": "労災保険法",
+   "url": "https://politics.manapick.app/law/workers-compensation-act/"
+  }
+ ],
+ "2_Ux533Pshc": [
+  {
+   "site": "politics",
+   "slug": "labor-standards-act",
+   "name": "労働基準法",
+   "url": "https://politics.manapick.app/law/labor-standards-act/"
+  }
+ ],
+ "YTNavC9fGRc": [
+  {
+   "site": "politics",
+   "slug": "inheritance-tax-act",
+   "name": "相続税法",
+   "url": "https://politics.manapick.app/law/inheritance-tax-act/"
+  }
+ ],
+ "iDXhkWVWmIk": [
+  {
+   "site": "politics",
+   "slug": "land-and-house-lease",
+   "name": "借地借家法",
+   "url": "https://politics.manapick.app/law/land-and-house-lease/"
+  }
+ ],
+ "GbHUFUIdOj8": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "A86LDDZguI4": [
+  {
+   "site": "politics",
+   "slug": "stealth-marketing-notice",
+   "name": "ステルスマーケティング規制",
+   "url": "https://politics.manapick.app/law/stealth-marketing-notice/"
+  }
+ ],
+ "qlKf-_v-T78": [
+  {
+   "site": "politics",
+   "slug": "income-tax-act",
+   "name": "所得税法",
+   "url": "https://politics.manapick.app/law/income-tax-act/"
   }
  ]
 }
