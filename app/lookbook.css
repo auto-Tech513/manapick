@@ -354,7 +354,7 @@ a.nw-rail-station {
   padding: 56px 48px 40px;
 }
 
-.nw-route h4 {
+.nw-route h3 {
   font-family: var(--font-num);
   font-weight: 600;
   letter-spacing: 0.2em;

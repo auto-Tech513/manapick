@@ -23,6 +23,7 @@ export default function NetworkRail() {
               className="nw-rail-station"
               style={{ ["--stc" as string]: station.color }}
               href={station.url}
+              aria-label={station.name}
               target="_blank"
               rel="noopener"
             >
