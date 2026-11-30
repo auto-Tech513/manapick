@@ -4,7 +4,7 @@ import { NETWORK_STATIONS } from "@/lib/network-stations";
 export default function NetworkRoute() {
   return (
     <section className="nw-route" aria-label="manapick network 路線図">
-      <h4>manapick network</h4>
+      <h3>manapick network</h3>
       <p className="lead">
         <span className="w">学びは、</span>
         <span className="w">6つの駅でつながっています。</span>
