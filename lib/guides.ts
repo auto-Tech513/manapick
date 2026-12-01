@@ -44,6 +44,9 @@ import chatgptGuide from "@/content/guides/chatgpt";
 import capcutGuide from "@/content/guides/capcut";
 import reskillingGuide from "@/content/guides/reskilling";
 import manabinaoshiGuide from "@/content/guides/manabinaoshi";
+import javascriptGuide from "@/content/guides/javascript";
+import hoikushiGuide from "@/content/guides/hoikushi";
+import pronunciationGuide from "@/content/guides/pronunciation";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -143,7 +146,10 @@ export const guides: readonly Guide[] = [
   chatgptGuide,
   capcutGuide,
   reskillingGuide,
-  manabinaoshiGuide
+  manabinaoshiGuide,
+  javascriptGuide,
+  hoikushiGuide,
+  pronunciationGuide
 ];
 
 export function guidePath(slug: string) {
