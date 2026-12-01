@@ -42,6 +42,8 @@ import idecoGuide from "@/content/guides/ideco";
 import gKenteiGuide from "@/content/guides/g-kentei";
 import chatgptGuide from "@/content/guides/chatgpt";
 import capcutGuide from "@/content/guides/capcut";
+import reskillingGuide from "@/content/guides/reskilling";
+import manabinaoshiGuide from "@/content/guides/manabinaoshi";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -139,7 +141,9 @@ export const guides: readonly Guide[] = [
   idecoGuide,
   gKenteiGuide,
   chatgptGuide,
-  capcutGuide
+  capcutGuide,
+  reskillingGuide,
+  manabinaoshiGuide
 ];
 
 export function guidePath(slug: string) {

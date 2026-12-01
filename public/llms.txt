@@ -192,7 +192,11 @@
 ## 検索意図別の主要導線
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
 - [動画 勉強 無料](https://manapick.app/youtube-learning/)
-- [リスキリング 何から始める](https://manapick.app/youtube-learning/#youtube-steps-title)
+- [リスキリング 何から始める](https://manapick.app/guide/reskilling/)
+- [社会人の学び直し](https://manapick.app/guide/manabinaoshi/)
+- [学習 社会人](https://manapick.app/learn/shakaijin-gakushu/)
+- [勉強 何から始める](https://manapick.app/learn/benkyo-hajimekata/)
+- [YouTube 有益な学習動画](https://manapick.app/youtube-learning/)
 - [YouTubeサムネイルの作り方](https://manapick.app/learn/youtube-thumbnail/)
 - [Pythonは難しい](https://manapick.app/learn/python-hard/)
 - [Python入門本の選び方](https://manapick.app/learn/python-beginner-book/)

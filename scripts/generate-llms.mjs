@@ -132,7 +132,11 @@ function genreIndexLines() {
 const queryIntentLines = [
   ["YouTube学習動画おすすめ", "/youtube-learning/"],
   ["動画 勉強 無料", "/youtube-learning/"],
-  ["リスキリング 何から始める", "/youtube-learning/#youtube-steps-title"],
+  ["リスキリング 何から始める", "/guide/reskilling/"],
+  ["社会人の学び直し", "/guide/manabinaoshi/"],
+  ["学習 社会人", "/learn/shakaijin-gakushu/"],
+  ["勉強 何から始める", "/learn/benkyo-hajimekata/"],
+  ["YouTube 有益な学習動画", "/youtube-learning/"],
   ["YouTubeサムネイルの作り方", "/learn/youtube-thumbnail/"],
   ["Pythonは難しい", "/learn/python-hard/"],
   ["Python入門本の選び方", "/learn/python-beginner-book/"],
