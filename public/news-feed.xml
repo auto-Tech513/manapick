@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AIは薬の候補を見分けられるか。OpenAIが医薬化学ベンチマーク「MedChemBench」を公開</title>
+      <link>https://manapick.app/news/2026-12-01-openai-medchembench/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-01-openai-medchembench/</guid>
+      <description>OpenAIは、医薬化学の研究課題でAIモデルの推論力を測るベンチマーク「MedChemBench」を発表しました。公表済み研究から作った99問で、分子構造の再現や化合物の選択などを採点します。最上位モデルは構造の再現で95.4%を得た一方、化合物の選択と数値予測は約半分の得点にとどまりました。</description>
+      <category>生成AI</category>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google Antigravity責任者が語る、エージェントにタスクを任せる開発の現在地</title>
+      <link>https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/</guid>
+      <description>Googleのエージェント型開発環境Antigravityの責任者インタビューが公開されました。1つのタスクの中で複数モデルを動的に使い分けるOrchestratorや、並行エージェントを束ねる/swarmなど、長時間タスクを任せる設計と、社内10万人超の利用実態が語られています。</description>
+      <category>生成AI</category>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>履歴は残す、AI学習には使わせない。Google検索サービス履歴に選べる設定が登場</title>
+      <link>https://manapick.app/news/2026-12-01-google-search-history-ai-training-optout/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-01-google-search-history-ai-training-optout/</guid>
+      <description>Googleが、検索サービス履歴に関する新しい設定を発表しました。履歴をオンにしたままでも、今後のGoogle検索・Maps・Shoppingでの活動を、生成AIモデルの学習に使わないよう選べるようになります。今後数か月かけて、全世界で順次展開されます。</description>
+      <category>生成AI</category>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>最上位モデルが費用3分の1以下で更新。GPT-6.2 AstraとSolが発表、API価格も2割低下</title>
       <link>https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/</link>
