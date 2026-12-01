@@ -2314,5 +2314,29 @@
    "name": "データアナリスト",
    "url": "https://career.manapick.app/career/data-analyst/"
   }
+ ],
+ "tvC_OHujAYc": [
+  {
+   "site": "ai",
+   "slug": "replit",
+   "name": "Replit Agent",
+   "url": "https://ai.manapick.app/tool/replit/"
+  }
+ ],
+ "bO9GCpmoJkc": [
+  {
+   "site": "ai",
+   "slug": "heygen",
+   "name": "HeyGen",
+   "url": "https://ai.manapick.app/tool/heygen/"
+  }
+ ],
+ "cHcGvEmRq64": [
+  {
+   "site": "ai",
+   "slug": "heygen",
+   "name": "HeyGen",
+   "url": "https://ai.manapick.app/tool/heygen/"
+  }
  ]
 }
