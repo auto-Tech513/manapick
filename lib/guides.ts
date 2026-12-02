@@ -47,6 +47,9 @@ import manabinaoshiGuide from "@/content/guides/manabinaoshi";
 import javascriptGuide from "@/content/guides/javascript";
 import hoikushiGuide from "@/content/guides/hoikushi";
 import pronunciationGuide from "@/content/guides/pronunciation";
+import furusatoGuide from "@/content/guides/furusato";
+import ga4Guide from "@/content/guides/ga4";
+import powerpointGuide from "@/content/guides/powerpoint";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -149,7 +152,10 @@ export const guides: readonly Guide[] = [
   manabinaoshiGuide,
   javascriptGuide,
   hoikushiGuide,
-  pronunciationGuide
+  pronunciationGuide,
+  furusatoGuide,
+  ga4Guide,
+  powerpointGuide
 ];
 
 export function guidePath(slug: string) {
