@@ -9,6 +9,7 @@ import { absoluteUrl, genreDisplayName, genreLabel, scoreText, videoPath, youtub
 import { rankedVideos } from "@/lib/rankings";
 import { siteStats } from "@/lib/site-stats";
 import Phrase from "@/components/Phrase";
+import PrBand from "@/components/PrBand";
 
 const pageTitle = "YouTube学習動画おすすめ｜無料で何から始めるか迷わない | Manapick";
 const pageDescription =
@@ -283,6 +284,7 @@ export default function YoutubeLearningPage() {
           ))}
         </div>
       </section>
+      <PrBand page="/youtube-learning/" placement="youtube-learning-band" />
 
       <section className="knowledge-section" aria-labelledby="youtube-genre-title">
         <p className="section-eyebrow">目的別</p>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import StartQuiz from "@/components/StartQuiz";
 import Phrase from "@/components/Phrase";
+import PrBand from "@/components/PrBand";
 
 export const dynamic = "force-static";
 
@@ -32,6 +33,7 @@ export default function StartPage() {
         </div>
         <StartQuiz />
       </section>
+      <PrBand page="/start/" placement="start-band" />
     </main>
   );
 }

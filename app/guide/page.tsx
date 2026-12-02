@@ -5,6 +5,7 @@ import { guidePath, guides } from "@/lib/guides";
 import { absoluteUrl, genreDisplayName } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import AdSlot from "@/components/AdSlot";
+import PrBand from "@/components/PrBand";
 
 const pageTitle = "学習ロードマップ一覧｜無料YouTube動画で学ぶ順番 | Manapick";
 const pageDescription = "生成AI、Python、動画編集、英語、データ分析、資格など10分野の無料YouTube学習ロードマップを一覧で比較できます。各ロードマップは独学のステップ、つまずきポイント、次に進む分野までを示し、登録不要・全部無料で読めます。";
@@ -92,6 +93,7 @@ export default function GuideIndexPage() {
           </Link>
         ))}
       </section>
+      <PrBand page="/guide/" placement="guide-index-band" />
     </main>
   );
 }

@@ -5,6 +5,7 @@ import BrandLogo from "@/components/BrandLogo";
 import { absoluteUrl } from "@/lib/manapick";
 import { newsItems, newsPath, newsReadingMinutes } from "@/lib/news";
 import Phrase from "@/components/Phrase";
+import PrBand from "@/components/PrBand";
 
 const title = "学びニュース | 公式発表を学習と仕事に生かす | Manapick";
 const description = "生成AI、Google Workspace、Excelなどの公式発表を確認し、学習や仕事で何を確認すべきかまで整理するManapickの学びニュース。";
@@ -146,6 +147,7 @@ export default function NewsPage() {
           ))}
         </div>
       </section>
+      <PrBand page="/news/" placement="news-index-band" />
     </main>
   );
 }

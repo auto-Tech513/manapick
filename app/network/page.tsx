@@ -15,6 +15,7 @@ import { absoluteUrl, genreDisplayName, publishedGenreKeys } from "@/lib/manapic
 import { genreVideoCount } from "@/lib/site-stats";
 import professions from "@/content/professions.json";
 import Phrase from "@/components/Phrase";
+import PrBand from "@/components/PrBand";
 
 const pageTitle = "Manapick Network｜学ぶ・AI・資格・仕事・企業情報";
 const pageDescription = "Manapick、manapick AI、manapick license、manapick careerの役割と使い分けに加え、企業の業績や給与水準を一次情報で読めるmanapick companyへの導線を案内します。";
@@ -260,6 +261,7 @@ export default function NetworkPage() {
           ))}
         </div>
       </section>
+      <PrBand page="/network/" placement="network-band" />
 
       <section className="network-career-section" aria-labelledby="network-career-title">
         <div className="network-section-heading">
