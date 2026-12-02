@@ -16,6 +16,7 @@ import {
 } from "@/lib/manapick";
 import { recentVideos } from "@/lib/rankings";
 import Phrase from "@/components/Phrase";
+import PrBand from "@/components/PrBand";
 
 const newTitle = "最新の無料学習動画｜YouTube公開日順 | Manapick";
 const newDescription = "生成AI、プログラミング、英語、資格など10ジャンルの無料YouTube学習動画を、公開日の新しい順に確認できます。";
@@ -134,6 +135,7 @@ export default function NewPage() {
           ))}
         </div>
       </section>
+      <PrBand page="/new/" placement="new-band" />
       <section className="knowledge-section" aria-labelledby="genre-latest-title">
         <p className="section-eyebrow">Latest by Genre</p>
         <h2 id="genre-latest-title">ジャンル別の最新1本</h2>

@@ -7,6 +7,7 @@ import { learningIntentPath, learningIntents } from "@/lib/learning-intents";
 import { MANAPICK_AI_URL, MANAPICK_CAREER_URL, MANAPICK_LICENSE_URL } from "@/lib/brand-links";
 import Phrase from "@/components/Phrase";
 import BrandLogo from "@/components/BrandLogo";
+import PrBand from "@/components/PrBand";
 
 export const dynamic = "force-static";
 
@@ -87,6 +88,7 @@ export default function AllPagesIndex() {
           })}
         </div>
       </section>
+      <PrBand page="/all/" placement="all-band" />
 
       <section className="knowledge-section" aria-labelledby="sitemap-guides">
         <h2 id="sitemap-guides">ロードマップ（見る順ガイド）</h2>

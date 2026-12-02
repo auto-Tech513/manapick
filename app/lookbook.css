@@ -4917,6 +4917,54 @@ section[id], details[id], article[id] { scroll-margin-top: 16px; }
   }
 }
 
+/* 設計依頼7（2026-12-03）一覧・ハブページの PR 帯（components/PrBand.tsx）：ジャンル一覧の PR 欄と同じ白地＋1px 黒枠＋角丸。
+   幅は一覧ページの本文（knowledge-section）と同じ。設定（content/pr-bands.json）が空のページでは描かれない */
+.pr-band {
+  width: min(100% - clamp(24px, 20vw - 60px, 32px), 1120px);
+  margin: 28px auto;
+  border: 1px solid var(--nw-ink);
+  border-radius: 18px;
+  background: #fff;
+  padding: clamp(18px, 4vw, 28px);
+}
+
+@media (min-width: 640px) {
+  .pr-band .guide-pr-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+/* PR 帯の幅を、置いたページの本文の幅にそろえる（ガイド一覧・7日学習プラン・Network・今日の1本診断・SP の学び系ページ） */
+.guide-index-page > .pr-band {
+  width: auto;
+  margin-inline: 0;
+}
+
+.study-plan-page > .pr-band,
+.network-page > .pr-band {
+  width: min(1120px, calc(100% - 32px));
+}
+
+.static-page > .pr-band {
+  width: min(100% - 32px, 992px);
+  margin-top: 0; /* 直前の診断の節に下の余白（pb-20）があるため、帯の上の余白は足さない */
+}
+
+@media (min-width: 640px) {
+  .static-page > .pr-band {
+    width: min(100% - 48px, 976px);
+  }
+}
+
+@media (max-width: 767px) {
+  .study-plan-page > .pr-band,
+  .network-page > .pr-band,
+  .youtube-learning-page > .pr-band,
+  .learning-intent-page > .pr-band {
+    width: min(100% - 24px, 1120px);
+  }
+}
+
 /* SP-L1 / PC-L1「まず見るべき1本」：「役に立った」と「詳細を見る」が隙間なく接し、高さもそろっていなかった */
 .featured-video-actions {
   display: flex;

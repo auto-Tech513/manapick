@@ -6,6 +6,8 @@ import BrandLogo from "@/components/BrandLogo";
 import { absoluteUrl, genreLabel, publishedGenreKeys, scoreText, videoPath, videos, youtubeThumbnail, type Video } from "@/lib/manapick";
 import { rankedVideos, type RankingMode } from "@/lib/rankings";
 import Phrase from "@/components/Phrase";
+import PrBand from "@/components/PrBand";
+import { Fragment } from "react";
 
 const rankingTitle = "人気の学習動画ランキング | Manapick";
 // 各ランキングで最初から表示する本数。4位以降は折りたたむ（ページ内リンクと掲載本数は変えない）。
@@ -100,7 +102,8 @@ export default function RankingPage() {
         </div>
       </section>
       {rankingSections.map((section) => (
-        <section key={section.id} id={section.id} className="knowledge-section ranking-section" aria-labelledby={section.id + "-title"}>
+        <Fragment key={section.id}>
+        <section id={section.id} className="knowledge-section ranking-section" aria-labelledby={section.id + "-title"}>
           <div className="ranking-section-head">
             <div>
               <p className="section-eyebrow">{section.title}</p>
@@ -139,6 +142,9 @@ export default function RankingPage() {
             );
           })()}
         </section>
+        {/* 依頼7 の PR 帯：スコア上位の節の後（中段。広告枠 ranking-list とは新着の節をはさむ）。設定が空なら何も出さない */}
+        {section.id === "score" ? <PrBand page="/ranking/" placement="ranking-band" /> : null}
+        </Fragment>
       ))}
       <AdSlot slot="1438236565" placement="ranking-list" />
       <section id="genre-ranking" className="knowledge-section ranking-section" aria-labelledby="genre-ranking-title">

@@ -319,6 +319,28 @@ export default async function GenrePage({ params }: GenrePageProps) {
   const subPages = eligibleSubPagesForGenre(key);
   const seo = genreSeoFor(key, label, list.length);
   const prCourseItems = (guidePrLinks[key] ?? []).filter((item) => item.kind === "course");
+  // 依頼6（2026-12-03）：講座とは別の書籍セクション。講座セクション（見出し・文案・位置）は変えない。書籍の無いジャンルでは出さない
+  const prBookItems = (guidePrLinks[key] ?? []).filter((item) => item.kind !== "course");
+  const bookSection = prBookItems.length > 0 ? (
+    <section className="genre-hub-pr genre-hub-books guide-pr-section" aria-labelledby="genre-hub-books-title">
+      <div className="guide-pr-heading">
+        <div>
+          <p className="section-eyebrow">【PR】広告</p>
+          <h2 id="genre-hub-books-title"><Phrase>{label + "の書籍・教材（PR）"}</Phrase></h2>
+          <p className="guide-pr-disclosure">本ページにはアフィリエイト広告（PR）を含みます。</p>
+        </div>
+        <span className="guide-pr-badge">PR</span>
+      </div>
+      <div className="guide-pr-grid">
+        {prBookItems.map((item) => (
+          <GuidePrCard key={item.url} genre={key} item={item} placement="genre-hub-books" phrase />
+        ))}
+      </div>
+      {key === "money" ? (
+        <p className="guide-pr-note">※教材・講座の紹介です。特定の金融商品の推奨ではありません。</p>
+      ) : null}
+    </section>
+  ) : null;
   const channelStats = genreChannelStats(list);
   const topVideos = list.slice(0, TOP_VIDEO_COUNT);
   const rest = list.slice(TOP_VIDEO_COUNT);
@@ -439,6 +461,9 @@ export default async function GenrePage({ params }: GenrePageProps) {
         </section>
       ) : null}
 
+      {/* 書籍セクション：講座の無いジャンルは動画一覧の前（動画一覧の後に置くと直後の広告枠 genre-after-videos と隣り合うため） */}
+      {prCourseItems.length === 0 ? bookSection : null}
+
       <section className="genre-hub-videos" id="videos" aria-labelledby="genre-hub-videos-title">
         <p className="section-eyebrow">掲載動画</p>
         <h2 id="genre-hub-videos-title">
@@ -500,6 +525,9 @@ export default async function GenrePage({ params }: GenrePageProps) {
           </details>
         ) : null}
       </section>
+
+      {/* 書籍セクション：講座のあるジャンルは動画一覧の後・講座セクションの前（広告枠とは講座セクションをはさむ） */}
+      {prCourseItems.length > 0 ? bookSection : null}
 
       {/* PRセクションは 2026-11-29 にFAQの後ろ（ページ最下部）から動画一覧の直後へ移動。
           最下部では最初のリンクがページの約76%の深さにあり届きにくかった（2026-11-29 実測、オーナー指摘）。部品・見た目・件数は不変 */}

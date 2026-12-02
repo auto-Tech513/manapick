@@ -14,6 +14,7 @@ import {
 } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import { withTitleBreaks } from "@/lib/phrase-breaks";
+import PrBand from "@/components/PrBand";
 
 type Roadmap = {
   genre: string;
@@ -146,6 +147,7 @@ export default function StudyPlanPage() {
       </section>
 
       <StudyPlanBuilder genres={genreOptions} videos={planVideos} />
+      <PrBand page="/study-plan/" placement="study-plan-band" />
 
       <section className="study-plan-faq" aria-labelledby="study-plan-faq-title">
         <p className="section-eyebrow">よくある質問</p>
