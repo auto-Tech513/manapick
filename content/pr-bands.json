@@ -1,3 +1,223 @@
 {
-  "pages": {}
+  "pages": {
+    "/guide/": {
+      "lead": "ガイドで扱うテーマの中から、学習の入口になる定番の教材と講座を選びました。",
+      "items": [
+        {
+          "genre": "shikaku",
+          "label": "みんなが欲しかった！宅建士の教科書"
+        },
+        {
+          "genre": "prog",
+          "label": "スッキリわかるPython入門 第2版"
+        },
+        {
+          "genre": "ai",
+          "label": "ChatGPT&Copilotの教科書 改訂第2版"
+        },
+        {
+          "genre": "money",
+          "label": "本当の自由を手に入れる お金の大学"
+        }
+      ]
+    },
+    "/ranking/": {
+      "lead": "ランキングでよく見られるテーマの、定番の教材を集めました。",
+      "items": [
+        {
+          "genre": "shikaku",
+          "label": "みんなが欲しかった！宅建士の教科書"
+        },
+        {
+          "genre": "english",
+          "label": "TOEIC L&R 出る単特急 金のフレーズ"
+        },
+        {
+          "genre": "kaikei",
+          "label": "みんなが欲しかった！簿記の教科書 日商3級"
+        },
+        {
+          "genre": "prog",
+          "label": "スッキリわかるPython入門 第2版"
+        }
+      ]
+    },
+    "/news/": {
+      "lead": "ニュースで取り上げるAIの進化を、自分の手で試すための教材と講座です。",
+      "items": [
+        {
+          "genre": "ai",
+          "label": "面倒なことはChatGPTにやらせよう"
+        },
+        {
+          "genre": "ai",
+          "label": "ChatGPT&Copilotの教科書 改訂第2版"
+        },
+        {
+          "genre": "shikaku",
+          "label": "徹底攻略 Biz 生成AIパスポート 教科書＆問題集"
+        },
+        {
+          "genre": "ai",
+          "label": "Notta（AI文字起こし）"
+        }
+      ]
+    },
+    "/learn/": {
+      "lead": "テーマ別ページで学ぶ内容に沿った、定番の教材を選びました。",
+      "items": [
+        {
+          "genre": "english",
+          "label": "一億人の英文法"
+        },
+        {
+          "genre": "data",
+          "label": "完全独習 統計学入門"
+        },
+        {
+          "genre": "marke",
+          "label": "いちばんやさしいWebマーケティングの教本"
+        },
+        {
+          "genre": "money",
+          "label": "本当の自由を手に入れる お金の大学"
+        }
+      ]
+    },
+    "/all/": {
+      "lead": "全ジャンルの動画とあわせて使える、定番の教材を選びました。",
+      "items": [
+        {
+          "genre": "prog",
+          "label": "スッキリわかるPython入門 第2版"
+        },
+        {
+          "genre": "biz",
+          "label": "Excel 最強の教科書［完全版］【2nd Edition】"
+        },
+        {
+          "genre": "video",
+          "label": "Premiere Pro 仕事の教科書 ハイグレード動画編集＆演出テクニック"
+        },
+        {
+          "genre": "marke",
+          "label": "沈黙のWebマーケティング"
+        }
+      ]
+    },
+    "/new/": {
+      "lead": "新しい学びの入口として、現行版の教材を選びました。",
+      "items": [
+        {
+          "genre": "shikaku",
+          "label": "徹底攻略 Biz 生成AIパスポート 教科書＆問題集"
+        },
+        {
+          "genre": "ai",
+          "label": "ChatGPT&Copilotの教科書 改訂第2版"
+        },
+        {
+          "genre": "marke",
+          "label": "2026年版 ウェブ解析士認定試験 公式問題集"
+        }
+      ]
+    },
+    "/youtube-learning/": {
+      "lead": "動画で学ぶスタイルに合う、実践寄りの教材を選びました。",
+      "items": [
+        {
+          "genre": "video",
+          "label": "スマホ1台でバズリ動画つくります!"
+        },
+        {
+          "genre": "video",
+          "label": "Premiere Pro 仕事の教科書 ハイグレード動画編集＆演出テクニック"
+        },
+        {
+          "genre": "data",
+          "label": "できるYouTuber式パワークエリ現場の教科書"
+        }
+      ]
+    },
+    "/study-plan/": {
+      "lead": "学習計画とセットで使う、資格対策の教材と講座です。",
+      "items": [
+        {
+          "genre": "shikaku",
+          "label": "LECオンライン"
+        },
+        {
+          "genre": "shikaku",
+          "label": "みんなが欲しかった！宅建士の教科書"
+        },
+        {
+          "genre": "kaikei",
+          "label": "1週間でFP3級に合格できるテキスト＆問題集 2026-2027年版"
+        },
+        {
+          "genre": "shikaku",
+          "label": "かんたん合格 ITパスポート過去問題集 令和8年度秋期"
+        }
+      ]
+    },
+    "/start/": {
+      "lead": "これから学び始める人向けに、入口の教材と無料で試せる講座を選びました。",
+      "items": [
+        {
+          "genre": "prog",
+          "label": "Winスクール（無料カウンセリング）"
+        },
+        {
+          "genre": "english",
+          "label": "ネイティブキャンプ"
+        },
+        {
+          "genre": "money",
+          "label": "世界一やさしい 新NISAの始め方"
+        },
+        {
+          "genre": "prog",
+          "label": "独学プログラマー"
+        }
+      ]
+    },
+    "/glossary/": {
+      "lead": "用語の先を体系的に学ぶための、定番の参考書です。",
+      "items": [
+        {
+          "genre": "english",
+          "label": "一億人の英文法"
+        },
+        {
+          "genre": "kaikei",
+          "label": "財務会計講義〈第27版〉"
+        },
+        {
+          "genre": "data",
+          "label": "東京大学のデータサイエンティスト育成講座"
+        }
+      ]
+    },
+    "/network/": {
+      "lead": "姉妹サイトで扱うテーマの、定番の教材を集めました。",
+      "items": [
+        {
+          "genre": "ai",
+          "label": "ChatGPT&Copilotの教科書 改訂第2版"
+        },
+        {
+          "genre": "money",
+          "label": "本当の自由を手に入れる お金の大学"
+        },
+        {
+          "genre": "shikaku",
+          "label": "みんなが欲しかった！宅建士の教科書"
+        },
+        {
+          "genre": "english",
+          "label": "TOEIC L&R 出る単特急 金のフレーズ"
+        }
+      ]
+    }
+  }
 }
