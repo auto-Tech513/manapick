@@ -56322,5 +56322,191 @@
   "publishedAt": "2025-08-23",
   "scoreStatus": "confirmed",
   "scoreConfirmedAt": "2026-12-03"
+ },
+ {
+  "genre": "ai",
+  "sub": "ComfyUI",
+  "ytid": "JTDmwWsoaMw",
+  "level": "初級",
+  "minutes": 26,
+  "channel": "AI is in wonderland",
+  "score": 32,
+  "axisScores": [
+   {
+    "axis": "実用性",
+    "score": 5,
+    "note": "SDXLでの画像生成からHires. fix、LoRAの適用まで、実践形式で一通りの作業を扱う"
+   },
+   {
+    "axis": "正確性・鮮度",
+    "score": 5,
+    "note": "2025年11月公開で現行のComfyUIを扱い、目次で扱う範囲が明示されている"
+   },
+   {
+    "axis": "分かりやすさ",
+    "score": 4,
+    "note": "章立てが明快で、インストール手順は関連動画への導線も用意されている"
+   },
+   {
+    "axis": "体系性",
+    "score": 5,
+    "note": "画像生成、カスタムスクリプト、プロンプト、高解像度化、LoRAと段階を踏んで進む"
+   },
+   {
+    "axis": "信頼性",
+    "score": 4,
+    "note": "手順と使用ツールの案内が概要欄に明示された教材型の構成"
+   },
+   {
+    "axis": "視聴体験",
+    "score": 4,
+    "note": "26分に収まり、目次で必要な範囲を選んで見られる"
+   },
+   {
+    "axis": "規約・権利",
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
+   }
+  ],
+  "title": "初めてでも大丈夫！ComfyUIの基本的な使い方",
+  "url": "https://www.youtube.com/watch?v=JTDmwWsoaMw",
+  "tags": [
+   "ComfyUI",
+   "Stable Diffusion",
+   "LoRA",
+   "画像生成"
+  ],
+  "review": [
+   "SDXLでの画像生成からHires. fix、LoRAの適用までを実践形式で進める、ComfyUIの基本操作の入門",
+   "カスタムノード「ComfyUI Custom Scripts」とプロンプトの書き方も扱い、目次は8項目で範囲が明確",
+   "インストール手順は関連動画へ分けているため、この動画は生成の操作そのものに集中できる"
+  ],
+  "publishedAt": "2025-11-13",
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-12-03"
+ },
+ {
+  "genre": "ai",
+  "sub": "Cursor",
+  "ytid": "epTwqBnA4M4",
+  "level": "初級",
+  "minutes": 122,
+  "channel": "せお丸@AI駆動開発",
+  "score": 33,
+  "axisScores": [
+   {
+    "axis": "実用性",
+    "score": 5,
+    "note": "料金プラン、導入、日本語化、4つのチャットモード、Rules、MCP、サブエージェントまで実務の範囲を網羅する"
+   },
+   {
+    "axis": "正確性・鮮度",
+    "score": 5,
+    "note": "2026年公開の最新版ガイドで、最新版の導入方法であることが明記されている"
+   },
+   {
+    "axis": "分かりやすさ",
+    "score": 5,
+    "note": "非エンジニアでも分かる入門を掲げ、画面構成と基本操作から順に説明する"
+   },
+   {
+    "axis": "体系性",
+    "score": 5,
+    "note": "基本操作からモードの使い分け、メンション、モデル切替、高度な機能へ段階的に進む"
+   },
+   {
+    "axis": "信頼性",
+    "score": 4,
+    "note": "研修事業者による解説で、扱う範囲と順序が目次で全て明示されている"
+   },
+   {
+    "axis": "視聴体験",
+    "score": 4,
+    "note": "122分と長いが、目次が細かく必要な範囲だけを追える"
+   },
+   {
+    "axis": "規約・権利",
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
+   }
+  ],
+  "title": "Cursor完全入門｜初心者や非エンジニアでも分かる！Cursor使い方ガイド",
+  "url": "https://www.youtube.com/watch?v=epTwqBnA4M4",
+  "tags": [
+   "Cursor",
+   "AIエディタ",
+   "バイブコーディング",
+   "MCP"
+  ],
+  "review": [
+   "Cursorの導入から応用までを1本にまとめた、2026年版の完全入門ガイド",
+   "料金プラン、日本語化、セキュリティ設定、Agent・Ask・Plan・Debugの使い分け、RulesやSkills、MCPまでを順に解説する",
+   "非エンジニアでも分かる進め方で、目次が細かいため2時間の長さでも必要な範囲だけを追える"
+  ],
+  "publishedAt": "2026-03-06",
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-12-03"
+ },
+ {
+  "genre": "ai",
+  "sub": "Cursor",
+  "ytid": "39NmkDQSk7c",
+  "level": "初級",
+  "minutes": 63,
+  "channel": "キノコード / AI・プログラミング学習チャンネル",
+  "score": 32,
+  "axisScores": [
+   {
+    "axis": "実用性",
+    "score": 5,
+    "note": "議事録アプリ、分析ダッシュボード、Excel整形プログラムなど、業務ツールを実際に作る回で構成される"
+   },
+   {
+    "axis": "正確性・鮮度",
+    "score": 5,
+    "note": "2026年公開で、CursorやClaude Codeなど現行ツールの使い方を扱う"
+   },
+   {
+    "axis": "分かりやすさ",
+    "score": 4,
+    "note": "プログラミング経験不要を掲げ、日本語の指示だけで作る進め方を示す"
+   },
+   {
+    "axis": "体系性",
+    "score": 5,
+    "note": "全10回のシリーズを合併した構成で、基礎から実践の作例へ進む"
+   },
+   {
+    "axis": "信頼性",
+    "score": 4,
+    "note": "使用したプロンプトの配布があり、手順を手元で再現できる"
+   },
+   {
+    "axis": "視聴体験",
+    "score": 4,
+    "note": "63分の合併版で、作例ごとに区切って見られる"
+   },
+   {
+    "axis": "規約・権利",
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
+   }
+  ],
+  "title": "バイブコーディング超入門【合併版】｜AIでアプリ開発？Cursorの使い方から実践まで全10回を徹底解説",
+  "url": "https://www.youtube.com/watch?v=39NmkDQSk7c",
+  "tags": [
+   "Cursor",
+   "バイブコーディング",
+   "アプリ開発",
+   "入門"
+  ],
+  "review": [
+   "Cursorを使ったバイブコーディングの全10回シリーズを1本にまとめた合併版",
+   "議事録作成アプリ、分析ダッシュボード、Excel整形プログラムなど、業務に使える作例を作りながら進める",
+   "プログラミング経験がなくても、日本語の指示でツールを作る流れを追える。使用プロンプトの配布もある"
+  ],
+  "publishedAt": "2026-02-28",
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-12-03"
  }
 ]

@@ -2338,5 +2338,29 @@
    "name": "HeyGen",
    "url": "https://ai.manapick.app/tool/heygen/"
   }
+ ],
+ "JTDmwWsoaMw": [
+  {
+   "site": "ai",
+   "slug": "comfyui",
+   "name": "ComfyUI",
+   "url": "https://ai.manapick.app/tool/comfyui/"
+  }
+ ],
+ "epTwqBnA4M4": [
+  {
+   "site": "ai",
+   "slug": "cursor",
+   "name": "Cursor",
+   "url": "https://ai.manapick.app/tool/cursor/"
+  }
+ ],
+ "39NmkDQSk7c": [
+  {
+   "site": "ai",
+   "slug": "cursor",
+   "name": "Cursor",
+   "url": "https://ai.manapick.app/tool/cursor/"
+  }
  ]
 }
