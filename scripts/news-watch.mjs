@@ -114,6 +114,24 @@ async function main() {
         const normalizedUrl = normalizeSourceUrl(candidate.sourceUrl);
         if (publishedUrls.has(normalizedUrl)) continue;
         candidate.sourceUrl = normalizedUrl;
+        // Some feeds (blog.google) carry only a short summary. For sources
+        // flagged fetchFullText, read the article page itself — still the
+        // official source, on the already-validated allowed host — so the
+        // minimum source-text length below is judged on the full text.
+        if (source.fetchFullText && candidate.sourceText.length < (source.minSourceText ?? 500)) {
+          try {
+            const page = await fetch(candidate.sourceUrl, {
+              headers: { "user-agent": "ManapickNewsBot/1.0 (+https://manapick.app/news/)" },
+              signal: AbortSignal.timeout(20000)
+            });
+            if (page.ok) {
+              const fullText = stripHtml(await page.text()).slice(0, 18000);
+              if (fullText.length > candidate.sourceText.length) candidate.sourceText = fullText;
+            }
+          } catch {
+            // Keep the feed text; the length check below decides.
+          }
+        }
         if (candidate.sourceText.length < (source.minSourceText ?? 500)) continue;
         candidates.push(candidate);
       }

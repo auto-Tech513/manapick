@@ -13,6 +13,15 @@
       ]
     },
     {
+      "id": "google-blog",
+      "name": "Google Blog",
+      "mode": "rss",
+      "url": "https://blog.google/rss/",
+      "allowedHost": "blog.google",
+      "autoPublish": true,
+      "fetchFullText": true
+    },
+    {
       "id": "openai-news",
       "name": "OpenAI News",
       "mode": "rss",

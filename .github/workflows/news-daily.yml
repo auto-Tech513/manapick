@@ -3,6 +3,11 @@ name: Daily verified learning news
 on:
   schedule:
     - cron: "23 21 * * *"
+    # 2回目の実行（18:23 JST）。Workspace Updates の投稿は米国太平洋時間の
+    # 業務時間帯に出るため、朝の実行だけでは当日の投稿を取りこぼし、
+    # 2026-12-02 は投稿2件とも実行後の公開で0件になった。夕方の実行が
+    # 米国側の当日分を拾い、公開日（JST）方式のまま鮮度を保つ。
+    - cron: "23 9 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -73,6 +78,27 @@ jobs:
           fi
           sleep 120
           node scripts/indexnow-diff.mjs "${{ github.sha }}" HEAD | node scripts/indexnow-submit.mjs
+      - name: Alert when no article has been published for two days
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # 「候補なし」は仕様上 success のため、止まっても誰にも見えなかった
+          # （2026-11-30〜12-02 の3日連続0件）。最新記事が2日以上古ければ
+          # Issue で知らせる。1日だけの0件は正常なので知らせない。
+          if node scripts/news-freshness-check.mjs; then
+            echo "Freshness OK; no alert."
+            exit 0
+          fi
+          title="Daily learning news has published nothing for two days"
+          existing="$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$existing" ]; then
+            echo "Issue #$existing is already open; no duplicate issue created."
+          else
+            gh issue create \
+              --title "$title" \
+              --body "The newest article in content/news.json is two or more days old (JST). Zero qualifying candidates is a successful run by design, so this alert is the only signal. Check the workflow runs and the watch sources, and publish manually if needed. Review: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi
       - name: Report an unavailable article generator once
         if: steps.publish.outcome == 'failure'
         env:
