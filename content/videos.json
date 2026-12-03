@@ -56508,5 +56508,191 @@
   "publishedAt": "2026-02-28",
   "scoreStatus": "confirmed",
   "scoreConfirmedAt": "2026-12-03"
+ },
+ {
+  "genre": "ai",
+  "sub": "Figma(Figma AI)",
+  "ytid": "R-QHxQYIL4k",
+  "level": "初級",
+  "minutes": 13,
+  "channel": "Web・AIチャンネル | デイトラ",
+  "score": 29,
+  "axisScores": [
+   {
+    "axis": "実用性",
+    "score": 5,
+    "note": "First Draftでのワイヤーフレーム作成、画像編集、レイヤー名変更など、制作の時短に直結する機能を実画面で扱う"
+   },
+   {
+    "axis": "正確性・鮮度",
+    "score": 3,
+    "note": "2025年4月公開。Figma AIの機能は更新が速く、現在の画面や名称と異なる場合がある"
+   },
+   {
+    "axis": "分かりやすさ",
+    "score": 4,
+    "note": "AIを使うときの注意点から入り、各機能を順に実演する"
+   },
+   {
+    "axis": "体系性",
+    "score": 4,
+    "note": "注意点、画像検索、レイヤー名変更、First Draft、コンテンツ置換、テキスト、画像編集と機能ごとに進む"
+   },
+   {
+    "axis": "信頼性",
+    "score": 4,
+    "note": "デザイン教育事業者のチャンネルで、実画面の操作に基づく解説"
+   },
+   {
+    "axis": "視聴体験",
+    "score": 4,
+    "note": "13分で目次が明快"
+   },
+   {
+    "axis": "規約・権利",
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
+   }
+  ],
+  "title": "【Figma AI徹底解説】Webデザインのプロが教える時短＆高品質デザインのコツ【最新ワイヤーフレーム術】",
+  "url": "https://www.youtube.com/watch?v=R-QHxQYIL4k",
+  "tags": [
+   "Figma",
+   "Figma AI",
+   "Webデザイン",
+   "ワイヤーフレーム"
+  ],
+  "review": [
+   "Figma AIの機能を、Webデザインの実務の進め方に沿って解説する入門",
+   "画像による検索、レイヤー名の変更、First Draft、コンテンツ置換、テキスト作成、画像編集までを実画面で扱う",
+   "AIを使うときの注意点と、デザインの基本スキルとの両立にも触れている"
+  ],
+  "publishedAt": "2025-04-09",
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-12-03"
+ },
+ {
+  "genre": "ai",
+  "sub": "Google AI Studio",
+  "ytid": "J4NhtqReyl8",
+  "level": "初級",
+  "minutes": 64,
+  "channel": "KEITO【AI&WEB ch】",
+  "score": 29,
+  "axisScores": [
+   {
+    "axis": "実用性",
+    "score": 5,
+    "note": "AIチャット、Gemini LIVE、画像・動画生成、Build Appsまで、無料で使える機能を活用事例とともに扱う"
+   },
+   {
+    "axis": "正確性・鮮度",
+    "score": 3,
+    "note": "2025年6月公開で、解説の中心はGemini 2.5 Pro。現在のモデル世代とは異なる"
+   },
+   {
+    "axis": "分かりやすさ",
+    "score": 4,
+    "note": "全体の概要から入り、機能ごとに章を分けて説明する"
+   },
+   {
+    "axis": "体系性",
+    "score": 5,
+    "note": "全体像、チャット、LIVE、生成、Build Apps、活用事例、注意点と一通りの流れがそろう"
+   },
+   {
+    "axis": "信頼性",
+    "score": 4,
+    "note": "AI活用の著書がある実務家のチャンネルで、扱う範囲が目次で明示されている"
+   },
+   {
+    "axis": "視聴体験",
+    "score": 3,
+    "note": "64分と長く、必要な章を選んで見る使い方が向く"
+   },
+   {
+    "axis": "規約・権利",
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
+   }
+  ],
+  "title": "無料の神ツール「Google AI Studio」徹底解説【この動画1本で理解できる】Gemini 2.5 Proの活用方法やBuild Apps機能など",
+  "url": "https://www.youtube.com/watch?v=J4NhtqReyl8",
+  "tags": [
+   "Google AI Studio",
+   "Gemini",
+   "Build Apps",
+   "無料"
+  ],
+  "review": [
+   "無料で使えるGoogle AI Studioの全体像を1本で解説する入門",
+   "AIチャット、Gemini LIVE、画像・動画生成、Build Appsの使い方から活用事例と注意点までを順に扱う",
+   "解説の中心はGemini 2.5 Proで、モデルの世代は公開時点のものとして見る必要がある"
+  ],
+  "publishedAt": "2025-06-09",
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-12-03"
+ },
+ {
+  "genre": "ai",
+  "sub": "LM Studio",
+  "ytid": "xCIeZswufy4",
+  "level": "初級",
+  "minutes": 22,
+  "channel": "Sharu Studio",
+  "score": 32,
+  "axisScores": [
+   {
+    "axis": "実用性",
+    "score": 5,
+    "note": "自分のPCで動くかの判定から、インストール、日本語化、モデルの選び方、困ったときの対処までを扱う"
+   },
+   {
+    "axis": "正確性・鮮度",
+    "score": 5,
+    "note": "2026年11月公開。LM StudioとOllamaの公式ドキュメントを参照として明示している"
+   },
+   {
+    "axis": "分かりやすさ",
+    "score": 4,
+    "note": "VRAMやモデルサイズの早見など、数字で判断できる形で説明する"
+   },
+   {
+    "axis": "体系性",
+    "score": 5,
+    "note": "動くかの確認、クラウドとの違い、実測、必要スペック、導入、使い方、後片付けの順に進む"
+   },
+   {
+    "axis": "信頼性",
+    "score": 4,
+    "note": "実測結果を示し、公式ドキュメントへの引用がある"
+   },
+   {
+    "axis": "視聴体験",
+    "score": 4,
+    "note": "22分に13項目の目次があり、必要な範囲を追える"
+   },
+   {
+    "axis": "規約・権利",
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
+   }
+  ],
+  "title": "無料で使える自分だけのAI！？導入方法・使い方解説【ローカルLLM】",
+  "url": "https://www.youtube.com/watch?v=xCIeZswufy4",
+  "tags": [
+   "LM Studio",
+   "ローカルLLM",
+   "Ollama",
+   "導入"
+  ],
+  "review": [
+   "LM StudioでローカルLLMを始めるための、導入と使い方の解説",
+   "自分のPCで動くかをメモリ（VRAM）とモデルサイズの早見で判断し、実測結果も示す",
+   "Ollamaとの違いと入れ方、止める・消す・つまずいたときの対処まで扱い、公式ドキュメントへの参照がある"
+  ],
+  "publishedAt": "2026-11-05",
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-12-03"
  }
 ]
