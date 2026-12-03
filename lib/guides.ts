@@ -50,6 +50,9 @@ import pronunciationGuide from "@/content/guides/pronunciation";
 import furusatoGuide from "@/content/guides/furusato";
 import ga4Guide from "@/content/guides/ga4";
 import powerpointGuide from "@/content/guides/powerpoint";
+import sgGuide from "@/content/guides/sg";
+import awsCloudPractitionerGuide from "@/content/guides/aws-cloud-practitioner";
+import denkikoujishi2shuGuide from "@/content/guides/denkikoujishi-2shu";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -155,7 +158,10 @@ export const guides: readonly Guide[] = [
   pronunciationGuide,
   furusatoGuide,
   ga4Guide,
-  powerpointGuide
+  powerpointGuide,
+  sgGuide,
+  awsCloudPractitionerGuide,
+  denkikoujishi2shuGuide
 ];
 
 export function guidePath(slug: string) {
