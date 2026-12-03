@@ -2386,5 +2386,13 @@
    "name": "LM Studio",
    "url": "https://ai.manapick.app/tool/lm-studio/"
   }
+ ],
+ "n2FndBpH3rQ": [
+  {
+   "site": "ai",
+   "slug": "midjourney",
+   "name": "Midjourney",
+   "url": "https://ai.manapick.app/tool/midjourney/"
+  }
  ]
 }
