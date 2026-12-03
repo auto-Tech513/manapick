@@ -27,6 +27,9 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-03 Excelの散布図の線が消えない。Googleスプレッドシートが直線・曲線つき散布図に対応](https://manapick.app/news/2026-12-03-google-sheets-scatter-chart/): 出典 Google Workspace Updates
+- [2026-12-03 録画中かが一目で分かる。Google Meetの記録バッジが「Capturing」に統合](https://manapick.app/news/2026-12-03-google-meet-capturing-badge/): 出典 Google Workspace Updates
+- [2026-12-03 「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表](https://manapick.app/news/2026-12-03-google-gemini-4-live/): 出典 Google
 - [2026-12-01 AIは薬の候補を見分けられるか。OpenAIが医薬化学ベンチマーク「MedChemBench」を公開](https://manapick.app/news/2026-12-01-openai-medchembench/): 出典 OpenAI
 - [2026-12-01 履歴は残す、AI学習には使わせない。Google検索サービス履歴に選べる設定が登場](https://manapick.app/news/2026-12-01-google-search-history-ai-training-optout/): 出典 Google公式ブログ
 - [2026-12-01 Google Antigravity責任者が語る、エージェントにタスクを任せる開発の現在地](https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/): 出典 Google公式ブログ
@@ -34,9 +37,6 @@
 - [2026-11-30 最上位モデルが費用3分の1以下で更新。GPT-6.2 AstraとSolが発表、API価格も2割低下](https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/): 出典 OpenAI公式ブログ
 - [2026-11-30 ワークフローに推論を埋め込む『エージェントノード』登場。Copilotの11月更新](https://manapick.app/news/2026-11-30-microsoft-copilot-november-updates/): 出典 Microsoft Learn（Microsoft 365 Copilot リリースノート）
 - [2026-11-29 性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開](https://manapick.app/news/2026-11-29-openai-performance-factory/): 出典 OpenAI公式ブログ
-- [2026-11-29 最上位の標準価格の5分の1で、最上位に迫る性能。GPT-6.1 Sol発表、キャッシュ入力0.10ドル](https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/): 出典 OpenAI公式ブログ
-- [2026-11-29 コマンド実行の範囲を制限。OpenAIがCodexサンドボックスの設計を公開、既定でネットワーク無効](https://manapick.app/news/2026-11-29-openai-codex-sandbox/): 出典 OpenAI公式ブログ
-- [2026-11-28 AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案](https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/): 出典 OpenAI公式ブログ
 
 ## ジャンル別AEOインデックス
 ### 生成AI（228本）

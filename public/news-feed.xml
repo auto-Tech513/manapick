@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表</title>
+      <link>https://manapick.app/news/2026-12-03-google-gemini-4-live/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-03-google-gemini-4-live/</guid>
+      <description>Googleは、リアルタイム音声AI「Gemini 4 Live」と翻訳特化の「Gemini 4 Live Translate」を発表しました。最初の音声が返るまでの時間は前世代の3分の1以下の0.39秒に短縮され、翻訳の開始も3秒超から2秒未満になりました。70を超える言語に対応し、Google翻訳やGoogle Meetへの展開が始まっています。</description>
+      <category>生成AI</category>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Excelの散布図の線が消えない。Googleスプレッドシートが直線・曲線つき散布図に対応</title>
+      <link>https://manapick.app/news/2026-12-03-google-sheets-scatter-chart/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-03-google-sheets-scatter-chart/</guid>
+      <description>Googleスプレッドシートの散布図に、直線と曲線で点をつなぐ4つの新しい種類が加わりました。これまでExcelファイルを取り込むと接続線が消えて点だけになっていましたが、線と系列ごとのスタイルが保持されるようになり、Excel形式への書き出しでも崩れません。</description>
+      <category>Excel・データ</category>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>録画中かが一目で分かる。Google Meetの記録バッジが「Capturing」に統合</title>
+      <link>https://manapick.app/news/2026-12-03-google-meet-capturing-badge/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-03-google-meet-capturing-badge/</guid>
+      <description>Google Meetのウェブ版で、録画・文字起こし・AIメモの状態を示すバッジが、画面右上の「Capturing」1つに統合されます。カーソルを合わせると、動作中の記録機能をまとめて確認できます。録画されているかを参加者全員がすぐ分かることが狙いで、設定は不要です。</description>
+      <category>仕事・整理</category>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>AIは薬の候補を見分けられるか。OpenAIが医薬化学ベンチマーク「MedChemBench」を公開</title>
       <link>https://manapick.app/news/2026-12-01-openai-medchembench/</link>
