@@ -151,14 +151,6 @@
    "url": "https://ai.manapick.app/tool/openclaw/"
   }
  ],
- "aJtrwyfJSTo": [
-  {
-   "site": "ai",
-   "slug": "zapier",
-   "name": "Zapier (AI)",
-   "url": "https://ai.manapick.app/tool/zapier/"
-  }
- ],
  "z8BBXR43cvY": [
   {
    "site": "ai",
@@ -2393,6 +2385,14 @@
    "slug": "midjourney",
    "name": "Midjourney",
    "url": "https://ai.manapick.app/tool/midjourney/"
+  }
+ ],
+ "4v4GPvb8ax8": [
+  {
+   "site": "ai",
+   "slug": "zapier",
+   "name": "Zapier (AI)",
+   "url": "https://ai.manapick.app/tool/zapier/"
   }
  ]
 }
