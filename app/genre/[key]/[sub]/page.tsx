@@ -214,6 +214,10 @@ export default async function SubGenrePage({ params }: SubGenrePageProps) {
           </div>
         </header>
 
+        {/* 手動枠（rev-1204、2026-12-05）：導入（見出し・掲載本数）と関連リンク群（姉妹サイトの帯）の切れ目。
+            既存の genre-sub-after-list とはロードマップ・全動画一覧の節をはさむ */}
+        <AdSlot slot="1438236565" placement="genre-sub-after-hero" />
+
         <NetworkContextBand genreKey={key} sub={sub} pagePath={`/genre/${key}/${sub}/`} />
 
         <section className="sub-topic-section" aria-labelledby="sub-roadmap-title">

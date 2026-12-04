@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import ManapickApp from "@/components/ManapickApp";
 import LatestNewsBand from "@/components/LatestNewsBand";
+import { shopProducts } from "@/lib/shop-products";
+import Phrase from "@/components/Phrase";
 import professionRoutesData from "@/content/professions.json";
 import roadmapsData from "@/content/roadmaps.json";
 import { absoluteUrl, genreDisplayName, isoDuration, videoPath, videos } from "@/lib/manapick";
@@ -220,6 +222,23 @@ export default function Home() {
         referenceTime={buildReferenceTime}
         titleBreaks={videoTitleBreaks}
         menuBreaks={siteMenuBreaks()}
+        afterHero={
+          // rev-1204（2026-12-05）：manapi商店の入口。PC はヘッダーのナビにあるが、768px 以下ではナビが隠れてフッターにしか
+          // 無かったため、ヒーロー直後の最初の節の切れ目に置く（既存の見出し帯 lb-eh とボタン lb-btn-ink だけで組む）
+      <section className="lb-sec lb-shop-band" aria-labelledby="shop-band-title">
+        <div className="lb-eh">
+          <div className="lb-eh-stack">
+            <span className="lb-code">PR · MANAPI SHOP</span>
+            <h2 id="shop-band-title">manapi商店</h2>
+          </div>
+          <p><Phrase>{`学びとAI作業を続けやすくする道具と本を、用途別に${shopProducts.length}点。編集部のいちおしもここから。`}</Phrase></p>
+          <a className="lb-btn-ink" href="/shop/">
+            manapi商店を見る
+            <i aria-hidden="true">→</i>
+          </a>
+        </div>
+      </section>
+        }
         afterContent={
           <>
       <LatestNewsBand />

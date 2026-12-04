@@ -307,6 +307,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
                     ))}
                   </div>
                 </section>
+                {/* 手動枠（rev-1204、2026-12-05）：STEP2 と STEP3 の切れ目（STEP が3つ以上のガイドだけ）。カードの格子の中ではなく、
+                    STEP の節と節の間。前後の枠（guide-after-reason・guide-after-steps）とは STEP の節をはさむ */}
+                {stepIndex === 1 && guide.steps.length >= 3 ? <AdSlot slot="1438236565" placement="guide-mid-steps" /> : null}
                 </Fragment>
               );
             })}
