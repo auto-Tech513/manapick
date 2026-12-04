@@ -1,12 +1,4 @@
 {
- "7DkEl0kiD9g": [
-  {
-   "site": "ai",
-   "slug": "chatgpt",
-   "name": "ChatGPT",
-   "url": "https://ai.manapick.app/tool/chatgpt/"
-  }
- ],
  "umTYQ1LKvVI": [
   {
    "site": "ai",
@@ -2393,6 +2385,14 @@
    "slug": "adobe-firefly",
    "name": "Adobe Firefly",
    "url": "https://ai.manapick.app/tool/adobe-firefly/"
+  }
+ ],
+ "JhmZ50MuVWs": [
+  {
+   "site": "ai",
+   "slug": "chatgpt",
+   "name": "ChatGPT",
+   "url": "https://ai.manapick.app/tool/chatgpt/"
   }
  ]
 }
