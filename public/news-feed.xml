@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>会話の途中でルール変更が可能に。Gemini APIに新機能</title>
+      <link>https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/</guid>
+      <description>Googleは、Gemini APIで会話の途中にシステム指示やツールを変更できる機能をプレビュー公開しました。プロンプトキャッシュを保ったまま新しいルールを効かせられるため、長時間動くAIエージェントのルール変更を、コストと遅延を増やさずに行えます。</description>
+      <category>生成AI</category>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>医療AIの開放モデル「MedGemma 2」公開。オフラインでも動作</title>
+      <link>https://manapick.app/news/2026-12-04-medgemma-2/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-04-medgemma-2/</guid>
+      <description>Googleは、医療向けの開放モデル「MedGemma 2」を公開しました。電子カルテへの問い合わせや診療ガイドラインの引用に対応し、小さいモデルはスマートフォン上で完全オフラインでも動きます。臨床家の監督下で使う前提の設計です。</description>
+      <category>生成AI</category>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>欠席した会議を数分で把握。Google Meetに動画の要約が登場</title>
+      <link>https://manapick.app/news/2026-12-04-google-meet-video-recaps/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-04-google-meet-video-recaps/</guid>
+      <description>Google Meetで、録画とAIメモが有効な会議について、短い動画の要約が自動で作られるようになりました。AIナレーションの要約と重要な場面の抜粋で構成され、会議後のメールや予定から開けます。開始時点では英語の会議のみが対象です。</description>
+      <category>仕事・整理</category>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表</title>
       <link>https://manapick.app/news/2026-12-03-google-gemini-4-live/</link>

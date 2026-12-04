@@ -27,6 +27,9 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-04 医療AIの開放モデル「MedGemma 2」公開。オフラインでも動作](https://manapick.app/news/2026-12-04-medgemma-2/): 出典 Google
+- [2026-12-04 欠席した会議を数分で把握。Google Meetに動画の要約が登場](https://manapick.app/news/2026-12-04-google-meet-video-recaps/): 出典 Google Workspace Updates
+- [2026-12-04 会話の途中でルール変更が可能に。Gemini APIに新機能](https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/): 出典 Google
 - [2026-12-03 Excelの散布図の線が消えない。Googleスプレッドシートが直線・曲線つき散布図に対応](https://manapick.app/news/2026-12-03-google-sheets-scatter-chart/): 出典 Google Workspace Updates
 - [2026-12-03 録画中かが一目で分かる。Google Meetの記録バッジが「Capturing」に統合](https://manapick.app/news/2026-12-03-google-meet-capturing-badge/): 出典 Google Workspace Updates
 - [2026-12-03 「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表](https://manapick.app/news/2026-12-03-google-gemini-4-live/): 出典 Google
@@ -34,9 +37,6 @@
 - [2026-12-01 履歴は残す、AI学習には使わせない。Google検索サービス履歴に選べる設定が登場](https://manapick.app/news/2026-12-01-google-search-history-ai-training-optout/): 出典 Google公式ブログ
 - [2026-12-01 Google Antigravity責任者が語る、エージェントにタスクを任せる開発の現在地](https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/): 出典 Google公式ブログ
 - [2026-11-30 エージェントは2〜4時間の仕事の46%を自力で完遂。OpenAIの内部レポートが示す進歩の偏り](https://manapick.app/news/2026-11-30-openai-research-acceleration-jagged/): 出典 OpenAI公式ブログ
-- [2026-11-30 最上位モデルが費用3分の1以下で更新。GPT-6.2 AstraとSolが発表、API価格も2割低下](https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/): 出典 OpenAI公式ブログ
-- [2026-11-30 ワークフローに推論を埋め込む『エージェントノード』登場。Copilotの11月更新](https://manapick.app/news/2026-11-30-microsoft-copilot-november-updates/): 出典 Microsoft Learn（Microsoft 365 Copilot リリースノート）
-- [2026-11-29 性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開](https://manapick.app/news/2026-11-29-openai-performance-factory/): 出典 OpenAI公式ブログ
 
 ## ジャンル別AEOインデックス
 ### 生成AI（234本）
