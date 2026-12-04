@@ -53,6 +53,9 @@ import powerpointGuide from "@/content/guides/powerpoint";
 import sgGuide from "@/content/guides/sg";
 import awsCloudPractitionerGuide from "@/content/guides/aws-cloud-practitioner";
 import denkikoujishi2shuGuide from "@/content/guides/denkikoujishi-2shu";
+import googleSheetsGuide from "@/content/guides/google-sheets";
+import hangulKenteiGuide from "@/content/guides/hangul-kentei";
+import denken3Guide from "@/content/guides/denken3";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -161,7 +164,10 @@ export const guides: readonly Guide[] = [
   powerpointGuide,
   sgGuide,
   awsCloudPractitionerGuide,
-  denkikoujishi2shuGuide
+  denkikoujishi2shuGuide,
+  googleSheetsGuide,
+  hangulKenteiGuide,
+  denken3Guide
 ];
 
 export function guidePath(slug: string) {
