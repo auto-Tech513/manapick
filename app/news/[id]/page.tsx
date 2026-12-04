@@ -11,6 +11,9 @@ import { findNews, newsItems, newsPath, newsReadingMinutes, relatedNewsItems } f
 import NetworkContextBand from "@/components/NetworkContextBand";
 import { externalRel } from "@/lib/network-links";
 import Phrase from "@/components/Phrase";
+import GuidePrCard from "@/components/GuidePrCard";
+import prLinksData from "@/content/pr-links.json";
+import type { GuidePrLink } from "@/lib/pr-links";
 
 type NewsDetailPageProps = {
   params: Promise<{ id: string }>;
@@ -26,6 +29,36 @@ export function generateStaticParams() {
 
 // ニュースのカテゴリを姉妹サイト連携バンドのジャンルへ対応させる。
 const NEWS_GENRE: Record<string, string> = { ai: "ai", data: "data", work: "biz" };
+
+// 記事末の PR 枠（設計依頼1、rev-1204 2026-12-05）：ニュースのカテゴリ → content/pr-links.json のジャンル。
+// 複数カテゴリ（例 "ai|data|work"）は先頭で決める。2列の格子で段がそろうよう、4件（4件に満たないジャンルは2件）。
+const NEWS_PR_GENRE: Record<string, string> = { ai: "ai", data: "data", work: "biz", learning: "shikaku" };
+const NEWS_PR_MAX = 4;
+const newsPrLinks = prLinksData as Record<string, GuidePrLink[]>;
+
+function NewsPrSection({ category }: { category: string }) {
+  const genre = NEWS_PR_GENRE[category.split("|")[0]];
+  const all = genre ? newsPrLinks[genre] ?? [] : [];
+  const items = all.slice(0, all.length >= NEWS_PR_MAX ? NEWS_PR_MAX : 2);
+  if (!genre || items.length === 0) return null;
+  return (
+    <section className="pr-band news-pr-section guide-pr-section" aria-labelledby="news-pr-title">
+      <div className="guide-pr-heading">
+        <div>
+          <p className="section-eyebrow">【PR】広告</p>
+          <h2 id="news-pr-title">あわせて使いたい教材・講座(PR)</h2>
+          <p className="guide-pr-disclosure">本ページにはアフィリエイト広告（PR）を含みます。</p>
+        </div>
+        <span className="guide-pr-badge">PR</span>
+      </div>
+      <div className="guide-pr-grid">
+        {items.map((item) => (
+          <GuidePrCard key={item.url} genre={genre} item={item} placement="news-detail" phrase />
+        ))}
+      </div>
+    </section>
+  );
+}
 
 export async function generateMetadata({ params }: NewsDetailPageProps): Promise<Metadata> {
   const { id } = await params;
@@ -208,6 +241,8 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
         </aside>
       </div>
 
+      <NewsPrSection category={item.category} />
+
       {related.length ? (
         <section className="news-related" aria-labelledby="news-related-title">
           <p className="section-eyebrow">Related News</p>
@@ -227,6 +262,10 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
 
       {/* 手動枠は本文の節の切れ目へ移設済み（news-mid-sections、2026-11-27 広告配置の原則：
           記事末尾寄りの位置は到達率が低く「配置した」と数えない） */}
+
+      {/* 手動枠（rev-1204、2026-12-05）：読了直後・関連リンク群（姉妹サイトの帯）の前。PR 枠とは「同じカテゴリのニュース」の節をはさむ
+          ため、関連ニュースが無い記事では出さない */}
+      {related.length ? <AdSlot slot="1438236565" placement="news-after-related" /> : null}
 
       <NetworkContextBand genreKey={NEWS_GENRE[item.category] ?? "biz"} skipHrefs={item.relatedLinks.map((link) => link.href)} />
 

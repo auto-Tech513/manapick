@@ -5188,3 +5188,40 @@ section[id], details[id], article[id] { scroll-margin-top: 16px; }
   .nw-rail-side a { position: relative; }
   .nw-rail-menu::after { inset: -8px -4px -10px; }
 }
+
+/* rev-1204（2026-12-05）トップ：ヒーロー直後の manapi商店の入口（既存の見出し帯 lb-eh・ボタン lb-btn-ink。区切り線は既存の --nw-rule） */
+.lb-main .lb-shop-band {
+  padding-block: 40px;
+  border-bottom: 1px solid var(--nw-rule);
+}
+
+.lb-shop-band .lb-eh {
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.lb-shop-band .lb-btn-ink {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .lb-main .lb-shop-band {
+    padding-block: 32px;
+  }
+
+  .lb-shop-band .lb-btn-ink {
+    margin-left: 0;
+  }
+}
+
+/* rev-1204（2026-12-05）ニュース記事末の PR 枠（設計依頼1）：PR 帯（.pr-band）の見た目のまま、幅は直後の「同じカテゴリのニュース」と同じ */
+.pr-band.news-pr-section {
+  width: min(1120px, calc(100% - 32px));
+  margin: 40px auto 0;
+}
+
+@media (min-width: 640px) {
+  .pr-band.news-pr-section .guide-pr-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

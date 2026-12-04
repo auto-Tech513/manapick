@@ -570,17 +570,20 @@ export default function ManapickApp({
   referenceTime,
   titleBreaks,
   menuBreaks,
+  afterHero,
   afterContent
 }: {
   referenceTime: number;
   titleBreaks: Record<string, number[]>;
   menuBreaks: Record<string, number[]>;
+  /** ヒーロー直後に置くサーバー側の区切り（manapi商店の入口、rev-1204） */
+  afterHero?: ReactNode;
   /** main の末尾に置くサーバー側の区切り（学びニュース・よくある質問）。本文を main の中に収める */
   afterContent?: ReactNode;
 }) {
   return (
     <TitleBreaksContext.Provider value={titleBreaks}>
-      <ManapickAppMain referenceTime={referenceTime} menuBreaks={menuBreaks} afterContent={afterContent} />
+      <ManapickAppMain referenceTime={referenceTime} menuBreaks={menuBreaks} afterHero={afterHero} afterContent={afterContent} />
     </TitleBreaksContext.Provider>
   );
 }
@@ -588,10 +591,12 @@ export default function ManapickApp({
 function ManapickAppMain({
   referenceTime,
   menuBreaks,
+  afterHero,
   afterContent
 }: {
   referenceTime: number;
   menuBreaks: Record<string, number[]>;
+  afterHero?: ReactNode;
   afterContent?: ReactNode;
 }) {
   const [selectedGenre, setSelectedGenre] = useState("all");
@@ -1398,6 +1403,8 @@ function ManapickAppMain({
         </div>
       </section>
 
+      {/* rev-1204（2026-12-05）：ヒーロー直後の最初の節の切れ目（manapi商店の入口。中身は app/page.tsx） */}
+      {afterHero}
 
       {stripVideos.length > 0 ? (
         <section id="weekly-pick" className="lb-strip" aria-labelledby="weekly-pick-title">
@@ -1436,6 +1443,10 @@ function ManapickAppMain({
           </div>
         </section>
       ) : null}
+
+      {/* 手動枠（rev-1204、2026-12-05）：「注目の12本」と「ジャンルから選ぶ」の節の切れ目。既存の home-before-search とは
+          ジャンル索引・学習データの2節をはさむ（PC・SP とも900px以上） */}
+      {stripVideos.length > 0 ? <AdSlot slot="1438236565" placement="home-after-weekly" /> : null}
 
       <section className="lb-sec" aria-labelledby="genre-index-title">
         <div className="lb-eh">
@@ -1934,6 +1945,9 @@ function ManapickAppMain({
           </div>
         </section>
       ) : null}
+
+      {/* 手動枠（rev-1204、2026-12-05）：「見たあとは、乗り換えて次へ」と「学びに関係する更新」の節の切れ目 */}
+      {weeklyPick ? <AdSlot slot="1438236565" placement="home-before-news" /> : null}
 
       {afterContent}
 
