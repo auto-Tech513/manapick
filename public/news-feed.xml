@@ -7,11 +7,19 @@
     <language>ja</language>
     <lastBuildDate>Thu, 03 Dec 2026 15:00:00 GMT</lastBuildDate>
     <item>
-      <title>会話の途中でルール変更が可能に。Gemini APIに新機能</title>
-      <link>https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/</guid>
-      <description>Googleは、Gemini APIで会話の途中にシステム指示やツールを変更できる機能をプレビュー公開しました。プロンプトキャッシュを保ったまま新しいルールを効かせられるため、長時間動くAIエージェントのルール変更を、コストと遅延を増やさずに行えます。</description>
-      <category>生成AI</category>
+      <title>Google Meetハードウェアのホーム画面アジェンダが刷新、離れた場所からの視認性や会議室の即時予約機能が向上</title>
+      <link>https://manapick.app/news/2026-12-04-redesigned-homepage-agenda-for-google-meet-hardware-de-ff51c8bb5c/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-04-redesigned-homepage-agenda-for-google-meet-hardware-de-ff51c8bb5c/</guid>
+      <description>Googleは会議室等のGoogle Meetハードウェアデバイスにおいて、ホーム画面のアジェンダ表示を刷新することを発表しました。カード表示の大型化により、タイトルや時間、主催者、接続プロバイダーが離れた場所からも視認しやすくなります。空き時間には画面上から直接予約できる機能も追加され、2026年12月10日より順次展開されます。</description>
+      <category>仕事・整理</category>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google Meet、Companionモードから会議室機器を操作する機能の管理者設定を先行提供開始</title>
+      <link>https://manapick.app/news/2026-12-04-pre-launch-admin-controls-to-manage-room-controls-on-g-46f71ee89f/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-04-pre-launch-admin-controls-to-manage-room-controls-on-g-46f71ee89f/</guid>
+      <description>Googleは、ノートPCのCompanionモードからGoogle Meetハードウェア端末の音声やカメラ設定などを直接操作できる機能に向け、管理コンソールでの事前設定オプションを提供開始しました。この機能は対象デバイスでデフォルトONとなり、エンドユーザー向けには2027年1月11日から順次適用されます。</description>
+      <category>仕事・整理</category>
       <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
@@ -31,12 +39,12 @@
       <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表</title>
-      <link>https://manapick.app/news/2026-12-03-google-gemini-4-live/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-12-03-google-gemini-4-live/</guid>
-      <description>Googleは、リアルタイム音声AI「Gemini 4 Live」と翻訳特化の「Gemini 4 Live Translate」を発表しました。最初の音声が返るまでの時間は前世代の3分の1以下の0.39秒に短縮され、翻訳の開始も3秒超から2秒未満になりました。70を超える言語に対応し、Google翻訳やGoogle Meetへの展開が始まっています。</description>
+      <title>会話の途中でルール変更が可能に。Gemini APIに新機能</title>
+      <link>https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/</guid>
+      <description>Googleは、Gemini APIで会話の途中にシステム指示やツールを変更できる機能をプレビュー公開しました。プロンプトキャッシュを保ったまま新しいルールを効かせられるため、長時間動くAIエージェントのルール変更を、コストと遅延を増やさずに行えます。</description>
       <category>生成AI</category>
-      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Excelの散布図の線が消えない。Googleスプレッドシートが直線・曲線つき散布図に対応</title>
@@ -55,18 +63,18 @@
       <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表</title>
+      <link>https://manapick.app/news/2026-12-03-google-gemini-4-live/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-03-google-gemini-4-live/</guid>
+      <description>Googleは、リアルタイム音声AI「Gemini 4 Live」と翻訳特化の「Gemini 4 Live Translate」を発表しました。最初の音声が返るまでの時間は前世代の3分の1以下の0.39秒に短縮され、翻訳の開始も3秒超から2秒未満になりました。70を超える言語に対応し、Google翻訳やGoogle Meetへの展開が始まっています。</description>
+      <category>生成AI</category>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>AIは薬の候補を見分けられるか。OpenAIが医薬化学ベンチマーク「MedChemBench」を公開</title>
       <link>https://manapick.app/news/2026-12-01-openai-medchembench/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-12-01-openai-medchembench/</guid>
       <description>OpenAIは、医薬化学の研究課題でAIモデルの推論力を測るベンチマーク「MedChemBench」を発表しました。公表済み研究から作った99問で、分子構造の再現や化合物の選択などを採点します。最上位モデルは構造の再現で95.4%を得た一方、化合物の選択と数値予測は約半分の得点にとどまりました。</description>
-      <category>生成AI</category>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google Antigravity責任者が語る、エージェントにタスクを任せる開発の現在地</title>
-      <link>https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/</guid>
-      <description>Googleのエージェント型開発環境Antigravityの責任者インタビューが公開されました。1つのタスクの中で複数モデルを動的に使い分けるOrchestratorや、並行エージェントを束ねる/swarmなど、長時間タスクを任せる設計と、社内10万人超の利用実態が語られています。</description>
       <category>生成AI</category>
       <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
     </item>
@@ -79,12 +87,12 @@
       <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>最上位モデルが費用3分の1以下で更新。GPT-6.2 AstraとSolが発表、API価格も2割低下</title>
-      <link>https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/</guid>
-      <description>OpenAIがGPT-6.2 AstraとGPT-6.2 Solを発表しました。専門業務の評価では前世代を上回りながら費用は3分の1以下に下がり、API価格も2割低下。ChatGPT WorkとCodex、APIで提供が始まっています。</description>
+      <title>Google Antigravity責任者が語る、エージェントにタスクを任せる開発の現在地</title>
+      <link>https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/</guid>
+      <description>Googleのエージェント型開発環境Antigravityの責任者インタビューが公開されました。1つのタスクの中で複数モデルを動的に使い分けるOrchestratorや、並行エージェントを束ねる/swarmなど、長時間タスクを任せる設計と、社内10万人超の利用実態が語られています。</description>
       <category>生成AI</category>
-      <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
       <title>エージェントは2〜4時間の仕事の46%を自力で完遂。OpenAIの内部レポートが示す進歩の偏り</title>
@@ -95,12 +103,28 @@
       <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>最上位モデルが費用3分の1以下で更新。GPT-6.2 AstraとSolが発表、API価格も2割低下</title>
+      <link>https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/</guid>
+      <description>OpenAIがGPT-6.2 AstraとGPT-6.2 Solを発表しました。専門業務の評価では前世代を上回りながら費用は3分の1以下に下がり、API価格も2割低下。ChatGPT WorkとCodex、APIで提供が始まっています。</description>
+      <category>生成AI</category>
+      <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ワークフローに推論を埋め込む『エージェントノード』登場。Copilotの11月更新</title>
       <link>https://manapick.app/news/2026-11-30-microsoft-copilot-november-updates/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-11-30-microsoft-copilot-november-updates/</guid>
       <description>Microsoft 365 Copilotの11月17日付けリリースノートが公開されました。Copilot Studioのワークフローに推論とツール実行を1ステップで担うエージェントノードが加わり、Tableau連携やOutlook内のカスタムエージェントも始まっています。</description>
       <category>仕事・整理</category>
       <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開</title>
+      <link>https://manapick.app/news/2026-11-29-openai-performance-factory/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-performance-factory/</guid>
+      <description>OpenAIは、ChatGPTの性能低下を自動で調べ直す自律システム「Performance Factory」の中身を公開しました。Codexエージェントが調査から修正案、回復確認までを担い、3か月余りで1,700件超の調査と600件超の原因特定をこなしたとしています。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
       <title>最上位の標準価格の5分の1で、最上位に迫る性能。GPT-6.1 Sol発表、キャッシュ入力0.10ドル</title>
@@ -119,18 +143,10 @@
       <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開</title>
-      <link>https://manapick.app/news/2026-11-29-openai-performance-factory/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-11-29-openai-performance-factory/</guid>
-      <description>OpenAIは、ChatGPTの性能低下を自動で調べ直す自律システム「Performance Factory」の中身を公開しました。Codexエージェントが調査から修正案、回復確認までを担い、3か月余りで1,700件超の調査と600件超の原因特定をこなしたとしています。</description>
-      <category>生成AI</category>
-      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>丸ごと渡さなくていい。Gemini API、ページやセル範囲だけ読ませる「スライシング」に対応</title>
-      <link>https://manapick.app/news/2026-11-28-gemini-api-file-slicing/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-11-28-gemini-api-file-slicing/</guid>
-      <description>Googleは、Gemini APIにファイルの必要な部分だけをモデルへ渡す「ファイルスライシング」を追加しました。PDFやOfficeファイル、音声、動画について、ページ範囲やシートのセル範囲、時間区間を指定でき、課金されるトークンはモデルが実際に確認した部分だけになります。</description>
+      <title>AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案</title>
+      <link>https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/</guid>
+      <description>OpenAIは、AIモデルの進歩を測る共通の物差しとして「パープレキシティ」（次に来る単語の予測の損失）を据えることを提案する論考を公開しました。GPT-3.5で約0.99、GPT-4で約0.91という自社の対数パープレキシティの測定値も示されています。</description>
       <category>生成AI</category>
       <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
     </item>
@@ -143,12 +159,20 @@
       <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案</title>
-      <link>https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/</guid>
-      <description>OpenAIは、AIモデルの進歩を測る共通の物差しとして「パープレキシティ」（次に来る単語の予測の損失）を据えることを提案する論考を公開しました。GPT-3.5で約0.99、GPT-4で約0.91という自社の対数パープレキシティの測定値も示されています。</description>
+      <title>丸ごと渡さなくていい。Gemini API、ページやセル範囲だけ読ませる「スライシング」に対応</title>
+      <link>https://manapick.app/news/2026-11-28-gemini-api-file-slicing/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-28-gemini-api-file-slicing/</guid>
+      <description>Googleは、Gemini APIにファイルの必要な部分だけをモデルへ渡す「ファイルスライシング」を追加しました。PDFやOfficeファイル、音声、動画について、ページ範囲やシートのセル範囲、時間区間を指定でき、課金されるトークンはモデルが実際に確認した部分だけになります。</description>
       <category>生成AI</category>
       <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>会議室のMeet端末、操作パネルの並びが12月から変わる。よく使う操作を前へ、管理者の設定は不要</title>
+      <link>https://manapick.app/news/2026-11-27-meet-hardware-panel-reorder/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-11-27-meet-hardware-panel-reorder/</guid>
+      <description>Googleは、会議室に置くGoogle Meetハードウェアのタッチコントローラーで、「その他の操作」パネルの並び順を12月2日から変更すると発表しました。画面提示や参加者一覧など使用頻度の高い操作が前に来て、録画や配信は後ろに下がります。管理者の作業は不要で、無効化もできません。</description>
+      <category>仕事・整理</category>
+      <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで</title>
@@ -164,14 +188,6 @@
       <guid isPermaLink="true">https://manapick.app/news/2026-11-27-astra-exoplanet-search/</guid>
       <description>OpenAIは、AIエージェントのAstraやCodexを使って系外惑星の候補を探した天文ファン2人の取り組みを紹介しました。約10万個の星のデータから200件超の信号を見つけた例や、専門家が同じ信号を独立に確認した経過まで含む内容です。候補はまだ惑星と確定したものではありません。</description>
       <category>生成AI</category>
-      <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>会議室のMeet端末、操作パネルの並びが12月から変わる。よく使う操作を前へ、管理者の設定は不要</title>
-      <link>https://manapick.app/news/2026-11-27-meet-hardware-panel-reorder/</link>
-      <guid isPermaLink="true">https://manapick.app/news/2026-11-27-meet-hardware-panel-reorder/</guid>
-      <description>Googleは、会議室に置くGoogle Meetハードウェアのタッチコントローラーで、「その他の操作」パネルの並び順を12月2日から変更すると発表しました。画面提示や参加者一覧など使用頻度の高い操作が前に来て、録画や配信は後ろに下がります。管理者の作業は不要で、無効化もできません。</description>
-      <category>仕事・整理</category>
       <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
     </item>
     <item>

@@ -27,6 +27,8 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-04 Google Meetハードウェアのホーム画面アジェンダが刷新、離れた場所からの視認性や会議室の即時予約機能が向上](https://manapick.app/news/2026-12-04-redesigned-homepage-agenda-for-google-meet-hardware-de-ff51c8bb5c/): 出典 Google Workspace Updates
+- [2026-12-04 Google Meet、Companionモードから会議室機器を操作する機能の管理者設定を先行提供開始](https://manapick.app/news/2026-12-04-pre-launch-admin-controls-to-manage-room-controls-on-g-46f71ee89f/): 出典 Google Workspace Updates
 - [2026-12-04 医療AIの開放モデル「MedGemma 2」公開。オフラインでも動作](https://manapick.app/news/2026-12-04-medgemma-2/): 出典 Google
 - [2026-12-04 欠席した会議を数分で把握。Google Meetに動画の要約が登場](https://manapick.app/news/2026-12-04-google-meet-video-recaps/): 出典 Google Workspace Updates
 - [2026-12-04 会話の途中でルール変更が可能に。Gemini APIに新機能](https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/): 出典 Google
@@ -35,8 +37,6 @@
 - [2026-12-03 「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表](https://manapick.app/news/2026-12-03-google-gemini-4-live/): 出典 Google
 - [2026-12-01 AIは薬の候補を見分けられるか。OpenAIが医薬化学ベンチマーク「MedChemBench」を公開](https://manapick.app/news/2026-12-01-openai-medchembench/): 出典 OpenAI
 - [2026-12-01 履歴は残す、AI学習には使わせない。Google検索サービス履歴に選べる設定が登場](https://manapick.app/news/2026-12-01-google-search-history-ai-training-optout/): 出典 Google公式ブログ
-- [2026-12-01 Google Antigravity責任者が語る、エージェントにタスクを任せる開発の現在地](https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/): 出典 Google公式ブログ
-- [2026-11-30 エージェントは2〜4時間の仕事の46%を自力で完遂。OpenAIの内部レポートが示す進歩の偏り](https://manapick.app/news/2026-11-30-openai-research-acceleration-jagged/): 出典 OpenAI公式ブログ
 
 ## ジャンル別AEOインデックス
 ### 生成AI（234本）
