@@ -1238,6 +1238,7 @@ function ManapickAppMain({
             <a href="/new/">新着</a>
             <Link href="/news/">ニュース</Link>
             <a href="/glossary/">用語集</a>
+            <a href="/shop/">manapi商店</a>
           </nav>
           <div className={suggestionsOpen && suggestionsAnchor === "header" ? "top-search-wrap is-panel-open" : "top-search-wrap"}>
             <label className="top-search" aria-label="動画を検索">
