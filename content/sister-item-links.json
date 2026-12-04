@@ -1459,14 +1459,6 @@
    "url": "https://ai.manapick.app/tool/openclaw/"
   }
  ],
- "kyADa0xbIhI": [
-  {
-   "site": "ai",
-   "slug": "adobe-firefly",
-   "name": "Adobe Firefly",
-   "url": "https://ai.manapick.app/tool/adobe-firefly/"
-  }
- ],
  "jzXZb9kMYqM": [
   {
    "site": "ai",
@@ -2393,6 +2385,14 @@
    "slug": "chatgpt",
    "name": "ChatGPT",
    "url": "https://ai.manapick.app/tool/chatgpt/"
+  }
+ ],
+ "0lNPSC50xLU": [
+  {
+   "site": "ai",
+   "slug": "adobe-firefly",
+   "name": "Adobe Firefly",
+   "url": "https://ai.manapick.app/tool/adobe-firefly/"
   }
  ]
 }
