@@ -39,6 +39,11 @@ export function newsProviderConfig(env = process.env) {
   const apiKey = env.NEWS_LLM_API_KEY || env.OPENAI_API_KEY || "";
   const apiUrl = env.NEWS_LLM_API_URL || (env.OPENAI_API_KEY ? "https://api.openai.com/v1/chat/completions" : "");
   const model = env.NEWS_LLM_MODEL || "";
+  // Fallback generation model (2026-12-04, evaluation-team approved): used
+  // only when the primary model fails with provider-side errors (timeout /
+  // 429 / 5xx / empty or malformed output). Default is a stable model on a
+  // different capacity pool; override with NEWS_LLM_MODEL_FALLBACK.
+  const fallbackModel = env.NEWS_LLM_MODEL_FALLBACK || "gemini-2.5-flash";
   const missing = [
     !apiKey && "NEWS_LLM_API_KEY",
     !apiUrl && "NEWS_LLM_API_URL",
@@ -47,7 +52,7 @@ export function newsProviderConfig(env = process.env) {
   if (missing.length) {
     throw new Error(`news publish: provider is not configured (${missing.join(", ")}). Official-source monitoring completed; no article was generated.`);
   }
-  return { apiKey, apiUrl, model };
+  return { apiKey, apiUrl, model, fallbackModel };
 }
 
 async function createArticle(candidate, provider) {
@@ -81,58 +86,76 @@ ${[...allowedRelatedLinks].join("\n")}
 公式本文:
 ${candidate.sourceText}`;
 
-  const requestBody = JSON.stringify({
-    model: provider.model,
-    temperature: 0.15,
-    max_tokens: 7000,
-    messages: [
-      { role: "system", content: "Use only the supplied official source. Return valid JSON and no markdown." },
-      { role: "user", content: prompt }
-    ]
-  });
   // The free-tier provider intermittently needs longer than 120s for a full
   // article; a single 120s cap silently dropped whole days (2026-11-09..11).
   // Allow up to 240s per attempt and retry up to 3 attempts on timeout /
   // 429 / 5xx, and on an empty or malformed generated JSON (503 on 11-19,
   // empty response on 11-20, truncated JSON on 11-17). A persistently bad
   // generation still throws, so no unverified article is ever published.
-  const maxAttempts = 3;
-  let generated;
-  let lastError;
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    try {
-      const response = await fetch(provider.apiUrl, {
-        method: "POST",
-        headers: { "content-type": "application/json", authorization: `Bearer ${provider.apiKey}` },
-        body: requestBody,
-        signal: AbortSignal.timeout(240000)
-      });
-      if (!response.ok) {
-        if (response.status !== 429 && response.status < 500) {
+  async function generate(model, maxAttempts) {
+    const requestBody = JSON.stringify({
+      model,
+      temperature: 0.15,
+      max_tokens: 7000,
+      messages: [
+        { role: "system", content: "Use only the supplied official source. Return valid JSON and no markdown." },
+        { role: "user", content: prompt }
+      ]
+    });
+    let lastError;
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      try {
+        const response = await fetch(provider.apiUrl, {
+          method: "POST",
+          headers: { "content-type": "application/json", authorization: `Bearer ${provider.apiKey}` },
+          body: requestBody,
+          signal: AbortSignal.timeout(240000)
+        });
+        if (!response.ok) {
           throw new Error(`news provider HTTP ${response.status}: ${(await response.text()).slice(0, 500)}`);
         }
-        throw new Error(`news provider HTTP ${response.status}: ${(await response.text()).slice(0, 500)}`);
-      }
-      const payload = await response.json();
-      const content = payload.choices?.[0]?.message?.content || "";
-      if (!content.trim()) throw new Error("news provider returned an empty response");
-      generated = extractJson(content);
-      break;
-    } catch (error) {
-      lastError = error;
-      // Non-retryable provider errors (auth, bad request, etc.) fail fast.
-      if (/news provider HTTP (4\d\d)/.test(error.message) && !/429/.test(error.message)) throw error;
-      if (attempt < maxAttempts) {
-        console.log(`news publish: generation attempt ${attempt} failed (${error.message}); retrying in 15s`);
-        await new Promise((resolve) => setTimeout(resolve, 15000));
+        const payload = await response.json();
+        const content = payload.choices?.[0]?.message?.content || "";
+        if (!content.trim()) throw new Error("news provider returned an empty response");
+        return extractJson(content);
+      } catch (error) {
+        lastError = error;
+        // Non-retryable provider errors (auth, bad request, etc.) fail fast
+        // and never trigger the fallback model either.
+        if (/news provider HTTP (4\d\d)/.test(error.message) && !/429/.test(error.message)) {
+          error.nonRetryable = true;
+          throw error;
+        }
+        if (attempt < maxAttempts) {
+          console.log(`news publish: generation attempt ${attempt} failed (${error.message}); retrying in 15s`);
+          await new Promise((resolve) => setTimeout(resolve, 15000));
+        }
       }
     }
+    throw lastError ?? new Error("news provider request failed");
   }
-  if (!generated) throw lastError ?? new Error("news provider request failed");
+
+  let generated;
+  let modelUsed = provider.model;
+  try {
+    generated = await generate(provider.model, 3);
+  } catch (primaryError) {
+    // Fallback (2026-12-04): the 2026-12-04 morning run lost all 3
+    // candidates to provider-side failures (HTTP 503 x2, timeout x2) while
+    // the sources and gates were healthy. When the primary model fails with
+    // retryable provider errors, generate with the fallback model instead.
+    // The validation gates in main() apply identically to fallback output.
+    if (primaryError.nonRetryable || !provider.fallbackModel || provider.fallbackModel === provider.model) {
+      throw primaryError;
+    }
+    console.log(`news publish: primary model ${provider.model} failed (${primaryError.message}); falling back to ${provider.fallbackModel}`);
+    generated = await generate(provider.fallbackModel, 2);
+    modelUsed = provider.fallbackModel;
+  }
   const sourceHash = createHash("sha256").update(candidate.sourceUrl).digest("hex").slice(0, 10);
   const titleSlug = slugify(candidate.title);
   const suffix = titleSlug ? `${titleSlug}-${sourceHash}` : `${candidate.sourceId}-${sourceHash}`;
-  return {
+  const article = {
     id: `${today}-${suffix}`,
     ...generated,
     publishedAt: today,
@@ -140,6 +163,7 @@ ${candidate.sourceText}`;
     sourceName: candidate.sourceName,
     sourceUrl: candidate.sourceUrl
   };
+  return { article, modelUsed };
 }
 
 const MAX_DAILY_ARTICLES = 3;
@@ -160,9 +184,11 @@ async function main() {
   let next = current;
   const added = [];
   const failures = [];
+  let fallbackUsed = 0;
   for (const candidate of qualifying) {
     try {
-      const article = await createArticle(candidate, provider);
+      const { article, modelUsed } = await createArticle(candidate, provider);
+      if (modelUsed !== provider.model) fallbackUsed++;
       const badLinks = article.relatedLinks.filter((link) => !allowedRelatedLinks.has(link.href));
       if (badLinks.length) throw new Error(`generated article contains unapproved related links: ${badLinks.map((link) => link.href).join(", ")}`);
       const unsupported = unsupportedNumericTokens(article, candidate.sourceText);
@@ -172,7 +198,7 @@ async function main() {
       if (errors.length) throw new Error(`generated article failed quality gate:\n${errors.join("\n")}`);
       next = merged;
       added.push(article.id);
-      console.log(`news publish: added ${article.id}`);
+      console.log(`news publish: added ${article.id} (model: ${modelUsed})`);
     } catch (error) {
       // A failed candidate never publishes anything unverified; skip it and
       // continue with the remaining candidates for today.
@@ -186,7 +212,7 @@ async function main() {
     throw new Error(`news publish: all ${qualifying.length} qualifying candidate(s) failed:\n${failures.join("\n")}`);
   }
   await writeFile(newsPath, JSON.stringify(next, null, 2) + "\n", "utf8");
-  console.log(`news publish: ${added.length} article(s) published, ${failures.length} candidate(s) skipped`);
+  console.log(`news publish: ${added.length} article(s) published, ${failures.length} candidate(s) skipped; models: primary=${provider.model} fallback=${provider.fallbackModel} fallbackUsed=${fallbackUsed}`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) await main();

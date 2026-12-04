@@ -50,6 +50,7 @@ jobs:
           NEWS_LLM_API_KEY: ${{ secrets.NEWS_LLM_API_KEY }}
           NEWS_LLM_API_URL: ${{ vars.NEWS_LLM_API_URL }}
           NEWS_LLM_MODEL: ${{ vars.NEWS_LLM_MODEL }}
+          NEWS_LLM_MODEL_FALLBACK: ${{ vars.NEWS_LLM_MODEL_FALLBACK }}
         run: npm run news:publish
       - name: Verify content, metadata, and static export
         run: npm run news:test && npm run lint && npm run build && npm run site:links

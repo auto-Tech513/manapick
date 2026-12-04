@@ -66,7 +66,8 @@ test("news provider requires an explicit model and credentials", () => {
     {
       apiKey: "test-key",
       apiUrl: "https://example.com/v1/chat/completions",
-      model: "example-model"
+      model: "example-model",
+      fallbackModel: "gemini-2.5-flash"
     }
   );
 });
