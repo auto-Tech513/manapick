@@ -53354,67 +53354,6 @@
   "scoreConfirmedAt": "2026-11-29"
  },
  {
-  "genre": "ai",
-  "sub": "Adobe Firefly",
-  "ytid": "6tIuUY_8P7o",
-  "level": "初級",
-  "minutes": 16,
-  "channel": "Mappy Photo",
-  "score": 30,
-  "axisScores": [
-   {
-    "axis": "実用性",
-    "score": 5,
-    "note": "プロンプトの言葉選びから詳細設定・書き出しまで実演で追え、無料枠（月25回・アカウント作成のみ）の条件も概要欄に明記"
-   },
-   {
-    "axis": "正確性・鮮度",
-    "score": 3,
-    "note": "2024年4月20日公開で約2年7か月前。画像生成の基本操作は安定しているが、Fireflyのモデル・画面は当時のもの"
-   },
-   {
-    "axis": "分かりやすさ",
-    "score": 5,
-    "note": "章立てタイムスタンプ付きで手順順。初心者向けチャンネルが『誰でも使える』を掲げて解説する"
-   },
-   {
-    "axis": "体系性",
-    "score": 4,
-    "note": "使い方→言葉選び→詳細設定（一般・コンテンツタイプ・構成・スタイル）→書き出し→まとめの流れ"
-   },
-   {
-    "axis": "信頼性",
-    "score": 4,
-    "note": "Adobe Firefly公式ページへのリンクと無料枠の条件を明記。自著のPhotoshop本の宣伝ブロックがあるが軽い商用色"
-   },
-   {
-    "axis": "視聴体験",
-    "score": 4,
-    "note": "15分41秒で章ごとに区切れる。設定画面を見ながら追える"
-   },
-   {
-    "axis": "規約・権利",
-    "score": 5,
-    "note": "YouTube公式埋め込みで視聴できる通常の解説動画"
-   }
-  ],
-  "title": "【誰でも使えるAdobe Firefly】テキストから画像生成の使い方【徹底解説】",
-  "url": "https://www.youtube.com/watch?v=6tIuUY_8P7o",
-  "tags": [
-   "Adobe Firefly",
-   "画像生成",
-   "使い方"
-  ],
-  "review": [
-   "Adobe Fireflyでテキストから画像を作る手順を、プロンプトの言葉選びから書き出しまで16分で解説。",
-   "一般設定・コンテンツタイプ・構成・スタイルと詳細設定を順に追え、無料枠の条件も最初に分かる。",
-   "画像生成AIの最初の1本として、設定画面を見ながら手を動かせる入門編。"
-  ],
-  "publishedAt": "2024-04-20T11:00:09Z",
-  "scoreStatus": "confirmed",
-  "scoreConfirmedAt": "2026-11-24"
- },
- {
   "genre": "english",
   "sub": "「ハングル」能力検定",
   "ytid": "YlqFZsDdiwI",
@@ -56879,6 +56818,67 @@
    "Tablesでの状態管理や履歴・利用量の確認まで含み、作って終わりにしない運用の視点が学べる。"
   ],
   "publishedAt": "2026-11-21",
+  "scoreStatus": "confirmed",
+  "scoreConfirmedAt": "2026-12-04"
+ },
+ {
+  "genre": "ai",
+  "sub": "Adobe Firefly",
+  "ytid": "y95COIGReo4",
+  "level": "初級",
+  "minutes": 11,
+  "channel": "Mappy Photo",
+  "score": 29,
+  "axisScores": [
+   {
+    "axis": "実用性",
+    "score": 4,
+    "note": "始め方からプランの確認、画像生成と動画生成の操作、使える回数の確認方法まで、最初の一歩が完結する"
+   },
+   {
+    "axis": "正確性・鮮度",
+    "score": 4,
+    "note": "2026年1月公開で、2026年最新の始め方を扱う。モデル世代の明記は概要欄にはない"
+   },
+   {
+    "axis": "分かりやすさ",
+    "score": 5,
+    "note": "目次が明快で、始め方、プラン、使い方、回数の確認、まとめの順に11分で進む"
+   },
+   {
+    "axis": "体系性",
+    "score": 3,
+    "note": "入門の範囲は一通りだが、編集機能や応用は関連動画への導線に委ねている"
+   },
+   {
+    "axis": "信頼性",
+    "score": 4,
+    "note": "FireflyとPhotoshopの解説を継続するチャンネルで、書籍の著者でもある。公式サイトへの導線が明示されている"
+   },
+   {
+    "axis": "視聴体験",
+    "score": 4,
+    "note": "11分と短く、必要な章を選んで見返しやすい"
+   },
+   {
+    "axis": "規約・権利",
+    "score": 5,
+    "note": "YouTube標準リンクのみで権利上の問題なし"
+   }
+  ],
+  "title": "【2026最新】Adobe Fireflyの始め方【画像・動画生成AI】",
+  "url": "https://www.youtube.com/watch?v=y95COIGReo4",
+  "tags": [
+   "Adobe Firefly",
+   "画像生成",
+   "使い方"
+  ],
+  "review": [
+   "2026年最新のAdobe Fireflyの始め方を、プランの確認から画像生成・動画生成の操作まで11分で一通りたどれる。",
+   "生成できる回数の確認方法まで扱うため、無料で試す前に上限の見方を押さえられる。",
+   "編集や応用の詳しい解説は関連動画への導線があり、入門の次の一歩も追いやすい。"
+  ],
+  "publishedAt": "2026-01-31",
   "scoreStatus": "confirmed",
   "scoreConfirmedAt": "2026-12-04"
  }

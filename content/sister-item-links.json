@@ -2069,14 +2069,6 @@
    "url": "https://ai.manapick.app/tool/kling/"
   }
  ],
- "6tIuUY_8P7o": [
-  {
-   "site": "ai",
-   "slug": "adobe-firefly",
-   "name": "Adobe Firefly",
-   "url": "https://ai.manapick.app/tool/adobe-firefly/"
-  }
- ],
  "DvARWPB4xJ4": [
   {
    "site": "license",
@@ -2393,6 +2385,14 @@
    "slug": "zapier",
    "name": "Zapier (AI)",
    "url": "https://ai.manapick.app/tool/zapier/"
+  }
+ ],
+ "y95COIGReo4": [
+  {
+   "site": "ai",
+   "slug": "adobe-firefly",
+   "name": "Adobe Firefly",
+   "url": "https://ai.manapick.app/tool/adobe-firefly/"
   }
  ]
 }
