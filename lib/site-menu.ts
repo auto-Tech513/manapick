@@ -21,6 +21,7 @@ export const MENU_SECTIONS: MenuSection[] = [
     en: "START",
     title: "はじめる",
     items: [
+      { label: "manapi商店", note: "学習に使う道具と本をセレクト", href: "/shop/" },
       { label: "今日の1本診断", note: "3つの質問で、今日見る1本を選ぶ", href: "/start/" },
       { label: "7日学習プラン", note: "無料動画を、今週の予定にする", href: "/study-plan/" },
       { label: "ロードマップ", note: "分野ごとに、見る順番で進める", href: "/guide/" }
