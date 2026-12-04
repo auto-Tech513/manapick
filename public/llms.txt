@@ -8,12 +8,12 @@
 - [プログラミング・IT（74本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
-- [データ分析・DX（42本）](https://manapick.app/genre/data/)
+- [データ分析・DX（43本）](https://manapick.app/genre/data/)
 - [Webマーケ・SNS運用（42本）](https://manapick.app/genre/marke/)
-- [Office・資料作成（41本）](https://manapick.app/genre/biz/)
+- [Office・資料作成（42本）](https://manapick.app/genre/biz/)
 - [資格・検定（257本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（70本）](https://manapick.app/genre/kaikei/)
-- [お金・投資（35本）](https://manapick.app/genre/money/)
+- [お金・投資（36本）](https://manapick.app/genre/money/)
 
 ## 採点方法
 - Manapickスコアは7軸×5点=35点満点です。
@@ -99,7 +99,7 @@
 4. TOEIC完全初心者が2ヶ月で600点を取るための勉強ロードマップ【2024最新版】（語学・英語 / TOEIC / 32/35 / 23分 / publishedAt=2024-02-28T11:00:02Z） https://manapick.app/video/aRKYpz19vPE/
 5. 【TOEIC完全ロードマップ】これで伸びなかったら諦めてください。推奨教材と勉強方法を全て解説します（語学・英語 / TOEIC / 32/35 / 21分 / publishedAt=2026-04-28T09:31:55Z） https://manapick.app/video/yZBvdoTDjBE/
 
-### データ分析・DX（42本）
+### データ分析・DX（43本）
 - [ジャンルページ](https://manapick.app/genre/data/)
 - [ガイド](https://manapick.app/guide/excel-data/)
 - 主なトピック: BI / Excel / SQL / スプレッドシート / データサイエンス / 統計
@@ -129,7 +129,7 @@
 4. 【最新版】超初心者OK! Instagram（インスタグラム）の始め方・基礎講座【登録/プロフィール書き方/投稿のコツ/リールのコツ/ストーリーズ活用法/リール】（Webマーケ・SNS運用 / SNS / 32/35 / 25分 / publishedAt=2025-08-24T10:30:09Z） https://manapick.app/video/HCTLLBpY3qQ/
 5. SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】（Webマーケ・SNS運用 / SEO / 32/35 / 72分 / publishedAt=2026-01-27T03:01:10Z） https://manapick.app/video/vn1BTbqlvY4/
 
-### Office・資料作成（41本）
+### Office・資料作成（42本）
 - [ジャンルページ](https://manapick.app/genre/biz/)
 - [ガイド](https://manapick.app/guide/office-skills/)
 - 主なトピック: Excel / Word / プレゼン / 会議 / 資料作成
@@ -174,7 +174,7 @@
 4. FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ）（会計・経営系資格 / FP / 30/35 / 13分 / publishedAt=2025-09-01T07:00:13Z） https://manapick.app/video/n3STyxX_Ixg/
 5. 初心者向けに徹底解説！FP3級おすすめ参考書の選び方【CBT対応】（会計・経営系資格 / FP / 30/35 / 28分 / publishedAt=2025-05-22T10:00:33Z） https://manapick.app/video/FTi2C9IicTg/
 
-### お金・投資（35本）
+### お金・投資（36本）
 - [ジャンルページ](https://manapick.app/genre/money/)
 - [ガイド](https://manapick.app/guide/money-basics/)
 - 主なトピック: NISA / iDeCo / ふるさと納税 / 家計 / 投資
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画924本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画927本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
