@@ -9,7 +9,7 @@
 - [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
 - [データ分析・DX（43本）](https://manapick.app/genre/data/)
-- [Webマーケ・SNS運用（42本）](https://manapick.app/genre/marke/)
+- [Webマーケ・SNS運用（43本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（42本）](https://manapick.app/genre/biz/)
 - [資格・検定（257本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（70本）](https://manapick.app/genre/kaikei/)
@@ -114,7 +114,7 @@
 4. 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで（データ分析・DX / BI / 31/35 / 37分 / publishedAt=2025-03-07T11:45:06Z） https://manapick.app/video/pzkyp1nsDTo/
 5. 【一本でマスター】Excelパワークエリの基本をこの一本でマスター！パワークエリ超入門講座2025！（データ分析・DX / Excel / 31/35 / 54分 / publishedAt=2025-06-07T10:09:52Z） https://manapick.app/video/_O656uOUmiE/
 
-### Webマーケ・SNS運用（42本）
+### Webマーケ・SNS運用（43本）
 - [ジャンルページ](https://manapick.app/genre/marke/)
 - [ガイド](https://manapick.app/guide/web-marketing/)
 - 主なトピック: SEO / SNS / Webマーケ / Web広告 / アクセス解析
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画927本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画928本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
