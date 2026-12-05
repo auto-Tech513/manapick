@@ -26,8 +26,10 @@ export function eligibleSubPages(): EligibleSubPage[] {
     else counts.set(id, { key: video.genre, sub: video.sub, count: 1 });
   }
 
+  // 2026-12-05 オーナー決定：掲載1〜2本のサブジャンルにも専用ページを持たせるため、本数での絞り込みはしない。
+  // MIN_SUB_PAGE_VIDEOS はジャンルページ側のグループ分け（app/genre/[key]/page.tsx）でのみ使う。
   return Array.from(counts.values())
-    .filter((item) => item.count >= MIN_SUB_PAGE_VIDEOS)
+    .filter((item) => item.count >= 1)
     .sort((a, b) => a.key.localeCompare(b.key) || b.count - a.count || a.sub.localeCompare(b.sub, "ja"));
 }
 

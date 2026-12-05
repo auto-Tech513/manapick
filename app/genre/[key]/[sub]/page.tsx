@@ -98,7 +98,7 @@ export default async function SubGenrePage({ params }: SubGenrePageProps) {
   if (!page) notFound();
 
   const list = subPageVideos(key, sub);
-  if (list.length < 3) notFound();
+  if (list.length === 0) notFound();
 
   const genreName = genreDisplayName(key);
   const pageUrl = absoluteUrl(subGenrePath(key, sub));
