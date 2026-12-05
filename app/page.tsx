@@ -10,6 +10,7 @@ import { rankedVideos } from "@/lib/rankings";
 import { siteStats } from "@/lib/site-stats";
 import { chipBreaks, phraseBreaks } from "@/lib/phrase-breaks";
 import { siteMenuBreaks } from "@/lib/site-menu-breaks";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const buildReferenceTime = Date.now();
 // 動画タイトルの文節境界（BudouX、ビルド時）。クライアント部品 ManapickApp へオフセットだけ渡す。
@@ -21,10 +22,13 @@ const videoTitleBreaks: Record<string, number[]> = Object.fromEntries(
   ].filter(([, breaks]) => breaks.length > 0)
 );
 const homeTitle = "Manapick | 無料YouTube学習動画を、見る順まで整理";
-const homeDescription =
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const homeDescription = fitMetaDescription(
   "社会人の学び直し・リスキリングに役立つ無料YouTube学習動画" +
-  siteStats.totalVideos +
-  "本を、独自の7軸35点採点レビューとレベル別の見る順（ロードマップ）で整理するメディア。生成AI・プログラミング・資格・英語・お金など10ジャンルを、初級から上級まで登録不要・全部無料で案内します。";
+    siteStats.totalVideos +
+    "本を、独自の7軸35点採点レビューとレベル別の見る順（ロードマップ）で整理するメディア。生成AI・プログラミング・資格・英語・お金など10ジャンルを、初級から上級まで登録不要・全部無料で案内します。",
+  ["今週のイチオシから見始められます。", "人気・高スコア・新着のランキングも掲載。"]
+);
 const homeOgImage = absoluteUrl("/brand/ogp-manapick.png");
 const homeCarouselVideos = [
   ...rankedVideos("popular", 4),

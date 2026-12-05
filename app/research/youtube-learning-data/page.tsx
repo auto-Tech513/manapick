@@ -8,6 +8,7 @@ import {
 } from "@/lib/manapick";
 import { averageScoreOf, medianOf } from "@/lib/site-stats";
 import Phrase from "@/components/Phrase";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const REVIEWED_AT = "2026-11-22";
 const reviewedLabel = (() => { const [y, m, d] = REVIEWED_AT.split("-").map(Number); return `${y}年${m}月${d}日`; })();
@@ -46,9 +47,19 @@ const recentYearCount = videos.filter((video) => {
 }).length;
 
 const pageTitle = `YouTube学習動画${videos.length}本を分析｜選びやすい長さとジャンル | Manapick`;
-const pageDescription =
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const pageDescriptionLead =
   `運営者が採点したYouTube学習動画${videos.length}本を集計。中央値${medianMinutes}分、30分以下${underThirtyCount}本。` +
   "社会人が無料動画を選ぶときの長さ・ジャンル・鮮度の見方を、調査方法と限界を含めて公開します。";
+const pageDescription = fitMetaDescription(
+  pageDescriptionLead,
+  [
+    `最終集計日は${reviewedLabel}。`,
+    "YouTube全体を代表する調査ではありません。",
+    `平均スコアは${averageScore}/35。`,
+    `15分以下は${durationGroups[0].count}本。`
+  ]
+);
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -78,7 +89,7 @@ export default function YoutubeLearningDataPage() {
         "@type": "Article",
         // headline はページの h1（表示の見出し）と同じ文にする（<title> の「| Manapick」付きではなく。照合 2026-11-22）
         headline: `YouTube学習動画${videos.length}本を分析して分かった、選びやすい1本の条件`,
-        description: pageDescription,
+        description: pageDescriptionLead,
         dateModified: REVIEWED_AT,
         inLanguage: "ja",
         mainEntityOfPage: pageUrl,

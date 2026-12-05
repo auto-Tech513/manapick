@@ -8,12 +8,21 @@ import { rankedVideos, type RankingMode } from "@/lib/rankings";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
 import { Fragment } from "react";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const rankingTitle = "人気の学習動画ランキング | Manapick";
 // 各ランキングで最初から表示する本数。4位以降は折りたたむ（ページ内リンクと掲載本数は変えない）。
 const RANKING_LEAD_COUNT = 3;
-const rankingDescription =
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const rankingDescriptionLead =
   "Manapick掲載動画を、YouTube再生数ベースの総合人気、高スコア、新着の3つの見方で整理しました。各ランキングはジャンルを横断して比較でき、気になる動画はそのまま詳細ページで7軸採点レビューを確認できます。";
+const rankingDescription = fitMetaDescription(
+  rankingDescriptionLead,
+  [
+    "総合人気はYouTube再生数と公開からの経過時間をもとにした参考順です。",
+    "ジャンル別の入口もあります。"
+  ]
+);
 
 const rankingSections: { mode: RankingMode; id: string; title: string; note: string }[] = [
   { mode: "popular", id: "popular", title: "総合人気", note: "YouTube再生数と公開からの経過時間をもとにした参考順です。" },
@@ -93,7 +102,7 @@ export default function RankingPage() {
       <section className="knowledge-hero">
         <p className="section-eyebrow">Ranking</p>
         <h1><Phrase>人気の学習動画ランキング</Phrase></h1>
-        <p>{rankingDescription}</p>
+        <p>{rankingDescriptionLead}</p>
         <div className="ranking-tab-row" role="list" aria-label="ランキングの種類">
           {rankingSections.map((section) => (
             <a key={section.id} href={"#" + section.id}>{section.title}</a>

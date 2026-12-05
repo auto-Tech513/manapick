@@ -1,9 +1,21 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const disclaimerTitle = "免責事項 | Manapick";
-const disclaimerDescription = "Manapickの掲載動画、学習情報、投資・資格ジャンルに関する免責事項を説明します。掲載内容は一般的な情報提供で、成果や試験合格を保証しません。個別銘柄の推奨や投資助言も行いません。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const disclaimerDescriptionLead =
+  "Manapickの掲載動画、学習情報、投資・資格ジャンルに関する免責事項を説明します。掲載内容は一般的な情報提供で、成果や試験合格を保証しません。個別銘柄の推奨や投資助言も行いません。";
+const disclaimerDescription = fitMetaDescription(
+  disclaimerDescriptionLead,
+  [
+    "掲載動画はYouTubeへのリンクか公式プレーヤーで紹介します。",
+    "動画のダウンロードや再配布の機能は提供しません。",
+    "最新情報は各公式情報で確認を。",
+    "ツールの仕様は変わる場合があります。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: disclaimerTitle,

@@ -1,5 +1,6 @@
 import genresData from "@/content/genres.json";
 import videosData from "@/content/videos.json";
+import { META_DESCRIPTION_MAX, META_DESCRIPTION_MIN, fitMetaDescription } from "@/lib/meta-description";
 
 // The custom domain is the public canonical. Cloudflare build environments may
 // omit NEXT_PUBLIC_SITE_URL, so the fallback must never point at the Pages host.
@@ -206,14 +207,47 @@ export function videoDescription(video: Video) {
   // レビュー1文目だけでは短く重複もあるため、掲載データ（ジャンル・レベル・長さ・確定スコア）を添えて一意で具体的な説明にする。
   // 2026-11-13: Bing Webmaster の「meta description が短すぎる」指摘（実測で動画ページの64%が80字未満）への対応として、
   // 1文目が短い場合は2文目（扱う内容）も足し、全体の上限も150字から160字へ広げる。
+  // 2026-12-05（seo-1205 仕様 5）：150〜160字に届かない動画は、残りのレビュー文（ページの3行レビュー）と、
+  // ページに表示しているチャンネル名・YouTube公開日・採点済みの表示を足して 150〜160字にする。150〜160字の動画は変えない。
+  const legacy = legacyVideoDescription(video);
+  if (legacy.length >= META_DESCRIPTION_MIN && legacy.length <= META_DESCRIPTION_MAX) return legacy;
+  const suffix = videoDescriptionSuffix(video);
+  const lines = videoReviewLines(video);
+  let base = lines[0] ?? video.title.replace(/\s+/g, " ").trim();
+  for (const line of lines.slice(1)) {
+    if (base.length + suffix.length >= META_DESCRIPTION_MIN) break;
+    base = `${base}${line}`;
+  }
+  const head = compactText(base, Math.max(40, META_DESCRIPTION_MAX - suffix.length)) + suffix;
+  const channel = displayChannel(video);
+  const published = youtubePublishedDate(video);
+  return fitMetaDescription(head, [
+    channel ? `${channel}の動画。` : null,
+    published ? `YouTube公開日は${published}。` : null,
+    "運営者が7軸35点で採点済み。",
+    video.scoreConfirmedAt ? `確認日は${scoreConfirmationDate(video)}。` : null,
+    "運営者が採点済み。"
+  ]);
+}
+
+function videoReviewLines(video: Video) {
+  return (video.review ?? []).map((line) => line.replace(/\s+/g, " ").trim()).filter(Boolean);
+}
+
+function videoDescriptionSuffix(video: Video) {
   const facts = [
     video.sub && video.sub !== genreLabel(video.genre) ? `${genreLabel(video.genre)}「${video.sub}」` : genreLabel(video.genre),
     video.level,
     video.minutes > 0 ? `約${video.minutes}分` : null,
     typeof video.score === "number" ? `Manapickスコア${video.score}/35` : null
   ].filter(Boolean).join("・");
-  const suffix = `（${facts}）`;
-  const lines = (video.review ?? []).map((line) => line.replace(/\s+/g, " ").trim()).filter(Boolean);
+  return `（${facts}）`;
+}
+
+// 2026-12-05 までの組み立て（150〜160字の動画はこの結果をそのまま使う）。
+function legacyVideoDescription(video: Video) {
+  const suffix = videoDescriptionSuffix(video);
+  const lines = videoReviewLines(video);
   let base = lines[0] ?? video.title.replace(/\s+/g, " ").trim();
   if (base.length < 70 && lines[1]) base = `${base}${lines[1]}`;
   // それでも短い場合は3文目（向いている人・注意点）まで足す。Bing の推奨は150〜160字。

@@ -5,9 +5,22 @@ import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import TrackedPrLink from "@/components/TrackedPrLink";
 import { shopCategories, shopPicks, shopProducts } from "@/lib/shop-products";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const title = `manapi商店 | 学びとAI作業を続けやすくする${shopProducts.length}の定番`;
-const description = "学習動画やAI作業を続けやすくする実在の道具と本を、AI・プログラミング、データ分析、語学、資格、机まわりなどの用途別に1商品ずつ紹介します。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const descriptionLead =
+  "学習動画やAI作業を続けやすくする実在の道具と本を、AI・プログラミング、データ分析、語学、資格、机まわりなどの用途別に1商品ずつ紹介します。";
+const description = fitMetaDescription(
+  descriptionLead,
+  [
+    `${shopProducts.length}商品に絞り、買う前に何を見るかを整理。`,
+    "掲載基準は1用途1商品・公式仕様を確認・価格や在庫を断定しない。",
+    "編集部のいちおしも紹介。",
+    "本ページはPRを含みます。",
+    `用途は${shopCategories.filter((category) => shopProducts.some((product) => product.category === category.key)).length}分類。`
+  ]
+);
 
 export const metadata: Metadata = {
   title,
@@ -31,7 +44,7 @@ export default function ShopPage() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: title,
-    description,
+    description: descriptionLead,
     url: absoluteUrl("/shop/"),
     mainEntity: { "@type": "ItemList", numberOfItems: products.length, itemListElement: products.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.name, url: absoluteUrl(`/shop/#${product.id}`) })) }
   };

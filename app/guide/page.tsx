@@ -6,9 +6,20 @@ import { absoluteUrl, genreDisplayName } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import AdSlot from "@/components/AdSlot";
 import PrBand from "@/components/PrBand";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const pageTitle = "学習ロードマップ一覧｜無料YouTube動画で学ぶ順番 | Manapick";
-const pageDescription = "生成AI、Python、動画編集、英語、データ分析、資格など10分野の無料YouTube学習ロードマップを一覧で比較できます。各ロードマップは独学のステップ、つまずきポイント、次に進む分野までを示し、登録不要・全部無料で読めます。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const pageDescriptionLead =
+  "生成AI、Python、動画編集、英語、データ分析、資格など10分野の無料YouTube学習ロードマップを一覧で比較できます。各ロードマップは独学のステップ、つまずきポイント、次に進む分野までを示し、登録不要・全部無料で読めます。";
+const pageDescription = fitMetaDescription(
+  pageDescriptionLead,
+  [
+    "入口・基礎・応用の3段階で次の一本を選べます。",
+    `掲載は${guides.length}本。`,
+    "会員登録は不要です。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -38,7 +49,7 @@ export default function GuideIndexPage() {
       {
         "@type": "CollectionPage",
         name: "学習ロードマップ一覧",
-        description: pageDescription,
+        description: pageDescriptionLead,
         url: pageUrl,
         mainEntity: {
           "@type": "ItemList",

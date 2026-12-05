@@ -5,9 +5,21 @@ import { glossaryTerms } from "@/content/glossary";
 import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const glossaryTitle = "用語集 | Manapick";
-const glossaryDescription = "生成AI、プログラミング、動画編集、英語、資格学習など、Manapickで使う学び直し用語を平易に整理しました。動画を見ていて分からない言葉が出てきたときに、その場で意味と関連する学び方を確認できる用語集です。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const glossaryDescriptionLead =
+  "生成AI、プログラミング、動画編集、英語、資格学習など、Manapickで使う学び直し用語を平易に整理しました。動画を見ていて分からない言葉が出てきたときに、その場で意味と関連する学び方を確認できる用語集です。";
+const glossaryDescription = fitMetaDescription(
+  glossaryDescriptionLead,
+  [
+    `収録は${glossaryTerms.length}語。`,
+    "Manapickスコアや7軸35点、初級・中級・上級の意味も確認できます。",
+    "各用語から関連する動画やページへ進めます。",
+    "採点方法へのリンクつき。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: glossaryTitle,
@@ -76,7 +88,7 @@ export default function GlossaryPage() {
       <section className="knowledge-hero">
         <p className="section-eyebrow">Glossary</p>
         <h1><Phrase>学び直し用語集</Phrase></h1>
-        <p>{glossaryDescription}</p>
+        <p>{glossaryDescriptionLead}</p>
       </section>
       <section className="knowledge-section" aria-labelledby="glossary-list-title">
         <h2 id="glossary-list-title">用語一覧</h2>

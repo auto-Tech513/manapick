@@ -1,9 +1,19 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const affiliateTitle = "広告・アフィリエイトについて | Manapick";
-const affiliateDescription = "Manapickの広告・アフィリエイトリンクの扱い、選定基準、PR表記の方針を説明します。A8.net・もしもアフィリエイト・楽天アフィリエイト・Amazonアソシエイト等への参加と、価格・条件の確認先も案内します。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const affiliateDescriptionLead =
+  "Manapickの広告・アフィリエイトリンクの扱い、選定基準、PR表記の方針を説明します。A8.net・もしもアフィリエイト・楽天アフィリエイト・Amazonアソシエイト等への参加と、価格・条件の確認先も案内します。";
+const affiliateDescription = fitMetaDescription(
+  affiliateDescriptionLead,
+  [
+    "報酬額だけで掲載順位を操作することはありません。",
+    "PR表記は「PR」「広告」などで示します。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: affiliateTitle,

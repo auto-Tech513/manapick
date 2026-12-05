@@ -3,13 +3,23 @@ import StartQuiz from "@/components/StartQuiz";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
 import { absoluteUrl } from "@/lib/manapick";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title: "3つの質問で“今日の1本”診断 | Manapick",
-  description:
+  // meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+  description: fitMetaDescription(
     "ジャンル・レベル・使える時間の3つの質問に答えるだけで、7軸35点で採点した学習動画から“今日まず見るべき1本”を提案します。登録不要・全部無料。",
+    [
+      "スマホで1分の診断です。",
+      "生成AI・プログラミング・英語・資格・お金など10ジャンルから選べます。",
+      "Manapickスコア順に提案します。",
+      "レベルと時間は「こだわらない」も選べます。",
+      "最初の質問はジャンル選び。"
+    ]
+  ),
   alternates: { canonical: "/start/" },
   // og:url を canonical と同じ URL にする（layout の og:url「/」を引き継いでいたため。seo-1205）。
   // ほかの OG の値は layout と同じ（タイトル・説明・画像は変えない）。

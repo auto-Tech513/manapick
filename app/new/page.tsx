@@ -17,9 +17,22 @@ import {
 import { recentVideos } from "@/lib/rankings";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const newTitle = "最新の無料学習動画｜YouTube公開日順 | Manapick";
-const newDescription = "生成AI、プログラミング、英語、資格など10ジャンルの無料YouTube学習動画を、公開日の新しい順に確認できます。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const newDescriptionLead =
+  "生成AI、プログラミング、英語、資格など10ジャンルの無料YouTube学習動画を、公開日の新しい順に確認できます。";
+const newDescription = fitMetaDescription(
+  newDescriptionLead,
+  [
+    `掲載${videos.length}本は公開状態を確認し採点済み。`,
+    "YouTube上の公開日を基準に表示しており、サイトへの掲載日とは異なります。",
+    "ジャンル別の最新1本も確認できます。",
+    "各動画のスコアと長さも表示。",
+    "ランキングへのリンクもあります。"
+  ]
+);
 const buildTimestamp = Date.now();
 
 export const metadata: Metadata = {
@@ -110,7 +123,7 @@ export default function NewPage() {
           <span className="knowledge-title-phrase">更新した動画</span>
           </Phrase>
         </h1>
-        <p>{newDescription}</p>
+        <p>{newDescriptionLead}</p>
         <dl className="new-freshness-summary" aria-label="掲載動画の鮮度">
           <div>
             <dt>最新公開日</dt>
