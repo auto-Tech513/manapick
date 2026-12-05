@@ -15,6 +15,7 @@ import {
 import Phrase from "@/components/Phrase";
 import { withTitleBreaks } from "@/lib/phrase-breaks";
 import PrBand from "@/components/PrBand";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 type Roadmap = {
   genre: string;
@@ -22,7 +23,17 @@ type Roadmap = {
 };
 
 const pageTitle = "7日学習プラン｜無料動画を続けられる順番に整理 | Manapick";
-const pageDescription = "ジャンル・1日の時間・週の学習日数を選ぶだけ。採点済みの無料YouTube学習動画から、今週の7日学習プランを作れます。登録不要。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const pageDescriptionLead =
+  "ジャンル・1日の時間・週の学習日数を選ぶだけ。採点済みの無料YouTube学習動画から、今週の7日学習プランを作れます。登録不要。";
+const pageDescription = fitMetaDescription(
+  pageDescriptionLead,
+  [
+    "1回は15・30・60分、週3・5・7日から選べます。",
+    "採点済み動画を学習日ごとに組み合わせ、Googleカレンダーやスマホのカレンダーにも入れられます。",
+    "プランはこの端末だけに保存。"
+  ]
+);
 const pageUrl = absoluteUrl("/study-plan/");
 
 const roadmaps = roadmapsData as Roadmap[];
@@ -87,7 +98,7 @@ export default function StudyPlanPage() {
       {
         "@type": "WebApplication",
         name: "Manapick 7日学習プラン",
-        description: pageDescription,
+        description: pageDescriptionLead,
         url: pageUrl,
         applicationCategory: "EducationalApplication",
         operatingSystem: "Web",

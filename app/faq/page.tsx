@@ -4,9 +4,21 @@ import BrandLogo from "@/components/BrandLogo";
 import { siteFaqItems } from "@/content/site-faq";
 import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const faqTitle = "よくある質問 | Manapick";
-const faqDescription = "Manapickの使い方、採点方法、確認・採点の方針、manapick AIとの違いをまとめました。動画の選び方、7軸35点スコアの見方、掲載・除外の基準、姉妹サイトとの役割分担など、よくある質問に運営者が回答しています。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const faqDescriptionLead =
+  "Manapickの使い方、採点方法、確認・採点の方針、manapick AIとの違いをまとめました。動画の選び方、7軸35点スコアの見方、掲載・除外の基準、姉妹サイトとの役割分担など、よくある質問に運営者が回答しています。";
+const faqDescription = fitMetaDescription(
+  faqDescriptionLead,
+  [
+    "利用は無料で、会員登録は不要です。",
+    "7軸は各5点、35点満点です。",
+    "初級→中級→上級の順で整理。",
+    "迷ったら今週のイチオシから。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: faqTitle,
@@ -75,7 +87,7 @@ export default function FaqPage() {
       <section className="knowledge-hero">
         <p className="section-eyebrow">FAQ</p>
         <h1><Phrase>よくある質問</Phrase></h1>
-        <p>{faqDescription}</p>
+        <p>{faqDescriptionLead}</p>
       </section>
       <section className="knowledge-section" aria-labelledby="faq-list-title">
         <h2 id="faq-list-title">このサイトについて</h2>

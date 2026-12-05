@@ -1,9 +1,19 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const operatorTitle = "運営者情報 | Manapick";
-const operatorDescription = "Manapickの運営方針、掲載基準、動画レビューの作り方、お問い合わせ先を説明します。運営主体はManapick編集部で、YouTube学習動画を7軸35点で採点し、訂正・削除の依頼はお問い合わせフォームで受け付けます。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const operatorDescriptionLead =
+  "Manapickの運営方針、掲載基準、動画レビューの作り方、お問い合わせ先を説明します。運営主体はManapick編集部で、YouTube学習動画を7軸35点で採点し、訂正・削除の依頼はお問い合わせフォームで受け付けます。";
+const operatorDescription = fitMetaDescription(
+  operatorDescriptionLead,
+  [
+    "個人の本名・住所・電話番号は掲載していません。",
+    "報酬の有無で採点や掲載順位を操作しません。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: operatorTitle,

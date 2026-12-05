@@ -7,6 +7,7 @@ import AdSlot from "@/components/AdSlot";
 import BrandLogo from "@/components/BrandLogo";
 import NetworkContextBand from "@/components/NetworkContextBand";
 import { externalRel } from "@/lib/network-links";
+import { fitMetaDescription } from "@/lib/meta-description";
 import {
   absoluteUrl,
   genreDisplayName,
@@ -56,7 +57,15 @@ export async function generateMetadata({ params }: LearnPageProps): Promise<Meta
   if (!intent) return {};
   const pageUrl = absoluteUrl(learningIntentPath(intent.slug));
   // Bing の「説明が短すぎる」指摘への対応：対象読者（intent.audience）を足して具体性と長さを確保する。
-  const description = `${intent.description}対象は${intent.audience}です。`;
+  // 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実（厳選本数・3ステップ・情報確認日）だけ。
+  const description = fitMetaDescription(`${intent.description}対象は${intent.audience}です。`, [
+    `採点済みの無料動画${learningIntentVideos(intent, 6).length}本を厳選。`,
+    "見る順は迷わない3ステップで整理。",
+    intent.lastReviewed ? `情報確認は${formatReviewedDate(intent.lastReviewed)}。` : null,
+    "よくある質問も掲載。",
+    "スマホで15分から。",
+    "ランキングも見られます。"
+  ]);
 
   return {
     title: intent.title,

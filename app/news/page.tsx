@@ -6,9 +6,22 @@ import { absoluteUrl } from "@/lib/manapick";
 import { newsItems, newsPath, newsReadingMinutes } from "@/lib/news";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const title = "学びニュース | 公式発表を学習と仕事に生かす | Manapick";
-const description = "生成AI、Google Workspace、Excelなどの公式発表を確認し、学習や仕事で何を確認すべきかまで整理するManapickの学びニュース。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const descriptionLead =
+  "生成AI、Google Workspace、Excelなどの公式発表を確認し、学習や仕事で何を確認すべきかまで整理するManapickの学びニュース。";
+const description = fitMetaDescription(
+  descriptionLead,
+  [
+    "公式一次情報を確認し、事実と活用法を分けて整理。",
+    "公開日・確認日を表示。",
+    `${newsItems.length}本を新しい順に掲載。`,
+    "主にGoogle Workspaceの公式アップデートを追っています。",
+    "RSSフィードでも受け取れます。"
+  ]
+);
 
 export const metadata: Metadata = {
   title,
@@ -60,7 +73,7 @@ export default function NewsPage() {
       {
         "@type": "CollectionPage",
         name: "Manapick 学びニュース",
-        description,
+        description: descriptionLead,
         url: absoluteUrl("/news/"),
         mainEntity: {
           "@type": "ItemList",
@@ -99,7 +112,7 @@ export default function NewsPage() {
       <section className="knowledge-hero news-index-hero">
         <p className="section-eyebrow">Learning News</p>
         <h1><Phrase>公式発表を、学びに使える形へ</Phrase></h1>
-        <p>{description}</p>
+        <p>{descriptionLead}</p>
         <div className="news-index-principles" aria-label="編集方針">
           <span>公式一次情報を確認</span>
           <span>事実と活用法を分離</span>

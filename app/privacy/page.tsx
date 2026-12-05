@@ -1,9 +1,20 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const privacyTitle = "プライバシーポリシー | Manapick";
-const privacyDescription = "ManapickのCookie、アクセス解析、広告配信、アフィリエイトに関する個人情報の扱いを説明します。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const privacyDescriptionLead =
+  "ManapickのCookie、アクセス解析、広告配信、アフィリエイトに関する個人情報の扱いを説明します。";
+const privacyDescription = fitMetaDescription(
+  privacyDescriptionLead,
+  [
+    "Search Console、GA4、Google AdSense、アフィリエイトサービスを利用します。",
+    "第三者配信事業者はCookieで広告を配信することがあり、Googleの広告設定で無効にできます。",
+    "目的外利用は行いません。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: privacyTitle,

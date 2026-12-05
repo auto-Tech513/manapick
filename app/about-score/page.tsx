@@ -3,9 +3,21 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const scorePageTitle = "採点方法 | Manapick";
-const scorePageDescription = "Manapickスコア（7軸35点満点）の考え方を説明します。各動画を内容の充実度・正確さ・分かりやすさなど7つの観点で採点する基準、根拠の置き方と確認方法、広告色の強い動画や古くなった動画を除外する方針まで、採点の裏側を公開しています。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const scorePageDescriptionLead =
+  "Manapickスコア（7軸35点満点）の考え方を説明します。各動画を内容の充実度・正確さ・分かりやすさなど7つの観点で採点する基準、根拠の置き方と確認方法、広告色の強い動画や古くなった動画を除外する方針まで、採点の裏側を公開しています。";
+const scorePageDescription = fitMetaDescription(
+  scorePageDescriptionLead,
+  [
+    "レベルは初級・中級・上級の3段階で定義。",
+    "7軸は各5点で確認。",
+    "公開状態と埋め込み可否はYouTube Data APIで定期的に確認。",
+    "正確性・鮮度が低い動画は高得点でも掲載しません。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: scorePageTitle,

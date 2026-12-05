@@ -23,6 +23,7 @@ import {
 import type { GuidePrLink } from "@/lib/pr-links";
 import { siteStats } from "@/lib/site-stats";
 import AdSlot from "@/components/AdSlot";
+import { META_DESCRIPTION_MAX, META_DESCRIPTION_MIN, fitMetaDescription } from "@/lib/meta-description";
 
 type GuidePageProps = {
   params: Promise<{ slug: string }>;
@@ -63,7 +64,10 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
 
   const pageUrl = absoluteUrl(guidePath(guide.slug));
   // Bing の「説明が短すぎる」指摘への対応：ガイド自身の対象読者文を続けて長さと具体性を確保する。
-  const description = guide.audience ? `${guide.description}${guide.audience}` : guide.description;
+  // 2026-12-05（seo-1205 仕様 5）：150〜160字にそろえる。150〜160字のものは従来のまま。
+  // 長いものは説明文を160字以内の文末で切り、短いものは画面に出ている事実（STEP数・本数・合計時間・読了目安・日付）を足す。
+  const legacyDescription = guide.audience ? `${guide.description}${guide.audience}` : guide.description;
+  const description = guideMetaDescription(guide, legacyDescription);
 
   return {
     title: guide.title,
@@ -671,6 +675,22 @@ function guideScoreClass(video: Video) {
   if (video.score >= 28) return "score-badge is-confirmed is-high is-compact";
   if (video.score >= 20) return "score-badge is-confirmed is-mid is-compact";
   return "score-badge is-confirmed is-low is-compact";
+}
+
+function guideMetaDescription(guide: Guide, legacyDescription: string) {
+  const length = legacyDescription.replace(/\s+/g, " ").trim().length;
+  if (length >= META_DESCRIPTION_MIN && length <= META_DESCRIPTION_MAX) return legacyDescription;
+  const totalVideos = guide.steps.reduce((sum, step) => sum + step.videos.length, 0);
+  const totalMinutes = guide.steps.reduce((sum, step) => {
+    return sum + guideStepVideos(step).reduce((stepSum, item) => stepSum + item.video.minutes, 0);
+  }, 0);
+  return fitMetaDescription(guide.description, [
+    guide.audience,
+    `${guide.steps.length}STEPの見る順で、合計${totalVideos}本・約${durationLabel(totalMinutes)}。`,
+    `読了目安は約${guideReadingMinutes(guide)}分。`,
+    guide.updatedAt ? `最終更新日は${formatDate(new Date(guide.updatedAt))}。` : `公開日は${formatDate(new Date(guide.publishedAt))}。`,
+    "情報商材誘導・誇大表現の動画は除外。"
+  ]);
 }
 
 function formatDate(date: Date) {

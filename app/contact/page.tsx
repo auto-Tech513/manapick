@@ -1,9 +1,21 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const contactTitle = "お問い合わせ | Manapick";
-const contactDescription = "掲載動画の削除要請、権利に関する連絡、内容修正の依頼、広告・PR掲載のご相談を受け付けるManapickのお問い合わせページです。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const contactDescriptionLead =
+  "掲載動画の削除要請、権利に関する連絡、内容修正の依頼、広告・PR掲載のご相談を受け付けるManapickのお問い合わせページです。";
+const contactDescription = fitMetaDescription(
+  contactDescriptionLead,
+  [
+    "返信が必要な内容には3営業日以内を目安に返信します。",
+    "メールは contact@manapick.app でも受け付けます。",
+    "権利者から削除要請を受けた場合は内容を確認し、速やかに掲載を見直します。",
+    "内容を確認し、必要に応じて掲載内容を更新します。"
+  ]
+);
 
 export const metadata: Metadata = {
   title: contactTitle,

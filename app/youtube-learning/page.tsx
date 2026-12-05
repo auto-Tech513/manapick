@@ -10,12 +10,23 @@ import { rankedVideos } from "@/lib/rankings";
 import { siteStats } from "@/lib/site-stats";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const pageTitle = "YouTube学習動画おすすめ｜無料で何から始めるか迷わない | Manapick";
-const pageDescription =
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const pageDescriptionLead =
   "YouTubeで勉強したい社会人向けに、有益な無料学習動画の見分け方と選び方、リスキリングで何から始めるか、ジャンル別おすすめ動画を整理。" +
-  siteStats.totalVideos +
-  "本の掲載動画を7軸35点で採点しています。";
+    siteStats.totalVideos +
+    "本の掲載動画を7軸35点で採点しています。";
+const pageDescription = fitMetaDescription(
+  pageDescriptionLead,
+  [
+    "視聴時間ではなく、学習に役立つかを基準に選びます。",
+    "誇大な成果保証や情報商材誘導が強い動画は外しています。",
+    "スマホでも続けやすい3ステップも紹介。",
+    "総合人気も確認できます。"
+  ]
+);
 const pageUrl = absoluteUrl("/youtube-learning/");
 
 const intentCards = [
@@ -138,7 +149,7 @@ export default function YoutubeLearningPage() {
         "@type": "Article",
         // headline はページの h1（表示の見出し）と同じ文にする（<title> の「| Manapick」付きではなく。照合 2026-11-22）
         headline: "YouTube学習動画のおすすめを、見る順まで決める。",
-        description: pageDescription,
+        description: pageDescriptionLead,
         inLanguage: "ja",
         mainEntityOfPage: pageUrl,
         image: [absoluteUrl("/brand/ogp-manapick.png")],

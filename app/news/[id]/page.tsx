@@ -7,7 +7,8 @@ import AdSlot from "@/components/AdSlot";
 import BrandLogo from "@/components/BrandLogo";
 import NewsShareBar from "@/components/NewsShareBar";
 import { absoluteUrl } from "@/lib/manapick";
-import { findNews, newsItems, newsModifiedAt, newsPath, newsReadingMinutes, relatedNewsItems } from "@/lib/news";
+import { findNews, newsItems, newsModifiedAt, newsPath, newsReadingMinutes, relatedNewsItems, type NewsItem } from "@/lib/news";
+import { fitMetaDescription } from "@/lib/meta-description";
 import NetworkContextBand from "@/components/NetworkContextBand";
 import { externalRel } from "@/lib/network-links";
 import Phrase from "@/components/Phrase";
@@ -21,6 +22,20 @@ type NewsDetailPageProps = {
 
 function formatDate(value: string) {
   return value.replaceAll("-", "/");
+}
+
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。記事の説明文（画面の導入文）に、
+// 画面に表示している事実（カテゴリ・発表日・最終確認日・確認できたことの件数・出典・読了目安・執筆）だけを足す。
+// 160字を超える説明文は160字以内の文末で切る。JSON-LD の description と画面の導入文は変えない。
+function newsMetaDescription(item: NewsItem) {
+  return fitMetaDescription(item.description, [
+    `発表は${formatDate(item.publishedAt)}、最終確認は${formatDate(item.lastChecked)}。`,
+    `公式発表で確認できたこと${item.facts.length}点を整理。`,
+    `出典は${item.sourceName}。`,
+    `カテゴリは${item.categoryLabel}。`,
+    `約${newsReadingMinutes(item)}分で読めます。`,
+    "執筆・確認はManapick編集部。"
+  ]);
 }
 
 export function generateStaticParams() {
@@ -67,14 +82,15 @@ export async function generateMetadata({ params }: NewsDetailPageProps): Promise
   const url = absoluteUrl(newsPath(item.id));
   const image = absoluteUrl(`/og/news/${item.id}.png`);
   const title = `${item.headline} | Manapick 学びニュース`;
+  const description = newsMetaDescription(item);
 
   return {
     title,
-    description: item.description,
+    description,
     alternates: { canonical: url },
     openGraph: {
       title,
-      description: item.description,
+      description,
       url,
       type: "article",
       publishedTime: item.publishedAt,
@@ -86,7 +102,7 @@ export async function generateMetadata({ params }: NewsDetailPageProps): Promise
       card: "summary_large_image",
       site: "@manapick_app",
       title,
-      description: item.description,
+      description,
       images: [image]
     }
   };

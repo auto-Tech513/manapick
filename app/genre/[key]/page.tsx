@@ -24,6 +24,7 @@ import GuidePrCard from "@/components/GuidePrCard";
 import prLinksData from "@/content/pr-links.json";
 import type { GuidePrLink } from "@/lib/pr-links";
 import Phrase from "@/components/Phrase";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const guidePrLinks = prLinksData as Record<string, GuidePrLink[]>;
 
@@ -282,7 +283,13 @@ export async function generateMetadata({ params }: GenrePageProps): Promise<Meta
     .map((x) => `${x.lv}${x.n}本`)
     .join("・");
   const totalMinutes = list.reduce((sum, v) => sum + (v.minutes || 0), 0);
-  const description = `${seo.description}レベル内訳は${levelMix}、合計約${Math.round(totalMinutes / 60)}時間分。`;
+  // 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実（トピック別ロードマップの数・上位の表示・時間の絞り込み）だけ。
+  const subPageCount = eligibleSubPagesForGenre(key).length;
+  const description = fitMetaDescription(`${seo.description}レベル内訳は${levelMix}、合計約${Math.round(totalMinutes / 60)}時間分。`, [
+    subPageCount > 0 ? `トピック別ロードマップは${subPageCount}テーマ。` : null,
+    `スコアが高い${Math.min(TOP_VIDEO_COUNT, count)}本を先に表示。`,
+    "時間（〜10分・10〜30分・30分〜）で絞り込めます。"
+  ]);
   const url = absoluteUrl(`/genre/${key}/`);
 
   return {

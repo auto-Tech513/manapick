@@ -29,6 +29,7 @@ import {
   subPageVideos
 } from "@/lib/sub-pages";
 import Phrase from "@/components/Phrase";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 type SubGenrePageProps = {
   params: Promise<{ key: string; sub: string }>;
@@ -57,7 +58,14 @@ export async function generateMetadata({ params }: SubGenrePageProps): Promise<M
     .map((x) => `${x.lv}${x.n}本`)
     .join("・");
   const title = `${sub}の勉強におすすめ無料YouTube動画${page.count}本｜見る順｜Manapick`;
-  const description = `${genreDisplayName(key)}の「${sub}」の無料YouTube学習動画${page.count}本を7軸35点で採点し、見る順に整理。合計${formatTotal(stats.totalMinutes)}、15分以内は${stats.shortCount}本。レベル内訳は${levelMix}。各動画の得点内訳とレビュー、見る順のロードマップも掲載。登録不要・全部無料。`;
+  const baseDescription = `${genreDisplayName(key)}の「${sub}」の無料YouTube学習動画${page.count}本を7軸35点で採点し、見る順に整理。合計${formatTotal(stats.totalMinutes)}、15分以内は${stats.shortCount}本。レベル内訳は${levelMix}。各動画の得点内訳とレビュー、見る順のロードマップも掲載。登録不要・全部無料。`;
+  // 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実（FAQ のチャンネル数・最新の公開日、導入文の視聴方法）だけ。
+  const description = fitMetaDescription(baseDescription, [
+    `掲載動画は${stats.channelCount}チャンネル。`,
+    stats.latestPublished ? `最も新しい動画の公開日は${stats.latestPublished.replace(/-/g, "/")}。` : null,
+    "YouTube公式プレーヤーまたはYouTubeで視聴できます。",
+    stats.latestPublished ? `最新の動画は${stats.latestPublished.replace(/-/g, "/")}公開。` : null
+  ]);
   const url = absoluteUrl(subGenrePath(key, sub));
 
   return {

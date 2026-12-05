@@ -16,9 +16,20 @@ import { genreVideoCount } from "@/lib/site-stats";
 import professions from "@/content/professions.json";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
+import { fitMetaDescription } from "@/lib/meta-description";
 
 const pageTitle = "Manapick Network｜学ぶ・AI・資格・仕事・企業情報";
-const pageDescription = "Manapick、manapick AI、manapick license、manapick careerの役割と使い分けに加え、企業の業績や給与水準を一次情報で読めるmanapick companyへの導線を案内します。";
+// meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
+const pageDescriptionLead =
+  "Manapick、manapick AI、manapick license、manapick careerの役割と使い分けに加え、企業の業績や給与水準を一次情報で読めるmanapick companyへの導線を案内します。";
+const pageDescription = fitMetaDescription(
+  pageDescriptionLead,
+  [
+    "学習向けの4サイトと企業情報のmanapick companyを合わせた5サイトです。",
+    "どこから入っても同じ学習テーマのまま次へ進めます。",
+    "順番は固定ではありません。"
+  ]
+);
 const pageUrl = absoluteUrl("/network/");
 
 const stages = [
@@ -120,7 +131,7 @@ export default function NetworkPage() {
       {
         "@type": "CollectionPage",
         name: pageTitle,
-        description: pageDescription,
+        description: pageDescriptionLead,
         url: pageUrl,
         inLanguage: "ja"
       },
