@@ -3,7 +3,8 @@
 import { useEffect } from "react";
 import LikeButton from "@/components/LikeButton";
 import { RECENT_KEY, WATCHED_KEY, WATCHLIST_KEY, sendGaEvent } from "@/lib/retention";
-import { videoPath } from "@/lib/manapick";
+// 動画データを読まない分割モジュールから読む（lib/manapick は videos.json 全体をこの部品の JS に入れてしまう。perf-1205）
+import { videoPath } from "@/lib/manapick-paths";
 import { useLocalList } from "@/lib/useLocalList";
 import { useStreakState } from "@/lib/useStreakState";
 

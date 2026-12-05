@@ -1,6 +1,10 @@
 import genresData from "@/content/genres.json";
 import videosData from "@/content/videos.json";
 import { META_DESCRIPTION_MAX, META_DESCRIPTION_MIN, fitMetaDescription } from "@/lib/meta-description";
+import { videoPath, youtubeThumbnail } from "@/lib/manapick-paths";
+
+// URL 関数は動画データを読まない lib/manapick-paths.ts に置き、ここから同じ名前で再公開する（perf-1205）
+export { videoPath, youtubeThumbnail };
 
 // The custom domain is the public canonical. Cloudflare build environments may
 // omit NEXT_PUBLIC_SITE_URL, so the fallback must never point at the Pages host.
@@ -111,10 +115,6 @@ export function genericAxisNoteCount(video: Video) {
   return video.axisScores.filter((entry) => isGenericAxisNote(entry)).length;
 }
 
-export function videoPath(ytid: string) {
-  return "/video/" + ytid + "/";
-}
-
 export function subGenrePath(key: string, sub: string) {
   return "/genre/" + key + "/" + encodeURIComponent(sub) + "/";
 }
@@ -123,16 +123,20 @@ export function absoluteUrl(path: string) {
   return new URL(path, SITE_URL).toString();
 }
 
-export function youtubeThumbnail(ytid: string) {
-  return "https://i.ytimg.com/vi/" + ytid + "/hqdefault.jpg";
-}
-
 // Discover の大きな画像（幅1200px以上・16:9）用。maxres（1280×720）が
 // ある動画はそれ、無い動画は生成カード（/og/videos/、1280×720）を使う。
 export function videoLargeImage(video: Video) {
   return video.hasMaxresThumbnail
     ? "https://i.ytimg.com/vi/" + video.ytid + "/maxresdefault.jpg"
     : absoluteUrl("/og/videos/" + video.ytid + ".png");
+}
+
+// ページ内のポスター（VideoEmbed）用（perf-1205）：生成カードは同じ画素の可逆 WebP（PNG の約半分）を使う。
+// og:image・JSON-LD・Discover 用は videoLargeImage（PNG）のまま。
+export function videoPosterImage(video: Video) {
+  return video.hasMaxresThumbnail
+    ? "https://i.ytimg.com/vi/" + video.ytid + "/maxresdefault.jpg"
+    : absoluteUrl("/og/videos/" + video.ytid + ".webp");
 }
 
 export function youtubeEmbedUrl(ytid: string) {

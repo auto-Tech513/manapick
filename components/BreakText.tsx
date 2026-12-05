@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import { createElement, type ReactNode } from "react";
 
 // Renders text with <wbr> at precomputed phrase boundaries (lib/phrase-breaks.ts, build time).
 // Safe in client components: it has no dependencies and simply mirrors the server output.
@@ -9,21 +9,16 @@ export default function BreakText({ text: raw, breaks }: { text: string; breaks?
   // 「作れちゃう！ 〜Python」の 〜・！・？ なども同じ（空白で折れて行頭に来る）
   const text = raw.replace(/[ \u3000](?=[】」』）)〉》］\]〜～！？!?、。ー])/g, "\u00a0");
   if (!breaks?.length) return <>{text}</>;
-  const parts: string[] = [];
+  // 子は「文字, <wbr>, 文字, …」の1列を可変長引数で渡す（perf-1205）。以前は key 付きの Fragment で包んでいたが、
+  // Fragment は HTML に何も出さない一方で RSC ペイロードには1個ずつ残るため、全ページで約4.5MBになっていた。
+  // 並び（文字と wbr の順番）は同じなので HTML の出力は変わらない。配列にしないので key は要らない。
+  const children: ReactNode[] = [];
   let prev = 0;
   for (const b of breaks) {
-    parts.push(text.slice(prev, b));
+    children.push(text.slice(prev, b));
+    children.push(createElement("wbr"));
     prev = b;
   }
-  parts.push(text.slice(prev));
-  return (
-    <span className="bx">
-      {parts.map((part, index) => (
-        <Fragment key={index}>
-          {index ? <wbr /> : null}
-          {part}
-        </Fragment>
-      ))}
-    </span>
-  );
+  children.push(text.slice(prev));
+  return createElement("span", { className: "bx" }, ...children);
 }
