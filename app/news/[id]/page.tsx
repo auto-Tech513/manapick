@@ -7,7 +7,7 @@ import AdSlot from "@/components/AdSlot";
 import BrandLogo from "@/components/BrandLogo";
 import NewsShareBar from "@/components/NewsShareBar";
 import { absoluteUrl } from "@/lib/manapick";
-import { findNews, newsItems, newsPath, newsReadingMinutes, relatedNewsItems } from "@/lib/news";
+import { findNews, newsItems, newsModifiedAt, newsPath, newsReadingMinutes, relatedNewsItems } from "@/lib/news";
 import NetworkContextBand from "@/components/NetworkContextBand";
 import { externalRel } from "@/lib/network-links";
 import Phrase from "@/components/Phrase";
@@ -78,7 +78,7 @@ export async function generateMetadata({ params }: NewsDetailPageProps): Promise
       url,
       type: "article",
       publishedTime: item.publishedAt,
-      modifiedTime: item.updatedAt,
+      modifiedTime: newsModifiedAt(item),
       section: item.categoryLabel,
       images: [{ url: image, width: 1200, height: 630, alt: item.headline }]
     },
@@ -109,7 +109,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
         description: item.description,
         image: [image],
         datePublished: item.publishedAt,
-        ...(item.updatedAt ? { dateModified: item.updatedAt } : {}),
+        dateModified: newsModifiedAt(item),
         articleSection: item.categoryLabel,
         inLanguage: "ja",
         mainEntityOfPage: url,

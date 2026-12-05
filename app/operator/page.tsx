@@ -3,7 +3,7 @@ import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
 
 const operatorTitle = "運営者情報 | Manapick";
-const operatorDescription = "Manapickの運営方針、掲載基準、動画レビューの作り方、お問い合わせ先を説明します。";
+const operatorDescription = "Manapickの運営方針、掲載基準、動画レビューの作り方、お問い合わせ先を説明します。運営主体はManapick編集部で、YouTube学習動画を7軸35点で採点し、訂正・削除の依頼はお問い合わせフォームで受け付けます。";
 
 export const metadata: Metadata = {
   title: operatorTitle,

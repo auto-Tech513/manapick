@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { genreDisplayName, publishedGenreKeys, videos } from "@/lib/manapick";
+import { absoluteUrl, genreDisplayName, publishedGenreKeys, videos } from "@/lib/manapick";
 import { eligibleSubPagePath, eligibleSubPagesForGenre } from "@/lib/sub-pages";
 import { guides, guidePath } from "@/lib/guides";
 import { learningIntentPath, learningIntents } from "@/lib/learning-intents";
@@ -16,7 +16,16 @@ export const metadata: Metadata = {
   title: "サイトマップ（全ページ一覧）| Manapick",
   description:
     "Manapickの全ジャンル・サブカテゴリ・ロードマップ・主要ページを一覧できるサイトマップです。学び直したいテーマから、見る順に整理した無料YouTube学習動画へ進めます。",
-  alternates: { canonical: "/all/" }
+  alternates: { canonical: "/all/" },
+  // og:url を canonical と同じ URL にする（layout の og:url「/」を引き継いでいたため。seo-1205）。
+  // ほかの OG の値は layout と同じ（タイトル・説明・画像は変えない）。
+  openGraph: {
+    title: "Manapick",
+    description: "学び直しを、最短ルートに。",
+    url: absoluteUrl("/all/"),
+    type: "website",
+    images: [{ url: absoluteUrl("/brand/ogp-manapick.png"), width: 1200, height: 630, alt: "Manapick - 学び直しを、最短ルートに。" }]
+  }
 };
 
 const mainPages: { label: string; href: string }[] = [
