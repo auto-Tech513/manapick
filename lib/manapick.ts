@@ -60,6 +60,9 @@ export type Video = {
   url: string;
   tags: string[];
   review: string[];
+  // 「こんな人には向いていない」欄の文章（2026-12-05 オーナー決定で全本に追加）。
+  // 各動画のレコード（レビュー・軸スコア・分数・レベル等）に基づく個別の文章。
+  notFor?: string;
 };
 
 export const genres = genresData as Genre[];

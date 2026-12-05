@@ -475,7 +475,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
               titleClassName="vd-fold-title"
               eyebrow="04"
               title="視聴前ガイド"
-              hint="位置づけ・おすすめの人・学べること・注意点"
+              hint="位置づけ・おすすめの人・向いていない人・学べること・注意点"
             >
               <div className="vd-guide">
                 <section>
@@ -486,6 +486,12 @@ export default async function VideoPage({ params }: VideoPageProps) {
                   <h3>こんな人におすすめ</h3>
                   <p>{audienceText}</p>
                 </section>
+                {video.notFor ? (
+                  <section>
+                    <h3>こんな人には向いていない</h3>
+                    <p>{video.notFor}</p>
+                  </section>
+                ) : null}
                 <section>
                   <h3>この1本で学べること</h3>
                   <ul>
