@@ -3,7 +3,7 @@ import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
 
 const affiliateTitle = "広告・アフィリエイトについて | Manapick";
-const affiliateDescription = "Manapickの広告・アフィリエイトリンクの扱い、選定基準、PR表記の方針を説明します。";
+const affiliateDescription = "Manapickの広告・アフィリエイトリンクの扱い、選定基準、PR表記の方針を説明します。A8.net・もしもアフィリエイト・楽天アフィリエイト・Amazonアソシエイト等への参加と、価格・条件の確認先も案内します。";
 
 export const metadata: Metadata = {
   title: affiliateTitle,

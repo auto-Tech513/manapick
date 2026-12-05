@@ -35,8 +35,8 @@ export type NewsItem = {
   categoryLabel: string;
   publishedAt: string;
   lastChecked: string;
-  // 内容を実質的に更新した日（任意）。最終確認日とは別で、構造化データの
-  // dateModified と OG の modifiedTime はこの値がある場合だけ出す。
+  // 内容を実質的に更新した日（任意）。最終確認日とは別。
+  // 構造化データの dateModified と OG の modifiedTime は newsModifiedAt()（この値、無ければ画面の「最終確認」日）を使う。
   updatedAt?: string;
   sourceName: string;
   sourceUrl: string;
@@ -50,6 +50,13 @@ export type NewsItem = {
 export const newsItems = (newsData as NewsItem[]).slice().sort((a, b) =>
   b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id)
 );
+
+// dateModified・OG modifiedTime・sitemap lastmod を画面の日付とそろえる（seo-1205 仕様 1）。
+// 実質的な更新日（updatedAt）があればそれ、無ければ画面に「最終確認」として出している lastChecked。
+// sitemap の lastmod も lastChecked なので、3つが同じ値になる（updatedAt が無い記事）。
+export function newsModifiedAt(item: NewsItem) {
+  return item.updatedAt ?? item.lastChecked;
+}
 
 export function newsPath(id: string) {
   return `/news/${id}/`;

@@ -3,7 +3,7 @@ import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
 
 const disclaimerTitle = "免責事項 | Manapick";
-const disclaimerDescription = "Manapickの掲載動画、学習情報、投資・資格ジャンルに関する免責事項を説明します。";
+const disclaimerDescription = "Manapickの掲載動画、学習情報、投資・資格ジャンルに関する免責事項を説明します。掲載内容は一般的な情報提供で、成果や試験合格を保証しません。個別銘柄の推奨や投資助言も行いません。";
 
 export const metadata: Metadata = {
   title: disclaimerTitle,

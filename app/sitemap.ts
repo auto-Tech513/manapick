@@ -6,7 +6,7 @@ import {
   learningIntentVideos
 } from "@/lib/learning-intents";
 import { absoluteUrl, publishedGenreKeys, videoPath, videos, type Video } from "@/lib/manapick";
-import { newsItems, newsPath } from "@/lib/news";
+import { newsItems, newsModifiedAt, newsPath } from "@/lib/news";
 import { eligibleSubPagePath, eligibleSubPages } from "@/lib/sub-pages";
 
 export const dynamic = "force-static";
@@ -56,7 +56,8 @@ function staticPriority(route: string): number {
 const PAGE_REVIEW_DATES = new Map<string, string>([
   ["/", "2026-08-05"],
   ["/learn/", "2026-08-05"],
-  ["/research/youtube-learning-data/", "2026-11-01"]
+  // 調査ページは画面の「最終集計日」・Article/Dataset の dateModified（REVIEWED_AT）と同じ日にする（seo-1205 仕様 1）。
+  ["/research/youtube-learning-data/", "2026-11-22"]
 ]);
 
 function safeDate(value: string | undefined) {
@@ -150,7 +151,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
     ...newsItems.map((item) => ({
       url: absoluteUrl(newsPath(item.id)),
-      lastModified: new Date(item.lastChecked),
+      // 記事の dateModified・画面の「最終確認」と同じ値（lib/news.ts の newsModifiedAt）。
+      lastModified: new Date(newsModifiedAt(item)),
       changeFrequency: "monthly" as const,
       priority: 0.78
     }))

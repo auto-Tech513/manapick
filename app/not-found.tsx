@@ -42,6 +42,16 @@ export default function NotFound() {
             <Link className="rounded-lg border border-ink/10 px-4 py-3 text-center text-sm font-black text-primary hover:border-leaf" href="/guide/generative-ai/">
               ガイド記事を読む
             </Link>
+            {/* 検索と主要ハブへの導線（seo-1205 仕様 10。既存のボタンと同じ見た目） */}
+            <Link className="rounded-lg border border-ink/10 px-4 py-3 text-center text-sm font-black text-primary hover:border-leaf" href="/#search">
+              動画を検索する
+            </Link>
+            <Link className="rounded-lg border border-ink/10 px-4 py-3 text-center text-sm font-black text-primary hover:border-leaf" href="/news/">
+              学びニュース
+            </Link>
+            <Link className="rounded-lg border border-ink/10 px-4 py-3 text-center text-sm font-black text-primary hover:border-leaf" href="/all/">
+              全ページ一覧
+            </Link>
           </nav>
         </div>
       </section>
