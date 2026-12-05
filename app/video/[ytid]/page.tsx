@@ -28,6 +28,7 @@ import {
   videoAudienceText,
   genericAxisNoteCount,
   videoLargeImage,
+  videoPosterImage,
   isGenericAxisNote,
   videoAxisCommentary,
   videoDescription,
@@ -247,7 +248,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
       <div className="vd-head">
         <div className="vd-head-main">
           <div className="video-detail-media">
-            <VideoEmbed ytid={video.ytid} title={video.title} poster={videoLargeImage(video)} />
+            <VideoEmbed ytid={video.ytid} title={video.title} poster={videoPosterImage(video)} />
           </div>
           <div className="vd-tags">
             <Link className="vd-genre-pill" href={`/genre/${video.genre}/`}>

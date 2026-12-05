@@ -19,9 +19,11 @@ const youtubeAccountUrl = "https://www.youtube.com/@Manapick_app";
 const instagramAccountUrl = "https://www.instagram.com/manapick_app/";
 const lineAccountUrl = "https://lin.ee/5DpH9VV";
 const xAccountHandle = "@manapick_app";
+// perf-1205：サイトの CSS で使っていない face（Cormorant Garamond normal 600・Zen Old Mincho 500・900）を URL から外した。
+// 残す face の @font-face（ファイル・unicode-range・display=swap）は外す前の URL と同じ（UA 8種で Google の応答を比べて確認）。
 const googleFontsHref =
-  "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Old+Mincho:wght@500;700;900&display=swap";
-// 描画を止めない読み込み：script で追加した stylesheet は描画をブロックしない。取得は上の preload が先に始めている
+  "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Old+Mincho:wght@700&display=swap";
+// 描画を止めない読み込み：script で追加した stylesheet は描画をブロックしない（取得はこの script の実行時に始まる）
 const loadGoogleFontsScript = [
   "(function(){",
   `var h=${JSON.stringify(googleFontsHref)};`,
@@ -154,14 +156,13 @@ export default function RootLayout({
         {adsenseId ? <meta name="google-adsense-account" content={adsenseId} /> : null}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        {/* Google Fonts の CSS（約 800KB・@font-face 869個）が最初の描画を止めないよう、先に取得だけ始め（preload）、
-            stylesheet としての適用は script で後から行う（2026-11-24 オーナー判断。書体・太さ・display=swap は変えない）。
-            JavaScript が無効の環境は noscript の stylesheet で従来どおり読み込む */}
-        <link rel="preload" as="style" href={googleFontsHref} />
+        {/* Google Fonts の CSS が最初の描画を止めないよう、stylesheet としての適用は script で後から行う
+            （2026-11-24 オーナー判断。書体・太さ・display=swap は変えない）。JavaScript が無効の環境は noscript の stylesheet で読み込む。
+            perf-1205：<link rel="preload"> は置かず、noscript の中身は文字列で渡す。Cloudflare Pages が HTML の preload から
+            応答ヘッダ Link（Early Hints）を自動で作る際に属性値の &amp; をそのまま写し、壊れた URL を先読みさせていたため
+            （React も noscript の link から同じ preload を head に足していた） */}
         <script dangerouslySetInnerHTML={{ __html: loadGoogleFontsScript }} />
-        <noscript>
-          <link rel="stylesheet" href={googleFontsHref} />
-        </noscript>
+        <noscript dangerouslySetInnerHTML={{ __html: `<link rel="stylesheet" href="${googleFontsHref.replace(/&/g, "&amp;")}"/>` }} />
         <link rel="preconnect" href="https://i.ytimg.com" />
         <link rel="alternate" type="application/rss+xml" title="Manapick 学びニュース" href="/news-feed.xml" />
       </head>

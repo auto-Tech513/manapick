@@ -2,7 +2,7 @@
 // maxres サムネイルが無い動画向けの大きな画像（1280×720、16:9）を生成する。
 // Discover の大きな画像要件（幅1200px以上・16:9）を満たすフォールバックで、
 // lib/manapick.ts の videoLargeImage がこのパスを返す。maxres がある動画は生成しない。
-import { mkdir, readFile, readdir, unlink } from "node:fs/promises";
+import { mkdir, readFile, readdir, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
@@ -73,11 +73,15 @@ function renderSvg(video) {
 const targets = videos.filter((video) => !video.hasMaxresThumbnail);
 await mkdir(outputDir, { recursive: true });
 // maxres が使えるようになった動画の旧カードは残さない（生成集合と一致させる）。
-const targetNames = new Set(targets.map((video) => `${video.ytid}.png`));
+// ページ内の表示（VideoEmbed のポスター）には同じ画素の可逆 WebP（.webp）を使う（perf-1205。PNG の約半分の大きさ）。
+// og:image・JSON-LD・Discover 用は PNG のまま。
+const targetNames = new Set(targets.flatMap((video) => [`${video.ytid}.png`, `${video.ytid}.webp`]));
 for (const name of await readdir(outputDir)) {
-  if (name.endsWith(".png") && !targetNames.has(name)) await unlink(path.join(outputDir, name));
+  if ((name.endsWith(".png") || name.endsWith(".webp")) && !targetNames.has(name)) await unlink(path.join(outputDir, name));
 }
 for (const video of targets) {
-  await sharp(Buffer.from(renderSvg(video))).png({ compressionLevel: 9 }).toFile(path.join(outputDir, `${video.ytid}.png`));
+  const png = await sharp(Buffer.from(renderSvg(video))).png({ compressionLevel: 9 }).toBuffer();
+  await writeFile(path.join(outputDir, `${video.ytid}.png`), png);
+  await sharp(png).webp({ lossless: true, effort: 6 }).toFile(path.join(outputDir, `${video.ytid}.webp`));
 }
 console.log(`video OG: generated ${targets.length} fallback images (maxres available: ${videos.length - targets.length})`);
