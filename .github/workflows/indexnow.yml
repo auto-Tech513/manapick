@@ -6,6 +6,9 @@ on:
     branches: [main]
     paths:
       - "content/**"
+      - "lib/shop-products.ts"
+      - "lib/guides.ts"
+      - "app/shop/**"
   workflow_dispatch:
 
 permissions:
