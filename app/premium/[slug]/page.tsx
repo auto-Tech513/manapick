@@ -1,0 +1,134 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import PolicyPage from "@/components/PolicyPage";
+import { absoluteUrl } from "@/lib/manapick";
+import { HONKE_PRODUCTS, PAYMENT_LINKS, honkeProduct } from "../_lib/products";
+
+// 有料商品の商品ページ（rev2-1206 段階3。テストモードの間は公開しない）。
+// - 公開しない形：noindex・サイトマップに載せない・サイトのどこからもリンクしない（入口のリンクは販売開始の PR で付ける）。
+//   output: "export" では generateStaticParams が空だとビルドが止まるため、フラグで生成しない形は採れない（next 16.4.2 の build/index.js）。
+// - 購入ボタンは PAYMENT_LINKS（_lib/products.ts の1か所）に URL が入るまで出さず「準備中」と表示する。
+// - 価格・返金・特商法の表示は仕様の決定どおり（特商法は氏名・住所・電話番号を載せず「請求があれば遅滞なく開示します」）。
+// - AdSense の手動枠は置かない。構造化データ（Offer など）は出さない。動画は外部リンクだけ（埋め込まない）。
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return HONKE_PRODUCTS.map((product) => ({ slug: product.slug }));
+}
+
+type Params = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { slug } = await params;
+  const product = honkeProduct(slug);
+  if (!product) return {};
+  return {
+    title: `${product.name} | Manapick`,
+    description: product.summary,
+    alternates: { canonical: absoluteUrl(`/premium/${product.slug}/`) },
+    robots: { index: false, follow: false }
+  };
+}
+
+const CARD = "min-w-0 rounded-lg border border-ink/10 bg-white p-5 shadow-card";
+const LINK = "font-black text-primary";
+
+/** 箇条を1行ずつ（PolicyPage の本文は p の中に入るため、ul ではなく改行で並べる） */
+function lines(items: string[]) {
+  return items.map((text, i) => (
+    <span key={i}>
+      {i ? <br /> : null}・{text}
+    </span>
+  ));
+}
+
+export default async function PremiumProductPage({ params }: Params) {
+  const { slug } = await params;
+  const product = honkeProduct(slug);
+  if (!product) notFound();
+  const paymentLink = PAYMENT_LINKS[product.slug] ?? "";
+  const price = `${product.priceYen.toLocaleString("ja-JP")}円（税込）`;
+
+  return (
+    <PolicyPage
+      title={product.name}
+      lead={product.summary}
+      sections={[
+        { heading: "価格", body: `${price}。1回払いです。` },
+        { heading: "対象の人", body: lines(product.forWhom) },
+        { heading: "中身と量", body: lines(product.includes) },
+        { heading: "読むための前提", body: lines(product.requirements) },
+        { heading: "できること", body: lines(product.canDo) },
+        { heading: "できないこと", body: lines(product.cannotDo) },
+        {
+          heading: "関係する無料のページ",
+          body: (
+            <>
+              解説動画は本家のページで無料で紹介しています（動画は YouTube の外部リンクです）。
+              <br />
+              <a href={product.related.href}>{product.related.label}</a>
+            </>
+          )
+        }
+      ]}
+    >
+      <div className="grid gap-6">
+        <section className={CARD} aria-labelledby="premium-buy-heading">
+          <h2 id="premium-buy-heading" className="text-xl font-black">購入</h2>
+          <p className="mt-3 leading-8">
+            {price}。購入した後は、
+            <Link className={LINK} href="/premium/library/">購入者ページ</Link>
+            で読めます。
+          </p>
+          {paymentLink ? (
+            <a
+              className="mt-5 inline-flex h-11 items-center justify-center rounded-md bg-primary px-5 text-sm font-black text-white shadow-button transition duration-200 ease-[var(--ease-standard)] hover:bg-primaryInk focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transition-none"
+              href={paymentLink}
+              rel="noopener"
+            >
+              購入する（Stripe の決済画面へ）
+            </a>
+          ) : (
+            <p className="mt-5 inline-flex h-11 items-center justify-center rounded-md border border-line bg-white px-5 text-sm font-black" role="status">
+              準備中
+            </p>
+          )}
+        </section>
+
+        <section className={CARD} aria-labelledby="premium-refund-heading">
+          <h2 id="premium-refund-heading" className="text-xl font-black">返金について</h2>
+          <p className="mt-3 leading-8">
+            デジタルの商品のため、原則として返金はできません。ただし、本文が読めない・ファイルが壊れているなどの不具合のときは、やり直しか返金で対応します。購入時のメールアドレスを添えて
+            <a className={LINK} href="/contact/">お問い合わせ</a>
+            ください。
+          </p>
+        </section>
+
+        <section className={CARD} aria-labelledby="premium-law-heading">
+          <h2 id="premium-law-heading" className="text-xl font-black">特定商取引法に基づく表記</h2>
+          <h3 className="mt-4 font-black">販売事業者</h3>
+          <p className="mt-1 leading-8">manapick Engineering</p>
+          <h3 className="mt-4 font-black">運営責任者・所在地・電話番号</h3>
+          <p className="mt-1 leading-8">
+            請求があれば遅滞なく開示します。
+            <a className={LINK} href="/contact/">お問い合わせ</a>
+            からご請求ください。
+          </p>
+          <h3 className="mt-4 font-black">販売価格</h3>
+          <p className="mt-1 leading-8">{price}</p>
+          <h3 className="mt-4 font-black">商品代金以外の必要料金</h3>
+          <p className="mt-1 leading-8">ありません。閲覧にかかる通信料はお客様のご負担です。</p>
+          <h3 className="mt-4 font-black">支払い方法</h3>
+          <p className="mt-1 leading-8">Stripe の決済画面でお支払いいただきます。使える支払い方法は決済画面に表示されます。</p>
+          <h3 className="mt-4 font-black">引き渡しの時期</h3>
+          <p className="mt-1 leading-8">決済の確認が取れた後、購入者ページで読めます。</p>
+          <h3 className="mt-4 font-black">返品・返金</h3>
+          <p className="mt-1 leading-8">上の「返金について」のとおりです。</p>
+          <h3 className="mt-4 font-black">動作環境</h3>
+          <p className="mt-1 leading-8">JavaScript と Cookie が使えるブラウザ。</p>
+        </section>
+      </div>
+    </PolicyPage>
+  );
+}
