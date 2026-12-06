@@ -54,6 +54,7 @@ const mainPages: { label: string; href: string }[] = [
   { label: "広告・アフィリエイトについて", href: "/affiliate/" },
   { label: `manapi商店（学習とAI作業の定番${shopProducts.length}商品）`, href: "/shop/" },
   { label: "お問い合わせ", href: "/contact/" },
+  { label: "法人向けメニュー", href: "/business/" },
   { label: "プライバシーポリシー", href: "/privacy/" },
   { label: "免責事項", href: "/disclaimer/" }
 ];

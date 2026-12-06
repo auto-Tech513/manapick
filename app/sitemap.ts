@@ -32,7 +32,8 @@ const staticRoutes = [
   "/shop/",
   "/privacy/",
   "/disclaimer/",
-  "/contact/"
+  "/contact/",
+  "/business/"
 ];
 
 // 事務・法務ページ：必要だが集客価値がなく、1ページ目を占有しつつCTR0%。

@@ -56,6 +56,7 @@ const legalLinks: FooterLink[] = [
   { label: "運営者情報", href: "/operator/" },
   { label: "プライバシーポリシー", href: "/privacy/" },
   { label: "広告・アフィリエイト", href: "/affiliate/" },
+  { label: "法人向けメニュー", href: "/business/" },
   { label: "免責事項", href: "/disclaimer/" },
   { label: "お問い合わせ", href: "/contact/" }
 ];

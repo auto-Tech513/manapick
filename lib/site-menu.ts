@@ -64,6 +64,7 @@ export const MENU_INFO_LINKS: { label: string; href: string }[] = [
   { label: "運営者情報", href: "/operator/" },
   { label: "サイトマップ", href: "/all/" },
   { label: "広告・アフィリエイト", href: "/affiliate/" },
+  { label: "法人向けメニュー", href: "/business/" },
   { label: "プライバシー", href: "/privacy/" },
   { label: "免責事項", href: "/disclaimer/" },
   { label: "お問い合わせ", href: "/contact/" }
