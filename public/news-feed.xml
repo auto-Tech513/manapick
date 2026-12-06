@@ -5,7 +5,23 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Google Meetのリアルタイム翻訳がGemini 4 Live Translateに進化――翻訳の待ち時間は3秒超から2秒未満へ</title>
+      <link>https://manapick.app/news/2026-12-06-google-meet-live-translate-gemini-4/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-06-google-meet-live-translate-gemini-4/</guid>
+      <description>Google Meetのリアルタイム音声翻訳が、最新モデルGemini 4 Live Translateにアップグレードされます。翻訳が始まるまでの待ち時間は3秒超から2秒未満へほぼ半減し、話者の声のトーンや抑揚を保ったまま翻訳します。対象エディションと提供時期を公式発表から整理します。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google フォームのファイルアップロード質問が共有ドライブでも使えるように――応募書類や請求書の収集がチームのドライブで完結</title>
+      <link>https://manapick.app/news/2026-12-06-google-forms-file-upload-shared-drive/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-06-google-forms-file-upload-shared-drive/</guid>
+      <description>Google フォームのファイルアップロード質問が、共有ドライブに保存したフォームでも使えるようになりました。アップロードされたファイルはフォームと同じ共有ドライブに保存され、質問ごとに自動でフォルダが作られます。対象エディションと提供開始時期を公式発表から整理します。</description>
+      <category>仕事・整理</category>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google スライドで暗号化されたPowerPointファイルを直接編集できる機能がベータ提供開始</title>
       <link>https://manapick.app/news/2026-12-05-now-in-beta-directly-edit-client-side-encrypted-cse-mi-281cc853e3/</link>
