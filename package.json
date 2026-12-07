@@ -6,6 +6,7 @@
     "dev": "next dev --webpack",
     "prebuild": "npm run content:audit && npm run news:quality && npm run news:og && npm run guides:og && npm run videos:og && npm run news:feed && npm run llms:generate && npm run redirects:generate",
     "build": "next build",
+    "postbuild": "node scripts/check-paid-canary.mjs",
     "start": "next dev --webpack",
     "lint": "eslint .",
     "content:audit": "node scripts/audit-content.mjs",
