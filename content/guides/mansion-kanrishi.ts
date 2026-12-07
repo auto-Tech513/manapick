@@ -77,7 +77,8 @@ faq: [
 relatedLinks: [
 { label: "管理業務主任者のロードマップ", href: "/guide/kanri-gyomu-shunin/" },
 { label: "宅建のロードマップ", href: "/guide/takken/" },
-{ label: "資格・検定の動画一覧", href: "/genre/shikaku/" }
+{ label: "資格・検定の動画一覧", href: "/genre/shikaku/" },
+{ label: "区分所有法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/condominium-ownership-act/" }
 ]
 } as const;
 

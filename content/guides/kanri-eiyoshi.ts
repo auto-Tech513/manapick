@@ -70,7 +70,8 @@ faq: [
 relatedLinks: [
 { label: "介護福祉士のロードマップ", href: "/guide/kaigo-fukushishi/" },
 { label: "資格勉強の始め方ロードマップ", href: "/guide/certification/" },
-{ label: "資格・検定の動画一覧", href: "/genre/shikaku/" }
+{ label: "資格・検定の動画一覧", href: "/genre/shikaku/" },
+{ label: "栄養士法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/dietitian-act/" }
 ]
 } as const;
 

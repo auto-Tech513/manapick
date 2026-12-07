@@ -85,8 +85,9 @@ const takkenGuide = {
   relatedLinks: [
     { label: "宅建の動画一覧", href: "/genre/shikaku/%E5%AE%85%E5%BB%BA/" },
     { label: "資格ロードマップ", href: "/guide/certification/" },
-    { label: "宅建の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/takken/" }
-  ]
+    { label: "宅建の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/takken/" },
+{ label: "宅地建物取引業法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/takken-act/" }
+]
 } as const;
 
 export default takkenGuide;

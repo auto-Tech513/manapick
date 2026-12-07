@@ -85,7 +85,8 @@ faq: [
 relatedLinks: [
 { label: "行政書士の動画一覧", href: "/genre/shikaku/%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB/"},
 { label: "資格ロードマップ", href: "/guide/certification/"},
-{ label: "行政書士の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/gyoseishoshi/"}
+{ label: "行政書士の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/gyoseishoshi/"},
+{ label: "行政書士法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/gyoseishoshi-act/" }
 ]
 } as const;
 

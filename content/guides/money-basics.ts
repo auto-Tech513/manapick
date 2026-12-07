@@ -74,8 +74,9 @@ const moneyBasicsGuide = {
   relatedLinks: [
     { label: "会計資格ロードマップ", href: "/guide/bookkeeping/" },
     { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/" },
-    { label: "資格ロードマップ", href: "/guide/certification/" }
-  ]
+    { label: "資格ロードマップ", href: "/guide/certification/" },
+{ label: "税金の決まり方をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/how-taxes-are-decided/" }
+]
 } as const;
 
 export default moneyBasicsGuide;

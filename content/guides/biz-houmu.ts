@@ -71,7 +71,8 @@ faq: [
 relatedLinks: [
 { label: "ビジネス実務法務検定試験の動画一覧", href: "/genre/shikaku/ビジネス実務法務検定試験/" },
 { label: "行政書士ロードマップ", href: "/guide/gyoseishoshi/" },
-{ label: "日商簿記2級ロードマップ", href: "/guide/boki2/" }
+{ label: "日商簿記2級ロードマップ", href: "/guide/boki2/" },
+{ label: "会社法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/companies-act-overview/" }
 ]
 } as const;
 

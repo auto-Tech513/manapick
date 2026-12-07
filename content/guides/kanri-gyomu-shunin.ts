@@ -77,7 +77,8 @@ faq: [
 relatedLinks: [
 { label: "マンション管理士のロードマップ", href: "/guide/mansion-kanrishi/" },
 { label: "宅建のロードマップ", href: "/guide/takken/" },
-{ label: "資格・検定の動画一覧", href: "/genre/shikaku/" }
+{ label: "資格・検定の動画一覧", href: "/genre/shikaku/" },
+{ label: "マンション管理適正化法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/condominium-management-act/" }
 ]
 } as const;
 

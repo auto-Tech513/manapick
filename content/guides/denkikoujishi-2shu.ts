@@ -78,7 +78,8 @@ faq: [
 relatedLinks: [
 { label: "第二種電気工事士の動画一覧", href: "/genre/shikaku/第二種電気工事士/"},
 { label: "危険物取扱者乙種第4類ロードマップ", href: "/guide/kikenbutsu-otsu4/"},
-{ label: "ITパスポートロードマップ", href: "/guide/it-passport/"}
+{ label: "ITパスポートロードマップ", href: "/guide/it-passport/"},
+{ label: "電気工事士法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/denki-koujishi-act/" }
 ]
 } as const;
 

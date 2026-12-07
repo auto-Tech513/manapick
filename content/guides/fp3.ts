@@ -85,8 +85,9 @@ const fp3Guide = {
   relatedLinks: [
     { label: "FPの動画一覧", href: "/genre/kaikei/FP/" },
     { label: "お金・投資ロードマップ", href: "/guide/money-basics/" },
-    { label: "FP3級の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/fp-3/" }
-  ]
+    { label: "FP3級の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/fp-3/" },
+{ label: "年金のしくみをやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/pension-basics/" }
+]
 } as const;
 
 export default fp3Guide;

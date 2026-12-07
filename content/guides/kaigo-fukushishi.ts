@@ -77,7 +77,8 @@ faq: [
 relatedLinks: [
 { label: "介護福祉士の動画一覧", href: "/genre/shikaku/%E4%BB%8B%E8%AD%B7%E7%A6%8F%E7%A5%89%E5%A3%AB/"},
 { label: "資格ロードマップ", href: "/guide/certification/"},
-{ label: "社労士ロードマップ", href: "/guide/sharoshi/"}
+{ label: "社労士ロードマップ", href: "/guide/sharoshi/"},
+{ label: "介護保険法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/long-term-care-insurance-act/" }
 ]
 } as const;
 

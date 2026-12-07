@@ -123,8 +123,9 @@ const furusatoGuide = {
     { label: "NISAの始め方ロードマップ", href: "/guide/nisa/" },
     { label: "iDeCoの始め方ロードマップ", href: "/guide/ideco/" },
     { label: "家計管理ロードマップ", href: "/guide/kakei/" },
-    { label: "ジャンルの地図を見る", href: "/#genre-picker" }
-  ]
+    { label: "ジャンルの地図を見る", href: "/#genre-picker" },
+{ label: "ふるさと納税のしくみをやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/furusato-nozei/" }
+]
 } as const;
 
 export default furusatoGuide;

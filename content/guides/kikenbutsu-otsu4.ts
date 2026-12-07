@@ -85,7 +85,8 @@ faq: [
 relatedLinks: [
 { label: "危険物乙4の動画一覧", href: "/genre/shikaku/%E5%8D%B1%E9%99%BA%E7%89%A9%E4%B9%994/"},
 { label: "資格ロードマップ", href: "/guide/certification/"},
-{ label: "危険物乙4の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/kikenbutsu-otsu4/"}
+{ label: "危険物乙4の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/kikenbutsu-otsu4/"},
+{ label: "消防法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/shobo-act/" }
 ]
 } as const;
 

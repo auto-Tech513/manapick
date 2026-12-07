@@ -71,7 +71,8 @@ faq: [
 relatedLinks: [
 { label: "情報セキュリティマネジメント試験の動画一覧", href: "/genre/prog/情報セキュリティマネジメント試験/"},
 { label: "ITパスポートロードマップ", href: "/guide/it-passport/"},
-{ label: "基本情報技術者ロードマップ", href: "/guide/fe/"}
+{ label: "基本情報技術者ロードマップ", href: "/guide/fe/"},
+{ label: "不正アクセス禁止法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/unauthorized-access-act/" }
 ]
 } as const;
 

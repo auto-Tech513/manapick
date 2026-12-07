@@ -671,6 +671,12 @@
    "slug": "accounting",
    "name": "経理",
    "url": "https://career.manapick.app/career/accounting/"
+  },
+  {
+   "site": "politics",
+   "slug": "pension-basics",
+   "name": "年金のしくみ",
+   "url": "https://politics.manapick.app/law/pension-basics/"
   }
  ],
  "nVbhz29JMn8": [
@@ -1169,6 +1175,12 @@
    "site": "license",
    "slug": "takken",
    "url": "https://license.manapick.app/license/takken/"
+  },
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
   }
  ],
  "Zw_t7DFXpWw": [
@@ -1727,6 +1739,12 @@
    "slug": "shihoshoshi",
    "name": "司法書士",
    "url": "https://license.manapick.app/license/shihoshoshi/"
+  },
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
   }
  ],
  "ZxR48pFt-6A": [
@@ -1805,6 +1823,12 @@
    "slug": "gyoseishoshi",
    "name": "行政書士",
    "url": "https://license.manapick.app/license/gyoseishoshi/"
+  },
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
   }
  ],
  "KctXjEWLvVA": [
@@ -2393,6 +2417,294 @@
    "slug": "adobe-firefly",
    "name": "Adobe Firefly",
    "url": "https://ai.manapick.app/tool/adobe-firefly/"
+  }
+ ],
+ "q_sq-j7emo8": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "LY7OXeGd6cQ": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "qlU2jzHGBsI": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "o-7v95794Ec": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "bexpE7oPpAg": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "PDLLLRb49nM": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "fWLUloj1ym4": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "ylszSZJuZFQ": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "ZIrVMajktQA": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "Etxpz6spJos": [
+  {
+   "site": "politics",
+   "slug": "land-and-house-lease",
+   "name": "借地借家法",
+   "url": "https://politics.manapick.app/law/land-and-house-lease/"
+  }
+ ],
+ "eshugFdEoew": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "GVGIUFWNOmY": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "SBpv5RM5yNY": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "6lvGfO1ZZiY": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "yzZvD99PuYE": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "TFfwlYi8VsA": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "KGTipMv5v_g": [
+  {
+   "site": "politics",
+   "slug": "land-and-house-lease",
+   "name": "借地借家法",
+   "url": "https://politics.manapick.app/law/land-and-house-lease/"
+  }
+ ],
+ "B_UYH1lfoWY": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "NUrELJmTzmI": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "Gz1UiSzoDyc": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "wD9Y9ZCN__M": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "vzRf-THSLBM": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "Dgr5roen25s": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "3WB-lNAJalA": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "fpUeHXlMsx0": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "a9-E4yamsds": [
+  {
+   "site": "politics",
+   "slug": "takken-act",
+   "name": "宅地建物取引業法",
+   "url": "https://politics.manapick.app/law/takken-act/"
+  }
+ ],
+ "NP3Tzr65BLM": [
+  {
+   "site": "politics",
+   "slug": "long-term-care-insurance-act",
+   "name": "介護保険法",
+   "url": "https://politics.manapick.app/law/long-term-care-insurance-act/"
+  }
+ ],
+ "KtMbo0HBpEY": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "di0Lrj0FqUQ": [
+  {
+   "site": "politics",
+   "slug": "long-term-care-insurance-act",
+   "name": "介護保険法",
+   "url": "https://politics.manapick.app/law/long-term-care-insurance-act/"
+  }
+ ],
+ "cz0HbwW9zkE": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "RHDk7vjY8cU": [
+  {
+   "site": "politics",
+   "slug": "land-and-house-lease",
+   "name": "借地借家法",
+   "url": "https://politics.manapick.app/law/land-and-house-lease/"
+  }
+ ],
+ "92qG1YbUzQQ": [
+  {
+   "site": "politics",
+   "slug": "civil-code-overview",
+   "name": "民法の全体像",
+   "url": "https://politics.manapick.app/law/civil-code-overview/"
+  }
+ ],
+ "9wzVTqPEWt0": [
+  {
+   "site": "politics",
+   "slug": "furusato-nozei",
+   "name": "ふるさと納税のしくみ",
+   "url": "https://politics.manapick.app/law/furusato-nozei/"
+  }
+ ],
+ "JT9egXTyIUE": [
+  {
+   "site": "politics",
+   "slug": "furusato-nozei",
+   "name": "ふるさと納税のしくみ",
+   "url": "https://politics.manapick.app/law/furusato-nozei/"
+  }
+ ],
+ "5mNqFxPxkHc": [
+  {
+   "site": "politics",
+   "slug": "furusato-nozei",
+   "name": "ふるさと納税のしくみ",
+   "url": "https://politics.manapick.app/law/furusato-nozei/"
+  }
+ ],
+ "IabqDYtYIt4": [
+  {
+   "site": "politics",
+   "slug": "furusato-nozei",
+   "name": "ふるさと納税のしくみ",
+   "url": "https://politics.manapick.app/law/furusato-nozei/"
   }
  ]
 }

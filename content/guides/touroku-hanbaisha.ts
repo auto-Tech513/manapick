@@ -77,7 +77,8 @@ faq: [
 relatedLinks: [
 { label: "登録販売者の動画一覧", href: "/genre/shikaku/%E7%99%BB%E9%8C%B2%E8%B2%A9%E5%A3%B2%E8%80%85/"},
 { label: "資格ロードマップ", href: "/guide/certification/"},
-{ label: "宅建ロードマップ", href: "/guide/takken/"}
+{ label: "宅建ロードマップ", href: "/guide/takken/"},
+{ label: "薬機法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/pmd-act/" }
 ]
 } as const;
 

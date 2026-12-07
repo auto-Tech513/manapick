@@ -79,7 +79,8 @@ faq: [
 relatedLinks: [
 { label: "NISAの動画一覧", href: "/genre/money/NISA/"},
 { label: "新NISAロードマップ", href: "/guide/nisa/"},
-{ label: "FP3級ロードマップ", href: "/guide/fp3/"}
+{ label: "FP3級ロードマップ", href: "/guide/fp3/"},
+{ label: "年金のしくみをやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/pension-basics/" }
 ]
 } as const;
 

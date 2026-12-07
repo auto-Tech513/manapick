@@ -152,8 +152,9 @@ const hoikushiGuide = {
   relatedLinks: [
     { label: "保育士の動画一覧", href: "/genre/shikaku/%E4%BF%9D%E8%82%B2%E5%A3%AB/" },
     { label: "介護福祉士ロードマップ", href: "/guide/kaigo-fukushishi/" },
-    { label: "資格ロードマップ", href: "/guide/certification/" }
-  ]
+    { label: "資格ロードマップ", href: "/guide/certification/" },
+{ label: "児童福祉法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/child-welfare-act/" }
+]
 } as const;
 
 export default hoikushiGuide;
