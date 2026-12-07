@@ -4,7 +4,7 @@
 //    （目印は D1 に入れる各本文の末尾に付く。ai の workers/members/scripts/items-to-sql.mjs）。
 // 2) 購入者ページ（/premium/library/）と商品ページ（/premium/<slug>/）が noindex で、サイトマップ・llms・検索用の索引に無いこと。
 // 3) 商品ページが販売開始の前（テストモード）は、サイトのどこからもリンクされていないこと（入口のリンクは販売開始の PR で付け、この検査も変える）。
-// 4) /premium/ のページに AdSense の手動枠・Offer の構造化データが無いこと。
+// 4) /premium/ のページに AdSense の手動枠・Offer の構造化データが無く、自動広告も読み込まない目印（AdFreeScreen の data-ad-free-screen）があること。
 //
 //   node scripts/check-paid-canary.mjs [out]
 import fs from "node:fs";
@@ -65,7 +65,11 @@ if (fs.existsSync(outDir)) {
   for (const page of pages) {
     const file = path.join(outDir, page);
     if (!fs.existsSync(file)) errors.push(`${page} が無い`);
-    else if (!/<meta name="robots" content="noindex, nofollow"\/?>/.test(fs.readFileSync(file, "utf8"))) errors.push(`${page} に noindex が無い`);
+    else {
+      const html = fs.readFileSync(file, "utf8");
+      if (!/<meta name="robots" content="noindex, nofollow"\/?>/.test(html)) errors.push(`${page} に noindex が無い`);
+      if (!/<span hidden="" data-ad-free-screen=""/.test(html)) errors.push(`${page} に広告を読み込まない目印（AdFreeScreen）が無い`);
+    }
   }
 } else {
   errors.push(`${outDir} が無い`);
