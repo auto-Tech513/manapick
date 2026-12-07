@@ -8,12 +8,12 @@
 - [プログラミング・IT（74本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
-- [データ分析・DX（44本）](https://manapick.app/genre/data/)
-- [Webマーケ・SNS運用（45本）](https://manapick.app/genre/marke/)
+- [データ分析・DX（45本）](https://manapick.app/genre/data/)
+- [Webマーケ・SNS運用（46本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（43本）](https://manapick.app/genre/biz/)
 - [資格・検定（257本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（70本）](https://manapick.app/genre/kaikei/)
-- [お金・投資（38本）](https://manapick.app/genre/money/)
+- [お金・投資（39本）](https://manapick.app/genre/money/)
 
 ## 採点方法
 - Manapickスコアは7軸×5点=35点満点です。
@@ -99,7 +99,7 @@
 4. TOEIC完全初心者が2ヶ月で600点を取るための勉強ロードマップ【2024最新版】（語学・英語 / TOEIC / 32/35 / 23分 / publishedAt=2024-02-28T11:00:02Z） https://manapick.app/video/aRKYpz19vPE/
 5. 【TOEIC完全ロードマップ】これで伸びなかったら諦めてください。推奨教材と勉強方法を全て解説します（語学・英語 / TOEIC / 32/35 / 21分 / publishedAt=2026-04-28T09:31:55Z） https://manapick.app/video/yZBvdoTDjBE/
 
-### データ分析・DX（44本）
+### データ分析・DX（45本）
 - [ジャンルページ](https://manapick.app/genre/data/)
 - [ガイド](https://manapick.app/guide/excel-data/)
 - 主なトピック: BI / Excel / SQL / スプレッドシート / データサイエンス / 統計
@@ -114,7 +114,7 @@
 4. 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで（データ分析・DX / BI / 31/35 / 37分 / publishedAt=2025-03-07T11:45:06Z） https://manapick.app/video/pzkyp1nsDTo/
 5. 【一本でマスター】Excelパワークエリの基本をこの一本でマスター！パワークエリ超入門講座2025！（データ分析・DX / Excel / 31/35 / 54分 / publishedAt=2025-06-07T10:09:52Z） https://manapick.app/video/_O656uOUmiE/
 
-### Webマーケ・SNS運用（45本）
+### Webマーケ・SNS運用（46本）
 - [ジャンルページ](https://manapick.app/genre/marke/)
 - [ガイド](https://manapick.app/guide/web-marketing/)
 - 主なトピック: SEO / SNS / Webマーケ / Web広告 / アクセス解析
@@ -174,7 +174,7 @@
 4. FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ）（会計・経営系資格 / FP / 30/35 / 13分 / publishedAt=2025-09-01T07:00:13Z） https://manapick.app/video/n3STyxX_Ixg/
 5. 初心者向けに徹底解説！FP3級おすすめ参考書の選び方【CBT対応】（会計・経営系資格 / FP / 30/35 / 28分 / publishedAt=2025-05-22T10:00:33Z） https://manapick.app/video/FTi2C9IicTg/
 
-### お金・投資（38本）
+### お金・投資（39本）
 - [ジャンルページ](https://manapick.app/genre/money/)
 - [ガイド](https://manapick.app/guide/money-basics/)
 - 主なトピック: NISA / iDeCo / ふるさと納税 / 家計 / 投資
@@ -186,8 +186,8 @@
 1. 【2026年決定版】これ一本でわかる！知識ゼロからNISAを始める完全ガイド｜投資の基本から買い方まで解説（お金・投資 / NISA / 33/35 / 36分 / publishedAt=2026-01-02T08:00:33Z） https://manapick.app/video/NtyOvIPipak/
 2. ふるさと納税って、なに？仕組みを図解（2,000円で返礼品・手続き・最近の変更）｜まな と 先生のお金の話 #5（お金・投資 / ふるさと納税 / 33/35 / 9分 / publishedAt=2026-10-07） https://manapick.app/video/9wzVTqPEWt0/
 3. ふるさと納税の上限はいくら？やり方・ワンストップ特例・住民税の確かめ方まで1本で【2026年】（お金・投資 / ふるさと納税 / 33/35 / 16分 / publishedAt=2026-11-06） https://manapick.app/video/IabqDYtYIt4/
-4. 【これ一本でわかる】完全投資初心者が知識ゼロから新NISAを始められる入門動画！2024年版（お金・投資 / NISA / 32/35 / 28分 / publishedAt=2024-01-02T10:00:08Z） https://manapick.app/video/64sjQHaRj9I/
-5. 【完全図解】投資初心者のための新NISA活用術！知らないとヤバい理由をわかりやすく解説します（お金・投資 / NISA / 32/35 / 20分 / publishedAt=2023-07-08T10:00:31Z） https://manapick.app/video/VTbepCbuFwc/
+4. iDeCoまるわかり｜仕組み・2026年12月からの変更・税金・受け取り・手数料・NISAとの違いを丁寧に解説（お金・投資 / iDeCo / 33/35 / 17分 / publishedAt=2026-11-25） https://manapick.app/video/9KAtcy8srb4/
+5. 【これ一本でわかる】完全投資初心者が知識ゼロから新NISAを始められる入門動画！2024年版（お金・投資 / NISA / 32/35 / 28分 / publishedAt=2024-01-02T10:00:08Z） https://manapick.app/video/64sjQHaRj9I/
 
 ## 検索意図別の主要導線
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画934本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画937本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
