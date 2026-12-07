@@ -1255,6 +1255,512 @@
           "label": "Amazonで見る"
         }
       ]
+    },
+    {
+      "label": "深層学習教科書 ディープラーニングG検定公式テキスト 第3版",
+      "note": "翔泳社のG検定公式テキスト。第3版",
+      "kind": "book",
+      "subs": [
+        "G検定"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798184814%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798184814%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798184810?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "キタミ式イラストIT塾 基本情報技術者 令和08年",
+      "note": "技術評論社の定番。基本情報技術者向け",
+      "kind": "book",
+      "subs": [
+        "IT"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297153014%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297153014%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4297153017?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "よくわかるマスター MOS Excel 365対策テキスト&問題集",
+      "note": "FOM出版のMOS対策。Excel 365対応",
+      "kind": "book",
+      "subs": [
+        "MOS"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784867750568%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784867750568%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4867750565?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "みんなが欲しかった! 電験三種 理論の教科書&問題集 第3版",
+      "note": "TACの電験三種テキスト。理論の巻",
+      "kind": "book",
+      "subs": [
+        "電験三種"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300108819%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300108819%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300108811?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "福祉教科書 保育士 完全合格テキスト 上 2027年版",
+      "note": "翔泳社の保育士テキスト。2027年版",
+      "kind": "book",
+      "subs": [
+        "保育士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798197838%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798197838%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798197831?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "レビューブック 管理栄養士 2027",
+      "note": "メディックメディアの定番レビューブック",
+      "kind": "book",
+      "subs": [
+        "管理栄養士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784896329797%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784896329797%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4896329791?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "みんなが欲しかった! 賃貸不動産経営管理士 合格へのはじめの一歩 2027年度版",
+      "note": "TACの入門テキスト。2027年度版",
+      "kind": "book",
+      "subs": [
+        "賃貸不動産経営管理士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300124338%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300124338%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300124337?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "ユーキャンの2級ボイラー技士 合格テキスト&問題集 第2版",
+      "note": "ユーキャンのテキスト。第2版",
+      "kind": "book",
+      "subs": [
+        "二級ボイラー技士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784426615321%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784426615321%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4426615321?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "公式 食生活アドバイザー3級テキスト&問題集 2026-2027年版",
+      "note": "日本能率協会マネジメントセンターの公式テキスト",
+      "kind": "book",
+      "subs": [
+        "食生活アドバイザー"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784800593825%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784800593825%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4800593824?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "漢検 2級 漢字学習ステップ 改訂四版",
+      "note": "日本漢字能力検定協会の公式学習書。2級",
+      "kind": "book",
+      "subs": [
+        "日本漢字能力検定"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784890964017%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784890964017%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4890964010?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "ビジネス実務法務検定試験 2級公式テキスト 2026年度版",
+      "note": "東京商工会議所の公式テキスト。2級・2026年度版",
+      "kind": "book",
+      "subs": [
+        "ビジネス実務法務検定試験"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784502571213%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784502571213%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4502571210?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "地方初級・国家一般職(高卒者)テキスト 数学・数的推理 第4版",
+      "note": "TACの公務員テキスト。数学・数的推理の巻",
+      "kind": "book",
+      "subs": [
+        "国家公務員採用一般職試験"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300110492%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300110492%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300110492?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "電気教科書 第二種電気工事士[学科試験] テキスト&問題集 2026年版",
+      "note": "翔泳社のテキスト。学科試験向け・2026年版",
+      "kind": "book",
+      "subs": [
+        "第二種電気工事士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798194448%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798194448%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798194441?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "管理業務主任者 基本テキスト 2026年度版",
+      "note": "TACの基本テキスト。2026年度版",
+      "kind": "book",
+      "subs": [
+        "管理業務主任者"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300120279%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300120279%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300120277?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "秘書検定2級 集中講義 改訂新版",
+      "note": "早稲田教育出版の集中講義。2級",
+      "kind": "book",
+      "subs": [
+        "秘書検定"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784776610342%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784776610342%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4776610345?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "よくわかるマスター 日商PC検定試験 文書作成3級 公式テキスト&問題集",
+      "note": "FOM出版の公式テキスト。文書作成3級",
+      "kind": "book",
+      "subs": [
+        "日商PC検定"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784867751763%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784867751763%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4867751766?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "調理師読本 2026年版",
+      "note": "第一出版の調理師読本。2026年版",
+      "kind": "book",
+      "subs": [
+        "調理師"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784804115146%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784804115146%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4804115145?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "介護職員初任者研修テキスト 第1巻 介護のしごとの基礎 第5版",
+      "note": "中央法規出版のテキスト。第1巻",
+      "kind": "book",
+      "subs": [
+        "介護職員初任者研修"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784824303806%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784824303806%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/482430380X?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "クエスチョン・バンク 看護師国家試験問題解説 2027",
+      "note": "メディックメディアの定番問題集",
+      "kind": "book",
+      "subs": [
+        "看護師"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784896329704%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784896329704%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4896329708?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "徹底分析! 年度別 歯科衛生士国家試験問題集 2026年版",
+      "note": "医歯薬出版の問題集。2026年版",
+      "kind": "book",
+      "subs": [
+        "歯科衛生士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784263420966%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784263420966%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4263420969?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "社会福祉士の合格教科書 2027",
+      "note": "エムスリーエデュケーションの教科書。2027年版",
+      "kind": "book",
+      "subs": [
+        "社会福祉士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784863996243%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784863996243%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4863996241?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "PM教科書 PMP完全攻略テキスト",
+      "note": "翔泳社のPMP試験学習書",
+      "kind": "book",
+      "subs": [
+        "PMP"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798180632%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798180632%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798180637?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "徹底攻略 Cisco CCNA問題集 [200-301]対応",
+      "note": "インプレスの問題集。200-301対応",
+      "kind": "book",
+      "subs": [
+        "CCNA"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295011286%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295011286%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4295011282?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
     }
   ],
   "kaikei": [
@@ -1399,6 +1905,50 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.co.jp/s?k=USCPA%EF%BC%88%E7%B1%B3%E5%9B%BD%E5%85%AC%E8%AA%8D%E4%BC%9A%E8%A8%88%E5%A3%AB%EF%BC%89%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F%E3%82%89%E8%AA%AD%E3%82%80%E6%9C%AC%E3%80%88%E6%94%B9%E8%A8%82%E7%89%88%E3%80%89&tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "中小企業診断士 最速合格のためのスピードテキスト 2027年度版 1",
+      "note": "TACのスピードテキスト。2027年度版・第1巻",
+      "kind": "book",
+      "subs": [
+        "中小企業診断士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300123614%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300123614%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300123616?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "みんなが欲しかった! 税理士 簿記論の教科書&問題集 2027年度版 1",
+      "note": "TACの簿記論テキスト。2027年度版・第1巻",
+      "kind": "book",
+      "subs": [
+        "税理士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121887%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121887%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300121885?tag=saunastampral-22",
           "label": "Amazonで見る"
         }
       ]
