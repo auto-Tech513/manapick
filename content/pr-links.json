@@ -52,6 +52,69 @@
       "kind": "course",
       "store": "course",
       "cta": "サービスの詳細を見る"
+    },
+    {
+      "label": "Claude活用大全 AIと共に学び働き遊ぶ実践ガイド",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784296071616%2F",
+      "note": "Claudeの実践ガイド",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784296071616%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4296071610?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Claude"
+      ]
+    },
+    {
+      "label": "この1冊でしっかりわかる Geminiの教科書",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815637668%2F",
+      "note": "Geminiの入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815637668%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4815637660?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Gemini"
+      ]
+    },
+    {
+      "label": "図解でスッキリ 生成AIのきほんとしくみ",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295024897%2F",
+      "note": "生成AIの入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295024897%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4295024899?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
     }
   ],
   "prog": [
@@ -546,7 +609,8 @@
         }
       ],
       "subs": [
-        "英会話"
+        "英会話",
+        "ビジネス英語"
       ]
     },
     {
