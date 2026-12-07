@@ -5,7 +5,23 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>YouTubeの急上昇トレンドをAIが先回りして掴む。分析ツール「YouTube Insights」提供開始</title>
+      <link>https://manapick.app/news/2026-12-07-youtube-insights/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-07-youtube-insights/</guid>
+      <description>Googleは、YouTube上の急上昇トピックや話題のクリエイターをAIで捉えるマーケター向け分析ツール「YouTube Insights」を発表しました。従来のInsights Finderの進化版で、広告とオーガニックを合わせたブランドの見え方も測れます。</description>
+      <category>仕事・整理</category>
+      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>コードを書かずに2D・3Dゲームが作れる。Google Labsの実験ツール「Pillowfort」、日本でも提供開始</title>
+      <link>https://manapick.app/news/2026-12-07-pillowfort-game-creation/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-07-pillowfort-game-creation/</guid>
+      <description>Google Labsは、遊べる2D・3Dゲームを設計し、作り、公開できる実験的なWebツール「Pillowfort」を発表しました。Geminiが土台作りとコード生成を担い、作り手は画面上で直接直しながら試せます。日本は最初の提供地域に入っています。</description>
+      <category>生成AI</category>
+      <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google Meetのリアルタイム翻訳がGemini 4 Live Translateに進化――翻訳の待ち時間は3秒超から2秒未満へ</title>
       <link>https://manapick.app/news/2026-12-06-google-meet-live-translate-gemini-4/</link>

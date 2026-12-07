@@ -27,6 +27,8 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-07 YouTubeの急上昇トレンドをAIが先回りして掴む。分析ツール「YouTube Insights」提供開始](https://manapick.app/news/2026-12-07-youtube-insights/): 出典 Google
+- [2026-12-07 コードを書かずに2D・3Dゲームが作れる。Google Labsの実験ツール「Pillowfort」、日本でも提供開始](https://manapick.app/news/2026-12-07-pillowfort-game-creation/): 出典 Google
 - [2026-12-06 Google Meetのリアルタイム翻訳がGemini 4 Live Translateに進化――翻訳の待ち時間は3秒超から2秒未満へ](https://manapick.app/news/2026-12-06-google-meet-live-translate-gemini-4/): 出典 Google Workspace Updates
 - [2026-12-06 Google フォームのファイルアップロード質問が共有ドライブでも使えるように――応募書類や請求書の収集がチームのドライブで完結](https://manapick.app/news/2026-12-06-google-forms-file-upload-shared-drive/): 出典 Google Workspace Updates
 - [2026-12-05 Google スライドで暗号化されたPowerPointファイルを直接編集できる機能がベータ提供開始](https://manapick.app/news/2026-12-05-now-in-beta-directly-edit-client-side-encrypted-cse-mi-281cc853e3/): 出典 Google Workspace Updates
@@ -35,8 +37,6 @@
 - [2026-12-04 医療AIの開放モデル「MedGemma 2」公開。オフラインでも動作](https://manapick.app/news/2026-12-04-medgemma-2/): 出典 Google
 - [2026-12-04 欠席した会議を数分で把握。Google Meetに動画の要約が登場](https://manapick.app/news/2026-12-04-google-meet-video-recaps/): 出典 Google Workspace Updates
 - [2026-12-04 会話の途中でルール変更が可能に。Gemini APIに新機能](https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/): 出典 Google
-- [2026-12-03 Excelの散布図の線が消えない。Googleスプレッドシートが直線・曲線つき散布図に対応](https://manapick.app/news/2026-12-03-google-sheets-scatter-chart/): 出典 Google Workspace Updates
-- [2026-12-03 録画中かが一目で分かる。Google Meetの記録バッジが「Capturing」に統合](https://manapick.app/news/2026-12-03-google-meet-capturing-badge/): 出典 Google Workspace Updates
 
 ## ジャンル別AEOインデックス
 ### 生成AI（234本）
