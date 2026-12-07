@@ -67,7 +67,19 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add content/news.json public/og/news public/news-feed.xml public/llms.txt
           git commit -m "content: publish verified daily learning news"
-          git push
+          # 他ジョブ（動画の日次追加など）が実行中に main を進めると push が
+          # non-fast-forward で落ち、生成済みの記事が失われる（2026-12-07 朝の run で発生）。
+          # push 前に rebase し、競合したら引き直して最大3回まで試す。
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push; then
+              exit 0
+            fi
+            echo "push attempt ${attempt} failed; rebasing and retrying"
+            sleep 20
+          done
+          echo "push failed after 3 attempts"
+          exit 1
       - name: Submit new article to IndexNow
         if: success()
         run: |
