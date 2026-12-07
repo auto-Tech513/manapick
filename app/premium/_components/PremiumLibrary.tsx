@@ -63,10 +63,10 @@ function navigate(url: string, replace = false) {
   window.dispatchEvent(new Event(QUERY_EVENT));
 }
 
-/** 行内：**強調**・`コード`・[文字](https の URL)・本文中の http(s) の URL だけを扱う。HTML は文字として出す */
+/** 行内：**強調**・`コード`・[文字](https の URL)・本文中の https の URL だけを扱う（http の URL は文字のまま）。HTML は文字として出す */
 function inline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
-  const pattern = /\*\*([^*]+)\*\*|`([^`]+)`|\[([^\]]+)\]\((https:\/\/[^)\s]+)\)|(https?:\/\/[\x21-\x7e]+)/g;
+  const pattern = /\*\*([^*]+)\*\*|`([^`]+)`|\[([^\]]+)\]\((https:\/\/[^)\s]+)\)|(https:\/\/[\x21-\x7e]+)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = pattern.exec(text)) !== null) {
@@ -195,9 +195,10 @@ export default function PremiumLibrary({ names }: { names: Record<string, string
   const [loaded, setLoaded] = useState<{ slug: string; item?: Item; error?: string } | null>(null);
   const query = useSyncExternalStore(subscribeQuery, () => window.location.search, () => "");
   const { state, item: itemSlug } = readQuery(query);
-  const notice = !dismissed && NOTICES[state] ? NOTICES[state] : null;
+  // 自分のキーだけを引く（?state=constructor・__proto__ などで空の枠を出さない）
+  const notice = !dismissed && Object.hasOwn(NOTICES, state) ? NOTICES[state] : null;
   const current = loaded && loaded.slug === itemSlug ? loaded : null;
-  const nameOf = useCallback((slug: string) => names[slug] ?? slug, [names]);
+  const nameOf = useCallback((slug: string) => (Object.hasOwn(names, slug) ? names[slug] : slug), [names]);
 
   useEffect(() => {
     let alive = true;
@@ -230,7 +231,10 @@ export default function PremiumLibrary({ names }: { names: Record<string, string
         if (!alive) return;
         if (res.status === 401) return setPhase("login");
         if (res.ok && data.item) setLoaded({ slug: itemSlug, item: data.item });
-        else setLoaded({ slug: itemSlug, error: ERRORS[data.error ?? ""] ?? ERRORS.network });
+        else {
+          const code = typeof data.error === "string" && Object.hasOwn(ERRORS, data.error) ? data.error : "network";
+          setLoaded({ slug: itemSlug, error: ERRORS[code] });
+        }
       } catch {
         if (alive) setLoaded({ slug: itemSlug, error: ERRORS.network });
       }

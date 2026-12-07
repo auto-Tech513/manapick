@@ -1,10 +1,13 @@
 // 有料部分の漏れ検査（本家。ai リポジトリ scripts/check-paid-canary.mjs と同じ目印を見る。rev2-1206 段階3）。
-// 1) ビルド出力（HTML・RSC の .txt・.json・.xml・.js）とリポジトリのソース（app・components・lib・content・public・data）に、
+// 1) ビルド出力（HTML・RSC の .txt・.json・.xml・.js・.css・.md・.csv）とリポジトリのソース（app・components・lib・content・public・data・scripts・functions）に、
 //    有料本文の目印「MPK-PAID-」が1件でもあれば失敗。有料本文はリポジトリに置かず、購入者配信の Worker の D1 にだけ置く
 //    （目印は D1 に入れる各本文の末尾に付く。ai の workers/members/scripts/items-to-sql.mjs）。
 // 2) 購入者ページ（/premium/library/）と商品ページ（/premium/<slug>/）が noindex で、サイトマップ・llms・検索用の索引に無いこと。
 // 3) 商品ページが販売開始の前（テストモード）は、サイトのどこからもリンクされていないこと（入口のリンクは販売開始の PR で付け、この検査も変える）。
 // 4) /premium/ のページに AdSense の手動枠・Offer の構造化データが無く、自動広告も読み込まない目印（AdFreeScreen の data-ad-free-screen）があること。
+// 5) 購入ボタン：PAYMENT_LINKS（app/premium/_lib/products.ts）の値は空か Stripe の Payment Link の形（https://buy.stripe.com/<英数字・_・->）だけ。
+//    販売開始の前は /premium/ のページに購入リンク（buy.stripe.com・checkout.stripe.com、「購入する」のリンク）を置かない。javascript: の href も置かない。
+//    （販売開始の PR で、Stripe の形のリンクは通すようにこの検査を変える）
 //
 //   node scripts/check-paid-canary.mjs [out]
 import fs from "node:fs";
@@ -24,7 +27,7 @@ const walk = (dir) =>
 
 // 1) ソース
 let sourceScanned = 0;
-for (const dir of ["app", "components", "lib", "content", "public", "data", "scripts"]) {
+for (const dir of ["app", "components", "lib", "content", "public", "data", "scripts", "functions"]) {
   for (const file of walk(path.join(root, dir))) {
     if (file === self || !/\.(tsx?|mjs|js|json|md|txt|xml|html|csv)$/.test(file)) continue;
     sourceScanned += 1;
@@ -38,12 +41,19 @@ const listSource = productsSource.slice(productsSource.indexOf("export const HON
 const productSlugs = [...listSource.matchAll(/^\s+slug: "([a-z0-9-]+)"/gm)].map((m) => m[1]);
 if (!productSlugs.length) errors.push("app/premium/_lib/products.ts から商品の slug を読めない");
 
+// 5) PAYMENT_LINKS の値（ソース）
+const linksStart = productsSource.indexOf("export const PAYMENT_LINKS");
+const linksSource = linksStart < 0 ? "" : productsSource.slice(linksStart, productsSource.indexOf("};", linksStart));
+if (!linksSource) errors.push("app/premium/_lib/products.ts に PAYMENT_LINKS が無い");
+for (const m of linksSource.matchAll(/^\s*"?([^":\s]+)"?\s*:\s*(["'`])(.*?)\2/gm)) {
+  if (m[3] !== "" && !/^https:\/\/buy\.stripe\.com\/[A-Za-z0-9_-]+$/.test(m[3])) errors.push(`PAYMENT_LINKS の ${m[1]} が Stripe の Payment Link の形ではない`);
+}
+
 let scanned = 0;
 if (fs.existsSync(outDir)) {
   const pages = ["premium/library/index.html", ...productSlugs.map((slug) => `premium/${slug}/index.html`)];
-  const productHrefs = productSlugs.map((slug) => `/premium/${slug}/`);
   for (const file of walk(outDir)) {
-    if (!/\.(html|txt|json|xml|js|rsc)$/.test(file)) continue;
+    if (!/\.(html|txt|json|xml|js|rsc|css|md|csv)$/.test(file)) continue;
     const text = fs.readFileSync(file, "utf8");
     scanned += 1;
     const rel = path.relative(outDir, file).split(path.sep).join("/");
@@ -52,14 +62,19 @@ if (fs.existsSync(outDir)) {
     if (/(^|\/)(sitemap[^/]*\.xml|[^/]*search-index[^/]*\.json|llms[^/]*\.txt|news-feed\.xml)$/.test(rel) && text.includes("/premium/")) errors.push(`${rel} に /premium/ のページがある`);
     // 3) 商品ページへのリンクは /premium/ の外に置かない（HTML の href と RSC の href の両方）
     if (!rel.startsWith("premium/")) {
-      for (const href of productHrefs) {
-        if (text.includes(`"${href}"`) || text.includes(`"https://manapick.app${href}"`)) errors.push(`${rel} に商品ページ ${href} へのリンクがある`);
+      for (const slug of productSlugs) {
+        // 末尾の / の有無・?・# を問わない
+        if (new RegExp(`["'](?:https://manapick\\.app)?/premium/${slug}(?:[/?#"'])`).test(text)) errors.push(`${rel} に商品ページ /premium/${slug}/ へのリンクがある`);
       }
     }
     // 4) /premium/ に広告の手動枠・Offer を置かない
     if (/^premium\//.test(rel) && /\.html$/.test(rel)) {
       if (/class="[^"]*\badsbygoogle\b|data-ad-slot=/.test(text)) errors.push(`${rel} に AdSense の枠がある`);
       if (/"@type":\s*"Offer"/.test(text)) errors.push(`${rel} に Offer の構造化データがある`);
+      // 5) 販売開始の前は購入リンクを置かない・javascript: の href を置かない
+      if (/href="\s*javascript:/i.test(text)) errors.push(`${rel} に javascript: のリンクがある`);
+      if (/(buy|checkout)\.stripe\.com/.test(text)) errors.push(`${rel} に Stripe の購入リンクがある（販売開始の前）`);
+      if (/<a\b[^>]*>[^<]*購入する/.test(text)) errors.push(`${rel} に購入のリンクがある（販売開始の前）`);
     }
   }
   for (const page of pages) {

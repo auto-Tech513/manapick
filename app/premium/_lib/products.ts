@@ -25,7 +25,7 @@ export type HonkeProduct = {
 
 /**
  * 購入ボタンの行き先（Stripe の Payment Link の URL）。ここ1か所だけで持つ。
- * 空の間は購入ボタンを出さず「準備中」と表示する。URL は評価チームが Stripe で作ったものを入れる
+ * 空の間（と Stripe の Payment Link の形でない間）は購入ボタンを出さず「準備中」と表示する（paymentLinkFor）。URL は評価チームが Stripe で作ったものを入れる
  * （Payment Link の metadata に product=<slug> と site=honke を入れること。仕様の段階1）。
  */
 export const PAYMENT_LINKS: Record<string, string> = {
@@ -155,6 +155,13 @@ export const PRODUCT_NAMES: Record<string, string> = {
   voice: "AIに組み込める道具カタログ：声と音",
   foundation: "AIに組み込める道具カタログ：AIを手元で動かす・道具をつなぐ土台"
 };
+
+/** 購入ボタンの行き先。Stripe の Payment Link の形（https://buy.stripe.com/<英数字・_・->）でなければ空（＝準備中）。license の paymentLinkFor と同じ形 */
+export const PAYMENT_LINK_PATTERN = /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9_-]+$/;
+export function paymentLinkFor(slug: string) {
+  const url = (Object.hasOwn(PAYMENT_LINKS, slug) ? PAYMENT_LINKS[slug] : "").trim();
+  return PAYMENT_LINK_PATTERN.test(url) ? url : "";
+}
 
 export function honkeProduct(slug: string) {
   return HONKE_PRODUCTS.find((product) => product.slug === slug);
