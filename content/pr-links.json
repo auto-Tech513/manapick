@@ -1123,6 +1123,138 @@
           "label": "Amazonで見る"
         }
       ]
+    },
+    {
+      "label": "みんなが欲しかった! 行政書士の教科書 2026年度版",
+      "note": "TACの定番テキスト。2026年度版",
+      "kind": "book",
+      "subs": [
+        "行政書士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300119822%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300119822%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300119821?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "比較認識法で覚える! 社労士合格プレミアテキスト 2026年度版 社会保険科目編",
+      "note": "TACの社労士テキスト。2026年度版",
+      "kind": "book",
+      "subs": [
+        "社労士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300118764%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300118764%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300118760?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "危険物取扱者テキスト 乙種4類",
+      "note": "実教出版の乙4テキスト",
+      "kind": "book",
+      "subs": [
+        "危険物乙4"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784407365948%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784407365948%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4407365943?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "スッキリとける 登録販売者 過去問題集 2026年度版",
+      "note": "TACの過去問題集。2026年度版",
+      "kind": "book",
+      "subs": [
+        "登録販売者"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121283%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121283%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300121281?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "みんなが欲しかった! 介護福祉士の教科書 2027年版",
+      "note": "TACの定番テキスト。2027年版",
+      "kind": "book",
+      "subs": [
+        "介護福祉士"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121733%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121733%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300121737?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
+    },
+    {
+      "label": "みんなが欲しかった! ケアマネの教科書 2026年版",
+      "note": "TACの定番テキスト。2026年版",
+      "kind": "book",
+      "subs": [
+        "ケアマネジャー"
+      ],
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300116876%2F",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300116876%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300116873?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ]
     }
   ],
   "kaikei": [
