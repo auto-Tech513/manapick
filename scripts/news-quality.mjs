@@ -12,7 +12,8 @@ const officialHosts = new Set([
   "developers.google.com",
   "support.google.com",
   "learn.microsoft.com",
-  "techcommunity.microsoft.com"
+  "techcommunity.microsoft.com",
+  "github.blog"
 ]);
 const overclaimPatterns = [
   /誰でも必ず/,

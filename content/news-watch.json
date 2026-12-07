@@ -22,6 +22,15 @@
       "fetchFullText": true
     },
     {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "mode": "rss",
+      "url": "https://github.blog/feed/",
+      "allowedHost": "github.blog",
+      "autoPublish": true,
+      "fetchFullText": true
+    },
+    {
       "id": "openai-news",
       "name": "OpenAI News",
       "mode": "rss",
