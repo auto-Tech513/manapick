@@ -5,7 +5,23 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>日本語で頼むと日本語のダッシュボードに。Sheets canvasが英語以外28言語に対応</title>
+      <link>https://manapick.app/news/2026-12-08-sheets-canvas-languages/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-08-sheets-canvas-languages/</guid>
+      <description>Googleは、スプレッドシートのデータを自然言語の指示で対話型ミニアプリに変えるSheets canvasを、英語に加えて日本語を含む28言語へ広げたと発表しました。プロンプトの言語で画面が作られ、日付や通貨は表のロケールに従います。</description>
+      <category>Excel・データ</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>コーディングエージェントの独立指数で1位に。Copilot FusionはOpus 5.5比で約3分の1のコスト</title>
+      <link>https://manapick.app/news/2026-12-08-copilot-fusion/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-08-copilot-fusion/</guid>
+      <description>GitHubは、コーディング作業の各手順に最適なモデルと推論の深さを選ぶCopilot Fusionを、全プランで一般提供したと発表しました。独立のArtificial Analysis指数で1位となり、タスクあたりのコストはClaude Opus 5.5搭載のClaude Codeの約3分の1とされています。</description>
+      <category>生成AI</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>YouTubeの急上昇トレンドをAIが先回りして掴む。分析ツール「YouTube Insights」提供開始</title>
       <link>https://manapick.app/news/2026-12-07-youtube-insights/</link>
