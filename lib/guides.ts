@@ -67,6 +67,7 @@ import shihoshoshiGuide from "@/content/guides/shihoshoshi";
 import eiseiKanrishaGuide from "@/content/guides/eisei-kanrisha";
 import afterEffectsGuide from "@/content/guides/after-effects";
 import midjourneyGuide from "@/content/guides/midjourney";
+import mappyPhotoGuide from "@/content/guides/mappy-photo";
 import boiler2Guide from "@/content/guides/boiler-2";
 import { videos, type Video } from "@/lib/manapick";
 
@@ -191,7 +192,8 @@ export const guides: readonly Guide[] = [
   eiseiKanrishaGuide,
   afterEffectsGuide,
   midjourneyGuide,
-  boiler2Guide
+  boiler2Guide,
+  mappyPhotoGuide
 ];
 
 export function guidePath(slug: string) {
