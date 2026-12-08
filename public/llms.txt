@@ -27,6 +27,8 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-09 Google Meetのメモ代行・文字起こし機能が25言語に対応拡大、タイ語やアラビア語など17言語を追加](https://manapick.app/news/2026-12-09-take-notes-for-me-and-meeting-transcripts-in-google-me-15df94166f/): 出典 Google Workspace Updates
+- [2026-12-09 Google Picsがモデル「Nano Banana 3」へ更新、レイヤー編集や背景削除などを提供開始](https://manapick.app/news/2026-12-09-google-pics-upgrades-to-nano-banana-3-with-layer-editi-ace4465975/): 出典 Google Workspace Updates
 - [2026-12-08 日本語で頼むと日本語のダッシュボードに。Sheets canvasが英語以外28言語に対応](https://manapick.app/news/2026-12-08-sheets-canvas-languages/): 出典 Google
 - [2026-12-08 コーディングエージェントの独立指数で1位に。Copilot FusionはOpus 5.5比で約3分の1のコスト](https://manapick.app/news/2026-12-08-copilot-fusion/): 出典 GitHub
 - [2026-12-07 YouTubeの急上昇トレンドをAIが先回りして掴む。分析ツール「YouTube Insights」提供開始](https://manapick.app/news/2026-12-07-youtube-insights/): 出典 Google
@@ -35,8 +37,6 @@
 - [2026-12-06 Google フォームのファイルアップロード質問が共有ドライブでも使えるように――応募書類や請求書の収集がチームのドライブで完結](https://manapick.app/news/2026-12-06-google-forms-file-upload-shared-drive/): 出典 Google Workspace Updates
 - [2026-12-05 Google スライドで暗号化されたPowerPointファイルを直接編集できる機能がベータ提供開始](https://manapick.app/news/2026-12-05-now-in-beta-directly-edit-client-side-encrypted-cse-mi-281cc853e3/): 出典 Google Workspace Updates
 - [2026-12-04 Google Meetハードウェアのホーム画面アジェンダが刷新、離れた場所からの視認性や会議室の即時予約機能が向上](https://manapick.app/news/2026-12-04-redesigned-homepage-agenda-for-google-meet-hardware-de-ff51c8bb5c/): 出典 Google Workspace Updates
-- [2026-12-04 Google Meet、Companionモードから会議室機器を操作する機能の管理者設定を先行提供開始](https://manapick.app/news/2026-12-04-pre-launch-admin-controls-to-manage-room-controls-on-g-46f71ee89f/): 出典 Google Workspace Updates
-- [2026-12-04 医療AIの開放モデル「MedGemma 2」公開。オフラインでも動作](https://manapick.app/news/2026-12-04-medgemma-2/): 出典 Google
 
 ## ジャンル別AEOインデックス
 ### 生成AI（234本）
