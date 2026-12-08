@@ -70,8 +70,13 @@ jobs:
           # 他ジョブ（動画の日次追加など）が実行中に main を進めると push が
           # non-fast-forward で落ち、生成済みの記事が失われる（2026-12-07 朝の run で発生）。
           # push 前に rebase し、競合したら引き直して最大3回まで試す。
+          # 注意：検証ビルドが再生成する public/og/videos/*.png の環境差分は
+          # コミット対象外だがツリーに残るため、そのままでは git pull --rebase が
+          # 「You have unstaged changes」で落ちる（2026-12-08 朝・夕の2回連続で発生）。
+          # rebase の前に当該の差分を捨て、念のため --autostash も付ける。
           for attempt in 1 2 3; do
-            git pull --rebase origin main
+            git checkout -- public/og/videos
+            git pull --rebase --autostash origin main
             if git push; then
               exit 0
             fi
