@@ -8,3 +8,7 @@
 
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
+
+# OG 画像はファイル名が安定しているため、更新が伝わるよう7日にとどめる
+/og/*
+  Cache-Control: public, max-age=604800
