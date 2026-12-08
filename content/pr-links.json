@@ -344,6 +344,72 @@
           "label": "Amazonで見る"
         }
       ]
+    },
+    {
+      "label": "確かな力が身につくJavaScript「超」入門 第2版",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815601577%2F",
+      "note": "JavaScript入門の定番書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815601577%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4815601577?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "JavaScript"
+      ]
+    },
+    {
+      "label": "スッキリわかるJava入門 第5版",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295024422%2F",
+      "note": "Java入門の定番書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295024422%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4295024422?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Java"
+      ]
+    },
+    {
+      "label": "つくりながら理解する Webアプリ開発入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815636616%2F",
+      "note": "Webアプリ開発の入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815636616%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4815636613?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Web開発"
+      ]
     }
   ],
   "data": [
