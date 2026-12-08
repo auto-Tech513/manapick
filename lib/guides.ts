@@ -65,6 +65,9 @@ import kanriEiyoshiGuide from "@/content/guides/kanri-eiyoshi";
 import chintaiFudosanGuide from "@/content/guides/chintai-fudosan";
 import shihoshoshiGuide from "@/content/guides/shihoshoshi";
 import eiseiKanrishaGuide from "@/content/guides/eisei-kanrisha";
+import afterEffectsGuide from "@/content/guides/after-effects";
+import midjourneyGuide from "@/content/guides/midjourney";
+import boiler2Guide from "@/content/guides/boiler-2";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -185,7 +188,10 @@ export const guides: readonly Guide[] = [
   kanriEiyoshiGuide,
   chintaiFudosanGuide,
   shihoshoshiGuide,
-  eiseiKanrishaGuide
+  eiseiKanrishaGuide,
+  afterEffectsGuide,
+  midjourneyGuide,
+  boiler2Guide
 ];
 
 export function guidePath(slug: string) {
