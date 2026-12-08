@@ -68,6 +68,8 @@ import eiseiKanrishaGuide from "@/content/guides/eisei-kanrisha";
 import afterEffectsGuide from "@/content/guides/after-effects";
 import midjourneyGuide from "@/content/guides/midjourney";
 import mappyPhotoGuide from "@/content/guides/mappy-photo";
+import mikimikiWebSchoolGuide from "@/content/guides/mikimiki-web-school";
+import kinocodeGuide from "@/content/guides/kinocode";
 import boiler2Guide from "@/content/guides/boiler-2";
 import { videos, type Video } from "@/lib/manapick";
 
@@ -193,7 +195,9 @@ export const guides: readonly Guide[] = [
   afterEffectsGuide,
   midjourneyGuide,
   boiler2Guide,
-  mappyPhotoGuide
+  mappyPhotoGuide,
+  mikimikiWebSchoolGuide,
+  kinocodeGuide
 ];
 
 export function guidePath(slug: string) {
