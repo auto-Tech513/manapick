@@ -2714,5 +2714,29 @@
    "name": "データアナリスト",
    "url": "https://career.manapick.app/career/data-analyst/"
   }
+ ],
+ "G1JzV95abC4": [
+  {
+   "site": "ai",
+   "slug": "deepl",
+   "name": "DeepL",
+   "url": "https://ai.manapick.app/tool/deepl/"
+  }
+ ],
+ "ZDMYP91TxWw": [
+  {
+   "site": "ai",
+   "slug": "zapier",
+   "name": "Zapier (AI)",
+   "url": "https://ai.manapick.app/tool/zapier/"
+  }
+ ],
+ "CZlZgRo0bZ4": [
+  {
+   "site": "ai",
+   "slug": "supabase",
+   "name": "Supabase",
+   "url": "https://ai.manapick.app/tool/supabase/"
+  }
  ]
 }
