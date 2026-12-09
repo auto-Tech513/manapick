@@ -115,6 +115,254 @@
           "label": "Amazonで見る"
         }
       ]
+    },
+    {
+      "label": "n8nで実現する 業務自動化AIエージェント開発",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784839991531%2F",
+      "note": "n8nの自動化入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784839991531%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4839991537?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "自動化"
+      ]
+    },
+    {
+      "label": "生成AIプロンプトエンジニアリング入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798181981%2F",
+      "note": "プロンプトの基本手法を学ぶ入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798181981%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798181986?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "プロンプト",
+        "Midjourney"
+      ]
+    },
+    {
+      "label": "動画生成AIデザイン洗練アイデア",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295208709%2F",
+      "note": "Firefly・Veo・Kling等の制作事例集",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295208709%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4295208701?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "画像生成",
+        "Kling AI",
+        "Runway",
+        "Google Veo",
+        "Adobe Firefly"
+      ]
+    },
+    {
+      "label": "画像・動画生成AI ComfyUI マスターガイド",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815628758%2F",
+      "note": "ComfyUIとStable Diffusionの実践書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784815628758%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4815628750?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Stable Diffusion",
+        "ComfyUI"
+      ]
+    },
+    {
+      "label": "Suno AIではじめる音楽生成AI入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798072913%2F",
+      "note": "Sunoの作詞・作曲入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798072913%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798072915?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Suno"
+      ]
+    },
+    {
+      "label": "Visual Studio Codeで学ぶ！GitHub Copilot入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295023944%2F",
+      "note": "VS CodeでのCopilot活用入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295023944%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4295023949?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "GitHub Copilot"
+      ]
+    },
+    {
+      "label": "知識ゼロからのHeyGenでAIアバターチューバーになる方法",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798074405%2F",
+      "note": "HeyGenのアバター制作入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798074405%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798074403?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "HeyGen"
+      ]
+    },
+    {
+      "label": "Notion AIハック",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798183169%2F",
+      "note": "Notion AIの活用アイデア集",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798183169%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798183164?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Notion AI"
+      ]
+    },
+    {
+      "label": "業務に組み込むためのローカルLLM入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297160616%2F",
+      "note": "Ollamaの環境構築と活用入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297160616%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4297160617?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Ollama"
+      ]
+    },
+    {
+      "label": "ディープラーニングG検定公式テキスト 第3版",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798184814%2F",
+      "note": "G検定の公式テキスト",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798184814%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798184810?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "AI資格"
+      ]
+    },
+    {
+      "label": "デザインの学校 これからはじめるFigmaの本",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297150297%2F",
+      "note": "Figmaの基本を学ぶ入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297150297%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4297150298?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Figma(Figma AI)"
+      ]
     }
   ],
   "prog": [
@@ -630,6 +878,116 @@
           "url": "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B1%E5%8F%B0%E3%81%A7%E3%83%90%E3%82%BA%E3%83%AA%E5%8B%95%E7%94%BB%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%BE%E3%81%99!&tag=saunastampral-22",
           "label": "Amazonで見る"
         }
+      ]
+    },
+    {
+      "label": "スマホではじめる ショート動画編集入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297157333%2F",
+      "note": "スマホのショート動画編集入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297157333%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4297157330?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "CapCut"
+      ]
+    },
+    {
+      "label": "After Effects パーフェクトガイド",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297143053%2F",
+      "note": "After Effectsの操作解説書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297143053%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4297143054?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "After Effects"
+      ]
+    },
+    {
+      "label": "Adobe Expressスタートブック",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297144968%2F",
+      "note": "Adobe Expressの入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297144968%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4297144964?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "デザイン"
+      ]
+    },
+    {
+      "label": "色彩検定公式テキスト 2級編",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784909928047%2F",
+      "note": "色彩検定2級の公式テキスト",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784909928047%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4909928049?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "色彩検定"
+      ]
+    },
+    {
+      "label": "HTML&CSS Webデザイン 現場レベルのコーディング・スキルが身につく実践入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297146436%2F",
+      "note": "Web制作の実践入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784297146436%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4297146436?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "Webクリエイター能力認定試験"
       ]
     }
   ],
@@ -1827,6 +2185,138 @@
           "label": "Amazonで見る"
         }
       ]
+    },
+    {
+      "label": "ディープラーニングG検定公式テキスト 第3版",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798184814%2F",
+      "note": "G検定の公式テキスト",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784798184814%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4798184810?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "AI検定"
+      ]
+    },
+    {
+      "label": "2027年度版 司法書士 パーフェクト過去問題集 2 択一式 民法〈物権・担保物権〉",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784847154423%2F",
+      "note": "司法書士の民法過去問題集",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784847154423%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4847154428?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "司法書士"
+      ]
+    },
+    {
+      "label": "医療事務 診療報酬請求事務-医科 練習問題集 第3版",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300101308%2F",
+      "note": "医療事務の練習問題集",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300101308%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300101302?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "医療事務"
+      ]
+    },
+    {
+      "label": "2026年度版 スッキリわかる 第1種衛生管理者 テキスト&問題集",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121269%2F",
+      "note": "第1種衛生管理者のテキスト＆問題集",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300121269%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300121265?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "衛生管理者"
+      ]
+    },
+    {
+      "label": "測量士補 超速マスター",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300112595%2F",
+      "note": "測量士補のテキスト＆問題集",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784300112595%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4300112592?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "測量士補"
+      ]
+    },
+    {
+      "label": "著作権法入門",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784885261022%2F",
+      "note": "文化庁編著の著作権法入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784885261022%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4885261023?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "著作権"
+      ]
     }
   ],
   "kaikei": [
@@ -2060,6 +2550,52 @@
       ],
       "subs": [
         "NISA"
+      ]
+    },
+    {
+      "label": "マンガと図解でよくわかる新NISA＆iDeCo＆ふるさと納税 増補改訂3版",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295025771%2F",
+      "note": "新NISAとiDeCoの入門書",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784295025771%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4295025771?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "投資",
+        "iDeCo",
+        "ふるさと納税"
+      ]
+    },
+    {
+      "label": "夢をかなえる わたしの家計ノート2027",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784074640300%2F",
+      "note": "書き込む家計ノート（2027年版）",
+      "kind": "book",
+      "store": "rakuten",
+      "links": [
+        {
+          "store": "rakuten",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/54a3df97.7b517783.54a3df98.4a5688eb/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F9784074640300%2F",
+          "label": "楽天ブックスで見る"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.co.jp/dp/4074640309?tag=saunastampral-22",
+          "label": "Amazonで見る"
+        }
+      ],
+      "subs": [
+        "家計"
       ]
     }
   ]
