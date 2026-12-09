@@ -72,6 +72,11 @@ import mikimikiWebSchoolGuide from "@/content/guides/mikimiki-web-school";
 import kinocodeGuide from "@/content/guides/kinocode";
 import pivotGuide from "@/content/guides/pivot";
 import aiDeSaboroGuide from "@/content/guides/ai-de-saboro";
+import sapuGuide from "@/content/guides/sapu";
+import dougaHenshuGuide from "@/content/guides/douga-henshu-no-nakanohito";
+import youthfulGuide from "@/content/guides/youthful";
+import hayatasuGuide from "@/content/guides/hayatasu";
+import sakuradaGuide from "@/content/guides/sakurada";
 import boiler2Guide from "@/content/guides/boiler-2";
 import { videos, type Video } from "@/lib/manapick";
 
@@ -201,7 +206,12 @@ export const guides: readonly Guide[] = [
   mikimikiWebSchoolGuide,
   kinocodeGuide,
   pivotGuide,
-  aiDeSaboroGuide
+  aiDeSaboroGuide,
+  sapuGuide,
+  dougaHenshuGuide,
+  youthfulGuide,
+  hayatasuGuide,
+  sakuradaGuide
 ];
 
 export function guidePath(slug: string) {
