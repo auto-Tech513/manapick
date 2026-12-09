@@ -27,6 +27,8 @@ const staticRoutes = [
   "/research/youtube-learning-data/",
   "/faq/",
   "/glossary/",
+  "/glossary/cards/",
+  "/quiz/",
   "/about-score/",
   "/operator/",
   "/affiliate/",

@@ -102,6 +102,21 @@ export default function GlossaryPage() {
           ))}
         </div>
       </section>
+      <section className="knowledge-section" aria-labelledby="glossary-study-title">
+        <h2 id="glossary-study-title">用語を覚える・確認する</h2>
+        <div className="glossary-grid">
+          <article className="glossary-card">
+            <h3>用語クイズ</h3>
+            <p>定義を読んで正しい用語を当てる4択クイズです。分類ごとに5問ずつ、毎回ランダムに出題されます。</p>
+            <Link href="/quiz/">用語クイズへ</Link>
+          </article>
+          <article className="glossary-card">
+            <h3>用語フラッシュカード</h3>
+            <p>カードをめくって意味を確認し、「覚えた」「まだ」で仕分ける暗記用のページです。覚えた記録はこの端末に保存されます。</p>
+            <Link href="/glossary/cards/">フラッシュカードへ</Link>
+          </article>
+        </div>
+      </section>
       <PrBand page="/glossary/" placement="glossary-band" />
     </main>
   );
