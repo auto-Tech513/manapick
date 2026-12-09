@@ -81,6 +81,40 @@ import boiler2Guide from "@/content/guides/boiler-2";
 import sunoGuide from "@/content/guides/suno";
 import wordGuide from "@/content/guides/word";
 import codexGuide from "@/content/guides/codex";
+import kozarieTakkenGuide from "@/content/guides/kozarie-takken";
+import hikariAiGuide from "@/content/guides/hikari-ai";
+import tanadaTakkenGuide from "@/content/guides/tanada-takken";
+import aiDaigakuGuide from "@/content/guides/ai-daigaku";
+import keitoGuide from "@/content/guides/keito";
+import iketomoGuide from "@/content/guides/iketomo";
+import satoSumahoAiGuide from "@/content/guides/sato-sumaho-ai";
+import sakiInstaGuide from "@/content/guides/saki-insta";
+import ryogakuchoGuide from "@/content/guides/ryogakucho";
+import hondaFpGuide from "@/content/guides/honda-fp";
+import susanKihonGuide from "@/content/guides/susan-kihon";
+import programmingTutorialGuide from "@/content/guides/programming-tutorial";
+import agarootGyoseiGuide from "@/content/guides/agaroot-gyosei";
+import akoTakkenGuide from "@/content/guides/ako-takken";
+import takedaSharoshiGuide from "@/content/guides/takeda-sharoshi";
+import agarootSharoshiGuide from "@/content/guides/agaroot-sharoshi";
+import kikenbutsuGuide from "@/content/guides/kikenbutsu";
+import seitoSiidGuide from "@/content/guides/seito-siid";
+import sekachanGuide from "@/content/guides/sekachan";
+import webNoKamisamaGuide from "@/content/guides/web-no-kamisama";
+import sakiAiGuide from "@/content/guides/saki-ai";
+import zeroPcGuide from "@/content/guides/zero-pc";
+import koalaJijiGuide from "@/content/guides/koala-jiji";
+import mamedaFpGuide from "@/content/guides/mameda-fp";
+import manetokuBokiGuide from "@/content/guides/manetoku-boki";
+import konBokiGuide from "@/content/guides/kon-boki";
+import mierukaGuide from "@/content/guides/mieruka";
+import aiTaroGuide from "@/content/guides/ai-taro";
+import purumeriaGuide from "@/content/guides/purumeria";
+import katsudonGuide from "@/content/guides/katsudon";
+import gKenteiTaisakuGuide from "@/content/guides/g-kentei-taisaku";
+import dassenOjisanGuide from "@/content/guides/dassen-ojisan";
+import rekuoTakkenGuide from "@/content/guides/rekuo-takken";
+import tecchanKaigoGuide from "@/content/guides/tecchan-kaigo";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -217,7 +251,41 @@ export const guides: readonly Guide[] = [
   sakuradaGuide,
   sunoGuide,
   wordGuide,
-  codexGuide
+  codexGuide,
+  kozarieTakkenGuide,
+  hikariAiGuide,
+  tanadaTakkenGuide,
+  aiDaigakuGuide,
+  keitoGuide,
+  iketomoGuide,
+  satoSumahoAiGuide,
+  sakiInstaGuide,
+  ryogakuchoGuide,
+  hondaFpGuide,
+  susanKihonGuide,
+  programmingTutorialGuide,
+  agarootGyoseiGuide,
+  akoTakkenGuide,
+  takedaSharoshiGuide,
+  agarootSharoshiGuide,
+  kikenbutsuGuide,
+  seitoSiidGuide,
+  sekachanGuide,
+  webNoKamisamaGuide,
+  sakiAiGuide,
+  zeroPcGuide,
+  koalaJijiGuide,
+  mamedaFpGuide,
+  manetokuBokiGuide,
+  konBokiGuide,
+  mierukaGuide,
+  aiTaroGuide,
+  purumeriaGuide,
+  katsudonGuide,
+  gKenteiTaisakuGuide,
+  dassenOjisanGuide,
+  rekuoTakkenGuide,
+  tecchanKaigoGuide
 ];
 
 export function guidePath(slug: string) {
