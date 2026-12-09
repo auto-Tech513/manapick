@@ -78,6 +78,9 @@ import youthfulGuide from "@/content/guides/youthful";
 import hayatasuGuide from "@/content/guides/hayatasu";
 import sakuradaGuide from "@/content/guides/sakurada";
 import boiler2Guide from "@/content/guides/boiler-2";
+import sunoGuide from "@/content/guides/suno";
+import wordGuide from "@/content/guides/word";
+import codexGuide from "@/content/guides/codex";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -211,7 +214,10 @@ export const guides: readonly Guide[] = [
   dougaHenshuGuide,
   youthfulGuide,
   hayatasuGuide,
-  sakuradaGuide
+  sakuradaGuide,
+  sunoGuide,
+  wordGuide,
+  codexGuide
 ];
 
 export function guidePath(slug: string) {
