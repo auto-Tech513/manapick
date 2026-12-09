@@ -71,6 +71,7 @@ import mappyPhotoGuide from "@/content/guides/mappy-photo";
 import mikimikiWebSchoolGuide from "@/content/guides/mikimiki-web-school";
 import kinocodeGuide from "@/content/guides/kinocode";
 import pivotGuide from "@/content/guides/pivot";
+import aiDeSaboroGuide from "@/content/guides/ai-de-saboro";
 import boiler2Guide from "@/content/guides/boiler-2";
 import { videos, type Video } from "@/lib/manapick";
 
@@ -199,7 +200,8 @@ export const guides: readonly Guide[] = [
   mappyPhotoGuide,
   mikimikiWebSchoolGuide,
   kinocodeGuide,
-  pivotGuide
+  pivotGuide,
+  aiDeSaboroGuide
 ];
 
 export function guidePath(slug: string) {

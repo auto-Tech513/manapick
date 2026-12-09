@@ -10,5 +10,6 @@ export const channelFeatures: ChannelFeature[] = [
   { guideSlug: "mappy-photo", channel: "Mappy Photo", theme: "写真・動画編集" },
   { guideSlug: "mikimiki-web-school", channel: "mikimiki web スクール", theme: "AIツール・デザイン・SNS" },
   { guideSlug: "kinocode", channel: "キノコード / AI・プログラミング学習チャンネル", theme: "生成AI・プログラミング" },
-  { guideSlug: "pivot", channel: "PIVOT 公式チャンネル", theme: "ビジネススキル" }
+  { guideSlug: "pivot", channel: "PIVOT 公式チャンネル", theme: "ビジネススキル" },
+  { guideSlug: "ai-de-saboro", channel: "AIでサボろうチャンネル", theme: "AI自動化・効率化" }
 ];
