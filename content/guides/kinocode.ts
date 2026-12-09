@@ -101,6 +101,7 @@ const kinocodeGuide = {
     }
   ],
   relatedLinks: [
+    { label: "チャンネル特集の一覧", href: "/guide/channels/" },
     { label: "Pythonの動画一覧", href: "/genre/prog/Python/" },
     { label: "Claudeの動画一覧", href: "/genre/ai/Claude/" },
     { label: "生成AIロードマップ", href: "/guide/generative-ai/" },

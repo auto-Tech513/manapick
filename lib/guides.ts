@@ -70,6 +70,7 @@ import midjourneyGuide from "@/content/guides/midjourney";
 import mappyPhotoGuide from "@/content/guides/mappy-photo";
 import mikimikiWebSchoolGuide from "@/content/guides/mikimiki-web-school";
 import kinocodeGuide from "@/content/guides/kinocode";
+import pivotGuide from "@/content/guides/pivot";
 import boiler2Guide from "@/content/guides/boiler-2";
 import { videos, type Video } from "@/lib/manapick";
 
@@ -197,7 +198,8 @@ export const guides: readonly Guide[] = [
   boiler2Guide,
   mappyPhotoGuide,
   mikimikiWebSchoolGuide,
-  kinocodeGuide
+  kinocodeGuide,
+  pivotGuide
 ];
 
 export function guidePath(slug: string) {

@@ -16,6 +16,7 @@ const staticRoutes = [
   "/youtube-learning/",
   "/learn/",
   "/guide/",
+  "/guide/channels/",
   "/all/",
   "/start/",
   "/study-plan/",

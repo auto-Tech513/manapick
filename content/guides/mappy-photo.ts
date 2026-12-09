@@ -101,6 +101,7 @@ const mappyPhotoGuide = {
     }
   ],
   relatedLinks: [
+    { label: "チャンネル特集の一覧", href: "/guide/channels/" },
     { label: "Premiere Proロードマップ", href: "/guide/premiere-pro/" },
     { label: "Premiere Proの動画一覧", href: "/genre/video/Premiere%20Pro/" },
     { label: "動画編集ガイド", href: "/guide/video-editing/" },

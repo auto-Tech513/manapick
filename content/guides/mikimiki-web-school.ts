@@ -114,6 +114,7 @@ const mikimikiWebSchoolGuide = {
     }
   ],
   relatedLinks: [
+    { label: "チャンネル特集の一覧", href: "/guide/channels/" },
     { label: "ChatGPTの動画一覧", href: "/genre/ai/ChatGPT/" },
     { label: "Geminiの動画一覧", href: "/genre/ai/Gemini/" },
     { label: "生成AIロードマップ", href: "/guide/generative-ai/" },

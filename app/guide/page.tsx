@@ -104,6 +104,17 @@ export default function GuideIndexPage() {
           </Link>
         ))}
       </section>
+      <section className="guide-index-list" aria-label="チャンネル特集">
+        <Link href="/guide/channels/">
+          <span className="guide-index-number">特</span>
+          <span className="guide-index-copy">
+            <small>シリーズで学ぶ</small>
+            <strong><Phrase>チャンネル特集</Phrase></strong>
+            <span>掲載本数の多いチャンネルを、見る順番つきで特集しています。</span>
+          </span>
+          <span className="guide-index-arrow" aria-hidden="true">→</span>
+        </Link>
+      </section>
       <PrBand page="/guide/" placement="guide-index-band" />
     </main>
   );
