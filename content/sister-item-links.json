@@ -2738,5 +2738,13 @@
    "name": "Supabase",
    "url": "https://ai.manapick.app/tool/supabase/"
   }
+ ],
+ "aJtrwyfJSTo": [
+  {
+   "site": "ai",
+   "slug": "zapier",
+   "name": "Zapier (AI)",
+   "url": "https://ai.manapick.app/tool/zapier/"
+  }
  ]
 }

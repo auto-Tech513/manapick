@@ -4,14 +4,14 @@
 > 動画はYouTube上で公開されているものを掲載し、YouTubeへのリンクまたはYouTube公式プレーヤーで紹介します。ダウンロードや再配布は扱いません。
 
 ## 公開中の10ジャンル
-- [生成AI（237本）](https://manapick.app/genre/ai/)
-- [プログラミング・IT（74本）](https://manapick.app/genre/prog/)
+- [生成AI（238本）](https://manapick.app/genre/ai/)
+- [プログラミング・IT（75本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
 - [データ分析・DX（46本）](https://manapick.app/genre/data/)
 - [Webマーケ・SNS運用（46本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（44本）](https://manapick.app/genre/biz/)
-- [資格・検定（257本）](https://manapick.app/genre/shikaku/)
+- [資格・検定（258本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（70本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（40本）](https://manapick.app/genre/money/)
 
@@ -39,7 +39,7 @@
 - [2026-12-04 Google Meetハードウェアのホーム画面アジェンダが刷新、離れた場所からの視認性や会議室の即時予約機能が向上](https://manapick.app/news/2026-12-04-redesigned-homepage-agenda-for-google-meet-hardware-de-ff51c8bb5c/): 出典 Google Workspace Updates
 
 ## ジャンル別AEOインデックス
-### 生成AI（237本）
+### 生成AI（238本）
 - [ジャンルページ](https://manapick.app/genre/ai/)
 - [ガイド](https://manapick.app/guide/generative-ai/)
 - 主なトピック: AI資格 / Adobe Firefly / Bolt.new / ChatGPT / Claude / Cline / ComfyUI / Copilot / Cursor / DeepL / DeepSeek / ElevenLabs / Figma(Figma AI) / Gamma / Gemini / Gemma / GitHub Copilot / Google AI Mode / Google AI Studio / Google Veo / Google翻訳 / Grok / Hailuo AI / HeyGen / Kling AI / LM Studio / Lovable / Manus / Midjourney / Notion AI / Notta / Ollama / OpenAI Codex / OpenClaw / Perplexity / PixVerse / Qwen / Replit Agent / Runway / Siri AI / Stable Diffusion / Suno / Supabase / VOICEVOX / Vrew / Zapier / プロンプト / 画像生成 / 自動化
@@ -54,7 +54,7 @@
 4. 【完全版】Googleの最強AIツールGeminiの使い方徹底解説【初心者必見】（生成AI / Gemini / 33/35 / 31分 / publishedAt=2026-03-11T11:15:03Z） https://manapick.app/video/SfCNwzANbUY/
 5. 【初心者向け】Claudeで何ができる？概要がわかる完全入門／Claude Code／Claude Cowork【使い方・ChatGPTとの違いを解説】（生成AI / Claude / 33/35 / 32分 / publishedAt=2026-04-27T09:30:02Z） https://manapick.app/video/umTYQ1LKvVI/
 
-### プログラミング・IT（74本）
+### プログラミング・IT（75本）
 - [ジャンルページ](https://manapick.app/genre/prog/)
 - [ガイド](https://manapick.app/guide/python/)
 - 主なトピック: AWS認定 クラウドプラクティショナー / AWS認定 ソリューションアーキテクト / Git / Java / JavaScript / Python / Python3エンジニア認定基礎試験 / SQL / Web開発 / インフラ / 基本情報技術者 / 情報セキュリティマネジメント試験
@@ -144,7 +144,7 @@
 4. 【強い組織の資料作成はここが違う】ビジネスはアウトプットが9割 資料作成は「スキルの総合格闘技」だ／AI時代だからこそ言語化･アウトプットが重要／成果を生むパワポ術「キメヘン」「QAR」とは？（Office・資料作成 / 資料作成 / 31/35 / 45分 / publishedAt=2025-01-15T00:00:00Z） https://manapick.app/video/Xp48lPTmwvU/
 5. 会議の進行役が実は超重要なワケ。大事な5つの力とは？（Office・資料作成 / 会議 / 31/35 / 12分 / publishedAt=2026-03-14） https://manapick.app/video/k46xiy6mVOY/
 
-### 資格・検定（257本）
+### 資格・検定（258本）
 - [ジャンルページ](https://manapick.app/genre/shikaku/)
 - [ガイド](https://manapick.app/guide/certification/)
 - 主なトピック: AI検定 / CCNA / G検定 / IT / ITパスポート / MOS / PMP / ケアマネジャー / ネイリスト / ビジネス実務法務検定試験 / 二級ボイラー技士 / 介護福祉士 / 介護職員初任者研修 / 保育士 / 医療事務 / 危険物乙4 / 司法書士 / 国家公務員採用一般職試験 / 基本情報技術者 / 宅建 / 日商PC検定 / 日本漢字能力検定 / 歯科衛生士 / 測量士補 / 生成AIパスポート / 登録販売者 / 看護師 / 社会福祉士 / 社労士 / 秘書検定 / 第二種電気工事士 / 管理栄養士 / 管理業務主任者 / 著作権 / 薬剤師 / 行政書士 / 衛生管理者 / 調理師 / 賃貸不動産経営管理士 / 電験三種 / 食生活アドバイザー
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画943本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画946本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
