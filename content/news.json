@@ -1,5 +1,133 @@
 [
   {
+    "id": "2026-12-10-gemini-notebook-usage-metrics-admin-reports",
+    "headline": "Gemini Notebookの利用状況を管理コンソールで確認可能に、組織・個人単位の利用量を可視化",
+    "description": "Google Workspaceの管理者は、管理コンソールのGeminiレポートでGemini Notebookの利用状況を確認できるようになりました。組織単位と個人単位の2つの見方で要約や生成の回数と利用者数を把握でき、導入の広がりや研修の必要な現場を見つける助けになります。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "publishedAt": "2026-12-10",
+    "lastChecked": "2026-12-10",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+    "whyCare": "社内でGemini Notebookを導入・推進する立場の人にとって、誰がどれだけ使っているかを数字で把握できることは、導入効果の説明や追加研修の計画に直結します。利用の広がりが見えれば、定着していない部署への声かけや、使いこなしている人の事例共有といった次の手も決めやすくなります。",
+    "facts": [
+      "管理コンソールのGeminiレポートに、Gemini Notebookの利用状況メトリクスが追加された。",
+      "組織単位の見方では「Gemini usage per interaction」表で、Gemini Notebookでの要約・生成の回数とユニークユーザー数を、日付範囲・組織単位（OU）・グループで絞り込んで確認できる。",
+      "個人単位の見方では「Gemini app usage by user」表で、他のWorkspaceアプリと並べて個人のGemini Notebookの利用状況を確認でき、表や生データをエクスポートできる。",
+      "Admin SDK Reports API（gemini_in_workspace_apps）やBigQueryのログ出力を使えば、チャット応答の生成・ソースガイドの生成・Studio成果物の生成・ソース探索などの利用イベントをプログラム的に分析できる。",
+      "管理コンソールの「生成AI ＞ Geminiレポート ＞ 組織単位の利用状況と個人単位の利用状況」で既定で利用でき、エンドユーザー向けの設定はない。GeminiレポートにアクセスできるすべてのGoogle Workspace顧客が対象で、Rapid ReleaseとScheduled Releaseの両方で提供が始まっている。"
+    ],
+    "sections": [
+      {
+        "heading": "管理コンソールのGeminiレポートにNotebookの利用状況が追加",
+        "paragraphs": [
+          "Googleは2026年12月9日、Google Workspaceの管理コンソールにあるGeminiレポートで、Gemini Notebookの利用状況メトリクスを確認できるようにしたと発表しました。これまで監査ログで利用の記録は確認できましたが、今回の更新で組織全体と個人単位の利用の広がりが、数値として見られるようになります。",
+          "管理者が導入状況を把握する材料が増えることで、Gemini Notebookが現場でどれだけ使われているかを、感覚ではなく利用データで説明できるようになります。導入の初期段階では「使われているか」、定着段階では「どこで伸びているか」を見る用途が想定されています。"
+        ]
+      },
+      {
+        "heading": "組織単位と個人単位、2つの見方",
+        "paragraphs": [
+          "組織単位の見方では、Geminiレポート内の「Gemini usage per interaction」表で、Gemini Notebookで内容を要約したり生成したりした回数と、その利用者の数を確認できます。日付範囲や組織単位（OU）、グループで絞り込めるため、部署ごとの導入の進み具合を比べることもできます。",
+          "個人単位の見方では、「Gemini app usage by user」表で、Gemini Notebookの利用状況を他のWorkspaceアプリと並べて確認できます。表や生データをエクスポートできるため、利用が進んでいるチームの把握や、追加の導入支援・研修が必要な利用者の特定に使うことができます。"
+        ]
+      },
+      {
+        "heading": "APIとBigQueryでも分析可能",
+        "paragraphs": [
+          "プログラムで分析したい場合は、Admin SDK Reports API（gemini_in_workspace_apps）やBigQueryのログ出力を使うことができます。記録される利用イベントには、問い合わせへのチャット応答の生成、アップロードした資料に対するソースガイドの生成、資料をもとにしたStudio成果物の生成、ソース候補の探索などがあります。",
+          "なお、アップロードした資料からノートブックガイドを生成するイベントは、事前の裏側の処理として記録され、アクティブな利用の合計には数えられないと説明されています。利用数の見方を決めるときは、この区別を押さえておくと、数字の読み違いを防げます。"
+        ]
+      },
+      {
+        "heading": "利用開始の手順と対象",
+        "paragraphs": [
+          "管理者は、管理コンソールの「生成AI ＞ Geminiレポート ＞ 組織単位の利用状況と個人単位の利用状況」から、既定で利用状況を確認できます。エンドユーザー側の設定はなく、管理者だけが見る機能です。",
+          "対象は、AdminコンソールでGeminiレポートにアクセスできるすべてのGoogle Workspace顧客で、Rapid ReleaseとScheduled Releaseの両方のドメインで提供が始まっています。利用状況の確認方法の詳細は、Google Workspace管理者ヘルプのGemini利用状況のページで案内されています。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "オフィススキルガイド",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-deepmind-ai-for-the-planet-demo-day",
+    "headline": "Google DeepMind「AI for the Planet」デモデー、16チームが気候・農業・保全の成果を披露",
+    "description": "Google DeepMindのアジア太平洋向けアクセラレーター「AI for the Planet」のデモデーがシンガポールで開かれ、16チームが12週間の成果を発表しました。AlphaFoldやGeminiなどを気候・農業・自然保全に使い、肥料削減や森林モニタリングなど現場で動く仕組みが紹介されています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "publishedAt": "2026-12-10",
+    "lastChecked": "2026-12-10",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
+    "whyCare": "AIの話題はチャットや画像生成に偏りがちですが、気候・農業・自然保全の現場でも、すでに実運用に入っている使い方が増えています。どのモデルが何の課題に使われ、どんな数字が出ているかを知ることは、自分の仕事や学習でAIを使う場面を広げる手がかりになります。",
+    "facts": [
+      "初回のアジア太平洋Google DeepMind Accelerator「AI for the Planet」に参加した16チームが、12週間のプログラムの成果をシンガポールでのデモデーで発表した。",
+      "参加チームはAlphaFold、AlphaEarth Foundations、WeatherNext 3、AnthroKrishi、Perch、Geminiなどを使い、16チームすべてが現場での試験運用か本番運用に進んでいる。",
+      "Living Roots（タイ、インドとインドネシアで展開）は、生物由来の肥料代替により窒素使用量を30%削減し、米・トウモロコシ・ブドウの収量を20〜30%増やした。1,000エーカーを超える小規模農家に展開している。",
+      "Edufarmers（インドネシア）の無料AI農業相談「Pak Dayat」は、WhatsApp・LINE・Zalo・Androidで1日3万件を超える助言メッセージを送り、9万を超える小規模農家に届いている。西ジャワの40村（1万8,200人の農家）で収穫後の野焼きを止めた。",
+      "Kumi Analytics（シンガポール）は、国レベルの土地被覆地図を数週間ではなく数秒で作成し、バングラデシュの全国地図を作成してCOP31での発表に選ばれた。",
+      "Climitra Carbon（インド）は、バイオ炭の月産を2026年6月以降ほぼ50倍に拡大し、1,250トンを超えるCO2を固定、3州で100を超える地方雇用を創出した。TelePIX（韓国）は5か所のパイロットで海岸線の精度90%超、800 Trust（ニュージーランド）はPerchを使った森林センサーを50台展開し、100台の受注残がある。"
+    ],
+    "sections": [
+      {
+        "heading": "16チームがデモデーで成果を発表",
+        "paragraphs": [
+          "Google DeepMindは2026年12月10日、アジア太平洋地域の初回アクセラレーター「AI for the Planet」に参加した16のスタートアップ、非営利団体、研究チームが、シンガポールでのデモデーで12週間の成果を共有したと発表しました。デモデーはオンラインでも配信されています。",
+          "参加チームは、Google DeepMindの研究者からの助言と、AlphaFold、AlphaEarth Foundations、WeatherNext 3、AnthroKrishi、Perch、Geminiなどのモデルを使い、気候・農業・保全の課題に取り組みました。16チームすべてが、すでに現場での試験運用か本番運用に進んでいると紹介されています。"
+        ]
+      },
+      {
+        "heading": "農業：肥料と相談の現場",
+        "paragraphs": [
+          "Living Roots（タイ、インドとインドネシアで展開）は、輸入に頼る合成肥料を減らすため、AlphaFoldやWeatherNext 3、AnthroKrishi、Geminiを使って生物由来の代替品を設計しています。1,000エーカーを超える小規模農家に展開し、窒素使用量を30%削減しながら、米・トウモロコシ・ブドウの収量を20〜30%増やしました。新しい樹木作物の開発も、従来の8か月ではなく2か月で始められたと紹介されています。",
+          "Edufarmers（インドネシア）の無料AI農業相談「Pak Dayat」は、WhatsApp、LINE、Zalo、Androidで、農家からの音声メモや作物の写真を受け取り、害虫の診断や7日先の天気予報と助言を返します。1日3万件を超える助言メッセージを送り、9万を超える小規模農家に届いています。西ジャワの40村（1万8,200人の農家）では収穫後の野焼きを止め、地域の大気汚染の削減につながったと紹介されています。"
+        ]
+      },
+      {
+        "heading": "土地と海：地図と森林・海岸",
+        "paragraphs": [
+          "Kumi Analytics（シンガポール）は、衛星による土地被覆や森林の地図作成に、AlphaEarth FoundationsとGeminiを使っています。政府や保全団体が従来は数週間待っていた国レベルの地図を、数秒で作成できると紹介されています。プログラム期間中にはバングラデシュの全国土地被覆地図を作成し、トルコで開かれるCOP31での発表に選ばれました。",
+          "TelePIX（韓国）は、雲に覆われやすい海岸のマングローブ林を、Google Earth Engine、AlphaEarth Foundations、Geminiで毎月監視し、衛星データを平易な言葉の警報に変えています。5か所のパイロットで海岸線の精度90%超を達成しました。800 Trust（ニュージーランド）は、GoogleのPerchを使った太陽光発電のセンサーで森林の音を常時聴き、絶滅危惧種の鳥や侵入捕食者を検出しています。すでに50台を自治体と展開し、ニュージーランド環境保全局から100台の受注残があります。"
+        ]
+      },
+      {
+        "heading": "炭素と雇用：バイオ炭の事例",
+        "paragraphs": [
+          "Climitra Carbon（インド）は、インドの草原を覆う侵入性の低木を、AlphaEarth Foundations、Google Earth Engine、Geminiで宇宙から確認しながら除去し、除去した雑草をバイオ炭に変えて、インドの大手鉄鋼メーカーで化石石炭の代替にしています。2026年6月以降、バイオ炭の月産はほぼ50倍に拡大し、1,250トンを超えるCO2を固定、グジャラート州森林局と連携して3州で100を超える地方雇用を創出しました。",
+          "16チームの事例は、研究室での成果だけではなく、地域の創業者や科学者、保全団体が自分たちの課題にAIの道具を当てはめたときに、現場の数字として表れることを示しています。デモデーでは16チームすべての発表を見ることができます。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-take-notes-for-me-and-meeting-transcripts-in-google-me-15df94166f",
     "headline": "Google Meetのメモ代行・文字起こし機能が25言語に対応拡大、タイ語やアラビア語など17言語を追加",
     "description": "Googleは、Google Meetにおけるメモ自動作成機能「Take notes for me」、文字起こし、録画字幕生成の対応言語を従来の8言語から25言語へ拡大すると発表しました。アラビア語やタイ語、インドネシア語など新たに17の言語および地域変種が追加され、グローバルなオンライン会議での利便性が向上します。",

@@ -5,7 +5,23 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Gemini Notebookの利用状況を管理コンソールで確認可能に、組織・個人単位の利用量を可視化</title>
+      <link>https://manapick.app/news/2026-12-10-gemini-notebook-usage-metrics-admin-reports/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-10-gemini-notebook-usage-metrics-admin-reports/</guid>
+      <description>Google Workspaceの管理者は、管理コンソールのGeminiレポートでGemini Notebookの利用状況を確認できるようになりました。組織単位と個人単位の2つの見方で要約や生成の回数と利用者数を把握でき、導入の広がりや研修の必要な現場を見つける助けになります。</description>
+      <category>生成AI</category>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google DeepMind「AI for the Planet」デモデー、16チームが気候・農業・保全の成果を披露</title>
+      <link>https://manapick.app/news/2026-12-10-deepmind-ai-for-the-planet-demo-day/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-10-deepmind-ai-for-the-planet-demo-day/</guid>
+      <description>Google DeepMindのアジア太平洋向けアクセラレーター「AI for the Planet」のデモデーがシンガポールで開かれ、16チームが12週間の成果を発表しました。AlphaFoldやGeminiなどを気候・農業・自然保全に使い、肥料削減や森林モニタリングなど現場で動く仕組みが紹介されています。</description>
+      <category>生成AI</category>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google Meetのメモ代行・文字起こし機能が25言語に対応拡大、タイ語やアラビア語など17言語を追加</title>
       <link>https://manapick.app/news/2026-12-09-take-notes-for-me-and-meeting-transcripts-in-google-me-15df94166f/</link>
