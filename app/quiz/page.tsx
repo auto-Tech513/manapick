@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import GlossaryQuiz from "@/components/GlossaryQuiz";
+import QuizQuestions from "@/components/QuizQuestions";
 import Phrase from "@/components/Phrase";
 import { glossaryTerms } from "@/content/glossary";
 import { absoluteUrl } from "@/lib/manapick";
@@ -70,6 +71,7 @@ export default function QuizPage() {
         </p>
       </section>
       <GlossaryQuiz />
+      <QuizQuestions />
       <section className="knowledge-section" aria-labelledby="quiz-more-title">
         <h2 id="quiz-more-title">復習のしかた</h2>
         <p>
