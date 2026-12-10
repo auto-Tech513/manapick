@@ -115,6 +115,9 @@ import gKenteiTaisakuGuide from "@/content/guides/g-kentei-taisaku";
 import dassenOjisanGuide from "@/content/guides/dassen-ojisan";
 import rekuoTakkenGuide from "@/content/guides/rekuo-takken";
 import tecchanKaigoGuide from "@/content/guides/tecchan-kaigo";
+import businessEnglishGuide from "@/content/guides/business-english";
+import webAdsGuide from "@/content/guides/web-ads";
+import youtubeThumbnailGuide from "@/content/guides/youtube-thumbnail";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -285,7 +288,10 @@ export const guides: readonly Guide[] = [
   gKenteiTaisakuGuide,
   dassenOjisanGuide,
   rekuoTakkenGuide,
-  tecchanKaigoGuide
+  tecchanKaigoGuide,
+  businessEnglishGuide,
+  webAdsGuide,
+  youtubeThumbnailGuide
 ];
 
 export function guidePath(slug: string) {
