@@ -1,35 +1,58 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import { glossaryGroups, shuffle } from "@/lib/glossary-study";
 import { sendGaEvent } from "@/lib/retention";
 
 const KNOWN_KEY = "manapick:glossary-known:v1";
+const KNOWN_EVENT = "manapick:glossary-known-change";
 
-function loadKnown(): string[] {
+function subscribeKnown(callback: () => void) {
+  window.addEventListener(KNOWN_EVENT, callback);
+  window.addEventListener("storage", callback);
+  return () => {
+    window.removeEventListener(KNOWN_EVENT, callback);
+    window.removeEventListener("storage", callback);
+  };
+}
+
+function readKnownSnapshot(): string {
   try {
-    const raw = window.localStorage.getItem(KNOWN_KEY);
-    const list: unknown = raw ? JSON.parse(raw) : [];
+    return window.localStorage.getItem(KNOWN_KEY) ?? "[]";
+  } catch {
+    return "[]";
+  }
+}
+
+function parseKnown(json: string): string[] {
+  try {
+    const list: unknown = JSON.parse(json);
     return Array.isArray(list) ? list.filter((item): item is string => typeof item === "string") : [];
   } catch {
     return [];
   }
 }
 
+function saveKnown(list: string[]) {
+  try {
+    window.localStorage.setItem(KNOWN_KEY, JSON.stringify(list));
+  } catch {
+    // 保存できない環境では画面上の記録だけで続ける
+  }
+  window.dispatchEvent(new Event(KNOWN_EVENT));
+}
+
 export default function FlashCards() {
   const groups = useMemo(() => glossaryGroups(10), []);
   const [groupKey, setGroupKey] = useState("all");
   const group = groups.find((item) => item.key === groupKey) ?? groups[0];
-  const [known, setKnown] = useState<string[]>([]);
+  const knownJson = useSyncExternalStore(subscribeKnown, readKnownSnapshot, () => "[]");
+  const known = useMemo(() => parseKnown(knownJson), [knownJson]);
   const [excludeKnown, setExcludeKnown] = useState(false);
   const [deck, setDeck] = useState(() => shuffle(groups[0].terms));
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
-
-  useEffect(() => {
-    setKnown(loadKnown());
-  }, []);
 
   const rebuild = (key: string, exclude: boolean, knownList: string[]) => {
     const target = groups.find((item) => item.key === key) ?? groups[0];
@@ -55,13 +78,7 @@ export default function FlashCards() {
   const mark = (remembered: boolean) => {
     if (!current) return;
     if (remembered && !known.includes(current.term)) {
-      const nextKnown = [...known, current.term];
-      setKnown(nextKnown);
-      try {
-        window.localStorage.setItem(KNOWN_KEY, JSON.stringify(nextKnown));
-      } catch {
-        // 保存できない環境では画面上の記録だけで続ける
-      }
+      saveKnown([...known, current.term]);
     }
     sendGaEvent("glossary_card_mark", { remembered, group: groupKey });
     setFlipped(false);
@@ -69,12 +86,12 @@ export default function FlashCards() {
   };
 
   const resetKnown = () => {
-    setKnown([]);
     try {
       window.localStorage.removeItem(KNOWN_KEY);
     } catch {
-      // 同上
+      // 保存できない環境では何もしない
     }
+    window.dispatchEvent(new Event(KNOWN_EVENT));
     rebuild(groupKey, false, []);
     setExcludeKnown(false);
   };
