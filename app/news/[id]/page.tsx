@@ -51,10 +51,18 @@ const NEWS_PR_GENRE: Record<string, string> = { ai: "ai", data: "data", work: "b
 const NEWS_PR_MAX = 4;
 const newsPrLinks = prLinksData as Record<string, GuidePrLink[]>;
 
+function dualLinkScore(item: GuidePrLink) {
+  const stores = new Set((item.links ?? []).map((link) => link.store));
+  return stores.has("amazon") && stores.has("rakuten") ? 1 : 0;
+}
+
 function NewsPrSection({ category }: { category: string }) {
   const genre = NEWS_PR_GENRE[category.split("|")[0]];
   const all = genre ? newsPrLinks[genre] ?? [] : [];
-  const items = all.slice(0, all.length >= NEWS_PR_MAX ? NEWS_PR_MAX : 2);
+  // Amazon・楽天の両ボタンを備えた教材を先に並べる（2026-12-10 収益強化：従来は配列順の先頭4件で、
+  // 単独リンクの教材が混ざり、表示4件中ボタンが片方しかないカードが出ていた）。
+  const dualFirst = [...all].sort((a, b) => dualLinkScore(b) - dualLinkScore(a));
+  const items = dualFirst.slice(0, all.length >= NEWS_PR_MAX ? NEWS_PR_MAX : 2);
   if (!genre || items.length === 0) return null;
   return (
     <section className="pr-band news-pr-section guide-pr-section" aria-labelledby="news-pr-title">
@@ -217,6 +225,10 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
             <p>{item.whyCare}</p>
           </section>
 
+          {/* PR 枠の前倒し（2026-12-10 収益強化）：従来は記事末（出典・関連の後）で到達率が低かったため、
+              既存の NewsPrSection をそのまま「学びとの関係」の直後へ移した。新規の見た目は作っていない */}
+          <NewsPrSection category={item.category} />
+
           {item.sections.map((section, index) => (
             <Fragment key={section.heading}>
               <FoldSection className="news-detail-fold" titleId={`news-section-${index + 1}`} title={section.heading}>
@@ -256,8 +268,6 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
           </section>
         </aside>
       </div>
-
-      <NewsPrSection category={item.category} />
 
       {related.length ? (
         <section className="news-related" aria-labelledby="news-related-title">
