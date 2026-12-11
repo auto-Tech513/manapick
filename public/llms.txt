@@ -6,13 +6,13 @@
 ## 公開中の10ジャンル
 - [生成AI（238本）](https://manapick.app/genre/ai/)
 - [プログラミング・IT（75本）](https://manapick.app/genre/prog/)
-- [動画編集・クリエイティブ（69本）](https://manapick.app/genre/video/)
+- [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
 - [データ分析・DX（46本）](https://manapick.app/genre/data/)
 - [Webマーケ・SNS運用（46本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（44本）](https://manapick.app/genre/biz/)
-- [資格・検定（258本）](https://manapick.app/genre/shikaku/)
-- [会計・経営系資格（70本）](https://manapick.app/genre/kaikei/)
+- [資格・検定（259本）](https://manapick.app/genre/shikaku/)
+- [会計・経営系資格（71本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（40本）](https://manapick.app/genre/money/)
 
 ## 採点方法
@@ -69,7 +69,7 @@
 4. 0から学ぶGit/GitHub！初心者でもこの動画でAI時代に必須なGit/GitHubを理解できます！（プログラミング・IT / Git / 31/35 / 33分 / publishedAt=2026-07-12T09:00:05Z） https://manapick.app/video/Zk-INRORkFo/
 5. 【2026年春最新】Claude Code(クロードコード)を使うなら知っておきたいGitHub超入門｜しくみ・導入・使い方をやさしく解説！（プログラミング・IT / Git / 31/35 / 23分 / publishedAt=2026-05-03T09:06:05Z） https://manapick.app/video/a_ETr9zrkQg/
 
-### 動画編集・クリエイティブ（69本）
+### 動画編集・クリエイティブ（70本）
 - [ジャンルページ](https://manapick.app/genre/video/)
 - [ガイド](https://manapick.app/guide/video-editing/)
 - 主なトピック: After Effects / CapCut / DaVinci / Premiere Pro / Webクリエイター能力認定試験 / デザイン / 色彩検定
@@ -144,7 +144,7 @@
 4. 【強い組織の資料作成はここが違う】ビジネスはアウトプットが9割 資料作成は「スキルの総合格闘技」だ／AI時代だからこそ言語化･アウトプットが重要／成果を生むパワポ術「キメヘン」「QAR」とは？（Office・資料作成 / 資料作成 / 31/35 / 45分 / publishedAt=2025-01-15T00:00:00Z） https://manapick.app/video/Xp48lPTmwvU/
 5. 会議の進行役が実は超重要なワケ。大事な5つの力とは？（Office・資料作成 / 会議 / 31/35 / 12分 / publishedAt=2026-03-14） https://manapick.app/video/k46xiy6mVOY/
 
-### 資格・検定（258本）
+### 資格・検定（259本）
 - [ジャンルページ](https://manapick.app/genre/shikaku/)
 - [ガイド](https://manapick.app/guide/certification/)
 - 主なトピック: AI検定 / CCNA / G検定 / IT / ITパスポート / MOS / PMP / ケアマネジャー / ネイリスト / ビジネス実務法務検定試験 / 二級ボイラー技士 / 介護福祉士 / 介護職員初任者研修 / 保育士 / 医療事務 / 危険物乙4 / 司法書士 / 国家公務員採用一般職試験 / 基本情報技術者 / 宅建 / 日商PC検定 / 日本漢字能力検定 / 歯科衛生士 / 測量士補 / 生成AIパスポート / 登録販売者 / 看護師 / 社会福祉士 / 社労士 / 秘書検定 / 第二種電気工事士 / 管理栄養士 / 管理業務主任者 / 著作権 / 薬剤師 / 行政書士 / 衛生管理者 / 調理師 / 賃貸不動産経営管理士 / 電験三種 / 食生活アドバイザー
@@ -159,7 +159,7 @@
 4. 【CCNA 200-301】CCNA 認定 出題範囲の総まとめ｜6分野を例題つきで解説（v1.1）（資格・検定 / CCNA / 32/35 / 16分 / publishedAt=2026-10-28T11:00:19Z） https://manapick.app/video/IQGI_Zjzbhs/
 5. 会社を守るために知っておくべき労働条件の基礎（資格・検定 / 社労士 / 32/35 / 26分 / publishedAt=2026-11-01T09:39:16Z） https://manapick.app/video/KctXjEWLvVA/
 
-### 会計・経営系資格（70本）
+### 会計・経営系資格（71本）
 - [ジャンルページ](https://manapick.app/genre/kaikei/)
 - [ガイド](https://manapick.app/guide/bookkeeping/)
 - 主なトピック: FP / USCPA / ビジネス会計検定試験 / 中小企業診断士 / 公認会計士 / 税理士 / 簿記
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画946本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画949本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)

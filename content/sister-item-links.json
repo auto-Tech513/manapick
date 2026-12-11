@@ -2746,5 +2746,29 @@
    "name": "Zapier (AI)",
    "url": "https://ai.manapick.app/tool/zapier/"
   }
+ ],
+ "scrpDXab9c0": [
+  {
+   "site": "license",
+   "slug": "eisei-kanri-1",
+   "name": "衛生管理者（第一種）",
+   "url": "https://license.manapick.app/license/eisei-kanri-1/"
+  }
+ ],
+ "qQ4IjOSwxpQ": [
+  {
+   "site": "license",
+   "slug": "biz-accounting-3",
+   "name": "ビジネス会計検定3級",
+   "url": "https://license.manapick.app/license/biz-accounting-3/"
+  }
+ ],
+ "DbrYHwRTVRc": [
+  {
+   "site": "license",
+   "slug": "shikisai-3",
+   "name": "色彩検定 3級",
+   "url": "https://license.manapick.app/license/shikisai-3/"
+  }
  ]
 }
