@@ -86,7 +86,8 @@ relatedLinks: [
 { label: "社労士の動画一覧", href: "/genre/shikaku/%E7%A4%BE%E5%8A%B4%E5%A3%AB/"},
 { label: "資格ロードマップ", href: "/guide/certification/"},
 { label: "社労士の難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/sharoshi/"},
-{ label: "労働基準法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/labor-standards-act/" }
+{ label: "労働基準法をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/labor-standards-act/" },
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
 ]
 } as const;
 

@@ -89,7 +89,8 @@ const feGuide = {
   relatedLinks: [
     { label: "基本情報技術者の動画一覧", href: "/genre/shikaku/%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1%E6%8A%80%E8%A1%93%E8%80%85/" },
     { label: "ITパスポートのロードマップ", href: "/guide/it-passport/" },
-    { label: "資格ロードマップ", href: "/guide/certification/" }
+    { label: "資格ロードマップ", href: "/guide/certification/" },
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
   ]
 } as const;
 

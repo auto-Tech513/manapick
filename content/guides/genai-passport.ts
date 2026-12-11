@@ -81,7 +81,8 @@ faq: [
 relatedLinks: [
 { label: "生成AIパスポートの動画一覧", href: "/genre/shikaku/生成AIパスポート/"},
 { label: "G検定ロードマップ", href: "/guide/g-kentei/"},
-{ label: "生成AIロードマップ", href: "/guide/generative-ai/"}
+{ label: "生成AIロードマップ", href: "/guide/generative-ai/"},
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
 ]
 } as const;
 

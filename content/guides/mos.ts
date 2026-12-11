@@ -85,7 +85,8 @@ faq: [
 relatedLinks: [
 { label: "MOSの動画一覧", href: "/genre/shikaku/MOS/"},
 { label: "Excel基礎ロードマップ", href: "/guide/excel-basics/"},
-{ label: "資格ロードマップ", href: "/guide/certification/"}
+{ label: "資格ロードマップ", href: "/guide/certification/"},
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
 ]
 } as const;
 

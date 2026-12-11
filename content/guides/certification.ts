@@ -78,7 +78,9 @@ const certificationGuide = {
     { label: "社労士試験の動画一覧", href: "/genre/shikaku/%E7%A4%BE%E5%8A%B4%E5%A3%AB/" },
     { label: "会計資格ロードマップ", href: "/guide/bookkeeping/" },
     { label: "お金・投資ロードマップ", href: "/guide/money-basics/" },
-    { label: "Pythonロードマップ", href: "/guide/python/" }
+    { label: "Pythonロードマップ", href: "/guide/python/" },
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
+    { label: "勉強は何から始める？（テーマ別入口）", href: "/learn/benkyo-hajimekata/" },
   ]
 } as const;
 

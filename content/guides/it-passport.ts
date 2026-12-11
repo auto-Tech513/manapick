@@ -77,7 +77,9 @@ faq: [
 relatedLinks: [
 { label: "ITパスポートの動画一覧", href: "/genre/shikaku/IT%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88/"},
 { label: "資格ロードマップ", href: "/guide/certification/"},
-{ label: "ITパスポートの難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/it-passport/"}
+{ label: "ITパスポートの難易度・費用を調べる（manapick license）", href: "https://license.manapick.app/license/it-passport/"},
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
+    { label: "勉強は何から始める？（テーマ別入口）", href: "/learn/benkyo-hajimekata/" },
 ]
 } as const;
 

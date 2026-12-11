@@ -74,7 +74,8 @@ const officeSkillsGuide = {
   relatedLinks: [
     { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/" },
     { label: "生成AIロードマップ", href: "/guide/generative-ai/" },
-    { label: "動画編集ロードマップ", href: "/guide/video-editing/" }
+    { label: "動画編集ロードマップ", href: "/guide/video-editing/" },
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
   ]
 } as const;
 

@@ -78,7 +78,8 @@ faq: [
 relatedLinks: [
 { label: "英会話の動画一覧", href: "/genre/english/%E8%8B%B1%E4%BC%9A%E8%A9%B1/"},
 { label: "英語の独学ロードマップ", href: "/guide/english/"},
-{ label: "TOEICロードマップ", href: "/guide/toeic/"}
+{ label: "TOEICロードマップ", href: "/guide/toeic/"},
+    { label: "勉強は何から始める？（テーマ別入口）", href: "/learn/benkyo-hajimekata/" },
 ]
 } as const;
 

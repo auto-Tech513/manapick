@@ -74,7 +74,9 @@ const bookkeepingGuide = {
   relatedLinks: [
     { label: "お金・投資ロードマップ", href: "/guide/money-basics/" },
     { label: "資格ロードマップ", href: "/guide/certification/" },
-    { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/" }
+    { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/" },
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
+    { label: "勉強は何から始める？（テーマ別入口）", href: "/learn/benkyo-hajimekata/" },
   ]
 } as const;
 

@@ -120,7 +120,8 @@ const boki3PlanGuide = {
   relatedLinks: [
     { label: "会計独学ロードマップ（簿記3級から簿記2級・FPへ）", href: "/guide/bookkeeping/" },
     { label: "簿記2級ロードマップ", href: "/guide/boki2/" },
-    { label: "資格ロードマップ", href: "/guide/certification/" }
+    { label: "資格ロードマップ", href: "/guide/certification/" },
+    { label: "勉強は何から始める？（テーマ別入口）", href: "/learn/benkyo-hajimekata/" },
   ]
 } as const;
 

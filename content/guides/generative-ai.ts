@@ -144,7 +144,8 @@ const generativeAiGuide = {
     {
       label: "ジャンルの地図を見る",
       href: "/#genre-picker"
-    }
+    },
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
   ]
 } as const;
 

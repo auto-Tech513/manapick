@@ -75,7 +75,8 @@ const moneyBasicsGuide = {
     { label: "会計資格ロードマップ", href: "/guide/bookkeeping/" },
     { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/" },
     { label: "資格ロードマップ", href: "/guide/certification/" },
-{ label: "税金の決まり方をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/how-taxes-are-decided/" }
+{ label: "税金の決まり方をやさしく読む（manapick politics）", href: "https://politics.manapick.app/law/how-taxes-are-decided/" },
+    { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
 ]
 } as const;
 

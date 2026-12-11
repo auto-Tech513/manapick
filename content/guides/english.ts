@@ -131,7 +131,8 @@ const englishGuide = {
     {
       label: "ジャンルの地図を見る",
       href: "/#genre-picker"
-    }
+    },
+    { label: "勉強は何から始める？（テーマ別入口）", href: "/learn/benkyo-hajimekata/" },
   ]
 } as const;
 
