@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ManapickApp from "@/components/ManapickApp";
 import LatestNewsBand from "@/components/LatestNewsBand";
+import PrBand from "@/components/PrBand";
 import { shopProducts } from "@/lib/shop-products";
 import Phrase from "@/components/Phrase";
 import professionRoutesData from "@/content/professions.json";
@@ -245,6 +246,7 @@ export default function Home() {
         }
         afterContent={
           <>
+      <PrBand page="/" placement="top-band" />
       <LatestNewsBand />
       <section className="lb-sec" aria-labelledby="home-faq-title">
         <div className="lb-faq">

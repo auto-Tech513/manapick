@@ -239,6 +239,270 @@
           "label": "TOEIC L&R 出る単特急 金のフレーズ"
         }
       ]
+    },
+    "/learn/excel-statistics/": {
+      "lead": "Excelでの集計と統計の基礎を、動画とあわせて本でも固めたい人向けの教材です。",
+      "items": [
+        {
+          "genre": "data",
+          "label": "完全独習 統計学入門"
+        },
+        {
+          "genre": "data",
+          "label": "できるYouTuber式パワークエリ現場の教科書"
+        },
+        {
+          "genre": "biz",
+          "label": "Excel 最強の教科書［完全版］【2nd Edition】"
+        },
+        {
+          "genre": "data",
+          "label": "東京大学のデータサイエンティスト育成講座"
+        }
+      ]
+    },
+    "/learn/chatgpt-getting-started/": {
+      "lead": "ChatGPTを仕事で使い始める人のための入門書と、会議の文字起こしを任せられるサービスです。",
+      "items": [
+        {
+          "genre": "ai",
+          "label": "面倒なことはChatGPTにやらせよう"
+        },
+        {
+          "genre": "ai",
+          "label": "ChatGPT&Copilotの教科書 改訂第2版"
+        },
+        {
+          "genre": "ai",
+          "label": "Notta（AI文字起こし）"
+        }
+      ]
+    },
+    "/learn/youtube-thumbnail/": {
+      "lead": "サムネイルと動画編集の腕を上げたい人向けの実践書です。",
+      "items": [
+        {
+          "genre": "video",
+          "label": "スマホ1台でバズリ動画つくります!"
+        },
+        {
+          "genre": "video",
+          "label": "Premiere Pro 仕事の教科書 ハイグレード動画編集＆演出テクニック"
+        },
+        {
+          "genre": "video",
+          "label": "手を動かして学ぶ DaVinci Resolve 映像編集パーフェクト教本"
+        }
+      ]
+    },
+    "/learn/python-hard/": {
+      "lead": "Pythonでつまずいた人の再入門に合う入門書と、専門スクールです。",
+      "items": [
+        {
+          "genre": "prog",
+          "label": "スッキリわかるPython入門 第2版"
+        },
+        {
+          "genre": "prog",
+          "label": "独学プログラマー"
+        },
+        {
+          "genre": "prog",
+          "label": "Python Winner（Python専門スクール）"
+        }
+      ]
+    },
+    "/learn/web-marketing-youtube/": {
+      "lead": "Webマーケティングの全体像を本で押さえたい人向けの定番書と相談先です。",
+      "items": [
+        {
+          "genre": "marke",
+          "label": "沈黙のWebマーケティング"
+        },
+        {
+          "genre": "marke",
+          "label": "いちばんやさしいWebマーケティングの教本"
+        },
+        {
+          "genre": "marke",
+          "label": "SNSマーケティング図鑑"
+        },
+        {
+          "genre": "marke",
+          "label": "Wannabeアカデミー（無料個別相談）"
+        }
+      ]
+    },
+    "/learn/power-bi/": {
+      "lead": "Power BIとその前段のデータ整形を学ぶための実践書です。",
+      "items": [
+        {
+          "genre": "data",
+          "label": "できるPower BI データ集計・分析・可視化ノウハウが身に付く本 改訂版"
+        },
+        {
+          "genre": "data",
+          "label": "できるYouTuber式パワークエリ現場の教科書"
+        },
+        {
+          "genre": "data",
+          "label": "Excelパワークエリ データ収集・整形"
+        }
+      ]
+    },
+    "/learn/sharoshi-1year/": {
+      "lead": "社労士の1年計画を講座で進めたい人向けの相談先です。",
+      "items": [
+        {
+          "genre": "shikaku",
+          "label": "LECオンライン"
+        },
+        {
+          "genre": "shikaku",
+          "label": "通信講座 資料請求特集"
+        }
+      ]
+    },
+    "/learn/ai-prompt-tips/": {
+      "lead": "プロンプトの型を本で体系的に学びたい人向けの教材です。",
+      "items": [
+        {
+          "genre": "ai",
+          "label": "面倒なことはChatGPTにやらせよう"
+        },
+        {
+          "genre": "ai",
+          "label": "ChatGPT&Copilotの教科書 改訂第2版"
+        },
+        {
+          "genre": "ai",
+          "label": "Notta（AI文字起こし）"
+        }
+      ]
+    },
+    "/learn/copilot-use-cases/": {
+      "lead": "CopilotとOfficeの実務活用を深めるための教材です。",
+      "items": [
+        {
+          "genre": "ai",
+          "label": "ChatGPT&Copilotの教科書 改訂第2版"
+        },
+        {
+          "genre": "biz",
+          "label": "できるWord 2024 Copilot対応 Office 2024&Microsoft 365版"
+        },
+        {
+          "genre": "ai",
+          "label": "面倒なことはChatGPTにやらせよう"
+        }
+      ]
+    },
+    "/learn/money-study-free/": {
+      "lead": "無料動画で学んだあと、手元に置いて読み返したいお金の入門書です。",
+      "items": [
+        {
+          "genre": "money",
+          "label": "本当の自由を手に入れる お金の大学"
+        },
+        {
+          "genre": "money",
+          "label": "世界一やさしい 新NISAの始め方"
+        }
+      ]
+    },
+    "/learn/fp3-past-questions/": {
+      "lead": "FP3級の過去問演習と並行して使うテキスト＆問題集です。",
+      "items": [
+        {
+          "genre": "kaikei",
+          "label": "1週間でFP3級に合格できるテキスト＆問題集 2026-2027年版"
+        }
+      ]
+    },
+    "/learn/secretary-test-schedule/": {
+      "lead": "秘書検定の学習を講座で進めたい人向けの相談先です。",
+      "items": [
+        {
+          "genre": "shikaku",
+          "label": "通信講座 資料請求特集"
+        },
+        {
+          "genre": "shikaku",
+          "label": "LECオンライン"
+        }
+      ]
+    },
+    "/learn/python-beginner-book/": {
+      "lead": "Python入門書の定番と、独学が続かない人向けのスクールです。",
+      "items": [
+        {
+          "genre": "prog",
+          "label": "スッキリわかるPython入門 第2版"
+        },
+        {
+          "genre": "prog",
+          "label": "独学プログラマー"
+        },
+        {
+          "genre": "prog",
+          "label": "Winスクール（無料カウンセリング）"
+        }
+      ]
+    },
+    "/learn/business-accounting-3-study-time/": {
+      "lead": "会計の基礎固めに使う簿記の定番テキストと講座です。",
+      "items": [
+        {
+          "genre": "kaikei",
+          "label": "みんなが欲しかった！簿記の教科書 日商3級"
+        },
+        {
+          "genre": "kaikei",
+          "label": "LECオンライン（簿記・会計・税理士）"
+        }
+      ]
+    },
+    "/learn/shakaijin-gakushu/": {
+      "lead": "働きながら学ぶ社会人向けに、AI活用・お金・資格・英語の入口をそろえました。",
+      "items": [
+        {
+          "genre": "ai",
+          "label": "面倒なことはChatGPTにやらせよう"
+        },
+        {
+          "genre": "money",
+          "label": "本当の自由を手に入れる お金の大学"
+        },
+        {
+          "genre": "shikaku",
+          "label": "通信講座 資料請求特集"
+        },
+        {
+          "genre": "english",
+          "label": "一億人の英文法"
+        }
+      ]
+    },
+    "/learn/benkyo-hajimekata/": {
+      "lead": "何から始めるか決めたら、最初の1冊として手に取りやすい入門書です。",
+      "items": [
+        {
+          "genre": "ai",
+          "label": "面倒なことはChatGPTにやらせよう"
+        },
+        {
+          "genre": "prog",
+          "label": "スッキリわかるPython入門 第2版"
+        },
+        {
+          "genre": "money",
+          "label": "本当の自由を手に入れる お金の大学"
+        },
+        {
+          "genre": "kaikei",
+          "label": "みんなが欲しかった！簿記の教科書 日商3級"
+        }
+      ]
     }
   }
 }

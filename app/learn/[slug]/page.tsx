@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import AdSlot from "@/components/AdSlot";
 import BrandLogo from "@/components/BrandLogo";
 import NetworkContextBand from "@/components/NetworkContextBand";
+import PrBand from "@/components/PrBand";
 import { externalRel } from "@/lib/network-links";
 import { fitMetaDescription } from "@/lib/meta-description";
 import {
@@ -234,6 +235,8 @@ export default async function LearnIntentPage({ params }: LearnPageProps) {
           })}
         </div>
       </section>
+
+      <PrBand page={`/learn/${intent.slug}/`} placement="learn-theme-band" />
 
       <NetworkContextBand genreKey={intent.filters.genres[0]} pagePath={`/learn/${intent.slug}/`} />
 
