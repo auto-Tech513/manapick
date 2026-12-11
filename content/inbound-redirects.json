@@ -6,30 +6,6 @@
   "checkedAt": "2026-11-01"
  },
  {
-  "from": "/genre/kaikei/中小企業診断士/",
-  "to": "/genre/kaikei/",
-  "reason": "掲載2本でサブカテゴリページ基準（3本以上）未満。license.manapick.app から参照あり",
-  "checkedAt": "2026-11-01"
- },
- {
-  "from": "/genre/kaikei/税理士/",
-  "to": "/genre/kaikei/",
-  "reason": "掲載2本でサブカテゴリページ基準（3本以上）未満。license.manapick.app から参照あり",
-  "checkedAt": "2026-11-01"
- },
- {
-  "from": "/genre/shikaku/医療事務/",
-  "to": "/genre/shikaku/",
-  "reason": "掲載2本でサブカテゴリページ基準（3本以上）未満。license.manapick.app から参照あり",
-  "checkedAt": "2026-11-01"
- },
- {
-  "from": "/genre/shikaku/秘書検定/",
-  "to": "/genre/shikaku/",
-  "reason": "掲載1本でサブカテゴリページ基準（3本以上）未満。license.manapick.app から参照あり",
-  "checkedAt": "2026-11-01"
- },
- {
   "from": "/genre/ai/Perplexity/",
   "to": "/genre/ai/",
   "reason": "品質ラウンド第1弾（2026-11-14）で掲載2本となりサブカテゴリページ基準（3本以上）未満。評価チームの全ページ計測で404が観測された",
