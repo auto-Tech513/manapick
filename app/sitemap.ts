@@ -7,6 +7,7 @@ import {
 } from "@/lib/learning-intents";
 import { absoluteUrl, publishedGenreKeys, videoPath, videos, type Video } from "@/lib/manapick";
 import { newsItems, newsModifiedAt, newsPath } from "@/lib/news";
+import videoAddedDates from "@/content/video-added-dates.json";
 import { eligibleSubPagePath, eligibleSubPages } from "@/lib/sub-pages";
 
 export const dynamic = "force-static";
@@ -58,10 +59,27 @@ function staticPriority(route: string): number {
 }
 
 const PAGE_REVIEW_DATES = new Map<string, string>([
-  ["/", "2026-08-05"],
-  ["/learn/", "2026-08-05"],
   // 調査ページは画面の「最終集計日」・Article/Dataset の dateModified（REVIEWED_AT）と同じ日にする（seo-1205 仕様 1）。
-  ["/research/youtube-learning-data/", "2026-11-22"]
+  ["/research/youtube-learning-data/", "2026-11-22"],
+  // ここから下はデータ由来で日付を出せない静かなページ。値はそのページ（または
+  // 主なデータ）が実際に最後に変わった日で、2026-12-12 にリポジトリ履歴から実測した。
+  // ページの内容を変えたら、この日付もその日に更新すること（オーナー指示 2026-12-12：
+  // 全URLに実際の更新日を出す。更新していないページの日付は動かさない）。
+  ["/study-plan/", "2026-12-05"],
+  ["/start/", "2026-12-05"],
+  ["/faq/", "2026-12-05"],
+  ["/about-score/", "2026-12-05"],
+  ["/operator/", "2026-12-05"],
+  ["/affiliate/", "2026-12-05"],
+  ["/privacy/", "2026-12-05"],
+  ["/disclaimer/", "2026-12-05"],
+  ["/contact/", "2026-12-06"],
+  ["/business/", "2026-12-06"],
+  ["/shop/", "2026-12-05"],
+  ["/glossary/", "2026-12-11"],
+  ["/glossary/cards/", "2026-12-11"],
+  ["/quiz/", "2026-12-11"],
+  ["/network/", "2026-12-11"]
 ]);
 
 function safeDate(value: string | undefined) {
@@ -70,11 +88,13 @@ function safeDate(value: string | undefined) {
   return Number.isNaN(date.getTime()) ? null : date;
 }
 
-// lastmod は「運営が内容を確認した日」が記録されている場合だけ出す。
-// scoreConfirmedAt が無い動画で YouTube 公開日を lastmod にすると、内容の
-// 更新日であるかのように誤認されるため省略する（SEO専門家レビュー 2026-11-04）。
+// lastmod は全URLに出す（オーナー指示 2026-12-12）。動画は「運営が内容を確認した日」
+// （scoreConfirmedAt）を優先し、無い旧来分は掲載を追加した日（リポジトリ履歴から
+// 実測した content/video-added-dates.json、生成は scripts/generate-video-added-dates.mjs）
+// を使う。YouTube 公開日はページの更新日ではないため使わない
+// （SEO専門家レビュー 2026-11-04 の懸念はこの形で回避する）。
 function videoModifiedAt(video: Video) {
-  return safeDate(video.scoreConfirmedAt);
+  return safeDate(video.scoreConfirmedAt) ?? safeDate((videoAddedDates as Record<string, string>)[video.ytid]);
 }
 
 function latestVideoDate(items: readonly Video[]) {
@@ -94,9 +114,29 @@ function latestDate(values: readonly (string | undefined)[]) {
 }
 
 // 一覧ページは、載せている記事の日付の最新を lastmod にする（記事ページの lastmod と同じ値から作る）。
+function maxDate(dates: readonly (Date | null)[]) {
+  const timestamps = dates
+    .filter((date): date is Date => date !== null)
+    .map((date) => date.getTime());
+  return timestamps.length ? new Date(Math.max(...timestamps)) : null;
+}
+
+const latestGuideDate = latestDate(guides.map((guide) => guide.updatedAt ?? guide.publishedAt));
+const latestNewsDate = latestDate(newsItems.map((item) => item.lastChecked));
+const latestVideoAllDate = latestVideoDate(videos);
+
 const HUB_DATES = new Map<string, Date | null>([
-  ["/guide/", latestDate(guides.map((guide) => guide.updatedAt ?? guide.publishedAt))],
-  ["/news/", latestDate(newsItems.map((item) => item.lastChecked))]
+  ["/guide/", latestGuideDate],
+  ["/news/", latestNewsDate],
+  // トップは載せているニュース・ガイド・動画の最新日（毎日の鮮度更新がそのまま伝わる）。
+  ["/", maxDate([latestNewsDate, latestGuideDate, latestVideoAllDate])],
+  ["/learn/", maxDate([latestGuideDate, latestVideoAllDate])],
+  // 動画の一覧・特集ページは、載せている動画の最新日。
+  ["/youtube-learning/", latestVideoAllDate],
+  ["/all/", latestVideoAllDate],
+  ["/new/", latestVideoAllDate],
+  ["/ranking/", latestVideoAllDate],
+  ["/guide/channels/", latestVideoAllDate]
 ]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
