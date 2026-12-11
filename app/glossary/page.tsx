@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import { glossaryTerms } from "@/content/glossary";
+import GlossarySearch from "@/components/GlossarySearch";
 import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
@@ -92,6 +93,7 @@ export default function GlossaryPage() {
       </section>
       <section className="knowledge-section" aria-labelledby="glossary-list-title">
         <h2 id="glossary-list-title">用語一覧</h2>
+        <GlossarySearch terms={glossaryTerms.map((item) => item.term)} />
         <div className="glossary-grid">
           {glossaryTerms.map((item) => (
             <article id={item.term} key={item.term} className="glossary-card">
