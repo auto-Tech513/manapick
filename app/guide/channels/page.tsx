@@ -16,7 +16,8 @@ const pageDescription = fitMetaDescription(
   pageDescriptionLead,
   [
     `特集は${channelFeatures.length}チャンネル。`,
-    "会員登録は不要です。"
+    "会員登録は不要です。",
+    "チャンネルごとに、最初に見る1本と続ける順番が分かります。"
   ]
 );
 

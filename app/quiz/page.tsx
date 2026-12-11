@@ -11,7 +11,7 @@ import { fitMetaDescription } from "@/lib/meta-description";
 const quizTitle = "用語クイズ | Manapick";
 const quizDescription = fitMetaDescription(
   `Manapick用語集（全${glossaryTerms.length}語）から、定義を読んで用語を当てる4択クイズを出題します。生成AI、資格、プログラミング、会計、お金など分類ごとに5問ずつ、毎回ランダムに出ます。`,
-  ["間違えた用語は、その場で関連ページと用語集へ進んで復習できます。"]
+  ["間違えた用語は、その場で関連ページと用語集へ進んで復習できます。", "解説つきの確認問題61問も収録しています。", "登録は不要で、すぐに始められます。"]
 );
 
 export const metadata: Metadata = {

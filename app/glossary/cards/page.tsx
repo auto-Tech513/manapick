@@ -10,7 +10,7 @@ import { fitMetaDescription } from "@/lib/meta-description";
 const cardsTitle = "用語フラッシュカード | Manapick";
 const cardsDescription = fitMetaDescription(
   `Manapick用語集（全${glossaryTerms.length}語）をフラッシュカードで覚えられます。用語を見て意味を思い出し、カードをめくって確認。「覚えた」はこの端末に記録され、覚えた用語を除いて繰り返せます。`,
-  ["分類は生成AI、資格、プログラミング、会計、お金などから選べます。"]
+  ["分類は生成AI、資格、プログラミング、会計、お金などから選べます。", "仕事や試験で使う分野から集中的に覚えられます。", "登録は不要です。"]
 );
 
 export const metadata: Metadata = {
