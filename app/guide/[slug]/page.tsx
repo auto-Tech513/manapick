@@ -8,6 +8,7 @@ import BrandLogo from "@/components/BrandLogo";
 import GuidePrCard from "@/components/GuidePrCard";
 import NetworkContextBand from "@/components/NetworkContextBand";
 import FoldSection from "@/components/FoldSection";
+import TrackedEntryLink from "@/components/TrackedEntryLink";
 import prLinksData from "@/content/pr-links.json";
 import { findGuide, guidePath, guides, guideStepVideos, type Guide } from "@/lib/guides";
 import { newsItems, newsPath } from "@/lib/news";
@@ -405,9 +406,15 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <section className="guide-section guide-section-muted" aria-labelledby="guide-cta-title">
           <h2 id="guide-cta-title">関連ロードマップ</h2>
           <div className="guide-cta-row">
-            {relatedLinks.map((link) => (
-              <a key={link.href + link.label} href={link.href}><Phrase>{link.label}</Phrase></a>
-            ))}
+            {relatedLinks.map((link) =>
+              link.href.startsWith("/premium/") ? (
+                <TrackedEntryLink key={link.href + link.label} href={link.href} productSlug={link.href.split("/")[2] ?? ""} placement="guide-related">
+                  <Phrase>{link.label}</Phrase>
+                </TrackedEntryLink>
+              ) : (
+                <a key={link.href + link.label} href={link.href}><Phrase>{link.label}</Phrase></a>
+              )
+            )}
           </div>
         </section>
 

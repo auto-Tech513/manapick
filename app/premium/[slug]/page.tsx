@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AdFreeScreen from "@/components/AdFreeScreen";
 import PolicyPage from "@/components/PolicyPage";
+import TrackedBuyLink from "@/components/TrackedBuyLink";
 import { absoluteUrl } from "@/lib/manapick";
 import { HONKE_PRODUCTS, honkeProduct, paymentLinkFor } from "../_lib/products";
 
@@ -88,13 +89,15 @@ export default async function PremiumProductPage({ params }: Params) {
               で読めます。
             </p>
             {paymentLink ? (
-              <a
+              <TrackedBuyLink
                 className="mt-5 inline-flex h-11 items-center justify-center rounded-md bg-primary px-5 text-sm font-black text-white shadow-button transition duration-200 ease-[var(--ease-standard)] hover:bg-primaryInk focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transition-none"
                 href={paymentLink}
-                rel="noopener"
+                productSlug={product.slug}
+                priceYen={product.priceYen}
+                placement="product-page"
               >
                 購入する（Stripe の決済画面へ）
-              </a>
+              </TrackedBuyLink>
             ) : (
               <p className="mt-5 inline-flex h-11 items-center justify-center rounded-md border border-line bg-white px-5 text-sm font-black" role="status">
                 準備中

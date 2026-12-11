@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ManapickApp from "@/components/ManapickApp";
 import LatestNewsBand from "@/components/LatestNewsBand";
 import PrBand from "@/components/PrBand";
+import TrackedEntryLink from "@/components/TrackedEntryLink";
 import { shopProducts } from "@/lib/shop-products";
 import Phrase from "@/components/Phrase";
 import professionRoutesData from "@/content/professions.json";
@@ -252,14 +253,14 @@ export default function Home() {
           </div>
           <p><Phrase>{`動画で学んだ内容を、問題と手順で定着させる有料教材。各500円で、購入後すぐにブラウザで読めます。`}</Phrase></p>
           <div className="lb-faq-acts">
-            <a className="lb-btn-line" href="/premium/honke-g-kentei-check/">
+            <TrackedEntryLink className="lb-btn-line" href="/premium/honke-g-kentei-check/" productSlug="honke-g-kentei-check" placement="top-band">
               G検定の確認問題50問
               <i aria-hidden="true">→</i>
-            </a>
-            <a className="lb-btn-line" href="/premium/honke-excel-analysis-toolpak/">
+            </TrackedEntryLink>
+            <TrackedEntryLink className="lb-btn-line" href="/premium/honke-excel-analysis-toolpak/" productSlug="honke-excel-analysis-toolpak" placement="top-band">
               Excel分析ツールの手順書
               <i aria-hidden="true">→</i>
-            </a>
+            </TrackedEntryLink>
           </div>
         </div>
       </section>
