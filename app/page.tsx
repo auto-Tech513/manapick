@@ -230,6 +230,7 @@ export default function Home() {
         afterHero={
           // rev-1204（2026-12-05）：manapi商店の入口。PC はヘッダーのナビにあるが、768px 以下ではナビが隠れてフッターにしか
           // 無かったため、ヒーロー直後の最初の節の切れ目に置く（既存の見出し帯 lb-eh とボタン lb-btn-ink だけで組む）
+      <>
       <section className="lb-sec lb-shop-band" aria-labelledby="shop-band-title">
         <div className="lb-eh">
           <div className="lb-eh-stack">
@@ -243,6 +244,26 @@ export default function Home() {
           </a>
         </div>
       </section>
+      <section className="lb-sec" aria-labelledby="premium-band-title">
+        <div className="lb-eh">
+          <div className="lb-eh-stack">
+            <span className="lb-code">有料教材 · PREMIUM</span>
+            <h2 id="premium-band-title">デジタル教材</h2>
+          </div>
+          <p><Phrase>{`動画で学んだ内容を、問題と手順で定着させる有料教材。各500円で、購入後すぐにブラウザで読めます。`}</Phrase></p>
+          <div className="lb-faq-acts">
+            <a className="lb-btn-line" href="/premium/honke-g-kentei-check/">
+              G検定の確認問題50問
+              <i aria-hidden="true">→</i>
+            </a>
+            <a className="lb-btn-line" href="/premium/honke-excel-analysis-toolpak/">
+              Excel分析ツールの手順書
+              <i aria-hidden="true">→</i>
+            </a>
+          </div>
+        </div>
+      </section>
+      </>
         }
         afterContent={
           <>

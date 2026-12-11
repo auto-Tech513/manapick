@@ -138,6 +138,10 @@ const excelDataGuide = {
     {
       label: "ジャンルの地図を見る",
       href: "/#genre-picker"
+    },
+    {
+      label: "Excel「分析ツール」実務手順書（有料）",
+      href: "/premium/honke-excel-analysis-toolpak/"
     }
   ]
 } as const;

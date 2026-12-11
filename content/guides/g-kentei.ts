@@ -79,7 +79,8 @@ faq: [
 relatedLinks: [
 { label: "G検定の動画一覧", href: "/genre/shikaku/G検定/"},
 { label: "ITパスポートロードマップ", href: "/guide/it-passport/"},
-{ label: "生成AIロードマップ", href: "/guide/generative-ai/"}
+{ label: "生成AIロードマップ", href: "/guide/generative-ai/"},
+{ label: "G検定のオリジナル確認問題50問（有料）", href: "/premium/honke-g-kentei-check/"}
 ]
 } as const;
 

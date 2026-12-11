@@ -6,11 +6,11 @@ import PolicyPage from "@/components/PolicyPage";
 import { absoluteUrl } from "@/lib/manapick";
 import { HONKE_PRODUCTS, honkeProduct, paymentLinkFor } from "../_lib/products";
 
-// 有料商品の商品ページ（rev2-1206 段階3。テストモードの間は公開しない）。
-// - 公開しない形：noindex・サイトマップに載せない・サイトのどこからもリンクしない（入口のリンクは販売開始の PR で付ける）。
-//   output: "export" では generateStaticParams が空だとビルドが止まるため、フラグで生成しない形は採れない（next 16.4.2 の build/index.js）。
+// 有料商品の商品ページ（rev2-1206 段階3。HON-069・HON-075 は 2026-12-08 に販売開始）。
+// - 販売中の商品は index・サイトマップ・入口リンク（対応するガイドの relatedLinks）あり。販売していない商品（LIC-105）は
+//   PAYMENT_LINKS が空で「準備中」表示のまま（このページ自体は生成される）。
 // - 購入ボタンは PAYMENT_LINKS（_lib/products.ts の1か所）に Stripe の Payment Link の形の URL が入るまで出さず「準備中」と表示する（paymentLinkFor）。
-// - 特商法の表示で決定の無い項目は推測で埋めず「要確認（販売開始の前に決めます）」と出す（license と同じ扱い）。
+// - 特商法の表示は、料金・支払い方法とも Stripe の決済の事実で埋めた（2026-12-08 販売開始時）。
 // - 価格・返金・特商法の表示は仕様の決定どおり（特商法は氏名・住所・電話番号を載せず「請求があれば遅滞なく開示します」）。
 // - 広告を置かない：AdSense の手動枠を置かず、AdFreeScreen で自動広告も読み込まない（調整役の判断 2026-12-06 J2。仕様「販売ページに AdSense 枠を新しく置かない」）。
 // - 構造化データ（Offer など）は出さない。動画は外部リンクだけ（埋め込まない）。
@@ -30,14 +30,13 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: `${product.name} | Manapick`,
     description: product.summary,
     alternates: { canonical: absoluteUrl(`/premium/${product.slug}/`) },
-    robots: { index: false, follow: false }
+    // 販売中（Payment Link あり）の商品だけ index する。販売していない商品は noindex のまま。
+    ...(paymentLinkFor(product.slug) ? {} : { robots: { index: false, follow: false } })
   };
 }
 
 const CARD = "min-w-0 rounded-lg border border-ink/10 bg-white p-5 shadow-card";
 const LINK = "font-black text-primary";
-/** 特商法の表示で、決定の無い項目（推測で埋めない） */
-const TO_BE_DECIDED = "要確認（販売開始の前に決めます）";
 
 /** 箇条を1行ずつ（PolicyPage の本文は p の中に入るため、ul ではなく改行で並べる） */
 function lines(items: string[]) {
@@ -125,9 +124,9 @@ export default async function PremiumProductPage({ params }: Params) {
             <h3 className="mt-4 font-black">販売価格</h3>
             <p className="mt-1 leading-8">{price}</p>
             <h3 className="mt-4 font-black">商品代金以外の必要料金</h3>
-            <p className="mt-1 leading-8">{TO_BE_DECIDED}</p>
+            <p className="mt-1 leading-8">商品代金のほかに料金はかかりません。購入者ページの閲覧にかかる通信料は、お客様の負担です。</p>
             <h3 className="mt-4 font-black">お支払い方法・お支払いの時期</h3>
-            <p className="mt-1 leading-8">{TO_BE_DECIDED}</p>
+            <p className="mt-1 leading-8">クレジットカードなど、Stripe の決済画面で選べる方法です。お支払いは、購入手続きの完了時に確定します。</p>
             <h3 className="mt-4 font-black">引き渡しの時期</h3>
             <p className="mt-1 leading-8">決済の確認が取れた後、購入者ページで読めます。</p>
             <h3 className="mt-4 font-black">返品・返金</h3>

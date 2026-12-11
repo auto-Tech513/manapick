@@ -37,7 +37,9 @@ const staticRoutes = [
   "/privacy/",
   "/disclaimer/",
   "/contact/",
-  "/business/"
+  "/business/",
+  "/premium/honke-g-kentei-check/",
+  "/premium/honke-excel-analysis-toolpak/"
 ];
 
 // 事務・法務ページ：必要だが集客価値がなく、1ページ目を占有しつつCTR0%。
