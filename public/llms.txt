@@ -5,7 +5,7 @@
 
 ## 公開中の10ジャンル
 - [生成AI（238本）](https://manapick.app/genre/ai/)
-- [プログラミング・IT（75本）](https://manapick.app/genre/prog/)
+- [プログラミング・IT（77本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
 - [データ分析・DX（46本）](https://manapick.app/genre/data/)
@@ -54,10 +54,10 @@
 4. 【完全版】Googleの最強AIツールGeminiの使い方徹底解説【初心者必見】（生成AI / Gemini / 33/35 / 31分 / publishedAt=2026-03-11T11:15:03Z） https://manapick.app/video/SfCNwzANbUY/
 5. 【初心者向け】Claudeで何ができる？概要がわかる完全入門／Claude Code／Claude Cowork【使い方・ChatGPTとの違いを解説】（生成AI / Claude / 33/35 / 32分 / publishedAt=2026-04-27T09:30:02Z） https://manapick.app/video/umTYQ1LKvVI/
 
-### プログラミング・IT（75本）
+### プログラミング・IT（77本）
 - [ジャンルページ](https://manapick.app/genre/prog/)
 - [ガイド](https://manapick.app/guide/python/)
-- 主なトピック: AWS認定 クラウドプラクティショナー / AWS認定 ソリューションアーキテクト / Git / Java / JavaScript / Python / Python3エンジニア認定基礎試験 / SQL / Web開発 / インフラ / 基本情報技術者 / 情報セキュリティマネジメント試験
+- 主なトピック: AWS認定 クラウドプラクティショナー / AWS認定 ソリューションアーキテクト / Git / Java / JavaScript / Python / Python3エンジニア認定基礎試験 / Python3エンジニア認定実践試験 / SQL / Web開発 / インフラ / 基本情報技術者 / 情報セキュリティマネジメント試験
 - ロードマップ: プログラミングロードマップ
   - STEP1（初級）: Pythonの環境と基本文法を一周し、学習の全体像をつかむ。｜動画: 【最新版】Python超入門講座（合併版）｜Pythonの超基本的な部分をたった1時間で学べます【プログラミング初心者向け入門講座】 / 【Python入門】8分で挫折知らず！プログラミングの基礎を完全攻略 / 【初心者でもわかる！】Gitの使い方講座
   - STEP2（中級）: 長尺で反復しながら、基礎を体系的に固める。｜動画: Python学習ロードマップを40分で徹底解説｜作りたいもの別のおすすめ学習方法、学習時間を初心者向けに解説 / 【プログラミング入門】SQLの基本を解説！データベース操作の学ぼう！〜VTuberと学習〜【初心者向け】 / 【Git入門講座 合併版】この動画1本でGitとGitHubの基礎をゼロからマスター！【初心者向け】
@@ -66,8 +66,8 @@
 1. 【初心者でもわかる！】Gitの使い方講座（プログラミング・IT / Git / 32/35 / 40分 / publishedAt=2025-05-03T02:00:27Z） https://manapick.app/video/cyOTQzI2AFU/
 2. 【永久保存版】宇宙一簡単なJavaScript入門講座！プログラミング初心者でもこれ1本でOK（プログラミング・IT / JavaScript / 31/35 / 146分 / publishedAt=2025-01-31T10:00:06Z） https://manapick.app/video/ZE484EEuQ8k/
 3. 【仕事を自動化したい人へ】できること50例とPython学習ロードマップを丁寧に解説｜初心者向け入門動画（プログラミング・IT / Python / 31/35 / 21分 / publishedAt=2023-09-17T05:00:34Z） https://manapick.app/video/xoL2Q3zjn3k/
-4. 0から学ぶGit/GitHub！初心者でもこの動画でAI時代に必須なGit/GitHubを理解できます！（プログラミング・IT / Git / 31/35 / 33分 / publishedAt=2026-07-12T09:00:05Z） https://manapick.app/video/Zk-INRORkFo/
-5. 【2026年春最新】Claude Code(クロードコード)を使うなら知っておきたいGitHub超入門｜しくみ・導入・使い方をやさしく解説！（プログラミング・IT / Git / 31/35 / 23分 / publishedAt=2026-05-03T09:06:05Z） https://manapick.app/video/a_ETr9zrkQg/
+4. Python実践試験の合否状況・学習方法・試験に受かるためのコツ（人気セミナー動画）（プログラミング・IT / Python3エンジニア認定実践試験 / 31/35 / 55分 / publishedAt=2026-01-02T21:48:01Z） https://manapick.app/video/-JEIhhh7T6U/
+5. 0から学ぶGit/GitHub！初心者でもこの動画でAI時代に必須なGit/GitHubを理解できます！（プログラミング・IT / Git / 31/35 / 33分 / publishedAt=2026-07-12T09:00:05Z） https://manapick.app/video/Zk-INRORkFo/
 
 ### 動画編集・クリエイティブ（70本）
 - [ジャンルページ](https://manapick.app/genre/video/)
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画949本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画951本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
