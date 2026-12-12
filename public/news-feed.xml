@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Web版Googleカレンダーで会議室の階数や管理者定義の設備で絞り込み・検索が可能に</title>
+      <link>https://manapick.app/news/2026-12-12-more-filter-and-search-options-for-meeting-rooms-in-go-1e10e10c31/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-12-more-filter-and-search-options-for-meeting-rooms-in-go-1e10e10c31/</guid>
+      <description>Web版Googleカレンダーにおいて、会議室の絞り込みおよび検索機能が拡張されます。従来の収容人数や映像・音声設備に加え、建物の階数やホワイトボード、バリアフリー設備といった管理者が定義した会議室の属性を指定して最適な会議室を検索できるようになります。</description>
+      <category>仕事・整理</category>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googleが画像モデル「Nano Banana 3」を公開、2026年にGeminiで流行した14の画像トレンドも発表</title>
+      <link>https://manapick.app/news/2026-12-12-14-of-the-top-nano-banana-trends-of-2026-81712396f7/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-12-14-of-the-top-nano-banana-trends-of-2026-81712396f7/</guid>
+      <description>Googleは画像モデル「Nano Banana 3」を発表し、個別オブジェクトの編集やレイヤー分割、背景透過、キャラ保持などの新機能を提供します。あわせて、2026年にGeminiで人気を集めたカラーグレーディングや3Dタイポグラフィ、キャラクターシート作成など14のトレンドを紹介しています。</description>
+      <category>生成AI</category>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googleが医療AI研究の10年を振り返る発表　300件以上の論文公開と今後の評価手法を提示</title>
+      <link>https://manapick.app/news/2026-12-12-10-years-of-showing-our-work-in-health-and-ai-5543a982f0/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-12-10-years-of-showing-our-work-in-health-and-ai-5543a982f0/</guid>
+      <description>Googleは糖尿病網膜症に関するJAMA論文発表から10年間の医療AI研究を振り返る成果を公表しました。特定タスク向け技術から汎用モデルへの進化、300件を超える論文公開、実社会の臨床現場へ適用するためのトランスレーショナルギャップの解消や検証評価の重要性を説明しています。</description>
+      <category>生成AI</category>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google、Gemini Notebookに「Gemini 4」を導入。ハルシネーション93%削減やWeb検索OFF制御を追加</title>
       <link>https://manapick.app/news/2026-12-10-raising-the-bar-on-quality-in-gemini-notebook-08814ecb4c/</link>

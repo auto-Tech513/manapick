@@ -27,6 +27,9 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-12 Web版Googleカレンダーで会議室の階数や管理者定義の設備で絞り込み・検索が可能に](https://manapick.app/news/2026-12-12-more-filter-and-search-options-for-meeting-rooms-in-go-1e10e10c31/): 出典 Google Workspace Updates
+- [2026-12-12 Googleが画像モデル「Nano Banana 3」を公開、2026年にGeminiで流行した14の画像トレンドも発表](https://manapick.app/news/2026-12-12-14-of-the-top-nano-banana-trends-of-2026-81712396f7/): 出典 Google Blog
+- [2026-12-12 Googleが医療AI研究の10年を振り返る発表　300件以上の論文公開と今後の評価手法を提示](https://manapick.app/news/2026-12-12-10-years-of-showing-our-work-in-health-and-ai-5543a982f0/): 出典 Google Blog
 - [2026-12-10 Google、Gemini Notebookに「Gemini 4」を導入。ハルシネーション93%削減やWeb検索OFF制御を追加](https://manapick.app/news/2026-12-10-raising-the-bar-on-quality-in-gemini-notebook-08814ecb4c/): 出典 Google Blog
 - [2026-12-10 Gemini Notebookの利用状況を管理コンソールで確認可能に、組織・個人単位の利用量を可視化](https://manapick.app/news/2026-12-10-gemini-notebook-usage-metrics-admin-reports/): 出典 Google Workspace Updates
 - [2026-12-10 Google DeepMind「AI for the Planet」デモデー、16チームが気候・農業・保全の成果を披露](https://manapick.app/news/2026-12-10-deepmind-ai-for-the-planet-demo-day/): 出典 Google DeepMind
@@ -34,9 +37,6 @@
 - [2026-12-09 Google Picsがモデル「Nano Banana 3」へ更新、レイヤー編集や背景削除などを提供開始](https://manapick.app/news/2026-12-09-google-pics-upgrades-to-nano-banana-3-with-layer-editi-ace4465975/): 出典 Google Workspace Updates
 - [2026-12-08 日本語で頼むと日本語のダッシュボードに。Sheets canvasが英語以外28言語に対応](https://manapick.app/news/2026-12-08-sheets-canvas-languages/): 出典 Google
 - [2026-12-08 コーディングエージェントの独立指数で1位に。Copilot FusionはOpus 5.5比で約3分の1のコスト](https://manapick.app/news/2026-12-08-copilot-fusion/): 出典 GitHub
-- [2026-12-07 YouTubeの急上昇トレンドをAIが先回りして掴む。分析ツール「YouTube Insights」提供開始](https://manapick.app/news/2026-12-07-youtube-insights/): 出典 Google
-- [2026-12-07 コードを書かずに2D・3Dゲームが作れる。Google Labsの実験ツール「Pillowfort」、日本でも提供開始](https://manapick.app/news/2026-12-07-pillowfort-game-creation/): 出典 Google
-- [2026-12-06 Google Meetのリアルタイム翻訳がGemini 4 Live Translateに進化――翻訳の待ち時間は3秒超から2秒未満へ](https://manapick.app/news/2026-12-06-google-meet-live-translate-gemini-4/): 出典 Google Workspace Updates
 
 ## ジャンル別AEOインデックス
 ### 生成AI（238本）
