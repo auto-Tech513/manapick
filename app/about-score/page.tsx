@@ -76,7 +76,7 @@ export default function AboutScorePage() {
         <article>
           <span className="score-page-badge confirmed">31/35 運営者が採点済み</span>
           <h2>確認と採点の方法</h2>
-          <p>運営者の視聴、またはYouTube上の公開情報（タイトル・概要欄・チャプター・公開日・再生回数）の確認にもとづき、7軸35点で採点しています。公開状態と埋め込み可否はYouTube Data APIで定期的に確認しています。</p>
+          <p>運営者の視聴、またはYouTube上の公開情報（タイトル・概要欄・チャプター・公開日）の確認にもとづき、7軸35点で採点しています。再生回数のような人気の指標は、スコアの根拠にはしません。信頼性は、チャンネルの運営主体や説明の姿勢から見ています。公開状態と埋め込み可否はYouTube Data APIで定期的に確認しています。</p>
         </article>
         <article>
           <span className="score-page-badge confirmed">7軸×5点</span>

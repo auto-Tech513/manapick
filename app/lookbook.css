@@ -3806,6 +3806,10 @@ a.nw-rail-station {
   color: var(--nw-mp);
 }
 
+.lb-vc-rank {
+  color: var(--nw-ink-2);
+}
+
 .lb-vc-pub {
   color: var(--nw-ink-2);
   font-weight: 500;

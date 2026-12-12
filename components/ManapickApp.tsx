@@ -808,6 +808,26 @@ function ManapickAppMain({
     return { scoredCount: scored.length };
   }, [publishedVideos]);
 
+  // MP-01 相対指標（オーナー承認 2026-12-13）：スコアが 28〜31 点に集中する補いとして、
+  // ジャンル内での相対位置（上位◯%）を実データから算出して一覧カードに併記する。
+  const genreTopPercentByYtid = useMemo(() => {
+    const byGenre = new Map<string, Video[]>();
+    for (const video of publishedVideos) {
+      if (video.score === null) continue;
+      const list = byGenre.get(video.genre) ?? [];
+      list.push(video);
+      byGenre.set(video.genre, list);
+    }
+    const result = new Map<string, number>();
+    byGenre.forEach((list) => {
+      for (const video of list) {
+        const higher = list.filter((other) => (other.score ?? 0) > (video.score ?? 0)).length;
+        result.set(video.ytid, Math.max(1, Math.ceil((100 * (higher + 1)) / list.length)));
+      }
+    });
+    return result;
+  }, [publishedVideos]);
+
   const mosaicVideos = useMemo(() => {
     if (!weeklyPick) return [];
     const tiles: Video[] = [weeklyPick];
@@ -1753,6 +1773,7 @@ function ManapickAppMain({
                           watched={watched}
                           likeCounts={popularLikeCounts}
                           referenceTime={referenceTime}
+                          genreTopPercent={genreTopPercentByYtid.get(video.ytid)}
                         />
                       ))}
                     </div>
@@ -1770,6 +1791,7 @@ function ManapickAppMain({
                     watched={watched}
                     likeCounts={popularLikeCounts}
                     referenceTime={referenceTime}
+                    genreTopPercent={genreTopPercentByYtid.get(video.ytid)}
                   />
                 ))}
               </div>
@@ -2589,7 +2611,8 @@ function VideoCard({
   watchlist,
   watched,
   likeCounts,
-  referenceTime
+  referenceTime,
+  genreTopPercent
 }: {
   video: Video;
   highlighted?: boolean;
@@ -2597,6 +2620,7 @@ function VideoCard({
   watched?: LocalListState;
   likeCounts: LikeCounts;
   referenceTime: number;
+  genreTopPercent?: number;
 }) {
   const channel = displayChannel(video);
   const ageLabel = publishedAgeLabel(video, referenceTime);
@@ -2654,6 +2678,7 @@ function VideoCard({
           </span>
           <span className="lb-vc-tl">{video.sub}</span>
           {ageLabel ? <span className="lb-vc-pub">{ageLabel}</span> : null}
+          {genreTopPercent ? <span className="lb-vc-rank">{genreLabel(video.genre)}内 上位{genreTopPercent}%</span> : null}
         </div>
         <h3>
           <a href={videoDetailHref(video)}><VideoTitle video={video} /></a>
