@@ -127,6 +127,9 @@ import python3BasicExamGuide from "@/content/guides/python3-basic-exam";
 import sokuryoshiHoGuide from "@/content/guides/sokuryoshi-ho";
 import shokuseikatsuAdvisorGuide from "@/content/guides/shokuseikatsu-advisor";
 import uscpaGuide from "@/content/guides/uscpa";
+import kangoshiGuide from "@/content/guides/kangoshi";
+import nailistKenteiGuide from "@/content/guides/nailist-kentei";
+import nenkinGuide from "@/content/guides/nenkin";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -309,7 +312,10 @@ export const guides: readonly Guide[] = [
   python3BasicExamGuide,
   sokuryoshiHoGuide,
   shokuseikatsuAdvisorGuide,
-  uscpaGuide
+  uscpaGuide,
+  kangoshiGuide,
+  nailistKenteiGuide,
+  nenkinGuide
 ];
 
 export function guidePath(slug: string) {
