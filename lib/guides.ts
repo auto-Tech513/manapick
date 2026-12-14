@@ -130,6 +130,9 @@ import uscpaGuide from "@/content/guides/uscpa";
 import kangoshiGuide from "@/content/guides/kangoshi";
 import nailistKenteiGuide from "@/content/guides/nailist-kentei";
 import nenkinGuide from "@/content/guides/nenkin";
+import koumuinIppanGuide from "@/content/guides/koumuin-ippan";
+import iryoJimuGuide from "@/content/guides/iryo-jimu";
+import toushinEtfGuide from "@/content/guides/toushin-etf";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -315,7 +318,10 @@ export const guides: readonly Guide[] = [
   uscpaGuide,
   kangoshiGuide,
   nailistKenteiGuide,
-  nenkinGuide
+  nenkinGuide,
+  koumuinIppanGuide,
+  iryoJimuGuide,
+  toushinEtfGuide
 ];
 
 export function guidePath(slug: string) {
