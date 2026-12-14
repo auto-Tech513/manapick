@@ -9,8 +9,8 @@
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
 - [語学・英語（60本）](https://manapick.app/genre/english/)
 - [データ分析・DX（48本）](https://manapick.app/genre/data/)
-- [Webマーケ・SNS運用（48本）](https://manapick.app/genre/marke/)
-- [Office・資料作成（46本）](https://manapick.app/genre/biz/)
+- [Webマーケ・SNS運用（50本）](https://manapick.app/genre/marke/)
+- [Office・資料作成（47本）](https://manapick.app/genre/biz/)
 - [資格・検定（259本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（71本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（43本）](https://manapick.app/genre/money/)
@@ -114,7 +114,7 @@
 4. 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで（データ分析・DX / BI / 31/35 / 37分 / publishedAt=2025-03-07T11:45:06Z） https://manapick.app/video/pzkyp1nsDTo/
 5. 【一本でマスター】Excelパワークエリの基本をこの一本でマスター！パワークエリ超入門講座2025！（データ分析・DX / Excel / 31/35 / 54分 / publishedAt=2025-06-07T10:09:52Z） https://manapick.app/video/_O656uOUmiE/
 
-### Webマーケ・SNS運用（48本）
+### Webマーケ・SNS運用（50本）
 - [ジャンルページ](https://manapick.app/genre/marke/)
 - [ガイド](https://manapick.app/guide/web-marketing/)
 - 主なトピック: SEO / SNS / Webマーケ / Web広告 / アクセス解析 / ブランディング / メールマーケティング
@@ -129,7 +129,7 @@
 4. 【最新版】超初心者OK! Instagram（インスタグラム）の始め方・基礎講座【登録/プロフィール書き方/投稿のコツ/リールのコツ/ストーリーズ活用法/リール】（Webマーケ・SNS運用 / SNS / 32/35 / 25分 / publishedAt=2025-08-24T10:30:09Z） https://manapick.app/video/HCTLLBpY3qQ/
 5. SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】（Webマーケ・SNS運用 / SEO / 32/35 / 72分 / publishedAt=2026-01-27T03:01:10Z） https://manapick.app/video/vn1BTbqlvY4/
 
-### Office・資料作成（46本）
+### Office・資料作成（47本）
 - [ジャンルページ](https://manapick.app/genre/biz/)
 - [ガイド](https://manapick.app/guide/office-skills/)
 - 主なトピック: Excel / Word / タスク管理 / プレゼン / ロジカルシンキング / 会議 / 資料作成
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画960本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画963本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
