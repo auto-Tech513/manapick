@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-14-dispatch-replaced-oku-and-more-indie-games-launch-on-g-8796f7abf1",
+    "headline": "Google Playで『Dispatch』や『REPLACED』が配信開始。GooglebookやPCなどマルチデバイスに対応",
+    "description": "GoogleはGoogle Playにて『Dispatch』や『REPLACED』の配信を開始し、2027年予定作の事前登録を受け付けています。新GooglebookのほかAndroidやWindows PCに最適化され、クラウドセーブ機能や一度の購入で複数画面で遊べる価格体系を提供します。",
+    "category": "work",
+    "categoryLabel": "仕事・整理",
+    "whyCare": "デバイスを横断するクラウド同期や一括ライセンス購入などの最新プラットフォーム動向を学ぶことで、仕事や学習で使う複数端末・ツールの管理方法や環境構築の知見を広げられます。デジタル環境を整理・最適化するための実用的な視点として役立ちます。",
+    "facts": [
+      "『Dispatch』および『REPLACED』がGoogle Playで配信開始され、試用および購入が可能になった。",
+      "2027年に配信予定の『Chosen by Odin』や『OKU』などのタイトルで事前登録が開始された。",
+      "各タイトルは新しいGooglebookのほか、Androidモバイル、タブレット、Windows PCに最適化される。",
+      "クラウドセーブ機能により、進行状況を失わずに対応デバイス間でシームレスに移行できる。"
+    ],
+    "sections": [
+      {
+        "heading": "Google Playにおける新作インディーゲームの配信および事前登録の開始",
+        "paragraphs": [
+          "Googleは、Google Playにおいて高い注目を集めるインディーゲームタイトルの配信および事前登録の開始を発表しました。数々の賞を受賞した人気タイトルである『Dispatch』および『REPLACED』がGoogle Playで正式にリリースされ、ユーザーは本日より試用（try）および購入（buy）を行うことが可能となっています。",
+          "さらに、2027年にリリースが予定されている多数の新作タイトルについての事前登録受付も本日からスタートしました。対象タイトルには『Chosen by Odin』、『OKU』、『Super Battle Golf』、『over the hill』、『Wanderburg』、『Long Gone』、『Fabledom』、『Low Budget Repairs』、『Airframe Ultra』が含まれます。事前登録を完了しておくことで、リリース時のアラート通知を受け取ることができる仕組みとなっています。"
+        ]
+      },
+      {
+        "heading": "GooglebookからWindows PCまで広がるマルチデバイス対応と最適化",
+        "paragraphs": [
+          "今回配信開始および事前登録が行われているすべてのタイトルは、最新のGooglebookに最適化されていることが特徴です。Googlebookのハードウェア特性や大画面での操作性を活かしたプレイ環境が整えられており、快適なパフォーマンスを発揮するように設計されています。",
+          "さらに対応プラットフォームはGooglebookにとどまりません。Androidを搭載したスマートフォンやタブレット端末、さらにはWindows PCまで幅広くサポートされています。単一のOSやデバイスに制限されず、環境に応じた最適なデバイスでコンテンツにアクセスできるマルチプラットフォーム展開が実現されています。"
+        ]
+      },
+      {
+        "heading": "クラウドセーブ機能と統一的な購入モデルの仕様",
+        "paragraphs": [
+          "利用者の利便性を向上させる機能として、クラウドセーブ機能（cloud save）が備わっています。これにより、Googlebookとその他の対応デバイスとの間を移動する際も、プレイの進行状況を失うことなくシームレスに引き継ぐことが可能です。場所や端末を変えても途切れない利用体験が提供されます。",
+          "価格モデルとしては「Buy Once, Play Anywhere」が採用されています。一度コンテンツを購入すれば、追加費用を支払うことなく複数の画面でアクセス権限が解放されます。また、購入ごとにPlay Pointsを獲得することができ、特別なゲーム内アイテムの入手や将来のコンテンツ購入、現実世界のグッズ（real-world merch）との交換などに活用可能です。"
+        ]
+      },
+      {
+        "heading": "Manapick編集部：クロスプラットフォーム視点で見るデジタル環境の整理",
+        "paragraphs": [
+          "本一次情報からは、単一アカウントによるライセンス管理やデバイスを横断したデータ同期、クラウド基盤の活用といった技術が標準化されている事実がうかがえます。スマートフォン、タブレット、PC、専門端末の間でデータや権限をシームレスにつなぐ設計は、現代のデジタルプロダクトにおいて重要な要素となっています。",
+          "Manapick編集部からの活用提案として、日頃の仕事や学び直しにおいて複数のデジタルデバイスを活用している方は、こうした「クラウド同期」や「マルチデバイス対応」の仕組みに着目してみることを推奨します。自身が業務や学習で扱うファイルの保存先やツールライセンスの整理、連携方法を見直す際の考え方の参考として活かすことができるでしょう。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "オフィススキルガイド",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "学習ガイド一覧",
+        "href": "/guide/",
+        "kind": "guide"
+      }
+    ],
+    "publishedAt": "2026-12-14",
+    "lastChecked": "2026-12-14",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games"
+  },
+  {
     "id": "2026-12-13-gemini-app-plugins-productivity-travel-business-aea465e1fb",
     "headline": "Geminiアプリにプラグイン機能、仕事・旅行・ビジネスの3種類が＠メンションで呼び出し可能に",
     "description": "GoogleはGeminiアプリに、連携アプリとスキルをまとめたプラグイン機能の提供を開始しました。仕事の段取り、旅行の計画と予約、小規模事業者向けの3種類が用意され、会話の中で＠メンションで呼び出せます。18歳以上が対象で、利用にはユーザー自身による有効化が必要です。",
