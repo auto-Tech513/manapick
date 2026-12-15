@@ -1,5 +1,144 @@
 [
   {
+    "id": "2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39",
+    "headline": "Google WorkspaceのiOS版Gmailアプリで1対1通話が可能に",
+    "description": "Google Workspaceユーザー向けに、iOS版GmailアプリのMeetタブで1対1通話の発信・着信機能が提供開始されました。連絡先検索や通話履歴の確認が可能で、Android版やWeb版へも順次展開される予定です。",
+    "category": "work",
+    "categoryLabel": "仕事・整理",
+    "whyCare": "Google Workspaceにおける通話機能の変更点を把握することは、業務での円滑なコミュニケーションに役立ちます。着信音のデフォルト設定や別ドメイン間での通話条件を理解しておくことで、連絡漏れやトラブルを防ぎ、業務上の連絡をスムーズに行うことが可能です。",
+    "facts": [
+      "iOS版GmailアプリのMeetタブで1対1通話の発信および受信が可能になった。",
+      "このアップデートはGoogle Workspaceユーザーが対象であり、個人のGoogleアカウントには適用されない。",
+      "Meetタブには連絡先検索、「新規通話」ボタン、1対1通話履歴、電話番号の認証・管理機能が含まれる。",
+      "Android版Gmailへの展開は2027年初頭から順次開始される予定である。"
+    ],
+    "sections": [
+      {
+        "heading": "iOS版Gmailアプリにおける1対1通話機能の提供開始",
+        "paragraphs": [
+          "Googleは、Google Workspaceユーザーを対象に、iOS版Gmailアプリ内のGoogle Meetタブから1対1通話を発信・着信できる機能を発表しました。これまでのiOS版GmailのMeetタブでは、Googleカレンダーで事前スケジュールされた会議のみが表示されていましたが、更新により即座の直接通話が可能となります。",
+          "新画面では、連絡先の検索機能、「新規通話」ボタン、1対1通話履歴が統合されています。ユーザーは自身の電話番号を検証・管理でき、電話番号やメールアドレス経由で連絡を受け取れます。なお本更新は個人のGoogleアカウントには影響せず、Google Workspaceユーザーのみが対象です。Android版およびWeb版へも導入予定で、Android版Gmailへの展開は2027年初頭開始予定です。"
+        ]
+      },
+      {
+        "heading": "管理者による通話制御と既存設定の維持",
+        "paragraphs": [
+          "今回の機能追加はエンドユーザー向けの変更ですが、Google Workspace管理者は管理コンソールを通じて通話制御の設定を引き続き管理できます。管理設定は、ドメイン全体、組織単位（OU）、特定のグループ単位で設定可能です。",
+          "管理者が過去に設定した既存の通話コントロールは、今回のリリースによって変更されることはありません。組織内でのGoogle Meet通話の許可範囲やアクセス制限を維持したまま運用できます。設定手順の詳細はGoogle Workspace管理者向けヘルプセンターで確認可能です。"
+        ]
+      },
+      {
+        "heading": "エンドユーザー側の着信設定とドメイン間通話の仕様",
+        "paragraphs": [
+          "エンドユーザー側の着信設定に関して、Gmail内でMeetまたはChatタブが有効な場合、設定を事前に変更していなければ着信音はデフォルトでオンになります。Chatタブのみが有効な場合は既存の1対1 Chat会話があるユーザーからのみ着信音が鳴ります。MeetとChatの両方のタブがオフの場合、着信音はオフとなります。ユーザーはGmailの設定からオン・オフを切り替えられます。",
+          "別ドメインのユーザーと通話する際、相手のドメインが連絡先登録済みまたはドメイン内ユーザーからの通話のみに制限されている場合は、相手に連絡先保存されているか相互のChat会話が確立されている必要があります。到達性を確保するため、事前のチャット開始や連絡先への追加が推奨されています。"
+        ]
+      },
+      {
+        "heading": "ロールアウトの実施スケジュールと対応環境",
+        "paragraphs": [
+          "新機能のロールアウトは、Rapid ReleaseドメインおよびScheduled Releaseドメインにおいて、2026年12月14日から順次開始されています。機能の表示までに15日以上かかる可能性がある拡張ロールアウト形式で展開されます。",
+          "Android版Gmailアプリへの展開は2027年初頭に開始される予定です。利用対象はGmailおよびGoogle Meetへのアクセス権を持つGoogle Workspaceユーザーであり、個人アカウントは対象外です。"
+        ]
+      },
+      {
+        "heading": "コミュニケーション機能の整理とManapick編集部の活用視点",
+        "paragraphs": [
+          "今回の更新により、従来カレンダー予約が主流だったGoogle Meetの利用において、即座の1対1通話という選択肢が加わりました。社内でのクイックな相談などにおいて、連絡の利便性が向上します。",
+          "Manapick編集部の活用提案として、日々の業務効率化に向けて使用ツールの着信設定や連絡先リストの確認を行うことを推奨します。特に別ドメインのパートナーと通話を行う場合は、あらかじめGoogle Chatで会話を開設しておくなどの準備が有効です。なお、導入効果は利用環境に依存するため、自社の運用ルールに沿った確認を行ってください。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "オフィススキルガイド",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "総合ガイド一覧",
+        "href": "/guide/",
+        "kind": "guide"
+      }
+    ],
+    "publishedAt": "2026-12-16",
+    "lastChecked": "2026-12-16",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html"
+  },
+  {
+    "id": "2026-12-16-gemini-decision-2-a-frontier-decision-model-c876e3b0ce",
+    "headline": "Googleが「Gemini Decision 2」を発表。マルチモーダル対応と低遅延を実現した最新意思決定モデル",
+    "description": "Google DeepMindが、テキストや画像、音声、動画、PDFに対応する意思決定モデル「Gemini Decision 2」の提供を開始しました。生成モデルと異なり、入力データと質問から選択肢の確率スコアを直接返し、高速かつ高精度な判定処理を実現します。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "AIを活用した業務効率化やシステム開発において、判定処理の高速化と低コスト化は重要な関心事です。Gemini Decision 2は、音声や動画、文書などの多様なデータを直接評価し、出力トークン費用なしで判定を行えるため、データ処理や業務プロセスの自動化を検討する際の新たな選択肢となります。",
+    "facts": [
+      "2026年12月15日、Google DeepMindは意思決定モデル「Gemini Decision 2」の提供を開始した。",
+      "テキスト、画像、音声、動画、PDFのネイティブ入力に対応し、エンドツーエンドのAPIレイテンシは120〜170 msである。",
+      "価格は100万インプットトークンあたり0.10ドルで、出力トークン費用は0ドルに設定されている。",
+      "Google AI StudioのGemini Decisions APIおよびGemini for businessのパブリックプレビューで利用可能である。"
+    ],
+    "sections": [
+      {
+        "heading": "Gemini Decision 2の概要と生成モデルとの違い",
+        "paragraphs": [
+          "Google DeepMindのFelix Yu氏およびSarah McCarthy氏らが発表したGemini Decision 2は、テキスト、画像、音声、動画、PDFをネイティブでサポートする意思決定モデルです。Artificial Analysis Decision Indexで79のスコアを獲得し、従来のGemini Decision 1から13ポイント向上してトップタイを記録しました。",
+          "1文字ずつテキスト生成する一般的な生成AIモデルと異なり、入力データと固定質問から1ステップで各選択肢の確率スコアを返します。1つの共通入力に対し、「はい/いいえ」や多肢選択、ルーブリック評価などの質問をミリ秒単位で一括処理可能です。出力トークンを生成しないため、出力トークン費用が発生しない構造となっています。"
+        ]
+      },
+      {
+        "heading": "パフォーマンスの改善と実務での活用領域",
+        "paragraphs": [
+          "Gemini Decision 2は、エンドツーエンドのAPIレイテンシを120〜170 msに短縮しています。評価テストでは、マルチステップ推論、256Kトークンのロングコンテキスト評価、ルーブリック判定、多言語理解、ネイティブマルチモーダルタスクで大きな精度向上が確認されました。",
+          "実務面では、長文ドキュメントや文字起こしデータの評価、画像・動画の視覚的判定、知識集約型タスクの高速処理、AIエージェントのツール選択、検索・RAGパイプラインでの再ランク付けの5領域で改善が見られます。最大256Kトークンの契約書に対して一括で規約チェックを実行可能です。"
+        ]
+      },
+      {
+        "heading": "Google内部およびアーリーアダプターにおける活用事例",
+        "paragraphs": [
+          "Google内部では、YouTubeの推薦システムでのコンテンツ品質評価や、Google Shoppingでのオファー選定に採用されています。生成呼び出しを行うよりも高速かつ正確なシグナルが得られると説明されています。",
+          "アーリーアダプター企業では、チャット履歴や写真、PDFが混在した文書の分類、顧客対応音声からテキスト変換を挟まずに直接行う判定やルーティング、画像・動画の重大度判定などで導入されています。100件のPDF契約書を1秒未満でスキャンし未署名ファイルを特定する例も示されています。"
+        ]
+      },
+      {
+        "heading": "利用環境・料金体系とサードパーティエコシステム",
+        "paragraphs": [
+          "料金体系は100万インプットトークンあたり0.10ドルで、出力トークン料金は0ドルです。判定質問の数に関わらずインプット費用は1リクエストにつき一度のみ請求されます。Google AI Studioには試作向けの無償利用枠が用意されています。",
+          "現在、Google AI StudioのGemini Decisions APIおよびGemini for business（パブリックプレビュー）で利用できます。LangChainやVercel、LiteLLM、Pydantic AIといった主要なサードパーティ製フレームワークやgoogle-genai SDKにも対応しています。"
+        ]
+      },
+      {
+        "heading": "編集部が提案する学び直しと業務での活用のアプローチ",
+        "paragraphs": [
+          "Manapick編集部では、本モデルの登場を、AIを用いたデータ判定や業務自動化の仕組みを学ぶ良い契機と捉えています。テキスト生成だけでなく「判定・分別の高速処理」に特化したモデルの特性を理解することは、システム設計や業務改善の構想において役立ちます。",
+          "例えば、問い合わせの自動振り分けや提出書類の自動確認など、実務の分類プロセスを効率化するAI活用の学習テーマとして注目できます。APIの呼び出し方やPythonによる処理の実装手法を学ぶことで、最新AI技術を実際の仕事に応用するスキルを高められます。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI Portal",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      },
+      {
+        "label": "Python応用学習コース",
+        "href": "/learn/python-hard/",
+        "kind": "intent"
+      }
+    ],
+    "publishedAt": "2026-12-16",
+    "lastChecked": "2026-12-16",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
+  },
+  {
     "id": "2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73",
     "headline": "Google Workspace Studioが更新、ステップごとの手動承認やカスタムGmailラベルのトリガー化に対応",
     "description": "Google Workspace Studioにおいて、フローのステップ単位での手動承認設定や、カスタムGmailラベルによる自動化トリガー、WebhookステップでのカスタムHTTPヘッダー設定などが導入されました。業務自動化の制御性と安全性を高めるアップデートの概要を解説します。",

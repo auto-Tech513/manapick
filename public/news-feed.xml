@@ -5,7 +5,23 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Google WorkspaceのiOS版Gmailアプリで1対1通話が可能に</title>
+      <link>https://manapick.app/news/2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39/</guid>
+      <description>Google Workspaceユーザー向けに、iOS版GmailアプリのMeetタブで1対1通話の発信・着信機能が提供開始されました。連絡先検索や通話履歴の確認が可能で、Android版やWeb版へも順次展開される予定です。</description>
+      <category>仕事・整理</category>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googleが「Gemini Decision 2」を発表。マルチモーダル対応と低遅延を実現した最新意思決定モデル</title>
+      <link>https://manapick.app/news/2026-12-16-gemini-decision-2-a-frontier-decision-model-c876e3b0ce/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-16-gemini-decision-2-a-frontier-decision-model-c876e3b0ce/</guid>
+      <description>Google DeepMindが、テキストや画像、音声、動画、PDFに対応する意思決定モデル「Gemini Decision 2」の提供を開始しました。生成モデルと異なり、入力データと質問から選択肢の確率スコアを直接返し、高速かつ高精度な判定処理を実現します。</description>
+      <category>生成AI</category>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google Workspace Studioが更新、ステップごとの手動承認やカスタムGmailラベルのトリガー化に対応</title>
       <link>https://manapick.app/news/2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73/</link>
