@@ -5,7 +5,15 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Google Workspace Studioが更新、ステップごとの手動承認やカスタムGmailラベルのトリガー化に対応</title>
+      <link>https://manapick.app/news/2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73/</guid>
+      <description>Google Workspace Studioにおいて、フローのステップ単位での手動承認設定や、カスタムGmailラベルによる自動化トリガー、WebhookステップでのカスタムHTTPヘッダー設定などが導入されました。業務自動化の制御性と安全性を高めるアップデートの概要を解説します。</description>
+      <category>仕事・整理</category>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google Playで『Dispatch』や『REPLACED』が配信開始。GooglebookやPCなどマルチデバイスに対応</title>
       <link>https://manapick.app/news/2026-12-14-dispatch-replaced-oku-and-more-indie-games-launch-on-g-8796f7abf1/</link>

@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73",
+    "headline": "Google Workspace Studioが更新、ステップごとの手動承認やカスタムGmailラベルのトリガー化に対応",
+    "description": "Google Workspace Studioにおいて、フローのステップ単位での手動承認設定や、カスタムGmailラベルによる自動化トリガー、WebhookステップでのカスタムHTTPヘッダー設定などが導入されました。業務自動化の制御性と安全性を高めるアップデートの概要を解説します。",
+    "category": "work",
+    "categoryLabel": "仕事・整理",
+    "whyCare": "業務自動化を進める中で、外部ツールの連携や重要データの更新には慎重な人間の確認が欠かせません。今回のアップデートにより、日常業務を効率化しつつ重要な処理に手動承認を挟む運用が可能になります。自動化ツールの制御や安全な外部システム連携の知識を学ぶことで、社内プロセスの改善に役立ちます。",
+    "facts": [
+      "フローの各ステップに手動承認を個別に設定できる機能が追加され、承認されるまで処理が一時停止する。",
+      "新着メール受信時に自動適用されるカスタムGmailラベルを、フローのトリガーとして選択可能になった。",
+      "「Send a webhook」ステップで最大50行のカスタムHTTPヘッダーを設定でき、ヘッダー値は暗号化して保持される。",
+      "Approvalsページが無限スクロールに対応し、保留中の承認一覧をまとめて閲覧可能になった。"
+    ],
+    "sections": [
+      {
+        "heading": "ステップ単位の手動承認によるフロー制御",
+        "paragraphs": [
+          "Google Workspace Studioの自動化フローにおいて、個別のステップ単位で手動承認を要求する機能「My approval required」が導入されました。この設定は各ステップの構成パネルから切り替えることができ、デフォルトではオフに設定されています。",
+          "トグルをオンに設定したステップには、フローキャンバス上に「Approval required」というバッジが表示され、実際の実行時にはそのステップに達した段階で処理が一時停止します。承認リクエストはWorkspace StudioのApprovalsページや、有効化されている場合はGoogle Chatの通知を通じて確認可能です。これにより、重要処理のみ人間の目を通す柔軟な制御が実現します。"
+        ]
+      },
+      {
+        "heading": "カスタムGmailラベルによる自動化トリガーの拡張",
+        "paragraphs": [
+          "メールの受信を起点としてフローを開始する「When I get an email」スターターにおいて、ユーザーが独自に作成したカスタムGmailラベルをトリガー条件として選択できるようになりました。設定画面のドロップダウン内では、組み込みラベルの下にアルファベット順で表示されます。",
+          "なお、このトリガーは新着メールが到着した際、Gmailのフィルタによって自動的にカスタムラベルが適用された場合にのみ発動します。受信後に手動でラベルを付与した既存メールではフローが起動しない仕様となっています。そのため、事前に受信フィルタを組み合わせて運用することが前提となります。"
+        ]
+      },
+      {
+        "heading": "Webhook実行時のカスタムHTTPヘッダー設定とセキュリティ",
+        "paragraphs": [
+          "「Send a webhook」ステップの設定項目にある「Show more」を展開することで、認証情報（AuthorizationやX-API-Keyなど）やContent-Type、カスタムルーティングメタデータなどのHTTPヘッダーをキーと値のペアで指定できるようになりました。1ステップにつき最大50行まで静的なテキストで追加可能です。",
+          "ヘッダー値は保存時に暗号化され、実行アクティビティやエラーログからは除外されます。また、手動承認が有効なWebhookステップでは、承認カード上に送信先URLと有効なヘッダーが表示されるため、承認前に実行内容を確認できます。なお、今回のリリースでは動的な変数チップの設定には対応していません。"
+        ]
+      },
+      {
+        "heading": "承認ページの閲覧改善と対象エディション・管理者設定",
+        "paragraphs": [
+          "Workspace StudioのApprovalsページが無限スクロールに対応しました。これにより、ページ切替の制限を受けることなく、保留中になっているすべての承認リクエストをシームレスに一覧表示および確認できるようになります。",
+          "本機能群はBusiness Starter/Standard/Plus、Enterprise Standard/Plus、Education各種エディションなどで利用可能です。管理者設定として、ステップ承認やラベルトリガーに新たな制御は不要ですが、Webhookのカスタムヘッダー機能は管理者コンソールの設定および許可リストに従い、デフォルトではオフとなっています。"
+        ]
+      },
+      {
+        "heading": "Manapick編集部による活用と学び直しの提案",
+        "paragraphs": [
+          "編集部の視点として、今回の機能拡張は「業務の自動化」と「人間の判断・ガバナンス」を両立させる実践的なアップデートだと捉えられます。ルーチン作業は全自動化しつつ、外部へのメール送信やデータベースの改ざんリスクがある処理には承認ステップを挟むといった、安全な設計思考が求められます。",
+          "今後デジタルツールを活用した業務効率化を学ぶ際は、単に作業を自動でつなぐだけでなく、セキュリティや承認フローを考慮した構築スキルを身につけることが推奨されます。API連携やWebhookの仕組みに関する基礎知識を整理しておくことで、社内外のシステムと連携した高度な業務改善に対応できるようになります。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "オフィススキル・業務効率化ガイド",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "生成AI・自動化活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick Career",
+        "href": "https://career.manapick.app/",
+        "kind": "career"
+      }
+    ],
+    "publishedAt": "2026-12-15",
+    "lastChecked": "2026-12-15",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+  },
+  {
     "id": "2026-12-14-dispatch-replaced-oku-and-more-indie-games-launch-on-g-8796f7abf1",
     "headline": "Google Playで『Dispatch』や『REPLACED』が配信開始。GooglebookやPCなどマルチデバイスに対応",
     "description": "GoogleはGoogle Playにて『Dispatch』や『REPLACED』の配信を開始し、2027年予定作の事前登録を受け付けています。新GooglebookのほかAndroidやWindows PCに最適化され、クラウドセーブ機能や一度の購入で複数画面で遊べる価格体系を提供します。",
