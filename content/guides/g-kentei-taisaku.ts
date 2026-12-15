@@ -72,6 +72,7 @@ const guide: Guide = {
     { label: "チャンネル特集の一覧", href: "/guide/channels/" },
     { label: "G検定の動画一覧", href: "/genre/shikaku/G検定/" },
     { label: "診断士かつ丼特集", href: "/guide/katsudon/" },
+    { label: "G検定のオリジナル確認問題50問（有料）", href: "/premium/honke-g-kentei-check/" },
   ]
 };
 

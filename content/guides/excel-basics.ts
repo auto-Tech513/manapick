@@ -79,7 +79,8 @@ faq: [
 relatedLinks: [
 { label: "Excelの動画一覧", href: "/genre/biz/Excel/"},
 { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/"},
-{ label: "Word・PowerPoint独学ロードマップ", href: "/guide/office-skills/"}
+{ label: "Word・PowerPoint独学ロードマップ", href: "/guide/office-skills/"},
+{ label: "Excel「分析ツール」実務手順書（有料）", href: "/premium/honke-excel-analysis-toolpak/"}
 ]
 } as const;
 
