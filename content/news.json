@@ -1,5 +1,70 @@
 [
   {
+    "id": "2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3",
+    "headline": "Google Chat APIが拡張されAIエージェントのリアルタイムメッセージストリーミングと会話セッション管理に対応",
+    "description": "Google Chat APIの機能強化により、Web、Android、iOSにおいてリアルタイムのメッセージストリーミングや会話セッションを活用したAIエージェントが構築可能になりました。生成テキストの段階的表示や状態ラベル、スレッド単位のセッション管理などに対応します。全てのGoogle Workspaceユーザーや個人アカウントが利用対象です。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "チャットツール上でAIエージェントを活用する開発者やユーザーにとって、応答のリアルタイム表示やセッション分割は作業効率や対話のスムーズさに直結します。Manapick編集部としては、社内ツールの自動化やAI活用の最新仕様を把握することで、業務プロセスの構築や生成AI技術の学び直しに役立てられると考えています。",
+    "facts": [
+      "Google Chat APIにより、Web、Android、iOSでリアルタイムメッセージストリーミングと会話セッションを用いたAIエージェントが構築可能となった。",
+      "Google Cloud consoleでAgentic機能を有効にすると、ChatアプリにAgentラベルが付与されAgents Sectionへ配置されるほか、1対1ダイレクトメッセージが個別のセッションに整理される。",
+      "メッセージストリーミングにより、生成途中の応答表示、「Thinking…」などの状態ラベル表示、ユーザーによる応答生成の中断（Stop）が可能になる。",
+      "管理者およびエンドユーザー向けのコントロール設定はなく、開発者が有効化したアプリを通じて提供され、全Workspace顧客および個人アカウントが対象となる。"
+    ],
+    "sections": [
+      {
+        "heading": "Google Chat APIの機能拡張とAIエージェント開発",
+        "paragraphs": [
+          "Googleは、Google Chat APIの拡張により、開発者がGoogle Chat内でリアルタイムのメッセージストリーミングと会話セッションを活用したAIエージェントを構築できるようにしたと発表しました。この機能強化によって、Webブラウザ、Android、iOSの各プラットフォームにわたって、応答性が高く複数回にわたるやり取り（マルチターン）が可能なエージェント体験が提供されます。",
+          "これまで一括で返答を受け取っていた対話形式から、リアルタイムのデータ通信を活用したやり取りが可能になります。Manapick編集部では、業務で使用するチャット基盤においてAIエージェントとの協調作業がよりスムーズになり、日常的な問い合わせ対応やタスク処理の効率化につながる進展であると注目しています。"
+        ]
+      },
+      {
+        "heading": "会話セッション管理とスレッド構造の変更点",
+        "paragraphs": [
+          "Google Cloud consoleの管理画面でAgentic機能をオンに切り替えると、該当するGoogle Chatアプリに「Agent」ラベルが追加され、アプリの配置が「Agents Section」へと移動します。さらに、1対1のダイレクトメッセージが個別のセッションとして整理されるようになります。",
+          "ユーザーは新しいトピックごとに新鮮なセッションを開始することができ、「Recent（最近）」リストから過去の会話スレッドにアクセスして再訪することが可能です。また、開発者はGoogle Chat APIを通じて、エージェント側からセッションを開始したり、スレッドの一覧を取得したり、セッションのタイトルやアイコンを更新・管理したりすることができます。これにより、単一のチャット内で複数の異なる話題が混ざることを防ぎ、テーマごとに整理された対話が維持しやすくなります。"
+        ]
+      },
+      {
+        "heading": "リアルタイムメッセージストリーミングと進行状況の可視化",
+        "paragraphs": [
+          "メッセージストリーミング機能の導入により、ユーザーは1対1のダイレクトメッセージだけでなく、グループDMやスペースにおいてもAIエージェントの処理進行状況をリアルタイムで追跡できるようになります。具体的には、「Thinking…（思考中…）」や「Searching documentation…（ドキュメント検索中…）」といったリアルタイムのステータスラベルと中間ステップのリストが表示されます。",
+          "さらに、テキスト応答が生成される過程を段階的に閲覧できるため、返答全体の生成完了を待つ必要がありません。また、ユーザーが途中で「Stop（停止）」を選択できるキャンセル機能も備わっており、エージェントが一部作成した返答を保存するか破棄するかを処理することが可能です。Manapick編集部としては、AIの思考プロセスが可視化されることで、待ち時間のストレス軽減や途中修正などの柔軟な対話操作につながると捉えています。"
+        ]
+      },
+      {
+        "heading": "対象ユーザー・利用要件と開発者向け設定手順",
+        "paragraphs": [
+          "本機能の提供対象は、すべてのGoogle Workspace顧客、Workspace Individual登録者、および個人のGoogleアカウントを所有するユーザーです。ドメインの展開ペースとしては、即時リリース（Rapid Release）および計画的リリース（Scheduled Release）の両ドメインで即座に利用可能な状態となっています。",
+          "管理者（Admins）およびエンドユーザー（End users）向けの個別の切り替え設定は存在せず、開発者が機能を有効にしたGoogle Chatアプリ内で自動的にセッションやストリーミング機能が適用されます。なお、モバイル端末でライブストリーミング応答を表示するには、Google Chatアプリを最新バージョンに更新する必要があります。開発者はGoogle Cloud consoleのGoogle Chat API設定ページからAgentic機能を有効化し、APIドキュメントを参照しながらストリーミングメッセージやセッションスレッドの実装を進めることができます。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      },
+      {
+        "label": "ビジネススキル・オフィス技能ガイド",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      }
+    ],
+    "publishedAt": "2026-12-17",
+    "lastChecked": "2026-12-17",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html"
+  },
+  {
     "id": "2026-12-16-simplify-and-manage-google-antigravity-usage-for-googl-4e3b3cc6d2",
     "headline": "Google Workspaceで開発基盤「Antigravity」の直接利用が可能に　AIツールを一元管理する「AI discovery hub」も新登場",
     "description": "GoogleはGoogle Workspaceアカウントにて、AIエージェント開発プラットフォーム「Google Antigravity」の利用管理に対応したと発表しました。併せて、組織内のAIアプリやWorkspaceのAI機能、AIモデルを一箇所で探せる「AI discovery hub」も導入されます。",

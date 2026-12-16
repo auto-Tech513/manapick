@@ -5,7 +5,15 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Google Chat APIが拡張されAIエージェントのリアルタイムメッセージストリーミングと会話セッション管理に対応</title>
+      <link>https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/</guid>
+      <description>Google Chat APIの機能強化により、Web、Android、iOSにおいてリアルタイムのメッセージストリーミングや会話セッションを活用したAIエージェントが構築可能になりました。生成テキストの段階的表示や状態ラベル、スレッド単位のセッション管理などに対応します。全てのGoogle Workspaceユーザーや個人アカウントが利用対象です。</description>
+      <category>生成AI</category>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google Workspaceで開発基盤「Antigravity」の直接利用が可能に　AIツールを一元管理する「AI discovery hub」も新登場</title>
       <link>https://manapick.app/news/2026-12-16-simplify-and-manage-google-antigravity-usage-for-googl-4e3b3cc6d2/</link>
