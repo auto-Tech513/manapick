@@ -133,6 +133,9 @@ import nenkinGuide from "@/content/guides/nenkin";
 import koumuinIppanGuide from "@/content/guides/koumuin-ippan";
 import iryoJimuGuide from "@/content/guides/iryo-jimu";
 import toushinEtfGuide from "@/content/guides/toushin-etf";
+import fp2Guide from "@/content/guides/fp2";
+import eikenGuide from "@/content/guides/eiken";
+import ouyouJouhouGuide from "@/content/guides/ouyou-jouhou";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -321,7 +324,10 @@ export const guides: readonly Guide[] = [
   nenkinGuide,
   koumuinIppanGuide,
   iryoJimuGuide,
-  toushinEtfGuide
+  toushinEtfGuide,
+  fp2Guide,
+  eikenGuide,
+  ouyouJouhouGuide
 ];
 
 export function guidePath(slug: string) {
