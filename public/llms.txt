@@ -27,6 +27,7 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-16 Google Workspaceで開発基盤「Antigravity」の直接利用が可能に　AIツールを一元管理する「AI discovery hub」も新登場](https://manapick.app/news/2026-12-16-simplify-and-manage-google-antigravity-usage-for-googl-4e3b3cc6d2/): 出典 Google Workspace Updates
 - [2026-12-16 Google WorkspaceのiOS版Gmailアプリで1対1通話が可能に](https://manapick.app/news/2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39/): 出典 Google Workspace Updates
 - [2026-12-16 Googleが「Gemini Decision 2」を発表。マルチモーダル対応と低遅延を実現した最新意思決定モデル](https://manapick.app/news/2026-12-16-gemini-decision-2-a-frontier-decision-model-c876e3b0ce/): 出典 Google Blog
 - [2026-12-15 Google Workspace Studioが更新、ステップごとの手動承認やカスタムGmailラベルのトリガー化に対応](https://manapick.app/news/2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73/): 出典 Google Workspace Updates
@@ -36,7 +37,6 @@
 - [2026-12-12 Googleが画像モデル「Nano Banana 3」を公開、2026年にGeminiで流行した14の画像トレンドも発表](https://manapick.app/news/2026-12-12-14-of-the-top-nano-banana-trends-of-2026-81712396f7/): 出典 Google Blog
 - [2026-12-12 Googleが医療AI研究の10年を振り返る発表　300件以上の論文公開と今後の評価手法を提示](https://manapick.app/news/2026-12-12-10-years-of-showing-our-work-in-health-and-ai-5543a982f0/): 出典 Google Blog
 - [2026-12-10 Google、Gemini Notebookに「Gemini 4」を導入。ハルシネーション93%削減やWeb検索OFF制御を追加](https://manapick.app/news/2026-12-10-raising-the-bar-on-quality-in-gemini-notebook-08814ecb4c/): 出典 Google Blog
-- [2026-12-10 Gemini Notebookの利用状況を管理コンソールで確認可能に、組織・個人単位の利用量を可視化](https://manapick.app/news/2026-12-10-gemini-notebook-usage-metrics-admin-reports/): 出典 Google Workspace Updates
 
 ## ジャンル別AEOインデックス
 ### 生成AI（238本）

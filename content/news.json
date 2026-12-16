@@ -1,5 +1,88 @@
 [
   {
+    "id": "2026-12-16-simplify-and-manage-google-antigravity-usage-for-googl-4e3b3cc6d2",
+    "headline": "Google Workspaceで開発基盤「Antigravity」の直接利用が可能に　AIツールを一元管理する「AI discovery hub」も新登場",
+    "description": "GoogleはGoogle Workspaceアカウントにて、AIエージェント開発プラットフォーム「Google Antigravity」の利用管理に対応したと発表しました。併せて、組織内のAIアプリやWorkspaceのAI機能、AIモデルを一箇所で探せる「AI discovery hub」も導入されます。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "組織で利用するAIツールが増加する中、認証や設定の複雑化を防ぎ、安全かつ一元的にAIエージェントやAI機能を活用する設計を学ぶことが重要です。Google Workspace統合や専用ポータルの登場により、開発者と管理者の双方がスムーズにAIを活用する環境づくりが仕事上で求められます。",
+    "facts": [
+      "Google Workspaceアカウントで個別のGoogle Cloudプロジェクト作成なしにGoogle Antigravityが直接利用可能になった。",
+      "組織内のGoogle AIアプリやWorkspace AI機能、AIモデルを一覧・起動できる「AI discovery hub」が導入された。",
+      "開発者はWorkspace認証情報（デスクトップアプリv2.41.1以上、CLI v1.5.31以上など）でAntigravityにログインできる。",
+      "明示的な許可がない限り、Workspaceのコンテンツが基礎的なGeminiモデルの学習に使用されることはない。",
+      "展開は2026年12月15日から開始され、Google Workspace BusinessおよびEnterpriseの対象プランに提供される。"
+    ],
+    "sections": [
+      {
+        "heading": "Google Workspace環境で「Google Antigravity」の直接利用が可能に",
+        "paragraphs": [
+          "米Googleは2026年12月15日、Google Workspaceのアカウントを利用してAIエージェント開発プラットフォーム「Google Antigravity」にログインし、利用を開始できるようになったと発表しました。これにより、技術チームや開発者は個別のGoogle Cloudプロジェクトを新しく作成したり、個人のGoogleアカウントへ切り替えたりすることなく、普段使用している業務用アカウントから直接AIエージェントを用いたコーディングを行えるようになります。",
+          "対象となるGoogle Workspace環境の組織では、管理者が複雑なCloud IAMパーミッションの設定を行うことなく、連携機能を有効化できます。また、利用にあたって業務データが明示的な許可なしに基礎的なGeminiモデルの学習に使用されることはない旨が明記されており、組織のデータ保護規定に配慮した設計となっています。"
+        ]
+      },
+      {
+        "heading": "管理機能の統合と柔軟な利用プラン設計",
+        "paragraphs": [
+          "Google Antigravityの管理は、既存のGoogle Admin consoleおよび新たに提供されるGeminiの管理コンソールを通じて統合的に行われます。アクセスのON/OFF切り替えやチームプランの管理はGoogle Admin consoleで行われ、組織全体の従量課金プリペイドクレジットや開発者向けコントロールはGeminiの管理コンソールから設定可能です。",
+          "組織のニーズに合わせて、管理者や開発者は以下のような柔軟な利用形態を選択できます。"
+        ],
+        "bullets": [
+          "チームプラン：最大200シートに対応するTeam plan（StandardまたはPremium）をGoogle Admin consoleで購入して割り当て。",
+          "従量課金クレジット：組織全体で共有・管理するプリペイドクレジット形式。残高が0ドルに達すると自動的に有料利用が停止。",
+          "開発者からのアップグレード要求：有料アクセスが未有効の場合、開発者がアプリ上から管理者に購入リクエストを送信可能。"
+        ]
+      },
+      {
+        "heading": "AIツールを一元化する「AI discovery hub」の構成と機能",
+        "paragraphs": [
+          "今回のアップデートに合わせて、組織内のGoogle AI環境を集約する「AI discovery hub」が導入されました。このハブは、ユーザーおよび特権管理者が自社アカウントで利用できるGoogle AIの各種アプリケーション、Workspaceに組み込まれたAI機能、そして利用可能なAIモデルをひとつの画面でまとめて確認・起動できるようにするポータルページです。",
+          "エンドユーザー向けには個人ビューが提供され、組織の契約や設定に応じて次のような機能やツールにアクセスできます。"
+        ],
+        "bullets": [
+          "利用可能なAIアプリの起動：Antigravity、Gemini、Gemini for business、Gemini Notebookなどのアプリをハブから直接起動。",
+          "Workspace AI機能の発見：Google ドキュメントの「Help me write」、Google Meetのリアルタイム字幕翻訳、Google ドライブのAudio Overviewsなどの機能一覧と使い方を表示。",
+          "AIモデルの確認：組織で有効化されているGoogleモデルやサードパーティ製モデルを一覧表示。"
+        ]
+      },
+      {
+        "heading": "対象プランと順次展開のスケジュール",
+        "paragraphs": [
+          "2026年12月15日より、即時リリース（Rapid Release）および計画的リリース（Scheduled Release）の両ドメインにおいて順次ロールアウトが開始されました。機能がユーザー画面に反映されるまでの期間は1〜3日程度とされています。",
+          "本機能が提供される対象は、直契約で自動オンライン決済を利用しているGoogle Workspace Business（Starter, Standard, Plus）およびEnterprise（Starter, Standard, Plus）の各プランです。一方で、Google Workspace for Education、Frontline、Essentials、Nonprofitsなど一部の教育向け・フロントライン向けプランや未検証ドメインでは現時点で利用対象外となっています。"
+        ]
+      },
+      {
+        "heading": "Manapick編集部が提案する学び直しと業務活用の視点",
+        "paragraphs": [
+          "今回のアップデートは、組織内で分散しがちなAIツールや開発環境を管理・整理し、円滑な運用を実現するための大きな変化といえます。エンジニアやリスキリングに取り組むビジネスパーソンにとって、業務アカウントのままAIエージェントによるコード生成やアシスト機能（Antigravity）を直接試せる環境が整うことは、開発スキルの習得や作業効率化の面で大きな利点となります。",
+          "一方で、組織の管理者側にとっては、AIツールの利用状況の把握やセキュリティ設定、予算コントロールが重要になります。「AI discovery hub」のように利用可能なモデルや機能を可視化する仕組みを理解し、チーム全体でどのようにAIを安全かつ効果的に業務へ取り入れるかを検討する学習機会として活用していくことが推奨されます。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "ビジネススキル・仕事整理ガイド",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AIラーニングポータル",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-16",
+    "lastChecked": "2026-12-16",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+  },
+  {
     "id": "2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39",
     "headline": "Google WorkspaceのiOS版Gmailアプリで1対1通話が可能に",
     "description": "Google Workspaceユーザー向けに、iOS版GmailアプリのMeetタブで1対1通話の発信・着信機能が提供開始されました。連絡先検索や通話履歴の確認が可能で、Android版やWeb版へも順次展開される予定です。",
