@@ -3,6 +3,8 @@
 // Discover の大きな画像要件（幅1200px以上・16:9）を満たすフォールバックで、
 // lib/manapick.ts の videoLargeImage がこのパスを返す。maxres がある動画は生成しない。
 import { mkdir, readFile, readdir, unlink, writeFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
@@ -72,6 +74,23 @@ function renderSvg(video) {
 
 const targets = videos.filter((video) => !video.hasMaxresThumbnail);
 await mkdir(outputDir, { recursive: true });
+// 差分生成（2026-12-17、指示225の効率化）：描画結果は title / genre / score / channel と
+// テンプレート版だけで決まる。入力ハッシュが前回と一致し、PNG と WebP の両方が
+// 存在する動画は再生成しない。全件再生成は実測16分超（975件、2026-12-17）で、
+// ビルド全体の最長ステップだった。テンプレートを変えたら TEMPLATE_VERSION を上げる。
+const TEMPLATE_VERSION = 1;
+const manifestPath = path.join(repoRoot, "scripts/video-og-manifest.json");
+let manifest = {};
+try {
+  manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+} catch {
+  manifest = {};
+}
+function inputHash(video) {
+  return createHash("sha1")
+    .update(JSON.stringify([TEMPLATE_VERSION, video.ytid, video.title, video.genre, video.score ?? null, video.channel]))
+    .digest("hex");
+}
 // maxres が使えるようになった動画の旧カードは残さない（生成集合と一致させる）。
 // ページ内の表示（VideoEmbed のポスター）には同じ画素の可逆 WebP（.webp）を使う（perf-1205。PNG の約半分の大きさ）。
 // og:image・JSON-LD・Discover 用は PNG のまま。
@@ -79,9 +98,22 @@ const targetNames = new Set(targets.flatMap((video) => [`${video.ytid}.png`, `${
 for (const name of await readdir(outputDir)) {
   if ((name.endsWith(".png") || name.endsWith(".webp")) && !targetNames.has(name)) await unlink(path.join(outputDir, name));
 }
+const nextManifest = {};
+let generated = 0;
+let skipped = 0;
 for (const video of targets) {
+  const hash = inputHash(video);
+  nextManifest[video.ytid] = hash;
+  const pngPath = path.join(outputDir, `${video.ytid}.png`);
+  const webpPath = path.join(outputDir, `${video.ytid}.webp`);
+  if (manifest[video.ytid] === hash && existsSync(pngPath) && existsSync(webpPath)) {
+    skipped += 1;
+    continue;
+  }
   const png = await sharp(Buffer.from(renderSvg(video))).png({ compressionLevel: 9 }).toBuffer();
-  await writeFile(path.join(outputDir, `${video.ytid}.png`), png);
-  await sharp(png).webp({ lossless: true, effort: 6 }).toFile(path.join(outputDir, `${video.ytid}.webp`));
+  await writeFile(pngPath, png);
+  await sharp(png).webp({ lossless: true, effort: 6 }).toFile(webpPath);
+  generated += 1;
 }
-console.log(`video OG: generated ${targets.length} fallback images (maxres available: ${videos.length - targets.length})`);
+await writeFile(manifestPath, JSON.stringify(nextManifest, null, 1) + "\n");
+console.log(`video OG: generated ${generated} fallback images, skipped ${skipped} unchanged (maxres available: ${videos.length - targets.length})`);
