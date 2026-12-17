@@ -136,6 +136,9 @@ import toushinEtfGuide from "@/content/guides/toushin-etf";
 import fp2Guide from "@/content/guides/fp2";
 import eikenGuide from "@/content/guides/eiken";
 import ouyouJouhouGuide from "@/content/guides/ouyou-jouhou";
+import promptEngineeringGuide from "@/content/guides/prompt-engineering";
+import presentationGuide from "@/content/guides/presentation";
+import notionGuide from "@/content/guides/notion";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
 import githubCopilotGuide from "@/content/guides/github-copilot";
@@ -333,7 +336,10 @@ export const guides: readonly Guide[] = [
   ouyouJouhouGuide,
   cursorGuide,
   perplexityGuide,
-  githubCopilotGuide
+  githubCopilotGuide,
+  promptEngineeringGuide,
+  presentationGuide,
+  notionGuide
 ];
 
 export function guidePath(slug: string) {
