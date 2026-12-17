@@ -5,7 +5,15 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Google、2026年にクリエイターと協働した生成AIツールの開発成果と今後の方針を発表</title>
+      <link>https://manapick.app/news/2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0/</guid>
+      <description>Googleは2026年12月、映画製作者やミュージシャン、文化機関などとの1年間にわたる協働成果を発表しました。表現者の意図や独自のスタイルを尊重し、共同制作に対応するタイムライン型ワークスペースの開発や透明性を高めるSynthIDの展開など、人間の創造性を中心に据えた開発方針を明示しています。</description>
+      <category>生成AI</category>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google Chat APIが拡張されAIエージェントのリアルタイムメッセージストリーミングと会話セッション管理に対応</title>
       <link>https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/</link>
