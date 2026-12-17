@@ -80,6 +80,10 @@ await mkdir(outputDir, { recursive: true });
 // ビルド全体の最長ステップだった。テンプレートを変えたら TEMPLATE_VERSION を上げる。
 const TEMPLATE_VERSION = 1;
 const manifestPath = path.join(repoRoot, "scripts/video-og-manifest.json");
+// 描画ヘルパー（色・折り返し）の変更も検知するため、ヘルパーファイル自体のハッシュを混ぜる。
+const helpersHash = createHash("sha1")
+  .update(await readFile(path.join(repoRoot, "scripts/generate-guide-og-helpers.mjs"), "utf8"))
+  .digest("hex");
 let manifest = {};
 try {
   manifest = JSON.parse(await readFile(manifestPath, "utf8"));
@@ -88,7 +92,7 @@ try {
 }
 function inputHash(video) {
   return createHash("sha1")
-    .update(JSON.stringify([TEMPLATE_VERSION, video.ytid, video.title, video.genre, video.score ?? null, video.channel]))
+    .update(JSON.stringify([TEMPLATE_VERSION, helpersHash, video.ytid, video.title, video.genre, video.score ?? null, video.channel]))
     .digest("hex");
 }
 // maxres が使えるようになった動画の旧カードは残さない（生成集合と一致させる）。
