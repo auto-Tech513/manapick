@@ -77,7 +77,8 @@ faq: [
 relatedLinks: [
 { label: "統計の動画一覧", href: "/genre/data/%E7%B5%B1%E8%A8%88/"},
 { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/"},
-{ label: "Pythonロードマップ", href: "/guide/python/"}
+{ label: "Pythonロードマップ", href: "/guide/python/"},
+{ label: "Excel「分析ツール」実務手順書（有料）", href: "/premium/honke-excel-analysis-toolpak/"}
 ]
 } as const;
 

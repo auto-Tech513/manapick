@@ -83,6 +83,7 @@ relatedLinks: [
 { label: "G検定ロードマップ", href: "/guide/g-kentei/"},
 { label: "生成AIロードマップ", href: "/guide/generative-ai/"},
     { label: "リスキリングガイド（仕事スキルの学び直しと公的支援）", href: "/guide/reskilling/" },
+    { label: "G検定のオリジナル確認問題50問（有料）", href: "/premium/honke-g-kentei-check/" },
 ]
 } as const;
 

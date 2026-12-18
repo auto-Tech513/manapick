@@ -73,7 +73,8 @@ relatedLinks: [
 { label: "統計学ロードマップ", href: "/guide/statistics/" },
 { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/" },
 { label: "SQLロードマップ", href: "/guide/sql/" },
-{ label: "Pythonロードマップ", href: "/guide/python/" }
+{ label: "Pythonロードマップ", href: "/guide/python/" },
+{ label: "G検定のオリジナル確認問題50問（有料）", href: "/premium/honke-g-kentei-check/" }
 ]
 } as const;
 

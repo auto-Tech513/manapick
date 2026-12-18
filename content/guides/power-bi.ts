@@ -77,7 +77,8 @@ faq: [
 relatedLinks: [
 { label: "BIの動画一覧", href: "/genre/data/BI/"},
 { label: "Excelデータ分析ロードマップ", href: "/guide/excel-data/"},
-{ label: "生成AI・自動化活用ガイド", href: "/guide/generative-ai/"}
+{ label: "生成AI・自動化活用ガイド", href: "/guide/generative-ai/"},
+{ label: "Excel「分析ツール」実務手順書（有料）", href: "/premium/honke-excel-analysis-toolpak/"}
 ]
 } as const;
 
