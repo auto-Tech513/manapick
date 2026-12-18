@@ -6,6 +6,7 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import MetricHelp from "@/components/MetricHelp";
 import PwaInstallButton from "@/components/PwaInstallButton";
+import PointsPanel from "@/components/PointsPanel";
 import genresData from "@/content/genres.json";
 import roadmapsData from "@/content/roadmaps.json";
 import videosData from "@/content/videos.json";
@@ -254,6 +255,7 @@ export default function MyPageClient() {
 
       <nav className="my-page-toc" aria-label="マイページ内メニュー">
         <a href="#my-summary" onClick={() => openSection("my-summary")}>サマリー</a>
+        <a href="#my-points" onClick={() => openSection("my-points")}>ポイント</a>
         <a href="#my-notes" onClick={() => openSection("my-notes")}>学びメモ</a>
         <a href="#my-guides" onClick={() => openSection("my-guides")}>ガイド進捗</a>
         <a href="#my-genre" onClick={() => openSection("my-genre")}>ジャンル達成率</a>
@@ -340,6 +342,14 @@ export default function MyPageClient() {
             <p className="my-empty">動画ページを開くと、ここから1タップで戻れます。</p>
           )}
         </section>
+      </details>
+
+      <details id="my-points" className="my-section-details">
+        <summary className="my-accordion-summary">
+          <span>ポイント</span>
+          <small>見る・共有でためて、500ptで割引コードと交換</small>
+        </summary>
+        <PointsPanel />
       </details>
 
       <details id="my-notes" className="my-section-details">

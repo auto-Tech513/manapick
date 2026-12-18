@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { buildQuestions, glossaryGroups, type QuizQuestion } from "@/lib/glossary-study";
 import { sendGaEvent } from "@/lib/retention";
+import StampMark from "@/components/StampMark";
 
 const QUESTIONS_PER_ROUND = 5;
 
@@ -75,6 +76,9 @@ export default function GlossaryQuiz() {
           <p className="mt-3 leading-relaxed text-muted">
             分類を選ぶと、その場で{QUESTIONS_PER_ROUND}問が出ます。出題は用語集（全{groups[0].terms.length}語）から毎回ランダムです。分類ボタンを押すとすぐに始まります。
           </p>
+          <div className="stamp-mark-row">
+            <StampMark stampId="s4" />
+          </div>
         </div>
       ) : null}
 

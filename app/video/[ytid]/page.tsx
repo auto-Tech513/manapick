@@ -10,6 +10,7 @@ import FoldSection from "@/components/FoldSection";
 import VideoActions from "@/components/VideoActions";
 import VideoEmbed from "@/components/VideoEmbed";
 import TrackedGaLink from "@/components/TrackedGaLink";
+import StampMark from "@/components/StampMark";
 import { externalRel } from "@/lib/network-links";
 import { sisterItemLinksByVideo, type SisterItemLink } from "@/lib/sister-item-links";
 import roadmapsData from "@/content/roadmaps.json";
@@ -424,6 +425,12 @@ export default async function VideoPage({ params }: VideoPageProps) {
             <p className="video-embed-note">※埋め込み再生できない動画はYouTubeでご覧ください。</p>
             </div>
           </section>
+
+          {video.ytid === "J9QdxiZb8P4" ? (
+            <div className="stamp-mark-row">
+              <StampMark stampId="s5" />
+            </div>
+          ) : null}
 
           <section id="vd-memo" className="vd-sec" aria-labelledby="vd-memo-title">
             <header className="vd-sec-head">

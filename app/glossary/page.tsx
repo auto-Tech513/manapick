@@ -3,6 +3,7 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import { glossaryTerms } from "@/content/glossary";
 import GlossarySearch from "@/components/GlossarySearch";
+import StampMark from "@/components/StampMark";
 import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import PrBand from "@/components/PrBand";
@@ -102,6 +103,9 @@ export default function GlossaryPage() {
               <Link href={item.href}>{item.label}へ</Link>
             </article>
           ))}
+        </div>
+        <div className="stamp-mark-row">
+          <StampMark stampId="s3" />
         </div>
       </section>
       <section className="knowledge-section" aria-labelledby="glossary-study-title">

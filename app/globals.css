@@ -7353,6 +7353,339 @@ img {
   margin-top: 8px;
 }
 
+.points-rule-list {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--color-muted);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.points-form-row {
+  display: grid;
+  gap: 8px;
+}
+
+.points-form-row label {
+  color: var(--color-ink);
+  font-size: 0.9rem;
+  font-weight: 900;
+}
+
+.points-form-row select,
+.points-form-row textarea {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--color-ink);
+  padding: 10px 12px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.points-form-row button,
+.points-button-row button {
+  min-height: 44px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: #fff;
+  color: var(--color-primary);
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.points-form-row button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.points-form-row .points-primary-button {
+  border-color: color-mix(in srgb, var(--color-primary) 16%, var(--color-line));
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: var(--shadow-button);
+}
+
+.points-button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.points-note {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.points-error {
+  color: #b3261e;
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.points-code {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  border: 1px solid color-mix(in srgb, var(--color-leaf) 42%, var(--color-line));
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--color-leaf) 7%, white);
+  padding: 12px 14px;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.points-code strong {
+  color: var(--color-primary-ink);
+  font-size: 1.3rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.points-history h3 {
+  margin: 0 0 8px;
+  color: var(--color-ink);
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.points-history ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.points-history li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  padding: 10px 12px;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.points-history li strong {
+  color: var(--color-primary-ink);
+  font-weight: 900;
+  letter-spacing: 0.03em;
+}
+
+.points-import-confirm {
+  display: grid;
+  gap: 8px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  padding: 12px 14px;
+}
+
+.points-import-confirm p {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.7;
+}
+
+/* スタンプラリーの印（指示232）。サ印帳の実測値が土台：直径82pxの円、
+   枠は印色の3px実線、内側に inset の2px破線の円（不透明度0.6）、全体を -5度。
+   取得前は同じ形のまま灰色系に落とす。色は印の朱を最小面積で使う。 */
+.stamp-mark-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px;
+}
+
+.stamp-mark-row {
+  display: flex;
+  justify-content: center;
+  padding: 6px 0 2px;
+}
+
+.stamp-mark {
+  position: relative;
+  width: 82px;
+  height: 82px;
+  border: 3px solid #bdc6c2;
+  border-radius: 50%;
+  background: #f1f3f1;
+  color: #96a19d;
+  transform: rotate(-5deg);
+  filter: grayscale(0.8);
+  cursor: pointer;
+  font: inherit;
+}
+
+.stamp-mark::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 2px dashed rgba(150, 161, 157, 0.6);
+  border-radius: 50%;
+}
+
+.stamp-mark.is-collected {
+  border-color: #b93a2b;
+  background: #f6f3ec;
+  color: #b93a2b;
+  filter: none;
+  cursor: default;
+}
+
+.stamp-mark.is-collected::after {
+  border-color: rgba(185, 58, 43, 0.6);
+}
+
+.stamp-mark-kanji {
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.stamp-mark.is-pressed {
+  animation: stamp-press 260ms ease-out;
+}
+
+@keyframes stamp-press {
+  from {
+    transform: rotate(-5deg) scale(1.8);
+    opacity: 0.4;
+  }
+  to {
+    transform: rotate(-5deg) scale(1);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-mark.is-pressed {
+    animation: none;
+  }
+}
+
+.stamp-mark-caption {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.stamp-mark-undo {
+  border: none;
+  background: none;
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.stamp-mark-message {
+  margin: 0;
+  color: var(--color-primary-ink);
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+/* ポイント画面のスタンプ進捗（サ印帳の一覧の形：最小132px幅のグリッド） */
+.points-stamp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 10px;
+}
+
+.points-stamp-tile {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 6px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.points-stamp-tile .stamp-mark {
+  width: 64px;
+  height: 64px;
+  cursor: default;
+}
+
+.points-stamp-tile .stamp-mark-kanji {
+  font-size: 24px;
+}
+
+.points-stamp-tile strong {
+  color: var(--color-ink);
+  font-size: 0.85rem;
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+.points-stamp-tile span {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.points-stamp-tile a {
+  color: var(--color-primary);
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+.points-site-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.points-site-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  padding: 10px 12px;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.points-site-list strong {
+  color: var(--color-ink);
+  font-weight: 900;
+}
+
+.points-site-list a {
+  color: var(--color-primary);
+  font-weight: 900;
+}
+
 .my-stat-card p {
   display: inline-flex;
   align-items: center;
