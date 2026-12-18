@@ -139,6 +139,9 @@ import ouyouJouhouGuide from "@/content/guides/ouyou-jouhou";
 import promptEngineeringGuide from "@/content/guides/prompt-engineering";
 import presentationGuide from "@/content/guides/presentation";
 import notionGuide from "@/content/guides/notion";
+import gtdGuide from "@/content/guides/gtd";
+import vrewGuide from "@/content/guides/vrew";
+import brandingGuide from "@/content/guides/branding";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
 import githubCopilotGuide from "@/content/guides/github-copilot";
@@ -339,7 +342,10 @@ export const guides: readonly Guide[] = [
   githubCopilotGuide,
   promptEngineeringGuide,
   presentationGuide,
-  notionGuide
+  notionGuide,
+  gtdGuide,
+  vrewGuide,
+  brandingGuide
 ];
 
 export function guidePath(slug: string) {
