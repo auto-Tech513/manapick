@@ -15,6 +15,30 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Google ドキュメントとドライブのモバイルアプリでMarkdownファイルのネイティブ閲覧・編集・共同編集が可能に</title>
+      <link>https://manapick.app/news/2026-12-18-view-edit-and-collaborate-on-markdown-md-files-nativel-b90fe6f41d/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-18-view-edit-and-collaborate-on-markdown-md-files-nativel-b90fe6f41d/</guid>
+      <description>Googleは、Google ドキュメントおよびGoogle ドライブのモバイルアプリ（Android/iOS）において、Markdown（.md / .markdown）ファイルのネイティブな閲覧、編集、共同編集機能の提供を開始しました。全Workspaceユーザーおよび個人アカウントが利用対象です。</description>
+      <category>仕事・整理</category>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google Workspaceの監査ログをGoogle Cloud Loggingへリアルタイム直接配信する機能が発表</title>
+      <link>https://manapick.app/news/2026-12-18-stream-google-workspace-audit-log-events-directly-to-g-0125fe2f8a/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-18-stream-google-workspace-audit-log-events-directly-to-g-0125fe2f8a/</guid>
+      <description>Google Workspaceの監査ログイベントをGoogle Cloud Loggingへほぼリアルタイムで直接ストリーミング転送できる機能が追加されました。GmailやGoogle Driveなどのログを一元管理し、セキュリティ調査の効率化やサードパーティSIEMとの連携が可能になります。管理者は設定を有効化することで活用できます。</description>
+      <category>仕事・整理</category>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googleスプレッドシート、値フィルタで単一項目だけに1クリックで絞り込める「Only」ボタンを追加</title>
+      <link>https://manapick.app/news/2026-12-18-filter-data-to-a-single-value-in-one-click-in-google-s-a11748c236/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-18-filter-data-to-a-single-value-in-one-click-in-google-s-a11748c236/</guid>
+      <description>Googleスプレッドシートのウェブブラウザ版において、値によるフィルタメニューから特定の1項目だけを1クリックで表示できる「Only」ボタンが追加されました。従来のように他の選択肢のチェックを手動で外す手間が省け、地域別の売上確認や担当者別のタスク確認などのデータ確認作業をよりスムーズに行えるようになります。</description>
+      <category>Excel・データ</category>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Google Chat APIが拡張されAIエージェントのリアルタイムメッセージストリーミングと会話セッション管理に対応</title>
       <link>https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/</link>
       <guid isPermaLink="true">https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/</guid>

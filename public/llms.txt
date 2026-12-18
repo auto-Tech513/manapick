@@ -28,15 +28,15 @@
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
 - [2026-12-18 Google、2026年にクリエイターと協働した生成AIツールの開発成果と今後の方針を発表](https://manapick.app/news/2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0/): 出典 Google Blog
+- [2026-12-18 Google ドキュメントとドライブのモバイルアプリでMarkdownファイルのネイティブ閲覧・編集・共同編集が可能に](https://manapick.app/news/2026-12-18-view-edit-and-collaborate-on-markdown-md-files-nativel-b90fe6f41d/): 出典 Google Workspace Updates
+- [2026-12-18 Google Workspaceの監査ログをGoogle Cloud Loggingへリアルタイム直接配信する機能が発表](https://manapick.app/news/2026-12-18-stream-google-workspace-audit-log-events-directly-to-g-0125fe2f8a/): 出典 Google Workspace Updates
+- [2026-12-18 Googleスプレッドシート、値フィルタで単一項目だけに1クリックで絞り込める「Only」ボタンを追加](https://manapick.app/news/2026-12-18-filter-data-to-a-single-value-in-one-click-in-google-s-a11748c236/): 出典 Google Workspace Updates
 - [2026-12-17 Google Chat APIが拡張されAIエージェントのリアルタイムメッセージストリーミングと会話セッション管理に対応](https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/): 出典 Google Workspace Updates
 - [2026-12-16 Google Workspaceで開発基盤「Antigravity」の直接利用が可能に　AIツールを一元管理する「AI discovery hub」も新登場](https://manapick.app/news/2026-12-16-simplify-and-manage-google-antigravity-usage-for-googl-4e3b3cc6d2/): 出典 Google Workspace Updates
 - [2026-12-16 Google WorkspaceのiOS版Gmailアプリで1対1通話が可能に](https://manapick.app/news/2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39/): 出典 Google Workspace Updates
 - [2026-12-16 Googleが「Gemini Decision 2」を発表。マルチモーダル対応と低遅延を実現した最新意思決定モデル](https://manapick.app/news/2026-12-16-gemini-decision-2-a-frontier-decision-model-c876e3b0ce/): 出典 Google Blog
 - [2026-12-15 Google Workspace Studioが更新、ステップごとの手動承認やカスタムGmailラベルのトリガー化に対応](https://manapick.app/news/2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73/): 出典 Google Workspace Updates
 - [2026-12-14 Google Playで『Dispatch』や『REPLACED』が配信開始。GooglebookやPCなどマルチデバイスに対応](https://manapick.app/news/2026-12-14-dispatch-replaced-oku-and-more-indie-games-launch-on-g-8796f7abf1/): 出典 Google Blog
-- [2026-12-13 Geminiアプリにプラグイン機能、仕事・旅行・ビジネスの3種類が＠メンションで呼び出し可能に](https://manapick.app/news/2026-12-13-gemini-app-plugins-productivity-travel-business-aea465e1fb/): 出典 Google Workspace Updates
-- [2026-12-12 Web版Googleカレンダーで会議室の階数や管理者定義の設備で絞り込み・検索が可能に](https://manapick.app/news/2026-12-12-more-filter-and-search-options-for-meeting-rooms-in-go-1e10e10c31/): 出典 Google Workspace Updates
-- [2026-12-12 Googleが画像モデル「Nano Banana 3」を公開、2026年にGeminiで流行した14の画像トレンドも発表](https://manapick.app/news/2026-12-12-14-of-the-top-nano-banana-trends-of-2026-81712396f7/): 出典 Google Blog
 
 ## ジャンル別AEOインデックス
 ### 生成AI（238本）
