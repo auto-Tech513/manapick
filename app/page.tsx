@@ -5,6 +5,7 @@ import PrBand from "@/components/PrBand";
 import TrackedEntryLink from "@/components/TrackedEntryLink";
 import { shopProducts } from "@/lib/shop-products";
 import Phrase from "@/components/Phrase";
+import StampMark from "@/components/StampMark";
 import professionRoutesData from "@/content/professions.json";
 import roadmapsData from "@/content/roadmaps.json";
 import { absoluteUrl, genreDisplayName, isoDuration, videoPath, videos } from "@/lib/manapick";
@@ -305,6 +306,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <div className="stamp-mark-row">
+        <StampMark stampId="s1" />
+      </div>
           </>
         }
       />

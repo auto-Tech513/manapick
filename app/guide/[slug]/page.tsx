@@ -3,6 +3,7 @@ import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Phrase from "@/components/Phrase";
+import StampMark from "@/components/StampMark";
 import { notFound } from "next/navigation";
 import BrandLogo from "@/components/BrandLogo";
 import GuidePrCard from "@/components/GuidePrCard";
@@ -417,6 +418,12 @@ export default async function GuidePage({ params }: GuidePageProps) {
             )}
           </div>
         </section>
+
+        {slug === "g-kentei" ? (
+          <div className="stamp-mark-row">
+            <StampMark stampId="s2" />
+          </div>
+        ) : null}
 
         {/* 手動枠（2026-11-19 上部アンカー広告をやめた分の補い）。2026-11-26 に STEP の一覧の中ほどから STEP セクションの直前へ移したが、
             直前の枠（guide-after-reason）との間が閉じた目次だけで約406px しかなく、2枠がほぼ続いて見えていた（2026-11-28 実測、HQ 02 #89）。

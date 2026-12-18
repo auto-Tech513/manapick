@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { jstDateKey } from "@/lib/retention";
+import { readPoints, recordShare, reportEarnings, writePoints } from "@/lib/points";
 
 type NewsShareBarProps = {
   title: string;
@@ -12,7 +14,16 @@ export default function NewsShareBar({ title, url }: NewsShareBarProps) {
   const encodedTitle = encodeURIComponent(title);
   const encodedUrl = encodeURIComponent(url);
 
+  // ポイント制度（指示229）：記事の共有で 5pt（同じ記事は1回まで）＋その日の節目ボーナス。
+  function awardSharePoint() {
+    const result = recordShare(readPoints(), url, jstDateKey());
+    if (result.earnings.length === 0) return;
+    writePoints(result.state);
+    reportEarnings(result.earnings, result.state.balance);
+  }
+
   async function share() {
+    awardSharePoint();
     if (navigator.share) {
       await navigator.share({ title, url });
       return;
@@ -24,6 +35,11 @@ export default function NewsShareBar({ title, url }: NewsShareBarProps) {
     await navigator.clipboard.writeText(url);
     setCopied(true);
     window.setTimeout(() => setCopied(false), 1800);
+  }
+
+  async function copyUrlWithPoint() {
+    awardSharePoint();
+    await copyUrl();
   }
 
   return (
@@ -38,6 +54,7 @@ export default function NewsShareBar({ title, url }: NewsShareBarProps) {
           href={`https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={awardSharePoint}
         >
           X
         </a>
@@ -45,10 +62,11 @@ export default function NewsShareBar({ title, url }: NewsShareBarProps) {
           href={`https://social-plugins.line.me/lineit/share?url=${encodedUrl}`}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={awardSharePoint}
         >
           LINE
         </a>
-        <button type="button" onClick={copyUrl}>{copied ? "コピー済み" : "URLコピー"}</button>
+        <button type="button" onClick={copyUrlWithPoint}>{copied ? "コピー済み" : "URLコピー"}</button>
       </div>
     </div>
   );

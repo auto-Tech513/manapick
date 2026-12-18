@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import AdSenseScript from "@/components/AdSenseScript";
 import PwaSetup from "@/components/PwaSetup";
+import PointsTracker from "@/components/PointsTracker";
 import { MANAPICK_AI_URL, MANAPICK_CAREER_URL, MANAPICK_COMPANY_ORIGIN, MANAPICK_LICENSE_URL } from "@/lib/brand-links";
 import SiteFooter from "@/components/SiteFooter";
 import SiteBottomNav from "@/components/SiteBottomNav";
@@ -198,6 +199,7 @@ export default function RootLayout({
         ) : null}
         {adsenseId ? <AdSenseScript client={adsenseId} /> : null}
         <PwaSetup />
+        <PointsTracker />
         <NetworkClickTracker />
         <NetworkRail />
         {children}
