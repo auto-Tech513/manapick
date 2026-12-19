@@ -6,7 +6,7 @@ import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import { fitMetaDescription } from "@/lib/meta-description";
 
-const faqTitle = "よくある質問 | Manapick";
+const faqTitle = "よくある質問（動画の選び方・採点の見方・姉妹サイトの違い）| Manapick";
 // meta description を 150〜160字にそろえる（seo-1205 仕様 5）。足すのは画面に出ている事実だけ。
 const faqDescriptionLead =
   "Manapickの使い方、採点方法、確認・採点の方針、manapick AIとの違いをまとめました。動画の選び方、7軸35点スコアの見方、掲載・除外の基準、姉妹サイトとの役割分担など、よくある質問に運営者が回答しています。";
