@@ -66,6 +66,23 @@ export default async function PremiumProductPage({ params }: Params) {
           { heading: "価格", body: `${price}。1回払いです。` },
           { heading: "対象の人", body: lines(product.forWhom) },
           { heading: "中身と量", body: lines(product.includes) },
+          ...(product.sample
+            ? [
+                {
+                  heading: "サンプル（本文の一部）",
+                  body: (
+                    <>
+                      購入前に、本文の一部をそのまま公開しています（{product.sample.title}）。
+                      {product.sample.blocks.map((block, i) => (
+                        <p key={i} className="mt-3" style={{ whiteSpace: "pre-line" }}>
+                          {block}
+                        </p>
+                      ))}
+                    </>
+                  )
+                }
+              ]
+            : []),
           { heading: "読むための前提", body: lines(product.requirements) },
           { heading: "できること", body: lines(product.canDo) },
           { heading: "できないこと", body: lines(product.cannotDo) },
