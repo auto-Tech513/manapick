@@ -19,6 +19,13 @@ import {
 } from "@/lib/points";
 import { usePointsState } from "@/lib/usePointsState";
 import {
+  BALANCE_SITES,
+  EMPTY_BALANCES,
+  mirrorOwnBalance,
+  readBalances,
+  type BalancesState
+} from "@/lib/balances";
+import {
   EMPTY_STAMPS,
   HONKE_STAMPS,
   STAMP_EVENT,
@@ -73,11 +80,16 @@ export default function PointsPanel() {
   const points = usePointsState();
   const [stampState, setStampState] = useState<StampState>(EMPTY_STAMPS);
   const [stampsReady, setStampsReady] = useState(false);
+  const [balances, setBalances] = useState<BalancesState>(EMPTY_BALANCES);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
       setStampState(readStampState());
       setStampsReady(true);
+      // 残高一覧の自己回復（共通契約 §3）：ポイント画面の表示時に、自サイトの
+      // 残高を localStorage（正本）から共有クッキーへ書き写し直す。
+      mirrorOwnBalance("honke", readPoints().balance);
+      setBalances(readBalances());
     }, 0);
     function sync() {
       setStampState(readStampState());
@@ -103,6 +115,13 @@ export default function PointsPanel() {
   const importFileRef = useRef<HTMLInputElement>(null);
 
   const today = jstDateKey();
+  // 残高一覧の合計：記録のあるサイト分だけの単純合計（自サイトは正本、
+  // 他サイトは共有クッキーの値。記録の無いサイトは含めない）。
+  const balanceTotal = BALANCE_SITES.reduce((sum, info) => {
+    if (info.site === "honke") return sum + points.state.balance;
+    const value = balances.b[info.site];
+    return typeof value === "number" ? sum + value : sum;
+  }, 0);
   const sharesToday = points.state.shareDate === today ? points.state.sharesToday : 0;
   const remaining = Math.max(0, REDEEM_COST - points.state.balance);
   const productName = useMemo(
@@ -423,6 +442,42 @@ export default function PointsPanel() {
             );
           })}
         </ul>
+      </section>
+
+      <section className="my-section" aria-labelledby="my-points-balances-title">
+        <div className="my-section-heading">
+          <div>
+            <p className="section-eyebrow">残高一覧</p>
+            <h2 id="my-points-balances-title">6サイトの残高一覧</h2>
+          </div>
+        </div>
+        <ul className="points-site-list">
+          {BALANCE_SITES.map((info) => {
+            const isOwn = info.site === "honke";
+            const value = isOwn ? points.state.balance : balances.b[info.site];
+            return (
+              <li key={info.site}>
+                <strong>{info.label}</strong>
+                <span>{typeof value === "number" ? `${value} pt` : "—"}</span>
+                {isOwn ? <span>このサイト</span> : null}
+                {isOwn ? (
+                  <a href={info.url}>ポイント画面へ</a>
+                ) : (
+                  <a href={info.url} target="_blank" rel="noopener noreferrer">
+                    ポイント画面へ
+                  </a>
+                )}
+              </li>
+            );
+          })}
+          <li>
+            <strong>合計</strong>
+            <span>{balanceTotal} pt</span>
+          </li>
+        </ul>
+        <p className="my-empty">
+          残高はサイトごとに分かれています。合計は記録のあるサイト分を足した目安で、プレミアムとの交換はサイトごとの残高（500pt）で行います。
+        </p>
       </section>
 
       <section className="my-section" aria-labelledby="my-points-transfer-title">

@@ -1,4 +1,5 @@
 import { PREMIUM_API_ORIGIN } from "@/app/premium/_lib/premium-api";
+import { mirrorOwnBalance, type BalanceSiteKey } from "@/lib/balances";
 import { jstDateKey, sendGaEvent } from "@/lib/retention";
 import { normalizeStamps, stampCount, type StampState } from "@/lib/stamps";
 
@@ -142,6 +143,11 @@ export function writePoints(state: PointsState) {
   } catch {
     // localStorage can be unavailable; keep the UI usable.
   }
+  // 6サイト残高一覧（共通契約 §3）：保存の集約点で、自サイトの残高を
+  // 共有クッキーへ書き写す。他サイトの値は保持される（lib/balances.ts）。
+  // これで閲覧・連続・共有・節目・スタンプ完了・交換・読み込み置き換えの
+  // 全経路が対象になる。クッキーが使えない環境では何も起きない。
+  mirrorOwnBalance(POINTS_SITE as BalanceSiteKey, state.balance);
 }
 
 /** 獲得したポイントを GA4（points_earn）へ送る */
