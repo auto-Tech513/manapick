@@ -6,6 +6,7 @@ import BreakText from "@/components/BreakText";
 import PwaInstallButton from "@/components/PwaInstallButton";
 import SiteSearchForm from "@/components/SiteSearchForm";
 import { NETWORK_STATIONS } from "@/lib/network-stations";
+import { reportEntryClick } from "@/lib/popups";
 import { sendGaEvent } from "@/lib/retention";
 import { MENU_INFO_LINKS, MENU_SECTIONS, currentMenuHref } from "@/lib/site-menu";
 
@@ -101,7 +102,15 @@ export default function SiteMenu({
                   const current = item.href === currentHref;
                   return (
                     <li key={item.href}>
-                      <a href={item.href} className={current ? "is-current" : undefined} aria-current={current ? "page" : undefined} onClick={onClose}>
+                      <a
+                        href={item.href}
+                        className={current ? "is-current" : undefined}
+                        aria-current={current ? "page" : undefined}
+                        onClick={() => {
+                          if (item.href === "/my/#my-points") reportEntryClick("drawer");
+                          onClose();
+                        }}
+                      >
                         <span className="mp-menu-t">
                           <b>{text(item.label)}</b>
                           <small>{text(item.note)}</small>

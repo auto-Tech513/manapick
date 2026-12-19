@@ -1,12 +1,15 @@
 import { publishedGenreKeys } from "@/lib/manapick";
 import { siteStats } from "@/lib/site-stats";
 import NetworkRoute from "@/components/NetworkRoute";
+import PointsEntryLink from "@/components/PointsEntryLink";
 import { externalRel } from "@/lib/network-links";
 
 type FooterLink = {
   label: string;
   href: string;
   external?: boolean;
+  /** ポイント入口のクリック計測（points_entry_click）の対象なら入口種別 */
+  entry?: "footer";
 };
 
 const genreCount = publishedGenreKeys.length;
@@ -31,7 +34,7 @@ const footerLinkGroups: { title: string; links: FooterLink[] }[] = [
       { label: "今日の1本診断", href: "/start/" },
       { label: "7日学習プラン", href: "/study-plan/" },
       { label: "マイページ", href: "/my/" },
-      { label: "ポイント・スタンプラリー", href: "/my/#my-points" },
+      { label: "ポイント・スタンプラリー", href: "/my/#my-points", entry: "footer" },
       { label: "YouTube学習動画おすすめ", href: "/youtube-learning/" },
       { label: `${siteStats.totalVideos}本の学習動画データ`, href: "/research/youtube-learning-data/" },
       { label: "manapi商店", href: "/shop/" }
@@ -63,6 +66,13 @@ const legalLinks: FooterLink[] = [
 ];
 
 function FooterAnchor({ link }: { link: FooterLink }) {
+  if (link.entry) {
+    return (
+      <PointsEntryLink entry={link.entry} href={link.href}>
+        {link.label}
+      </PointsEntryLink>
+    );
+  }
   return (
     <a href={link.href} {...(link.external ? { target: "_blank", rel: externalRel(link.href) } : {})}>
       {link.label}

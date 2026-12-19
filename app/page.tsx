@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ManapickApp from "@/components/ManapickApp";
 import LatestNewsBand from "@/components/LatestNewsBand";
 import PrBand from "@/components/PrBand";
+import PointsEntryLink from "@/components/PointsEntryLink";
 import TrackedEntryLink from "@/components/TrackedEntryLink";
 import { shopProducts } from "@/lib/shop-products";
 import Phrase from "@/components/Phrase";
@@ -272,10 +273,10 @@ export default function Home() {
             <h2 id="points-band-title">ポイント・スタンプラリー</h2>
           </div>
           <p><Phrase>読むだけでポイントがたまります。サイトを見ると1日5pt、記事の共有で1件5pt。姉妹サイト6つを回るスタンプラリーで全30個を集めると100pt。500ptたまると、デジタル教材の100%割引コードと交換できます。</Phrase></p>
-          <a className="lb-btn-ink" href="/my/#my-points">
+          <PointsEntryLink entry="top_section" className="lb-btn-ink" href="/my/#my-points">
             ポイントと進捗を見る
             <i aria-hidden="true">→</i>
-          </a>
+          </PointsEntryLink>
         </div>
       </section>
       </>
