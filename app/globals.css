@@ -7339,8 +7339,17 @@ img {
 }
 
 .my-accordion-summary span {
+  flex: none;
+  white-space: nowrap;
   font-size: 1rem;
   font-weight: 900;
+}
+
+.my-accordion-summary small {
+  min-width: 0;
+  flex: 1;
+  text-align: right;
+  line-height: 1.5;
 }
 
 .my-section-details > .my-section,
