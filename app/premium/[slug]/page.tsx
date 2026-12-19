@@ -90,6 +90,10 @@ export default async function PremiumProductPage({ params }: Params) {
               で読めます。
             </p>
             {paymentLink ? (
+              <>
+              <p className="mt-3 leading-8">
+                購入後の流れ：①このページの「購入する」から Stripe の決済画面で支払う ②決済が終わったら購入者ページ（この端末ではそのまま開けます）で読み始められます ③別の端末で読むときは、購入時のメールに届くリンクから開いてください（ログインは30日間続きます）。読むには JavaScript と Cookie が使えるブラウザが必要です。
+              </p>
               <TrackedBuyLink
                 className="mt-5 inline-flex h-11 items-center justify-center rounded-md bg-primary px-5 text-sm font-black text-white shadow-button transition duration-200 ease-[var(--ease-standard)] hover:bg-primaryInk focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transition-none"
                 href={paymentLink}
@@ -99,6 +103,7 @@ export default async function PremiumProductPage({ params }: Params) {
               >
                 購入する（Stripe の決済画面へ）
               </TrackedBuyLink>
+              </>
             ) : (
               <p className="mt-5 inline-flex h-11 items-center justify-center rounded-md border border-line bg-white px-5 text-sm font-black" role="status">
                 準備中
