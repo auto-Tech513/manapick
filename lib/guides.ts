@@ -141,6 +141,9 @@ import presentationGuide from "@/content/guides/presentation";
 import notionGuide from "@/content/guides/notion";
 import gtdGuide from "@/content/guides/gtd";
 import vrewGuide from "@/content/guides/vrew";
+import notebooklmGuide from "@/content/guides/notebooklm";
+import canvaGuide from "@/content/guides/canva";
+import figmaGuide from "@/content/guides/figma";
 import brandingGuide from "@/content/guides/branding";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
@@ -345,7 +348,10 @@ export const guides: readonly Guide[] = [
   notionGuide,
   gtdGuide,
   vrewGuide,
-  brandingGuide
+  brandingGuide,
+  notebooklmGuide,
+  canvaGuide,
+  figmaGuide
 ];
 
 export function guidePath(slug: string) {
