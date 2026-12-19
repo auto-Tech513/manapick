@@ -27,6 +27,8 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-20 コネクテッドシートでBigQueryクエリの再利用が可能に　30分超の処理や自動更新の利便性が向上](https://manapick.app/news/2026-12-20-more-reliable-refreshes-for-complex-bigquery-queries-i-64d0c57254/): 出典 Google Workspace Updates
+- [2026-12-20 Google Chat、会話リストにAIエージェントをまとめて管理・操作できる専用セクションを追加](https://manapick.app/news/2026-12-20-find-and-organize-your-ai-agents-in-the-new-agents-sec-47d5d48f87/): 出典 Google Workspace Updates
 - [2026-12-19 Google WorkspaceがMCPとCLIの機能を拡張、ChatやTasksの操作追加とStudioでのAI権限管理に対応](https://manapick.app/news/2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d/): 出典 Google Workspace Updates
 - [2026-12-19 Gemini Notebookにイマーシブ音声とコミック作成機能が追加。18歳以上のユーザーを対象に提供開始](https://manapick.app/news/2026-12-19-more-ways-to-learn-with-immersive-audio-overviews-and--4539ac769b/): 出典 Google Workspace Updates
 - [2026-12-19 Google Vidsのボイスオーバーに186の地域音声が追加され、84言語・47地域の216音声に対応](https://manapick.app/news/2026-12-19-choose-from-200-regional-voices-for-voiceovers-in-goog-0512447d4a/): 出典 Google Workspace Updates
@@ -35,8 +37,6 @@
 - [2026-12-18 Google Workspaceの監査ログをGoogle Cloud Loggingへリアルタイム直接配信する機能が発表](https://manapick.app/news/2026-12-18-stream-google-workspace-audit-log-events-directly-to-g-0125fe2f8a/): 出典 Google Workspace Updates
 - [2026-12-18 Googleスプレッドシート、値フィルタで単一項目だけに1クリックで絞り込める「Only」ボタンを追加](https://manapick.app/news/2026-12-18-filter-data-to-a-single-value-in-one-click-in-google-s-a11748c236/): 出典 Google Workspace Updates
 - [2026-12-17 Google Chat APIが拡張されAIエージェントのリアルタイムメッセージストリーミングと会話セッション管理に対応](https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/): 出典 Google Workspace Updates
-- [2026-12-16 Google Workspaceで開発基盤「Antigravity」の直接利用が可能に　AIツールを一元管理する「AI discovery hub」も新登場](https://manapick.app/news/2026-12-16-simplify-and-manage-google-antigravity-usage-for-googl-4e3b3cc6d2/): 出典 Google Workspace Updates
-- [2026-12-16 Google WorkspaceのiOS版Gmailアプリで1対1通話が可能に](https://manapick.app/news/2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39/): 出典 Google Workspace Updates
 
 ## ジャンル別AEOインデックス
 ### 生成AI（240本）

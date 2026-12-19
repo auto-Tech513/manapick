@@ -5,7 +5,23 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>コネクテッドシートでBigQueryクエリの再利用が可能に　30分超の処理や自動更新の利便性が向上</title>
+      <link>https://manapick.app/news/2026-12-20-more-reliable-refreshes-for-complex-bigquery-queries-i-64d0c57254/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-20-more-reliable-refreshes-for-complex-bigquery-queries-i-64d0c57254/</guid>
+      <description>Googleスプレッドシートのコネクテッドシートにて、実行中または完了済みのBigQueryクエリを再利用する機能が追加されました。30分を超える手動更新時のステータス確認ボタン追加や、24時間以内のスケジュール更新による結果の自動取得により、長時間処理の無駄な再実行を回避できるようになります。</description>
+      <category>Excel・データ</category>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google Chat、会話リストにAIエージェントをまとめて管理・操作できる専用セクションを追加</title>
+      <link>https://manapick.app/news/2026-12-20-find-and-organize-your-ai-agents-in-the-new-agents-sec-47d5d48f87/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-20-find-and-organize-your-ai-agents-in-the-new-agents-sec-47d5d48f87/</guid>
+      <description>Google ChatのWeb・モバイル版において、AIエージェントを一箇所で管理できる専用の「エージェント」セクションが追加されました。Geminiやチーム用のTeam minis、各種カスタム・サードパーティ製エージェントをピン留めや並び替えで整理可能です。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google WorkspaceがMCPとCLIの機能を拡張、ChatやTasksの操作追加とStudioでのAI権限管理に対応</title>
       <link>https://manapick.app/news/2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d/</link>
