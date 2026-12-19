@@ -265,6 +265,19 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <section className="lb-sec" aria-labelledby="points-band-title">
+        <div className="lb-eh">
+          <div className="lb-eh-stack">
+            <span className="lb-code">ポイント · POINTS</span>
+            <h2 id="points-band-title">ポイント・スタンプラリー</h2>
+          </div>
+          <p><Phrase>読むだけでポイントがたまります。サイトを見ると1日5pt、記事の共有で1件5pt。姉妹サイト6つを回るスタンプラリーで全30個を集めると100pt。500ptたまると、デジタル教材の100%割引コードと交換できます。</Phrase></p>
+          <a className="lb-btn-ink" href="/my/#my-points">
+            ポイントと進捗を見る
+            <i aria-hidden="true">→</i>
+          </a>
+        </div>
+      </section>
       </>
         }
         afterContent={

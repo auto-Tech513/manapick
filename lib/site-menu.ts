@@ -54,7 +54,10 @@ export const MENU_SECTIONS: MenuSection[] = [
     no: "04",
     en: "MY",
     title: "自分の記録",
-    items: [{ label: "マイページ", note: "あとで見る・学習記録・進捗", href: "/my/" }]
+    items: [
+      { label: "マイページ", note: "あとで見る・学習記録・進捗", href: "/my/" },
+      { label: "ポイント・スタンプラリー", note: "見る・共有・スタンプ集めでためる。500ptで交換", href: "/my/#my-points" }
+    ]
   }
 ];
 

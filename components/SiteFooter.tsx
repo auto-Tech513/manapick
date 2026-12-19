@@ -31,6 +31,7 @@ const footerLinkGroups: { title: string; links: FooterLink[] }[] = [
       { label: "今日の1本診断", href: "/start/" },
       { label: "7日学習プラン", href: "/study-plan/" },
       { label: "マイページ", href: "/my/" },
+      { label: "ポイント・スタンプラリー", href: "/my/#my-points" },
       { label: "YouTube学習動画おすすめ", href: "/youtube-learning/" },
       { label: `${siteStats.totalVideos}本の学習動画データ`, href: "/research/youtube-learning-data/" },
       { label: "manapi商店", href: "/shop/" }

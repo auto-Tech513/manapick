@@ -7686,6 +7686,104 @@ img {
   font-weight: 900;
 }
 
+/* 閲覧ポイント付与時の通知（PointsTracker）。全ページ共通で、付いた日だけ
+   画面下部に小さく出す。色・角丸・影は既存のカードと同じトークンで組み、
+   モバイルでは下部ナビ（.mobile-bottom-nav）の上に逃がす。 */
+.points-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 1250;
+  display: flex;
+  align-items: center;
+  gap: 10px 14px;
+  width: min(calc(100% - 24px), 600px);
+  transform: translateX(-50%);
+  border: 1px solid color-mix(in srgb, var(--color-primary) 24%, var(--color-line));
+  border-radius: var(--radius-md);
+  background: #fff;
+  box-shadow: var(--shadow-card-hover);
+  padding: 10px 10px 10px 16px;
+  animation: points-toast-in 220ms var(--ease-standard) both;
+}
+
+@keyframes points-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .points-toast {
+    animation: none;
+  }
+}
+
+.points-toast-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.points-toast-text strong {
+  color: var(--color-primary-ink);
+  font-size: 1.15rem;
+  font-weight: 900;
+}
+
+.points-toast-link {
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: #fff;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  font-weight: 900;
+  line-height: 1.4;
+  text-decoration: none;
+  box-shadow: var(--shadow-button);
+}
+
+.points-toast-close {
+  flex-shrink: 0;
+  display: inline-grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--color-muted);
+  font-size: 1.25rem;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+@media (max-width: 767px) {
+  .points-toast {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    flex-wrap: wrap;
+  }
+
+  .points-toast-text {
+    flex-basis: 100%;
+  }
+}
+
 .my-stat-card p {
   display: inline-flex;
   align-items: center;

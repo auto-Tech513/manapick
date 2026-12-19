@@ -5,6 +5,7 @@ import AdFreeScreen from "@/components/AdFreeScreen";
 import PolicyPage from "@/components/PolicyPage";
 import TrackedBuyLink from "@/components/TrackedBuyLink";
 import { absoluteUrl } from "@/lib/manapick";
+import { REDEEM_COST, REDEEMABLE_PRODUCT_SLUGS } from "@/lib/points";
 import { HONKE_PRODUCTS, honkeProduct, paymentLinkFor } from "../_lib/products";
 
 // 有料商品の商品ページ（rev2-1206 段階3。HON-069・HON-075 は 2026-12-08 に販売開始）。
@@ -104,6 +105,16 @@ export default async function PremiumProductPage({ params }: Params) {
               </p>
             )}
           </section>
+
+          {(REDEEMABLE_PRODUCT_SLUGS as readonly string[]).includes(product.slug) ? (
+            <section className={CARD} aria-labelledby="premium-points-heading">
+              <h2 id="premium-points-heading" className="text-xl font-black">ポイントで交換</h2>
+              <p className="mt-3 leading-8">
+                この商品は、Manapickのポイント{REDEEM_COST}ptで100%割引コードと交換できます。ポイントは、サイトを見ると1日5pt、記事の共有で1件5ptたまります。
+                <a className={LINK} href="/my/#my-points">ポイントと進捗を見る</a>
+              </p>
+            </section>
+          ) : null}
 
           <section className={CARD} aria-labelledby="premium-refund-heading">
             <h2 id="premium-refund-heading" className="text-xl font-black">返金について</h2>
