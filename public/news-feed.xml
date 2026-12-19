@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Google WorkspaceがMCPとCLIの機能を拡張、ChatやTasksの操作追加とStudioでのAI権限管理に対応</title>
+      <link>https://manapick.app/news/2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d/</guid>
+      <description>Googleは、Google Workspace MCPおよびCLIにおいて、TasksやChatを対象とした新たなツールやコマンドを追加しました。また、Google Workspace Studioを通じて外部AIエージェントの承認履歴の確認や、保存された権限の取り消しが直接行える新しい管理機能を導入しました。</description>
+      <category>生成AI</category>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gemini Notebookにイマーシブ音声とコミック作成機能が追加。18歳以上のユーザーを対象に提供開始</title>
+      <link>https://manapick.app/news/2026-12-19-more-ways-to-learn-with-immersive-audio-overviews-and--4539ac769b/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-19-more-ways-to-learn-with-immersive-audio-overviews-and--4539ac769b/</guid>
+      <description>Gemini NotebookのStudio成果物に、ベータ版のイマーシブ音声オーバービューと、画像モデル「Nano Banana 3」を活用したコミック作成機能が追加されました。音楽や複数言語などの音響カスタマイズや、選択資料に基づいた視覚的な漫画化が可能になり、複雑な情報の理解をサポートします。18歳以上のユーザー向けに提供が開始されています。</description>
+      <category>生成AI</category>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google Vidsのボイスオーバーに186の地域音声が追加され、84言語・47地域の216音声に対応</title>
+      <link>https://manapick.app/news/2026-12-19-choose-from-200-regional-voices-for-voiceovers-in-goog-0512447d4a/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-19-choose-from-200-regional-voices-for-voiceovers-in-goog-0512447d4a/</guid>
+      <description>Google Vidsのボイスオーバー機能に186の地域別プリセット音声が追加され、84言語・47地域にわたる計216の音声が利用可能になりました。Geminiテキスト読み上げにより自然なナレーションを作成でき、言語や地域、ピッチでのフィルタリングやプレビューにも対応しています。</description>
+      <category>生成AI</category>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google、2026年にクリエイターと協働した生成AIツールの開発成果と今後の方針を発表</title>
       <link>https://manapick.app/news/2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0/</link>

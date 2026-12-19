@@ -1,5 +1,229 @@
 [
   {
+    "id": "2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d",
+    "headline": "Google WorkspaceがMCPとCLIの機能を拡張、ChatやTasksの操作追加とStudioでのAI権限管理に対応",
+    "description": "Googleは、Google Workspace MCPおよびCLIにおいて、TasksやChatを対象とした新たなツールやコマンドを追加しました。また、Google Workspace Studioを通じて外部AIエージェントの承認履歴の確認や、保存された権限の取り消しが直接行える新しい管理機能を導入しました。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "業務で生成AIやサードパーティ製AIエージェントを活用する際、チャットやタスク管理の自動化範囲が広がるだけでなく、付与したアクセス権限を適切に管理・撤回できる仕組みを理解することは、セキュリティ意識と業務効率を両立する上で欠かせない知識となります。",
+    "facts": [
+      "Google Tasks向けにリスト作成・更新・タスク移動を行う3つの新規MCPツールが追加された。",
+      "Google Chat向けにリアクション追加や会話作成、メンバー管理を行う5つの新規MCPツールが追加された。",
+      "Google Workspace Studioから外部AIエージェントの承認履歴の閲覧および保存された「Always allow」権限の取り消しが可能になった。",
+      "外部AIエージェントに保存された「Always allow」権限は90日後に自動的に有効期限が切れる仕様となっている。"
+    ],
+    "sections": [
+      {
+        "heading": "Google TasksとGoogle ChatのMCPツール拡張",
+        "paragraphs": [
+          "GoogleはGoogle Workspace Model Context Protocol (MCP) を拡張し、Google TasksとChatで外部AIエージェントが実行できるアクションを追加しました。既存のユーザーレビューや管理者制御も継続適用されます。",
+          "Tasks向けには create_task_list（リスト作成）、update_task_list（名前変更）、move_task（移動・並べ替え）の3ツールが追加されました。またスター設定やGmail添付機能なども拡充されています。",
+          "Chat向けには add_reaction（リアクション追加）、create_conversation（会話作成）、add_membership（メンバー追加）、remove_membership（削除・退出）、update_membership（役割変更）の5ツールが追加されました。"
+        ]
+      },
+      {
+        "heading": "Workspace CLIの更新とコマンドライン操作",
+        "paragraphs": [
+          "拡張されたアクションはWorkspace CLIでもコマンドとして利用できます。例えば gwscli tasks create_task_list や gwscli chat add_reaction などが挙げられます。",
+          "gwscli commands で各コマンドの読み取り・書き込みラベルを確認でき、書き込み処理の個別レビュー設定に活用可能です。利用にはNode.js 22以降が必要で、npm install -g @googleworkspace/gwscli でインストールします。"
+        ]
+      },
+      {
+        "heading": "Google Workspace Studioでの権限ログと取り消し",
+        "paragraphs": [
+          "エンドユーザーはGoogle Workspace StudioでサードパーティAIエージェントの承認履歴閲覧と、保存された「Always allow」権限の取り消しが可能になりました。承認履歴はWorkspace Studio approvalsで確認できます。",
+          "権限取り消しはWorkspace Studio settingsのPermissionsから行えます。個人アカウントユーザーはApprovals配下のSettingsからアクセス可能です。保存された権限は90日で自動期限切れとなります。"
+        ]
+      },
+      {
+        "heading": "管理者側の留意点と提供対象",
+        "paragraphs": [
+          "組織でWorkspace Studioが無効化・制限されている場合、ユーザーはStudioからの権限確認や取り消しができません。ただし90日の自動期限切れや、Googleアカウント設定からのアクセス解除は機能します。",
+          "本機能はすべてのGoogle Workspace顧客および個人Googleアカウントユーザーに提供され、即時リリース・計画的リリースドメイン双方で利用可能となっています。"
+        ]
+      },
+      {
+        "heading": "Manapick編集部による学び直しと業務活用の視点",
+        "paragraphs": [
+          "生成AIや外部エージェントを業務自動化に組み込む際は、タスク作成やメッセージ送信などの書き込み処理に対する権限設定を正しく把握し、定期的に安全性を確認する知識が役立ちます。",
+          "MCPやCLIを活用した高度な連携を学ぶにあたっては、自動化の技術だけでなく、90日間の権限自動失効やStudioでの権限撤回といったガバナンス設計も考慮して学習を進めると効果的です。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AIの基礎と実践活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI学習プラットフォーム",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      },
+      {
+        "label": "Manapickで学ぶIT・データスキル",
+        "href": "/learn/",
+        "kind": "intent"
+      }
+    ],
+    "publishedAt": "2026-12-19",
+    "lastChecked": "2026-12-19",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html"
+  },
+  {
+    "id": "2026-12-19-more-ways-to-learn-with-immersive-audio-overviews-and--4539ac769b",
+    "headline": "Gemini Notebookにイマーシブ音声とコミック作成機能が追加。18歳以上のユーザーを対象に提供開始",
+    "description": "Gemini NotebookのStudio成果物に、ベータ版のイマーシブ音声オーバービューと、画像モデル「Nano Banana 3」を活用したコミック作成機能が追加されました。音楽や複数言語などの音響カスタマイズや、選択資料に基づいた視覚的な漫画化が可能になり、複雑な情報の理解をサポートします。18歳以上のユーザー向けに提供が開始されています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "仕事や学び直しの場面では、大量の資料や複雑な概念をいかに効率よく処理し理解するかが課題となります。音声による耳からの学習や、視覚的な漫画化による解説の作成など、自分の学習スタイルに応じたアウトプット形式を選択できるようになることで、移動時間の活用や分かりやすい研修資料の作成など、情報整理や共有の幅が広がります。",
+    "facts": [
+      "Gemini NotebookのAudio Overviewsに、音楽・効果音・複数話者・複数言語などを設定できるイマーシブフォーマットのベータ版が追加された。",
+      "最新の画像モデル「Nano Banana 3」を利用し、選択した資料に基づいたコミックを作成・修正できる機能がWebおよびモバイルに導入された。",
+      "これらの機能は、18歳以上のすべてのGoogle Workspace顧客および個人のGoogleアカウントユーザー向けにデフォルトで提供される。",
+      "イマーシブ音声およびコミック作成機能に対する個別の管理者コントロール機能は用意されていない。"
+    ],
+    "sections": [
+      {
+        "heading": "Immersive Audio Overviews（ベータ版）の概要と特徴",
+        "paragraphs": [
+          "Gemini Notebookの「Audio Overviews」において、ベータ版として新たなイマーシブフォーマットが導入されました。この新機能では、ユーザーが音声コンテンツに対して背景音楽や効果音を追加できるほか、複数の話者、多様な言語、アクセントを選択してカスタマイズすることが可能です。Gemini Notebook側が提供されたソース情報に基づいて最適なフォーマットを提案する機能も含まれており、ユーザーは自身の学習スタイルに合わせて最適な音声形式を仕立て上げることができます。",
+          "例えば、密度の高いノートや詳細な調査研究テキストを音声要約へと変換することで、通勤時間などの隙間時間を活用したインプットが可能となります。情報密度の高いテキストを耳から効率的に吸収する手段として設計されており、複雑なトピックの整理にも役立てられます。なお、この音声生成機能の利用対象は18歳以上のユーザーと指定されています。"
+        ]
+      },
+      {
+        "heading": "画像モデル「Nano Banana 3」によるコミック作成機能",
+        "paragraphs": [
+          "選択したノートやアイデアなどの入力資料を、視覚的なストーリーや概念説明のマンガへと変換する「コミック作成機能」が実装されました。この機能は、最新の画像モデルである「Nano Banana 3」を活用して構築されており、選択されたソース材料に基づいたビジュアルコンテンツを生成・修正することができます。Webブラウザおよびモバイル端末の双方から利用でき、視覚スタイル、言語、フォーマット、長さを自由に指定することが可能です。",
+          "特にモバイル環境においては、縦型のコミックがページごとにスムーズにスクロールする表示に対応しており、スマートフォン画面でも快適に閲覧できます。教育関係者やビジネスパーソンは、自ら作成したソース情報に基づいた漫画を活用することで、複雑な概念をわかりやすく整理したり、多様な学習スタイルに合わせたビジュアル学習教材や解説ガイドを作成したりすることができます。この機能も18歳以上のユーザーが対象となっています。"
+        ]
+      },
+      {
+        "heading": "提供対象・設定・リリーススケジュール",
+        "paragraphs": [
+          "今回追加された新機能は、すべてのGoogle Workspace顧客および個人のGoogleアカウントを所有する18歳以上のユーザーに対して提供されます。リリース方式としては、Rapid ReleaseおよびScheduled Releaseの両方のドメインにおいて即時利用可能な状態で展開されています。",
+          "管理者側の設定に関して、これらの機能に対する個別の管理者コントロール機能は用意されていません。エンドユーザー向けにはGemini Notebook内でデフォルトで機能が有効化されており、すぐに利用を開始することができます。組織内でGemini Notebook全体のオン・オフを切り替える場合などは、ヘルプセンターから設定方法を確認することが案内されています。"
+        ]
+      },
+      {
+        "heading": "Manapick編集部が提案する学び直し・実務への活用法",
+        "paragraphs": [
+          "公式発表の仕様を踏まえ、Manapick編集部では仕事やリスキリングにおける情報整理ツールとしての活用を提案します。たとえば、長文のレポートや技術仕様書などの複雑なテキストをGemini Notebookに取り込み、イマーシブ音声として出力することで、通勤時の耳学習として活用することが考えられます。テキスト以外のインプット経路を確保することで、毎日の学習習慣化をサポートします。",
+          "また、社内研修やマニュアル作成において、文章のみでは伝わりにくい業務プロセスをコミック形式でビジュアル化する使い方も有効です。視覚要素を取り入れた学習素材を簡単に作成できるため、チーム内での情報共有の補助として活用できます。ただし、作成成果物の理解促進効果は個人差があるため、各自の用途に合わせて試すことが推奨されます。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapickで学び方を学ぶ",
+        "href": "/learn/",
+        "kind": "intent"
+      },
+      {
+        "label": "Manapick AI",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-19",
+    "lastChecked": "2026-12-19",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html"
+  },
+  {
+    "id": "2026-12-19-choose-from-200-regional-voices-for-voiceovers-in-goog-0512447d4a",
+    "headline": "Google Vidsのボイスオーバーに186の地域音声が追加され、84言語・47地域の216音声に対応",
+    "description": "Google Vidsのボイスオーバー機能に186の地域別プリセット音声が追加され、84言語・47地域にわたる計216の音声が利用可能になりました。Geminiテキスト読み上げにより自然なナレーションを作成でき、言語や地域、ピッチでのフィルタリングやプレビューにも対応しています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "グローバルなチームでの研修動画作成や、特定地域向けの動画マーケティングを担う社会人にとって、対象読者に合わせた自然な音声ナレーションを手軽に生成できる環境は業務効率や情報伝達の質に関わります。生成AIを活用した動画制作ツールの最新仕様を把握することは、業務での動画活用スキルの向上に寄与します。",
+    "facts": [
+      "186の新しい地域別プリセット音声が追加され、Google Vids全体で84言語・47地域の計216音声に対応した。",
+      "音声生成にはGeminiテキスト読み上げ（Gemini text-to-speech）が利用されている。",
+      "言語、地域、ピッチによるフィルタリング機能や、動画への挿入前の音声サンプルプレビュー機能が提供されている。",
+      "ボイスオーバー機能のほか、Docs-to-VidsおよびSlides-to-Vidsの機能でも地域別音声を利用できる。",
+      "即時リリース（Rapid Release）および計画的リリース（Scheduled Release）ドメイン向けに利用可能となっている。"
+    ],
+    "sections": [
+      {
+        "heading": "Google Vidsのプリセット音声が大幅に拡充",
+        "paragraphs": [
+          "Googleは動画制作ツール「Google Vids」のボイスオーバー機能において、新たに186の地域別プリセット音声を追加したことを発表しました。このアップデートにより、Google Vidsで利用できるプリセット音声は、84言語および47地域をカバーする合計216種類に拡大しました。",
+          "追加された音声には、ダラス英語、モントリオールフランス語、東京日本語といった具体的な地域特性を持つ音声が含まれています。これにより、動画を作成するユーザーは、コンテンツの配信対象となる地域のアクセントや方言に合わせたナレーションを選択しやすくなります。"
+        ]
+      },
+      {
+        "heading": "Geminiテキスト読み上げ技術と利便性を高める機能",
+        "paragraphs": [
+          "今回提供されるプリセット音声は、Geminiテキスト読み上げ（Gemini text-to-speech）技術によって駆動されています。自然で聞き取りやすいナレーションを提供することを目的としており、動画を視聴するユーザーにとって理解しやすい音声出力を目指しています。",
+          "適切な音声を迅速に見つけるための検索・確認機能が用意されているほか、ボイスオーバー以外の連携機能でも広く利用できます。"
+        ],
+        "bullets": [
+          "フィルタ機能：言語、地域、ピッチ（音の高さ）で音声を絞り込み可能。利用アカウントの言語に一致する音声が上位に表示される。",
+          "プレビュー機能：動画に音声を挿入する前に、音声サンプルを試聴して確認できる。",
+          "適用範囲：動画のボイスオーバー機能だけでなく、Docs-to-VidsやSlides-to-Vidsの機能においても地域別音声が利用できる。"
+        ]
+      },
+      {
+        "heading": "グローバルチームおよびマーケティング用途での活用想定",
+        "paragraphs": [
+          "公式発表では、地域別ボイスオーバー機能の主な活用シナリオとして、グローバルチームでの利用とマーケティングチームでの利用が挙げられています。多国籍な組織や異なる地域への情報発信において役立つ仕様となっています。",
+          "例えば、グローバル組織における研修やオンボーディング用動画では、チームメンバーが日常的に使用する言語やアクセントを選んでコンテンツを作成できます。また、マーケティング担当者は、特定の地域市場に合わせたプロモーション動画やSNS向け動画を制作する際に、ターゲット層に適した音声を採用することができます。"
+        ]
+      },
+      {
+        "heading": "提供対象のエディションと導入方法",
+        "paragraphs": [
+          "本機能を利用するにあたり、管理者（Admin）側での個別の有効化設定や、エンドユーザー側での事前設定は必要ありません。即時リリース（Rapid Release）および計画的リリース（Scheduled Release）ドメイン向けには既に提供が開始されています。",
+          "機能を利用できる具体的な対象エディションおよびアドオンは公式に以下のように規定されています。"
+        ],
+        "bullets": [
+          "Businessエディション：Business Starter、Business Standard、Business Plus",
+          "Enterpriseエディション：Enterprise Starter、Enterprise Standard、Enterprise Plus",
+          "Educationエディション：Education Plus",
+          "個人・一般向け：Google AI Pro、Google AI Ultra",
+          "その他のエディション：Individual、Nonprofits",
+          "追加アドオン：Google AI Pro for Education、Teaching and Learning、AI Expanded Access"
+        ]
+      },
+      {
+        "heading": "Manapick編集部による活用と学びの視点",
+        "paragraphs": [
+          "Manapick編集部の視点として、社内向けのマニュアル動画やプレゼンテーション動画を定期的に作成する業務を行っている場合、既存のGoogle ドキュメントやスライドから動画を生成する Docs-to-Vids / Slides-to-Vids 機能と地域別音声を組み合わせるアプローチが考えられます。これにより、ナレーション収録の手間を軽減しながら多言語・多地域の視聴者に合わせたコンテンツを作成する助けとなります。",
+          "ただし、合成音声の仕上がりや視聴者の受容性はコンテンツの文脈によって異なるため、実際の業務で導入する際はプレビュー機能を用いて確認し、制作目的に合致しているかを検証することが推奨されます。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      },
+      {
+        "label": "ビジネススキル解説",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      }
+    ],
+    "publishedAt": "2026-12-19",
+    "lastChecked": "2026-12-19",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html"
+  },
+  {
     "id": "2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0",
     "headline": "Google、2026年にクリエイターと協働した生成AIツールの開発成果と今後の方針を発表",
     "description": "Googleは2026年12月、映画製作者やミュージシャン、文化機関などとの1年間にわたる協働成果を発表しました。表現者の意図や独自のスタイルを尊重し、共同制作に対応するタイムライン型ワークスペースの開発や透明性を高めるSynthIDの展開など、人間の創造性を中心に据えた開発方針を明示しています。",
