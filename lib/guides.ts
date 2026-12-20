@@ -147,6 +147,9 @@ import figmaGuide from "@/content/guides/figma";
 import n8nGuide from "@/content/guides/n8n";
 import excelPowerQueryGuide from "@/content/guides/excel-power-query";
 import meetingFacilitationGuide from "@/content/guides/meeting-facilitation";
+import dataVisualizationGuide from "@/content/guides/data-visualization";
+import colorGradingGuide from "@/content/guides/color-grading";
+import emailMarketingGuide from "@/content/guides/email-marketing";
 import brandingGuide from "@/content/guides/branding";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
@@ -357,7 +360,10 @@ export const guides: readonly Guide[] = [
   figmaGuide,
   n8nGuide,
   excelPowerQueryGuide,
-  meetingFacilitationGuide
+  meetingFacilitationGuide,
+  dataVisualizationGuide,
+  colorGradingGuide,
+  emailMarketingGuide
 ];
 
 export function guidePath(slug: string) {
