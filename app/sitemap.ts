@@ -38,6 +38,7 @@ const staticRoutes = [
   "/disclaimer/",
   "/contact/",
   "/business/",
+  "/premium/",
   "/premium/honke-g-kentei-check/",
   "/premium/honke-excel-analysis-toolpak/"
 ];

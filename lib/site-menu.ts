@@ -1,5 +1,6 @@
 // 本家のメニュー（components/SiteMenu）の中身。ホームと下層ページで同じメニューを出すため、ここを正とする。
 // クライアント部品からも読むので、BudouX など重いものは import しない（文節境界は lib/site-menu-breaks.ts）。
+// 構成は指示244（2026-12-21）：最上位に商店とプレミアムを固定し、残りは「きっかけを見つける」「調べる」の順に並べる。
 export type MenuItem = {
   label: string;
   note: string;
@@ -17,41 +18,38 @@ export type MenuSection = {
 
 export const MENU_SECTIONS: MenuSection[] = [
   {
-    no: "01",
-    en: "START",
-    title: "はじめる",
+    no: "00",
+    en: "SHOP",
+    title: "商店とプレミアム",
     items: [
       { label: "manapi商店", note: "学習に使う道具と本をセレクト", href: "/shop/" },
+      { label: "プレミアム", note: "問題と手順で定着させる有料教材", href: "/premium/" }
+    ]
+  },
+  {
+    no: "01",
+    en: "FIND",
+    title: "きっかけを見つける",
+    items: [
       { label: "今日の1本診断", note: "3つの質問で、今日見る1本を選ぶ", href: "/start/" },
-      { label: "7日学習プラン", note: "無料動画を、今週の予定にする", href: "/study-plan/" },
-      { label: "ロードマップ", note: "分野ごとに、見る順番で進める", href: "/guide/" }
+      { label: "おすすめ動画", note: "何から始めるか迷ったときに", href: "/youtube-learning/" },
+      { label: "学習テーマ", note: "興味のあるテーマから巡る", href: "/learn/" },
+      { label: "7日学習プラン", note: "無料動画を、今週の予定にする", href: "/study-plan/" }
     ]
   },
   {
     no: "02",
-    en: "FIND",
-    title: "動画を探す",
+    en: "READ",
+    title: "調べる",
     items: [
-      { label: "おすすめ動画", note: "何から始めるか迷ったときに", href: "/youtube-learning/" },
-      { label: "ランキング", note: "人気・高スコア・新着の順位", href: "/ranking/" },
-      { label: "新着動画", note: "最近追加・更新した動画", href: "/new/" },
-      { label: "学習テーマ", note: "検索で多いテーマを見る順で", href: "/learn/" }
+      { label: "ロードマップ", note: "分野ごとに、見る順番で進める", href: "/guide/" },
+      { label: "用語集", note: "動画で出てくる言葉を平易に", href: "/glossary/" },
+      { label: "学びニュース", note: "公式発表を、学びに使える形へ", href: "/news/" },
+      { label: "ランキング", note: "人気・高スコア・新着の順位", href: "/ranking/" }
     ]
   },
   {
     no: "03",
-    en: "READ",
-    title: "読む・調べる",
-    items: [
-      { label: "学びニュース", note: "公式発表を、学びに使える形へ", href: "/news/" },
-      { label: "用語集", note: "動画で出てくる言葉を平易に", href: "/glossary/" },
-      { label: "よくある質問", note: "使い方と採点の考え方", href: "/faq/" },
-      { label: "採点方法", note: "7軸35点で採点する基準", href: "/about-score/" },
-      { label: "学習動画データ", note: "掲載動画の長さと分布の集計", href: "/research/youtube-learning-data/" }
-    ]
-  },
-  {
-    no: "04",
     en: "MY",
     title: "自分の記録",
     items: [
@@ -62,10 +60,10 @@ export const MENU_SECTIONS: MenuSection[] = [
 ];
 
 export const MENU_INFO_LINKS: { label: string; href: string }[] = [
-  { label: "manapi商店", href: "/shop/" },
   { label: "姉妹サイト案内", href: "/network/" },
+  { label: "よくある質問", href: "/faq/" },
+  { label: "採点方法", href: "/about-score/" },
   { label: "運営者情報", href: "/operator/" },
-  { label: "サイトマップ", href: "/all/" },
   { label: "広告・アフィリエイト", href: "/affiliate/" },
   { label: "法人向けメニュー", href: "/business/" },
   { label: "プライバシー", href: "/privacy/" },

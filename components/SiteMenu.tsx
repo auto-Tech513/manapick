@@ -138,7 +138,7 @@ export default function SiteMenu({
                   </ul>
                 </details>
               ) : null}
-              {section.no === "02" && genres.length > 0 ? (
+              {section.no === "01" && genres.length > 0 ? (
                 <details className="mp-menu-more">
                   <summary>
                     <span>{genres.length}ジャンルから探す</span>
@@ -159,7 +159,7 @@ export default function SiteMenu({
                   </ul>
                 </details>
               ) : null}
-              {section.no === "04" ? (
+              {section.no === "03" ? (
                 <div className="mp-menu-install">
                   <PwaInstallButton />
                 </div>
@@ -167,9 +167,9 @@ export default function SiteMenu({
             </section>
           ))}
 
-          <section className="mp-menu-sec is-info" aria-labelledby={`${id}-sec-05`}>
-            <h3 id={`${id}-sec-05`}>
-              <span className="mp-menu-no num">05</span>
+          <section className="mp-menu-sec is-info" aria-labelledby={`${id}-sec-04`}>
+            <h3 id={`${id}-sec-04`}>
+              <span className="mp-menu-no num">04</span>
               <span className="mp-menu-ttl">サイト情報</span>
               <span className="mp-menu-en num" aria-hidden="true">
                 ABOUT
