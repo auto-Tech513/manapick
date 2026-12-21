@@ -54,10 +54,17 @@ export const XFER_AI_FALLBACK: XferTarget = {
 };
 
 // politics は法律・制度と結びつくジャンルでのみ候補に入る（行き先は実在確認済み）。
+// 2026-12-21 連携監査第5回の指摘を受け、行き先が実在するジャンルを拡充（各URLは当日200とタイトルを確認）。
 export const XFER_POLITICS_BY_GENRE: Record<string, XferTarget> = {
   biz: { name: "労働基準法と労働契約法の違い", url: "https://politics.manapick.app/law/labor-standards-vs-labor-contract/" },
   shikaku: { name: "法律・施行令・施行規則の違い", url: "https://politics.manapick.app/guide/law-hierarchy/" },
-  money: { name: "国の予算はどう決まるか", url: "https://politics.manapick.app/guide/budget-flow/" }
+  money: { name: "国の予算はどう決まるか", url: "https://politics.manapick.app/guide/budget-flow/" },
+  ai: { name: "個人情報保護法で企業がハマる勘違い", url: "https://politics.manapick.app/law/personal-information-protection-act/" },
+  data: { name: "個人情報保護法の報告義務とルール", url: "https://politics.manapick.app/law/personal-information-protection-act/" },
+  prog: { name: "著作権法の引用と利用のルール", url: "https://politics.manapick.app/law/copyright-act-quotation/" },
+  video: { name: "著作権法の引用のルール", url: "https://politics.manapick.app/law/copyright-act-quotation/" },
+  marke: { name: "景品表示法の景品上限とルール", url: "https://politics.manapick.app/law/premiums-representations-act/" },
+  kaikei: { name: "法人税法の益金と損金", url: "https://politics.manapick.app/law/corporate-tax-act/" }
 };
 
 export type XferSite = "ai" | "license" | "career" | "company" | "politics";
@@ -66,7 +73,13 @@ export type XferSite = "ai" | "license" | "career" | "company" | "politics";
 export const XFER_ORDER: Record<string, XferSite[]> = {
   shikaku: ["license", "career", "company", "politics"],
   money: ["license", "career", "company", "politics"],
-  biz: ["ai", "license", "career", "politics"]
+  biz: ["ai", "license", "career", "politics"],
+  ai: ["ai", "license", "career", "politics"],
+  data: ["ai", "license", "career", "politics"],
+  prog: ["ai", "license", "career", "politics"],
+  video: ["ai", "license", "career", "politics"],
+  marke: ["ai", "license", "career", "politics"],
+  kaikei: ["license", "career", "politics", "company"]
 };
 
 export const XFER_ORDER_DEFAULT: XferSite[] = ["ai", "license", "career", "company"];

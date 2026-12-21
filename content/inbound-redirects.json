@@ -1,5 +1,11 @@
 [
  {
+  "from": "/points/",
+  "to": "/my/",
+  "reason": "ポイント画面のURLを他5サイトの /points/ と揃えるための受け皿（本家は /my/ 内蔵）。連携監査第5回（2026-12-21）の指摘",
+  "checkedAt": "2026-12-21"
+ },
+ {
   "from": "/video/iF8fWlQpOfE/",
   "to": "/genre/ai/",
   "reason": "非公開化で掲載終了したSupabase解説動画（dd5ea24で除外）。ai.manapick.app/tool/supabase/ から参照あり",

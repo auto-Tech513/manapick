@@ -33,8 +33,11 @@ function generatedByBuild(p) {
   if (sub) return published.has(sub[1]) && (subCounts.get(`${sub[1]}\t${sub[2]}`) ?? 0) >= MIN_SUB_PAGE_VIDEOS;
   const genre = p.match(/^\/genre\/([^/]+)\/$/);
   if (genre) return published.has(genre[1]);
-  return p === "/";
+  // 静的ルート（out/ に index.html が生成されることを確認済みのもの。2026-12-21 実測）
+  return STATIC_PAGES.has(p);
 }
+
+const STATIC_PAGES = new Set(["/", "/my/", "/guide/", "/glossary/", "/quiz/", "/shop/", "/faq/", "/contact/", "/operator/", "/learn/"]);
 
 const errors = [];
 const lines = [

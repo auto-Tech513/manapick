@@ -1,4 +1,6 @@
 # 自動生成: node scripts/generate-redirects.mjs（元データ: content/inbound-redirects.json）。手で編集しない。
 # 姉妹サイト等から参照されるが、Manapick側で生成されないURLの受け皿。
+/points/ /my/ 301
+/points /my/ 301
 /video/iF8fWlQpOfE/ /genre/ai/ 301
 /video/iF8fWlQpOfE /genre/ai/ 301
