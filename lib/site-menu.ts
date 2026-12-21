@@ -45,7 +45,8 @@ export const MENU_SECTIONS: MenuSection[] = [
       { label: "ロードマップ", note: "分野ごとに、見る順番で進める", href: "/guide/" },
       { label: "用語集", note: "動画で出てくる言葉を平易に", href: "/glossary/" },
       { label: "学びニュース", note: "公式発表を、学びに使える形へ", href: "/news/" },
-      { label: "ランキング", note: "人気・高スコア・新着の順位", href: "/ranking/" }
+      { label: "ランキング", note: "人気・高スコア・新着の順位", href: "/ranking/" },
+      { label: "よくある質問", note: "使い方と採点の考え方", href: "/faq/" }
     ]
   },
   {
@@ -61,7 +62,6 @@ export const MENU_SECTIONS: MenuSection[] = [
 
 export const MENU_INFO_LINKS: { label: string; href: string }[] = [
   { label: "姉妹サイト案内", href: "/network/" },
-  { label: "よくある質問", href: "/faq/" },
   { label: "採点方法", href: "/about-score/" },
   { label: "運営者情報", href: "/operator/" },
   { label: "広告・アフィリエイト", href: "/affiliate/" },
