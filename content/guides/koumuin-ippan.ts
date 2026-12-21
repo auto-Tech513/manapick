@@ -62,7 +62,8 @@ faq: [
 relatedLinks: [
 { label: "国家公務員採用一般職試験の動画一覧", href: "/genre/shikaku/国家公務員採用一般職試験/" },
 { label: "ITパスポートロードマップ", href: "/guide/it-passport/" },
-{ label: "資格のロードマップ", href: "/guide/certification/" }
+{ label: "資格のロードマップ", href: "/guide/certification/" },
+{ label: "政策の質問で政党との一致度を比べる投票マッチング（manapick politics）", href: "https://politics.manapick.app/vote-match/" }
 ]
 } as const;
 
