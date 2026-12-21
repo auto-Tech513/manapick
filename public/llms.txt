@@ -7,13 +7,13 @@
 - [生成AI（240本）](https://manapick.app/genre/ai/)
 - [プログラミング・IT（77本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
-- [語学・英語（60本）](https://manapick.app/genre/english/)
+- [語学・英語（62本）](https://manapick.app/genre/english/)
 - [データ分析・DX（53本）](https://manapick.app/genre/data/)
-- [Webマーケ・SNS運用（55本）](https://manapick.app/genre/marke/)
+- [Webマーケ・SNS運用（57本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（52本）](https://manapick.app/genre/biz/)
 - [資格・検定（259本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（71本）](https://manapick.app/genre/kaikei/)
-- [お金・投資（50本）](https://manapick.app/genre/money/)
+- [お金・投資（52本）](https://manapick.app/genre/money/)
 
 ## 採点方法
 - Manapickスコアは7軸×5点=35点満点です。
@@ -84,10 +84,10 @@
 4. 【Premiere Pro初心者講座】自動文字起こし機能の使い方徹底解説「フルテロップも簡単！」（動画編集・クリエイティブ / Premiere Pro / 32/35 / 21分 / publishedAt=2025-06-18T11:00:33Z） https://manapick.app/video/C9GymZxUrF4/
 5. 【完全無料】はじめてのDavinci Resolve！無料版を使った動画編集初心者向け編集チュートリアル！超入門20分解説。【2025年最新版ダビンチリゾルブの使い方】（動画編集・クリエイティブ / DaVinci / 32/35 / 28分 / publishedAt=2025-10-30T10:45:07Z） https://manapick.app/video/vjFZXXPA888/
 
-### 語学・英語（60本）
+### 語学・英語（62本）
 - [ジャンルページ](https://manapick.app/genre/english/)
 - [ガイド](https://manapick.app/guide/english/)
-- 主なトピック: TOEIC / 「ハングル」能力検定 / ビジネス英語 / 発音 / 英会話 / 英検
+- 主なトピック: TOEFL対策 / TOEIC / 「ハングル」能力検定 / ビジネス英語 / 発音 / 英会話 / 英検
 - ロードマップ: 英語ロードマップ
   - STEP1（初級）: 英語学習の全体像と「やる順番」を知り、遠回りを避ける。｜動画: 【何年かかる？】英語力ゼロからペラペラ英会話を独学で作る勉強法のロードマップ完全解説（40代/50代/初心者/留学なし純ジャパ/かっこいい） / 英語力は“やる順番”でほぼ勝負がつくゾ！話せるようになるロードマップをワシが教えたる！
   - STEP2（中級）: 毎日続けられる学習サイクルを作り、話す練習を始める。｜動画: 初心者でも3ヶ月で英語が話せるようになる勉強方法 / アメリカ英語発音入門  完全ガイド 【超有料級】 / 【英語発音完全ガイド】学校では教わらない発音上達法／YouTuberだいじろーが解説／初中級者必見 まずは母音を攻略せよ／盆踊りのリズムを捨てろ／エミネムも歌える【ENGLISH SKILL SET】
@@ -114,10 +114,10 @@
 4. 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで（データ分析・DX / BI / 31/35 / 37分 / publishedAt=2025-03-07T11:45:06Z） https://manapick.app/video/pzkyp1nsDTo/
 5. 【一本でマスター】Excelパワークエリの基本をこの一本でマスター！パワークエリ超入門講座2025！（データ分析・DX / Excel / 31/35 / 54分 / publishedAt=2025-06-07T10:09:52Z） https://manapick.app/video/_O656uOUmiE/
 
-### Webマーケ・SNS運用（55本）
+### Webマーケ・SNS運用（57本）
 - [ジャンルページ](https://manapick.app/genre/marke/)
 - [ガイド](https://manapick.app/guide/web-marketing/)
-- 主なトピック: SEO / SNS / Webマーケ / Web広告 / アクセス解析 / ブランディング / マーケティング基礎 / メールマーケティング
+- 主なトピック: LINE集客 / SEO / SNS / Webマーケ / Web広告 / アクセス解析 / ブランディング / マーケティング基礎 / メールマーケティング
 - ロードマップ: Webマーケ・SNS運用ロードマップ
   - STEP1（初級）: Webマーケティングの全体像を短時間でつかみ、学ぶ順番を決める。｜動画: Webマーケティングとは？初心者がまず学ぶべき全体像をプロがわかりやすく紹介【9分で理解】 / 【マーケティングとは？】ＵＳＪを劇的に変えた、たった１つの考え方｜日本一わかりやすい「マーケティング講座」です。 / 【神授業】Webマーケティングなんて初心者でも楽勝！この1本で基礎をマスターせよ
   - STEP2（中級）: SEOの基本と具体策を押さえ、AI時代の集客を理解する。｜動画: SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】 / SEOの初心者が始める前に知るべきこと / GA4（Googleアナリティクス4）の見るべき指標や使い方を完全解説！
@@ -174,10 +174,10 @@
 4. FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ）（会計・経営系資格 / FP / 30/35 / 13分 / publishedAt=2025-09-01T07:00:13Z） https://manapick.app/video/n3STyxX_Ixg/
 5. 初心者向けに徹底解説！FP3級おすすめ参考書の選び方【CBT対応】（会計・経営系資格 / FP / 30/35 / 28分 / publishedAt=2025-05-22T10:00:33Z） https://manapick.app/video/FTi2C9IicTg/
 
-### お金・投資（50本）
+### お金・投資（52本）
 - [ジャンルページ](https://manapick.app/genre/money/)
 - [ガイド](https://manapick.app/guide/money-basics/)
-- 主なトピック: NISA / iDeCo / ふるさと納税 / 保険の見直し / 家計 / 年金 / 投資 / 資産形成 / 金融リテラシー
+- 主なトピック: NISA / iDeCo / ふるさと納税 / 保険の見直し / 家計 / 年末調整 / 年金 / 投資 / 資産形成 / 金融リテラシー
 - ロードマップ: お金・投資ロードマップ
   - STEP1（初級）: 家計管理の型と、新NISA・iDeCoの制度の仕組みがわかる。｜動画: 【家計管理】80万回以上再生された家計簿の書き方の徹底解説 【保存版】 / 【2026年決定版】これ一本でわかる！知識ゼロからNISAを始める完全ガイド｜投資の基本から買い方まで解説 / 【アニメで解説】iDeCo(イデコ)を初心者にもわかりやすく！～基礎編～
   - STEP2（中級）: 投資信託・インデックス投資の仕組みとリスクを理解する。｜動画: 【再放送】【初心者向け】投資信託とETFの違いを分かりやすく解説。高配当株好きはETFがおすすめ！【株式投資編】：（アニメ動画）第100回 / 【完全ガイド】eMAXIS Slim全世界株式(オールカントリー)の入門知識を総まとめ！“なんとなくオルカン投資”は卒業しよう / 【初心者向け】投資信託の買い方！仕組みと始め方を分かりやすく解説
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画987本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画993本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
