@@ -2514,16 +2514,28 @@ a.nw-rail-station {
     background: var(--nw-night);
     border-top: 0;
     padding: 6px 4px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    /* 指示246（2026-12-21）：濃い背景の上でもバーが埋もれないよう、影を深くし、
+       白い輪郭（box-shadow のリング。レイアウト寸法は変えない）を足す */
+    box-shadow:
+      0 14px 36px rgba(0, 0, 0, 0.38),
+      0 0 0 1px rgba(255, 255, 255, 0.4);
     backdrop-filter: none;
   }
 
   .mobile-bottom-nav button,
   .mobile-bottom-nav a {
-    color: rgba(255, 255, 255, 0.75);
+    color: rgba(255, 255, 255, 0.92);
     background: none;
     min-height: 48px;
-    font-size: 12px;
+    font-size: 12.5px;
+    font-weight: 800;
+  }
+
+  /* 指示246：アイコンも一回り大きくして視認性を上げる（バーの高さ62pxは変えない） */
+  .mobile-bottom-nav button svg,
+  .mobile-bottom-nav a svg {
+    width: 24px;
+    height: 24px;
   }
 
   .mobile-bottom-nav button[aria-pressed="true"] {
