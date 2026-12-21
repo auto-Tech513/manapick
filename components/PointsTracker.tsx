@@ -8,12 +8,19 @@ import {
   decidePopup,
   isSessionPopupShown,
   markSessionPopupShown,
+  markWelcomeShown,
   readPopups,
+  readWelcomeShown,
   reportPopupClick,
   reportPopupClose,
   reportPopupShow,
+  reportWelcomeClick,
+  reportWelcomeClose,
+  reportWelcomeShow,
   writePopups,
   motivateMilestone,
+  WELCOME_AUTO_HIDE_MS,
+  WELCOME_DELAY_MS,
   type PopupType
 } from "@/lib/popups";
 import { readStampState, stampCount } from "@/lib/stamps";
@@ -33,7 +40,8 @@ type Toast =
   | { kind: "earn"; notice: VisitNotice }
   | { kind: "reach500"; breakdown: string | null; balance: number }
   | { kind: "intro" }
-  | { kind: "motivate"; balance: number; streakDays: number; milestone: string | null };
+  | { kind: "motivate"; balance: number; streakDays: number; milestone: string | null }
+  | { kind: "welcome" };
 
 /** 通知を出しっぱなしにしないための自動消去（ミリ秒）。付与通知は従来どおり12秒 */
 const EARN_AUTO_HIDE_MS = 12000;
@@ -44,11 +52,12 @@ const POPUP_AUTO_HIDE_MS = 10000;
 function autoHideMs(toast: Toast) {
   if (toast.kind === "earn") return EARN_AUTO_HIDE_MS;
   if (toast.kind === "reach500") return REACH_AUTO_HIDE_MS;
+  if (toast.kind === "welcome") return WELCOME_AUTO_HIDE_MS;
   return POPUP_AUTO_HIDE_MS;
 }
 
 function popupTypeOf(toast: Toast): PopupType | null {
-  return toast.kind === "earn" ? null : toast.kind;
+  return toast.kind === "earn" || toast.kind === "welcome" ? null : toast.kind;
 }
 
 /**
@@ -87,7 +96,11 @@ export default function PointsTracker() {
         : null;
 
     const stamps = stampCount(readStampState());
-    const decision = decidePopup(readPopups(), {
+    const popupsBefore = readPopups();
+    // 初回紹介（指示245）：この端末で初めてのページ表示（ポップアップ状態の pv がまだ0）で、
+    // ポイント画面以外なら、ポイント系の表示より優先して1回だけ出す。
+    const welcomeEligible = !isPointsPage && !readWelcomeShown() && popupsBefore.pv === 0;
+    const decision = decidePopup(popupsBefore, {
       balanceBefore: before.balance,
       balance: points.balance,
       streakDays: points.streakDays,
@@ -100,6 +113,15 @@ export default function PointsTracker() {
       reachBreakdown
     });
     writePopups(decision.next);
+    if (welcomeEligible) {
+      const welcomeTimer = window.setTimeout(() => {
+        markWelcomeShown();
+        markSessionPopupShown();
+        reportWelcomeShow();
+        setToast({ kind: "welcome" });
+      }, WELCOME_DELAY_MS);
+      return () => window.clearTimeout(welcomeTimer);
+    }
     if (!decision.show) return;
 
     const showTimer = window.setTimeout(() => {
@@ -139,6 +161,7 @@ export default function PointsTracker() {
     const timer = window.setTimeout(() => {
       const type = popupTypeOf(toast);
       if (type) reportPopupClose(type, "timeout");
+      if (toast.kind === "welcome") reportWelcomeClose("timeout");
       setToast(null);
     }, autoHideMs(toast));
     return () => window.clearTimeout(timer);
@@ -147,15 +170,18 @@ export default function PointsTracker() {
   if (!toast) return null;
 
   const type = popupTypeOf(toast);
+  const isWelcome = toast.kind === "welcome";
 
   function handleClose() {
     if (type) reportPopupClose(type, "button");
+    if (isWelcome) reportWelcomeClose("button");
     setToast(null);
   }
 
   function handleLinkClick() {
     // リンククリックで遷移した場合は click のみを送り、close は送らない。
     if (type) reportPopupClick(type);
+    if (isWelcome) reportWelcomeClick();
   }
 
   return (
@@ -183,6 +209,15 @@ export default function PointsTracker() {
               読むだけでポイントがたまります。閲覧で1日5pt、共有で1件5pt、6サイトのスタンプを全部（30個）集めると100pt。500ptでプレミアムと交換できます。
             </span>
           </>
+        ) : toast.kind === "welcome" ? (
+          <>
+            <span>
+              <strong>ようこそ、manapickへ</strong>
+            </span>
+            <span>
+              manapickは、YouTubeの学習動画を7つの基準で採点して紹介するサイトです。資格・AI・仕事・お金など10分野・900本以上から、今の自分に合う1本が見つかります。まずは3つの質問に答える「今日の1本診断」からどうぞ。
+            </span>
+          </>
         ) : (
           <>
             <span>
@@ -195,10 +230,21 @@ export default function PointsTracker() {
           </>
         )}
       </p>
-      <a className="points-toast-link" href="/my/#my-points" onClick={handleLinkClick}>
-        ポイントと進捗を見る
-      </a>
-      <button type="button" className="points-toast-close" aria-label="ポイントの通知を閉じる" onClick={handleClose}>
+      {isWelcome ? (
+        <a className="points-toast-link" href="/start/" onClick={handleLinkClick}>
+          今日の1本診断をはじめる
+        </a>
+      ) : (
+        <a className="points-toast-link" href="/my/#my-points" onClick={handleLinkClick}>
+          ポイントと進捗を見る
+        </a>
+      )}
+      <button
+        type="button"
+        className="points-toast-close"
+        aria-label={isWelcome ? "サイト紹介を閉じる" : "ポイントの通知を閉じる"}
+        onClick={handleClose}
+      >
         ×
       </button>
     </div>

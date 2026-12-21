@@ -130,6 +130,50 @@ export function reportEntryClick(entry: PointsEntryKind) {
   sendGaEvent("points_entry_click", { site: POPUPS_SITE, entry });
 }
 
+// ---- 初回訪問者向けサイト紹介ポップアップ（指示245、2026-12-21） ----
+// ポイント系ポップアップ（上の共通契約）とは別の状態を持ち、競合させない。
+// - 出すのは「この端末で初めてのページ表示」の1回だけ（localStorage の専用キーで判定）。
+// - 優先順位は最上位：初回表示のページでは付与通知・R・M・F のいずれも出さず、
+//   紹介を出したセッションでは他のポップアップも出さない（セッション印を併用）。
+// - ポイント画面（/my/）では出さず、その場合は表示済みにもしない。
+
+export const WELCOME_KEY = "manapick-site-intro";
+export const WELCOME_DELAY_MS = 1500;
+export const WELCOME_AUTO_HIDE_MS = 12000;
+
+export function readWelcomeShown(): boolean {
+  if (typeof window === "undefined") return true;
+  try {
+    const raw = window.localStorage.getItem(WELCOME_KEY);
+    if (!raw) return false;
+    const parsed = JSON.parse(raw) as { shown?: unknown };
+    return parsed.shown === true;
+  } catch {
+    return false;
+  }
+}
+
+export function markWelcomeShown() {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(WELCOME_KEY, JSON.stringify({ v: 1, shown: true, at: new Date().toISOString() }));
+  } catch {
+    // localStorage can be unavailable; keep the UI usable.
+  }
+}
+
+export function reportWelcomeShow() {
+  sendGaEvent("site_intro_show", { site: POPUPS_SITE });
+}
+
+export function reportWelcomeClick() {
+  sendGaEvent("site_intro_click", { site: POPUPS_SITE });
+}
+
+export function reportWelcomeClose(method: "button" | "timeout") {
+  sendGaEvent("site_intro_close", { site: POPUPS_SITE, method });
+}
+
 // ---- M の節目（契約 §5。本家は第1段なので「あと◯ptで500ptです」を使ってよい） ----
 
 /** 次の連続ボーナスまでの日数。連続日数は30日周期で繰り返す */

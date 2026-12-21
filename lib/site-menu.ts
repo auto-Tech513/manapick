@@ -20,10 +20,11 @@ export const MENU_SECTIONS: MenuSection[] = [
   {
     no: "00",
     en: "SHOP",
-    title: "商店とプレミアム",
+    title: "商店・プレミアム・ポイント",
     items: [
       { label: "manapi商店", note: "学習に使う道具と本をセレクト", href: "/shop/" },
-      { label: "プレミアム", note: "問題と手順で定着させる有料教材", href: "/premium/" }
+      { label: "プレミアム", note: "問題と手順で定着させる有料教材", href: "/premium/" },
+      { label: "ポイント・スタンプラリー", note: "見る・共有・スタンプ集めでためる。500ptで交換", href: "/my/#my-points" }
     ]
   },
   {
@@ -53,10 +54,7 @@ export const MENU_SECTIONS: MenuSection[] = [
     no: "03",
     en: "MY",
     title: "自分の記録",
-    items: [
-      { label: "マイページ", note: "あとで見る・学習記録・進捗", href: "/my/" },
-      { label: "ポイント・スタンプラリー", note: "見る・共有・スタンプ集めでためる。500ptで交換", href: "/my/#my-points" }
-    ]
+    items: [{ label: "マイページ", note: "あとで見る・学習記録・進捗", href: "/my/" }]
   }
 ];
 
