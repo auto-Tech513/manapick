@@ -31,8 +31,8 @@ export type HonkeProduct = {
  * （Payment Link の metadata に product=<slug> と site=honke を入れること。仕様の段階1）。
  */
 export const PAYMENT_LINKS: Record<string, string> = {
-  "honke-g-kentei-check": "https://buy.stripe.com/14AaEQ3mY2OD9Fu1sU8AE06",
-  "honke-excel-analysis-toolpak": "https://buy.stripe.com/8x28wI2iU2ODg3SfjK8AE07",
+  "honke-g-kentei-check": "https://buy.stripe.com/cNi3co9Lm74T8Bq7Ri8AE0q",
+  "honke-excel-analysis-toolpak": "https://buy.stripe.com/9B6dR24r2bl9cRGc7y8AE0r",
   "license-gyosei-kijutsu": ""
 };
 
@@ -41,7 +41,7 @@ export const HONKE_PRODUCTS: HonkeProduct[] = [
     slug: "honke-g-kentei-check",
     code: "HON-069",
     name: "G検定 弱点チェック問題50問 — シラバス10分野別・全問に正解と解説つき",
-    priceYen: 500,
+    priceYen: 100,
     summary:
       "G検定の学習を一通り終えたあと、「どの分野が分かっていて、どこでつまずいているか」を確かめるための確認問題50問です。JDLAシラバス2024の全10大項目に沿って manapick編集部が独自に作成し、分野ごとに5問ずつ解ける構成にしました。解説では正解の理由を説明し、問題によっては他の選択肢との違いにも触れています。公式の例題・過去問題は含みません。合格を約束するものでもありません。",
     related: { label: "G検定の解説動画の一覧（本家）", href: "/genre/shikaku/G検定/" },
@@ -91,7 +91,7 @@ export const HONKE_PRODUCTS: HonkeProduct[] = [
     slug: "honke-excel-analysis-toolpak",
     code: "HON-075",
     name: "Excel『分析ツール』出力の読み方と手順 — 主要8ツール・静的出力の注意つき",
-    priceYen: 500,
+    priceYen: 100,
     summary:
       "Excelの「分析ツール」で分析はできたのに、出てきた表の数値が何を意味するのか分からない——その「読み方」に迷う人のための手順書です。有効化の手順、主要8ツール（基本統計量・ヒストグラム・相関・回帰分析・t検定・分散分析・移動平均・指数平滑）の実行手順と出力の読み方、よくあるつまずき、関数で代替できる場合の目安までをまとめました。「出力は元データの変更に追随しない」という見落としやすい注意点も、各章で繰り返し明記しています。対象はデスクトップ版 Excel（Microsoft 365／2024／2021）で、Web版 Excel では分析ツールを使えません。",
     related: { label: "Excel の解説動画の一覧（本家）", href: "/genre/data/Excel/" },

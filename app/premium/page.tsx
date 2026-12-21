@@ -11,7 +11,7 @@ import { HONKE_PRODUCTS, paymentLinkFor } from "./_lib/products";
 export const metadata: Metadata = {
   title: "プレミアム（デジタル教材）| Manapick",
   description:
-    "動画で学んだ内容を、問題と手順で定着させる有料教材の一覧。各500円で、購入後すぐにブラウザで読めます。500ptためるとポイント交換もできます。",
+    "動画で学んだ内容を、問題と手順で定着させる有料教材の一覧。販売中の教材は各100円で、購入後すぐにブラウザで読めます。500ptためるとポイント交換もできます。",
   alternates: { canonical: absoluteUrl("/premium/") }
 };
 
@@ -24,7 +24,7 @@ export default function PremiumHubPage() {
       <AdFreeScreen />
       <PolicyPage
         title="プレミアム（デジタル教材）"
-        lead="動画で学んだ内容を、問題と手順で定着させる有料教材です。各500円（税込）で、購入後すぐにブラウザで読めます。見る・共有・スタンプ集めで500ptためると、ポイント交換で手に入れることもできます。"
+        lead="動画で学んだ内容を、問題と手順で定着させる有料教材です。販売中の教材は各100円（税込）で、購入後すぐにブラウザで読めます。見る・共有・スタンプ集めで500ptためると、ポイント交換で手に入れることもできます。"
         sections={[
           {
             heading: "買い方と読み方",

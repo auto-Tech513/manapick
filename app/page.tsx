@@ -253,7 +253,7 @@ export default function Home() {
             <span className="lb-code">有料教材 · PREMIUM</span>
             <h2 id="premium-band-title">デジタル教材</h2>
           </div>
-          <p><Phrase>{`動画で学んだ内容を、問題と手順で定着させる有料教材。各500円で、購入後すぐにブラウザで読めます。`}</Phrase></p>
+          <p><Phrase>{`動画で学んだ内容を、問題と手順で定着させる有料教材。各100円で、購入後すぐにブラウザで読めます。`}</Phrase></p>
           <div className="lb-faq-acts">
             <TrackedEntryLink className="lb-btn-line" href="/premium/honke-g-kentei-check/" productSlug="honke-g-kentei-check" placement="top-band">
               G検定の確認問題50問
