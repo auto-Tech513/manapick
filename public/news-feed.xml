@@ -5,7 +5,15 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>GMとGoogle Cloudが提携しGemini活用の車載AI「OnStar AI Assistant」を発表</title>
+      <link>https://manapick.app/news/2026-12-23-gm-is-building-its-new-in-car-onstar-assistant-with-go-7c1cf0ecc2/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-23-gm-is-building-its-new-in-car-onstar-assistant-with-go-7c1cf0ecc2/</guid>
+      <description>GMとGoogle Cloudは、Geminiフロンティアモデルを活用した車載対話型AI「OnStar AI Assistant」を発表しました。空調や車両設定の操作、目的地検索が可能で、オフラインでも対話が持続するハイブリッド構造を採用。2027年型Cadillac LYRIQを皮切りに順次展開されます。</description>
+      <category>生成AI</category>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>コネクテッドシートでBigQueryクエリの再利用が可能に　30分超の処理や自動更新の利便性が向上</title>
       <link>https://manapick.app/news/2026-12-20-more-reliable-refreshes-for-complex-bigquery-queries-i-64d0c57254/</link>
