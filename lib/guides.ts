@@ -156,6 +156,9 @@ import lineMarketingGuide from "@/content/guides/line-marketing";
 import dataLiteracyGuide from "@/content/guides/data-literacy";
 import hokenMinaoshiGuide from "@/content/guides/hoken-minaoshi";
 import englishExamsGuide from "@/content/guides/english-exams";
+import logicalThinkingGuide from "@/content/guides/logical-thinking";
+import dataAnalysisProcessGuide from "@/content/guides/data-analysis-process";
+import financialLiteracyGuide from "@/content/guides/financial-literacy";
 import brandingGuide from "@/content/guides/branding";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
@@ -375,7 +378,10 @@ export const guides: readonly Guide[] = [
   lineMarketingGuide,
   dataLiteracyGuide,
   hokenMinaoshiGuide,
-  englishExamsGuide
+  englishExamsGuide,
+  logicalThinkingGuide,
+  dataAnalysisProcessGuide,
+  financialLiteracyGuide
 ];
 
 export function guidePath(slug: string) {
