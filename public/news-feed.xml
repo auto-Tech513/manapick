@@ -5,7 +5,15 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Googleが日本のクリエイターや企業と生成AI活用の提携成果を発表。TBSやスクエニ等の事例と透明性向上策を公開</title>
+      <link>https://manapick.app/news/2026-12-24-how-we-re-partnering-with-japan-s-creative-community-t-31eccb208f/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-24-how-we-re-partnering-with-japan-s-creative-community-t-31eccb208f/</guid>
+      <description>Googleは、日本のクリエイティブ領域における生成AI活用と責任あるAI構築に関する取り組みを発表しました。TBS、東京藝術大学、スクウェア・エニックス、福田美術館との提携事例を紹介するとともに、メディアがAI生成・編集されたかをGeminiアプリ内で確認できる技術「SynthID」の活用など、透明性向上のための施策を示しています。</description>
+      <category>生成AI</category>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google DeepMindがGeminiのモデル開発プロセスを公開　10万人超の社内検証や新モデルHeliumの成果</title>
       <link>https://manapick.app/news/2026-12-23-how-we-got-gemini-back-to-the-frontier-c05100c725/</link>
