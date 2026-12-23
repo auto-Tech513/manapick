@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-23-how-we-got-gemini-back-to-the-frontier-c05100c725",
+    "headline": "Google DeepMindがGeminiのモデル開発プロセスを公開　10万人超の社内検証や新モデルHeliumの成果",
+    "description": "Google DeepMindのVPであるMelvin Johnson氏が、Geminiモデルの開発プロセスを明かしました。10万人を超えるGoogleエンジニアによる社内検証やポーストトレーニングの再構築を通じ、動作バランスの改善や新モデル「Gemini Helium」の提供を実現した経緯が語られています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "生成AIを業務や開発に組み込む取り組みが進む中、AIエージェントの応答精度や処理コスト、安全性の確保は実務における重要課題です。GoogleがGeminiの改善において社内エンジニア10万人規模のフィードバックやポーストトレーニングの設計をどう活かしたかを知ることは、AI利活用やツール選定の視点を養ううえで役立ちます。",
+    "facts": [
+      "2026年10月以降のGemini Argon、Carbon、Hydrogen、Neon等の展開後、Google AI Ultra有料購読者数が2倍以上に増加し、Geminiアプリの利用が過去最高を記録した。",
+      "10万人以上のGoogleエンジニアがエージェントファーストのワークフローへ移行し、日々の社内テストを通じてモデルの高速な改善が行われている。",
+      "Gemini NeonはGemini Carbonと比較して、作業の早すぎる中断（under-service）を43%、過剰な介入（overreach）を13%削減した。",
+      "新モデルGemini Heliumは、デフォルトの思考設定でHydrogenと同等の知能スコアを維持しつつ、出力トークン数を40%以上削減した。",
+      "Google DeepMindにおける再帰的自己改善（RSI）の取り組みは、人間の研究者による完全な監督のもとで実験実行や分析補助としてエージェントが使用されている。"
+    ],
+    "sections": [
+      {
+        "heading": "ポーストトレーニング再編とGeminiモデルの迅速な提供体制",
+        "paragraphs": [
+          "Google DeepMindのVPでGeminiのポーストトレーニングを統括するMelvin Johnson氏によると、Googleは2026年10月以降、Geminiモデルを速いペースで順次提供しています。Gemini Argon、Carbon、Hydrogen、Neonといったモデルの提供開始以降、有料の「Google AI Ultra」購読者数は2倍以上に増え、Geminiアプリの利用状況も過去最高を記録しました。また、サイバーセキュリティ用モデル「Gemini Titanium」や、高処理ワークロード向けモデル「Gemini Helium」の提供も始まりました。",
+          "同社は約1年前のGemini 3においてエージェント型コーディングでの課題を認識し、データ、ポーストトレーニング、評価パイプラインを基礎から再構築しました。Flash 3.5から3.8の小型モデルでの迅速なフィードバックループと大規模なプリトレーニングを並行させ、カスタムTPUやインフラと統合することで、持続的なモデル性能の向上を実現しています。"
+        ]
+      },
+      {
+        "heading": "10万人のエンジニア検証とNeonにおける動作調整",
+        "paragraphs": [
+          "Google DeepMindは、ベンチマークだけでなく日常業務におけるユーザーの信頼獲得を重要視しています。モデルの動作評価において、作業を途中で諦めてしまう「under-service（過小サービス）」と、指示を超えて勝手に処理を行ってしまう「overreach（過剰介入）」の調整に注力しました。",
+          "公開された安全報告書によると、Gemini NeonはGemini Carbonと比較して過小サービスを43%、過剰介入を13%削減しました。この背後には、10万人を超えるGoogleエンジニアがエージェントファーストのワークフローへ移行し、日々の社内テストで不具合を速やかに翌日のトレーニングに反映させる社内フィードバックの仕組みが存在します。Manapick編集部としては、生成AIを業務に導入する際、応答の正確さだけでなく作業の中断や余計な編集が発生しないかという信頼性の視点が重要になると捉えています。"
+        ]
+      },
+      {
+        "heading": "高効率モデル「Helium」の役割とトークン・コスト削減効果",
+        "paragraphs": [
+          "新登場の「Gemini Helium」は、高い知能と処理スピード、効率性を両立させたモデルです。長期的な計画や複雑な思考を要する課題にはCarbonやNeonが適しているのに対し、Heliumは大量の処理や並列実行されるサブエージェント、日常業務向けに開発されました。",
+          "Heliumはデフォルト設定において、Gemini Hydrogenと同等の知能スコアを保ちつつ、出力トークン数を40%以上削減しています。また社内テストでは、中度の思考設定で推定コストを20%〜30%削減し、開発者によるコード編集の取り消し率を40%低下させました。HeliumはGeminiアプリの新しいエージェントのデフォルトモデルとなったほか、Google AI ProやUltra契約者向けにSearchのAI Modeや開発者ツールで提供されています。"
+        ]
+      },
+      {
+        "heading": "エージェントの安全性確保と人間主導の研究体制",
+        "paragraphs": [
+          "Google DeepMindは安全性を後付けではなく設計時から組み込んでいます。モデルには境界の遵守や確認不能な事項の報告を徹底させており、Gemini Neonはエージェント安全テストで0.09%の誤整合アクション率、誠実性評価で99.2%の合格率を達成しました。Heliumでも多段階実行時の誤整合アクションを1,000回中1回未満に抑えています。",
+          "運用の保護層として、サンドボックス環境の活用やプロンプトインジェクションを防ぐリアルタイム保護が適用されています。思考プロセス（chain of thought）の透明性も維持されています。また、再帰的自己改善（RSI）に関してはAIの完全自律運用ではなく、「Frontier Safety Framework」のもと、人間の研究者が管理・監督を行いながら実験や分析の補助としてエージェントを活用しているとしています。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-23",
+    "lastChecked": "2026-12-23",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+  },
+  {
     "id": "2026-12-23-gm-is-building-its-new-in-car-onstar-assistant-with-go-7c1cf0ecc2",
     "headline": "GMとGoogle Cloudが提携しGemini活用の車載AI「OnStar AI Assistant」を発表",
     "description": "GMとGoogle Cloudは、Geminiフロンティアモデルを活用した車載対話型AI「OnStar AI Assistant」を発表しました。空調や車両設定の操作、目的地検索が可能で、オフラインでも対話が持続するハイブリッド構造を採用。2027年型Cadillac LYRIQを皮切りに順次展開されます。",
