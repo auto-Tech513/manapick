@@ -31,6 +31,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: `${product.name} | Manapick`,
     description: product.summary,
+    openGraph: { url: absoluteUrl(`/premium/${product.slug}/`) },
     alternates: { canonical: absoluteUrl(`/premium/${product.slug}/`) },
     // 販売中（Payment Link あり）の商品だけ index する。販売していない商品は noindex のまま。
     ...(paymentLinkFor(product.slug) ? {} : { robots: { index: false, follow: false } })

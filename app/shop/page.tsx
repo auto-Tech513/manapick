@@ -40,6 +40,14 @@ const picks = shopPicks.flatMap((pick) => {
 const categoryName = (key: string) => shopCategories.find((category) => category.key === key)?.name ?? key;
 
 export default function ShopPage() {
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "トップ", item: absoluteUrl("/") },
+      { "@type": "ListItem", position: 2, name: "manapi商店", item: absoluteUrl("/shop/") }
+    ]
+  };
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -52,6 +60,7 @@ export default function ShopPage() {
   return (
     <main className="mp-shop-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, "\\u003c") }} />
       <header className="mp-shop-topbar google-anno-skip"><Link href="/" aria-label="Manapickトップへ"><BrandLogo /></Link><Link href="/">学習動画へ戻る</Link></header>
       <nav className="mp-shop-breadcrumbs" aria-label="パンくず"><Link href="/">トップ</Link><span>/</span><span>manapi商店</span></nav>
       <header className="mp-shop-hero">

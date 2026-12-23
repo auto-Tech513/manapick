@@ -15,6 +15,7 @@ const DESC = "Manapickの有料コンテンツの購入者向けページです�
 export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
+  openGraph: { url: absoluteUrl("/premium/library/") },
   alternates: { canonical: absoluteUrl("/premium/library/") },
   robots: { index: false, follow: false }
 };

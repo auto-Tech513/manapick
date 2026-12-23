@@ -59,9 +59,19 @@ const mainPages: { label: string; href: string }[] = [
   { label: "免責事項", href: "/disclaimer/" }
 ];
 
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "ホーム", item: "https://manapick.app/" },
+    { "@type": "ListItem", position: 2, name: "サイトマップ", item: "https://manapick.app/all/" }
+  ]
+};
+
 export default function AllPagesIndex() {
   return (
     <main className="knowledge-page mp-sitemap-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <header className="knowledge-header google-anno-skip">
         <Link href="/" aria-label="Manapick トップへ">
           <BrandLogo compact />
