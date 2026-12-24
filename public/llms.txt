@@ -27,6 +27,7 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-25 Google、2026年のGeminiや検索などのAI活用ヒント70選を公開](https://manapick.app/news/2026-12-25-70-of-our-most-helpful-tips-and-prompts-of-2026-f4ae655403/): 出典 Google Blog
 - [2026-12-24 Googleが日本のクリエイターや企業と生成AI活用の提携成果を発表。TBSやスクエニ等の事例と透明性向上策を公開](https://manapick.app/news/2026-12-24-how-we-re-partnering-with-japan-s-creative-community-t-31eccb208f/): 出典 Google Blog
 - [2026-12-23 Google DeepMindがGeminiのモデル開発プロセスを公開　10万人超の社内検証や新モデルHeliumの成果](https://manapick.app/news/2026-12-23-how-we-got-gemini-back-to-the-frontier-c05100c725/): 出典 Google Blog
 - [2026-12-23 GMとGoogle Cloudが提携しGemini活用の車載AI「OnStar AI Assistant」を発表](https://manapick.app/news/2026-12-23-gm-is-building-its-new-in-car-onstar-assistant-with-go-7c1cf0ecc2/): 出典 Google Blog
@@ -36,7 +37,6 @@
 - [2026-12-19 Gemini Notebookにイマーシブ音声とコミック作成機能が追加。18歳以上のユーザーを対象に提供開始](https://manapick.app/news/2026-12-19-more-ways-to-learn-with-immersive-audio-overviews-and--4539ac769b/): 出典 Google Workspace Updates
 - [2026-12-19 Google Vidsのボイスオーバーに186の地域音声が追加され、84言語・47地域の216音声に対応](https://manapick.app/news/2026-12-19-choose-from-200-regional-voices-for-voiceovers-in-goog-0512447d4a/): 出典 Google Workspace Updates
 - [2026-12-18 Google、2026年にクリエイターと協働した生成AIツールの開発成果と今後の方針を発表](https://manapick.app/news/2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0/): 出典 Google Blog
-- [2026-12-18 Google ドキュメントとドライブのモバイルアプリでMarkdownファイルのネイティブ閲覧・編集・共同編集が可能に](https://manapick.app/news/2026-12-18-view-edit-and-collaborate-on-markdown-md-files-nativel-b90fe6f41d/): 出典 Google Workspace Updates
 
 ## ジャンル別AEOインデックス
 ### 生成AI（240本）

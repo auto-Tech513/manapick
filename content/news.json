@@ -1,5 +1,70 @@
 [
   {
+    "id": "2026-12-25-70-of-our-most-helpful-tips-and-prompts-of-2026-f4ae655403",
+    "headline": "Google、2026年のGeminiや検索などのAI活用ヒント70選を公開",
+    "description": "Googleは2026年に共有されたGemini、検索、ChromeなどのAIツールに関する活用ヒント70選を公表。履歴書作成や翻訳、データ入力、アプリ構築までの具体的なアイデアがまとめられています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "日々の業務や学習においてAIツールを実践的に取り入れるヒントが得られます。文章作成やデータ整理、外国語学習、アプリ開発まで幅広い活用例が示されており、自身のスキルアップや作業効率化に向けた具体的なアプローチを学べる機会となります。",
+    "facts": [
+      "Googleは2026年12月21日、Geminiや検索、Chromeなどの各種ツールに関する70のAI活用ヒントとプロンプトを公開した。",
+      "Google Sheetsでは「Fill with Gemini」機能と「=AI」関数を用いて最大3,000セルまでウェブ引用付きで補完できる。",
+      "Google Meetの「Gemini 4 Live Translate」機能により、1対1やチーム会議で最大63言語のリアルタイム音声翻訳が可能である。",
+      "Apache 2.0ライセンスのもとで提供されるオープンモデル「Gemma 4」により、ローカル環境やオフラインでのコード実行が可能である。"
+    ],
+    "sections": [
+      {
+        "heading": "Googleが公表した2026年のAI活用ヒント70選の概要と業務効率化",
+        "paragraphs": [
+          "Googleは2026年12月21日、GeminiモデルやGoogle検索のAI Mode、ChromeのGeminiなどのツールに関する最も役立つ70のヒントとプロンプトを公開しました。この記事は2026年を通じて共有されたアイデアを集約したものであり、Webアプリの試作や旅行の計画、調査資料の整理など、多岐にわたる日々のタスクに対応する活用事例がまとめられています。",
+          "日常的な業務やキャリア支援に関する機能として、Geminiアプリを用いた履歴書作成の例が挙げられています。未整理の成果と応募する求人概要を入力することで、アクションバツを用いた箇条書きの作成や結果の数値化が行えます。また、Google Workspaceの音声機能を活用して、GmailやGoogle Docs、Google Keepでハンズフリーで下書き作成や検索を行うことが可能です。"
+        ]
+      },
+      {
+        "heading": "Google Workspaceにおける会議通訳やスプレッドシートデータ連携",
+        "paragraphs": [
+          "チームでの共同作業に関する機能として、Google Meetでのリアルタイム音声翻訳機能「Gemini 4 Live Translate」が紹介されています。1対1およびチーム会議において、最大63言語の任意の組み合わせでリアルタイムの音声翻訳や字幕を表示できます。各参加者は他の参加者の進行を妨げることなく、各自の優先言語で翻訳された音声や字幕を有効化できます。",
+          "スプレッドシートやドキュメントの処理機能も強化されています。Google Sheetsでは、「Fill with Gemini」機能と「=AI」関数を使用することで、1回のリクエストで最大3,000セルまでウェブ引用付きでデータの補完や分類、調査が行えます。セルレベルでウェブソースが示されるため、事実確認を迅速に行うことが可能です。さらに、Google DocsおよびGoogle Driveでは、Markdown（.md）形式のファイルを変換なしで直接プレビュー、編集、共同編集できるようになりました。"
+        ]
+      },
+      {
+        "heading": "ChromeやGemini Notebookを活用したブラウザ操作と学習機能",
+        "paragraphs": [
+          "デスクトップ版のChromeでは、よく使うプロンプトを保存してワンクリックで再実行できる「Skills」機能が導入されています。保存したプロンプトは、スラッシュ（/）の入力やプラス（+）アイコンのクリックでいつでも呼び出すことができ、レシピページでの栄養素計算やショッピングタブ間の比較などを効率化できます。また、Gemini in Chromeの「auto browse」機能を使用すると、イベントの駐車場予約や定期注文の更新などの複数ステップを伴うブラウザ作業を委任できます。",
+          "学習や知識整理の分野では、「Gemini Notebook」を用いて講義の音声録音やメモの作成、アップロードした資料からのスライドや音声解説付き動画の自動作成が可能です。また、Google Translateではパーソナライズされたリスニングやスピーキングの練習セッションを作成できるほか、Google検索ではSATなどの標準化テストに向けた練習クイズを作成して自己採点や解説の確認が行えます。"
+        ]
+      },
+      {
+        "heading": "Google AI StudioやGemma 4を含む開発者向け機能とモデル構築",
+        "paragraphs": [
+          "開発者向けの機能として、Google AntigravityやGoogle AI Studioを通じたアプリケーション開発の支援が取り上げられています。Google AI Studioでは、Geminiモデルを使用してプロンプトから本番環境に対応したWebアプリや、KotlinとJetpack Composeを用いたネイティブAndroidアプリを構築できます。Firebaseとの連携によりデータベースや認証を追加できるほか、対象となる新規作成者はGoogle CloudへのWebアプリデプロイが追加料金なしで利用可能です。",
+          "さらに、オープンモデルである「Gemma 4」（Apache 2.0ライセンス）が公開されており、オフライン環境や自社ハードウェア上でのコード実行、複雑なロジック処理が可能です。また、「Gemini Docs MCP（Model Context Protocol）」サーバーと「Gemini Agent Skills」を組み合わせることで、コーディングエージェントが最新のGemini APIドキュメントにアクセスし、最新のSDKパターンに沿った正確なコードを生成できるよう支援します。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AI活用ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "オフィススキルガイド",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "Manapick AI",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-25",
+    "lastChecked": "2026-12-25",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026"
+  },
+  {
     "id": "2026-12-24-how-we-re-partnering-with-japan-s-creative-community-t-31eccb208f",
     "headline": "Googleが日本のクリエイターや企業と生成AI活用の提携成果を発表。TBSやスクエニ等の事例と透明性向上策を公開",
     "description": "Googleは、日本のクリエイティブ領域における生成AI活用と責任あるAI構築に関する取り組みを発表しました。TBS、東京藝術大学、スクウェア・エニックス、福田美術館との提携事例を紹介するとともに、メディアがAI生成・編集されたかをGeminiアプリ内で確認できる技術「SynthID」の活用など、透明性向上のための施策を示しています。",
