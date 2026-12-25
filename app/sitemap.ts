@@ -40,7 +40,8 @@ const staticRoutes = [
   "/business/",
   "/premium/",
   "/premium/honke-g-kentei-check/",
-  "/premium/honke-excel-analysis-toolpak/"
+  "/premium/honke-excel-analysis-toolpak/",
+  "/premium/license-gyosei-kijutsu/"
 ];
 
 // 事務・法務ページ：必要だが集客価値がなく、1ページ目を占有しつつCTR0%。

@@ -9,8 +9,8 @@ import { REDEEM_COST, REDEEMABLE_PRODUCT_SLUGS } from "@/lib/points";
 import { HONKE_PRODUCTS, honkeProduct, paymentLinkFor } from "../_lib/products";
 
 // 有料商品の商品ページ（rev2-1206 段階3。HON-069・HON-075 は 2026-12-08 に販売開始）。
-// - 販売中の商品は index・サイトマップ・入口リンク（対応するガイドの relatedLinks）あり。販売していない商品（LIC-105）は
-//   PAYMENT_LINKS が空で「準備中」表示のまま（このページ自体は生成される）。
+// - 販売中の商品は index・サイトマップ・入口リンク（対応するガイドの relatedLinks）あり。販売していない商品は
+//   PAYMENT_LINKS が空で「準備中」表示のまま（このページ自体は生成される）。LIC-105 は license 側の販売開始に合わせ 2026-12-25 に販売中へ切替。
 // - 購入ボタンは PAYMENT_LINKS（_lib/products.ts の1か所）に Stripe の Payment Link の形の URL が入るまで出さず「準備中」と表示する（paymentLinkFor）。
 // - 特商法の表示は、料金・支払い方法とも Stripe の決済の事実で埋めた（2026-12-08 販売開始時）。
 // - 価格・返金・特商法の表示は仕様の決定どおり（特商法は氏名・住所・電話番号を載せず「請求があれば遅滞なく開示します」）。

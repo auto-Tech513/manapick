@@ -33,7 +33,7 @@ export type HonkeProduct = {
 export const PAYMENT_LINKS: Record<string, string> = {
   "honke-g-kentei-check": "https://buy.stripe.com/cNi3co9Lm74T8Bq7Ri8AE0q",
   "honke-excel-analysis-toolpak": "https://buy.stripe.com/9B6dR24r2bl9cRGc7y8AE0r",
-  "license-gyosei-kijutsu": ""
+  "license-gyosei-kijutsu": "https://buy.stripe.com/3cIaEQ7De3SH9Fu7Ri8AE0w"
 };
 
 export const HONKE_PRODUCTS: HonkeProduct[] = [
@@ -131,8 +131,8 @@ export const HONKE_PRODUCTS: HonkeProduct[] = [
   {
     slug: "license-gyosei-kijutsu",
     code: "LIC-105",
-    name: "行政書士 記述式の答え方練習（オリジナル問題）",
-    priceYen: 500,
+    name: "40字で書き切る 行政書士 記述式の型ドリル25問",
+    priceYen: 100,
     summary:
       "行政書士試験の記述式の答えを組み立てる練習のための、オリジナルの問題集です。民法と行政法の条文の要件と効果を40字程度で書く問題25問と、答えを組み立てる手順・チェックリストがつきます。",
     related: { label: "行政書士の解説動画の一覧（本家）", href: "/genre/shikaku/行政書士/" },
