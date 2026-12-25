@@ -5,13 +5,13 @@
 
 ## 公開中の10ジャンル
 - [生成AI（240本）](https://manapick.app/genre/ai/)
-- [プログラミング・IT（77本）](https://manapick.app/genre/prog/)
+- [プログラミング・IT（78本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
 - [語学・英語（62本）](https://manapick.app/genre/english/)
 - [データ分析・DX（56本）](https://manapick.app/genre/data/)
 - [Webマーケ・SNS運用（58本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（54本）](https://manapick.app/genre/biz/)
-- [資格・検定（259本）](https://manapick.app/genre/shikaku/)
+- [資格・検定（261本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（71本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（55本）](https://manapick.app/genre/money/)
 
@@ -54,7 +54,7 @@
 4. 【完全版】Googleの最強AIツールGeminiの使い方徹底解説【初心者必見】（生成AI / Gemini / 33/35 / 31分 / publishedAt=2026-03-11T11:15:03Z） https://manapick.app/video/SfCNwzANbUY/
 5. 【初心者向け】Claudeで何ができる？概要がわかる完全入門／Claude Code／Claude Cowork【使い方・ChatGPTとの違いを解説】（生成AI / Claude / 33/35 / 32分 / publishedAt=2026-04-27T09:30:02Z） https://manapick.app/video/umTYQ1LKvVI/
 
-### プログラミング・IT（77本）
+### プログラミング・IT（78本）
 - [ジャンルページ](https://manapick.app/genre/prog/)
 - [ガイド](https://manapick.app/guide/python/)
 - 主なトピック: AWS認定 クラウドプラクティショナー / AWS認定 ソリューションアーキテクト / Git / Java / JavaScript / Python / Python3エンジニア認定基礎試験 / Python3エンジニア認定実践試験 / SQL / Web開発 / インフラ / 基本情報技術者 / 情報セキュリティマネジメント試験
@@ -144,7 +144,7 @@
 4. 【強い組織の資料作成はここが違う】ビジネスはアウトプットが9割 資料作成は「スキルの総合格闘技」だ／AI時代だからこそ言語化･アウトプットが重要／成果を生むパワポ術「キメヘン」「QAR」とは？（Office・資料作成 / 資料作成 / 31/35 / 45分 / publishedAt=2025-01-15T00:00:00Z） https://manapick.app/video/Xp48lPTmwvU/
 5. 会議の進行役が実は超重要なワケ。大事な5つの力とは？（Office・資料作成 / 会議 / 31/35 / 12分 / publishedAt=2026-03-14） https://manapick.app/video/k46xiy6mVOY/
 
-### 資格・検定（259本）
+### 資格・検定（261本）
 - [ジャンルページ](https://manapick.app/genre/shikaku/)
 - [ガイド](https://manapick.app/guide/certification/)
 - 主なトピック: AI検定 / CCNA / G検定 / IT / ITパスポート / MOS / PMP / ケアマネジャー / ネイリスト / ビジネス実務法務検定試験 / 二級ボイラー技士 / 介護福祉士 / 介護職員初任者研修 / 保育士 / 医療事務 / 危険物乙4 / 司法書士 / 国家公務員採用一般職試験 / 基本情報技術者 / 宅建 / 日商PC検定 / 日本漢字能力検定 / 歯科衛生士 / 測量士補 / 生成AIパスポート / 登録販売者 / 看護師 / 社会福祉士 / 社労士 / 秘書検定 / 第二種電気工事士 / 管理栄養士 / 管理業務主任者 / 著作権 / 薬剤師 / 行政書士 / 衛生管理者 / 調理師 / 賃貸不動産経営管理士 / 電験三種 / 食生活アドバイザー
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画1002本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画1005本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
