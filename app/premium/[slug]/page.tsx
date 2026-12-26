@@ -5,6 +5,7 @@ import AdFreeScreen from "@/components/AdFreeScreen";
 import PolicyPage from "@/components/PolicyPage";
 import TrackedBuyLink from "@/components/TrackedBuyLink";
 import { absoluteUrl } from "@/lib/manapick";
+import { fitMetaDescription } from "@/lib/meta-description";
 import { REDEEM_COST, REDEEMABLE_PRODUCT_SLUGS } from "@/lib/points";
 import { HONKE_PRODUCTS, honkeProduct, paymentLinkFor } from "../_lib/products";
 
@@ -30,7 +31,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!product) return {};
   return {
     title: `${product.name} | Manapick`,
-    description: product.summary,
+    // meta description は seo-1205 仕様（150〜160字）に合わせる。ページ表示のリード文は product.summary のまま変えない（2026-12-27 指示259 是正）。
+    description: fitMetaDescription(product.summary, [product.forWhom[0] ?? "", ...product.includes]),
     openGraph: { url: absoluteUrl(`/premium/${product.slug}/`) },
     alternates: { canonical: absoluteUrl(`/premium/${product.slug}/`) },
     // 販売中（Payment Link あり）の商品だけ index する。販売していない商品は noindex のまま。

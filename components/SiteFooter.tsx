@@ -37,7 +37,8 @@ const footerLinkGroups: { title: string; links: FooterLink[] }[] = [
       { label: "ポイント・スタンプラリー", href: "/my/#my-points", entry: "footer" },
       { label: "YouTube学習動画おすすめ", href: "/youtube-learning/" },
       { label: `${siteStats.totalVideos}本の学習動画データ`, href: "/research/youtube-learning-data/" },
-      { label: "manapi商店", href: "/shop/" }
+      { label: "manapi商店", href: "/shop/" },
+      { label: "プレミアム", href: "/premium/" }
     ]
   },
   {
