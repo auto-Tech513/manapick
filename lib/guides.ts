@@ -168,6 +168,9 @@ import webAppDevGuide from "@/content/guides/web-app-dev";
 import gyomuKaizenGuide from "@/content/guides/gyomu-kaizen";
 import eigoTangoGuide from "@/content/guides/eigo-tango";
 import shisanKeiseiGuide from "@/content/guides/shisan-keisei";
+import machineLearningGuide from "@/content/guides/machine-learning";
+import snsMarketingGuide from "@/content/guides/sns-marketing";
+import presentationTalkGuide from "@/content/guides/presentation-talk";
 import brandingGuide from "@/content/guides/branding";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
@@ -399,7 +402,10 @@ export const guides: readonly Guide[] = [
   webAppDevGuide,
   gyomuKaizenGuide,
   eigoTangoGuide,
-  shisanKeiseiGuide
+  shisanKeiseiGuide,
+  machineLearningGuide,
+  snsMarketingGuide,
+  presentationTalkGuide
 ];
 
 export function guidePath(slug: string) {
