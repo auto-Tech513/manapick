@@ -1,0 +1,1580 @@
+# Manapick 全ページ一覧
+
+> Manapick（https://manapick.app）の公開ページ全件の一覧です。要約版は llms.txt を参照してください。
+> 動画はYouTube上で公開されているものを掲載し、YouTubeへのリンクまたはYouTube公式プレーヤーで紹介します。ダウンロードや再配布は扱いません。
+
+## 主要ページ
+- [トップ](https://manapick.app/)
+- [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
+- [学習ロードマップ一覧](https://manapick.app/guide/)
+- [チャンネル特集](https://manapick.app/guide/channels/)
+- [学びニュース一覧](https://manapick.app/news/)
+- [学習テーマ一覧](https://manapick.app/learn/)
+- [用語集（836語）](https://manapick.app/glossary/)
+- [用語カード](https://manapick.app/glossary/cards/)
+- [YouTube学習動画の独自集計データ](https://manapick.app/research/youtube-learning-data/)
+- [アフィリエイトについて](https://manapick.app/affiliate/)
+- [事業・広告のご案内](https://manapick.app/business/)
+- [お問い合わせ](https://manapick.app/contact/)
+- [運営者情報](https://manapick.app/operator/)
+- [免責事項](https://manapick.app/disclaimer/)
+- [プライバシーポリシー](https://manapick.app/privacy/)
+- [用語クイズ](https://manapick.app/quiz/)
+- [ランキング](https://manapick.app/ranking/)
+- [最近追加・更新した動画](https://manapick.app/new/)
+- [7日学習プラン](https://manapick.app/study-plan/)
+- [今日の1本診断](https://manapick.app/start/)
+- [manapi商店](https://manapick.app/shop/)
+- [採点方法](https://manapick.app/about-score/)
+- [よくある質問](https://manapick.app/faq/)
+- [Manapick Network](https://manapick.app/network/)
+- [すべてのページ](https://manapick.app/all/)
+
+## ジャンルとトピック別ページ
+- [生成AI（240本）](https://manapick.app/genre/ai/)
+  - [Adobe Firefly（3本）](https://manapick.app/genre/ai/Adobe%20Firefly/)
+  - [AI資格（2本）](https://manapick.app/genre/ai/AI%E8%B3%87%E6%A0%BC/)
+  - [Bolt.new（2本）](https://manapick.app/genre/ai/Bolt.new/)
+  - [ChatGPT（19本）](https://manapick.app/genre/ai/ChatGPT/)
+  - [Claude（32本）](https://manapick.app/genre/ai/Claude/)
+  - [Cline（1本）](https://manapick.app/genre/ai/Cline/)
+  - [ComfyUI（2本）](https://manapick.app/genre/ai/ComfyUI/)
+  - [Copilot（12本）](https://manapick.app/genre/ai/Copilot/)
+  - [Cursor（3本）](https://manapick.app/genre/ai/Cursor/)
+  - [DeepL（2本）](https://manapick.app/genre/ai/DeepL/)
+  - [DeepSeek（3本）](https://manapick.app/genre/ai/DeepSeek/)
+  - [ElevenLabs（3本）](https://manapick.app/genre/ai/ElevenLabs/)
+  - [Figma(Figma AI)（3本）](https://manapick.app/genre/ai/Figma%28Figma%20AI%29/)
+  - [Gamma（3本）](https://manapick.app/genre/ai/Gamma/)
+  - [Gemini（24本）](https://manapick.app/genre/ai/Gemini/)
+  - [Gemma（3本）](https://manapick.app/genre/ai/Gemma/)
+  - [GitHub Copilot（4本）](https://manapick.app/genre/ai/GitHub%20Copilot/)
+  - [Google AI Mode（1本）](https://manapick.app/genre/ai/Google%20AI%20Mode/)
+  - [Google AI Studio（2本）](https://manapick.app/genre/ai/Google%20AI%20Studio/)
+  - [Google Veo（3本）](https://manapick.app/genre/ai/Google%20Veo/)
+  - [Google翻訳（3本）](https://manapick.app/genre/ai/Google%E7%BF%BB%E8%A8%B3/)
+  - [Grok（3本）](https://manapick.app/genre/ai/Grok/)
+  - [Hailuo AI（1本）](https://manapick.app/genre/ai/Hailuo%20AI/)
+  - [HeyGen（4本）](https://manapick.app/genre/ai/HeyGen/)
+  - [Kling AI（5本）](https://manapick.app/genre/ai/Kling%20AI/)
+  - [LM Studio（2本）](https://manapick.app/genre/ai/LM%20Studio/)
+  - [Lovable（1本）](https://manapick.app/genre/ai/Lovable/)
+  - [Manus（3本）](https://manapick.app/genre/ai/Manus/)
+  - [Midjourney（5本）](https://manapick.app/genre/ai/Midjourney/)
+  - [Notion AI（4本）](https://manapick.app/genre/ai/Notion%20AI/)
+  - [Notta（3本）](https://manapick.app/genre/ai/Notta/)
+  - [Ollama（3本）](https://manapick.app/genre/ai/Ollama/)
+  - [OpenAI Codex（5本）](https://manapick.app/genre/ai/OpenAI%20Codex/)
+  - [OpenClaw（2本）](https://manapick.app/genre/ai/OpenClaw/)
+  - [Perplexity（3本）](https://manapick.app/genre/ai/Perplexity/)
+  - [PixVerse（1本）](https://manapick.app/genre/ai/PixVerse/)
+  - [Qwen（3本）](https://manapick.app/genre/ai/Qwen/)
+  - [Replit Agent（2本）](https://manapick.app/genre/ai/Replit%20Agent/)
+  - [Runway（4本）](https://manapick.app/genre/ai/Runway/)
+  - [Siri AI（3本）](https://manapick.app/genre/ai/Siri%20AI/)
+  - [Stable Diffusion（6本）](https://manapick.app/genre/ai/Stable%20Diffusion/)
+  - [Suno（5本）](https://manapick.app/genre/ai/Suno/)
+  - [Supabase（2本）](https://manapick.app/genre/ai/Supabase/)
+  - [VOICEVOX（3本）](https://manapick.app/genre/ai/VOICEVOX/)
+  - [Vrew（3本）](https://manapick.app/genre/ai/Vrew/)
+  - [Zapier（3本）](https://manapick.app/genre/ai/Zapier/)
+  - [プロンプト（7本）](https://manapick.app/genre/ai/%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88/)
+  - [画像生成（7本）](https://manapick.app/genre/ai/%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90/)
+  - [自動化（17本）](https://manapick.app/genre/ai/%E8%87%AA%E5%8B%95%E5%8C%96/)
+- [プログラミング・IT（78本）](https://manapick.app/genre/prog/)
+  - [AWS認定 クラウドプラクティショナー（4本）](https://manapick.app/genre/prog/AWS%E8%AA%8D%E5%AE%9A%20%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%BC/)
+  - [AWS認定 ソリューションアーキテクト（3本）](https://manapick.app/genre/prog/AWS%E8%AA%8D%E5%AE%9A%20%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%88/)
+  - [Git（16本）](https://manapick.app/genre/prog/Git/)
+  - [Java（1本）](https://manapick.app/genre/prog/Java/)
+  - [JavaScript（8本）](https://manapick.app/genre/prog/JavaScript/)
+  - [Python（15本）](https://manapick.app/genre/prog/Python/)
+  - [Python3エンジニア認定基礎試験（3本）](https://manapick.app/genre/prog/Python3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AA%8D%E5%AE%9A%E5%9F%BA%E7%A4%8E%E8%A9%A6%E9%A8%93/)
+  - [Python3エンジニア認定実践試験（1本）](https://manapick.app/genre/prog/Python3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AA%8D%E5%AE%9A%E5%AE%9F%E8%B7%B5%E8%A9%A6%E9%A8%93/)
+  - [SQL（8本）](https://manapick.app/genre/prog/SQL/)
+  - [Web開発（10本）](https://manapick.app/genre/prog/Web%E9%96%8B%E7%99%BA/)
+  - [インフラ（4本）](https://manapick.app/genre/prog/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9/)
+  - [基本情報技術者（1本）](https://manapick.app/genre/prog/%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1%E6%8A%80%E8%A1%93%E8%80%85/)
+  - [情報セキュリティマネジメント試験（4本）](https://manapick.app/genre/prog/%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A9%A6%E9%A8%93/)
+- [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
+  - [After Effects（9本）](https://manapick.app/genre/video/After%20Effects/)
+  - [CapCut（11本）](https://manapick.app/genre/video/CapCut/)
+  - [DaVinci（19本）](https://manapick.app/genre/video/DaVinci/)
+  - [Premiere Pro（19本）](https://manapick.app/genre/video/Premiere%20Pro/)
+  - [Webクリエイター能力認定試験（1本）](https://manapick.app/genre/video/Web%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E8%83%BD%E5%8A%9B%E8%AA%8D%E5%AE%9A%E8%A9%A6%E9%A8%93/)
+  - [デザイン（8本）](https://manapick.app/genre/video/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/)
+  - [色彩検定（3本）](https://manapick.app/genre/video/%E8%89%B2%E5%BD%A9%E6%A4%9C%E5%AE%9A/)
+- [語学・英語（62本）](https://manapick.app/genre/english/)
+  - [「ハングル」能力検定（3本）](https://manapick.app/genre/english/%E3%80%8C%E3%83%8F%E3%83%B3%E3%82%B0%E3%83%AB%E3%80%8D%E8%83%BD%E5%8A%9B%E6%A4%9C%E5%AE%9A/)
+  - [TOEFL対策（2本）](https://manapick.app/genre/english/TOEFL%E5%AF%BE%E7%AD%96/)
+  - [TOEIC（12本）](https://manapick.app/genre/english/TOEIC/)
+  - [ビジネス英語（10本）](https://manapick.app/genre/english/%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E8%8B%B1%E8%AA%9E/)
+  - [英会話（23本）](https://manapick.app/genre/english/%E8%8B%B1%E4%BC%9A%E8%A9%B1/)
+  - [英検（1本）](https://manapick.app/genre/english/%E8%8B%B1%E6%A4%9C/)
+  - [発音（11本）](https://manapick.app/genre/english/%E7%99%BA%E9%9F%B3/)
+- [データ分析・DX（57本）](https://manapick.app/genre/data/)
+  - [BI（11本）](https://manapick.app/genre/data/BI/)
+  - [Excel（13本）](https://manapick.app/genre/data/Excel/)
+  - [Excelデータ分析（2本）](https://manapick.app/genre/data/Excel%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90/)
+  - [SQL（5本）](https://manapick.app/genre/data/SQL/)
+  - [スプレッドシート（4本）](https://manapick.app/genre/data/%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88/)
+  - [データサイエンス（6本）](https://manapick.app/genre/data/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9/)
+  - [データサイエンス基礎（1本）](https://manapick.app/genre/data/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9%E5%9F%BA%E7%A4%8E/)
+  - [データリテラシー（2本）](https://manapick.app/genre/data/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%AA%E3%83%86%E3%83%A9%E3%82%B7%E3%83%BC/)
+  - [データ分析の進め方（2本）](https://manapick.app/genre/data/%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9/)
+  - [可視化（4本）](https://manapick.app/genre/data/%E5%8F%AF%E8%A6%96%E5%8C%96/)
+  - [統計（7本）](https://manapick.app/genre/data/%E7%B5%B1%E8%A8%88/)
+- [Webマーケ・SNS運用（60本）](https://manapick.app/genre/marke/)
+  - [LINE集客（2本）](https://manapick.app/genre/marke/LINE%E9%9B%86%E5%AE%A2/)
+  - [SEO（15本）](https://manapick.app/genre/marke/SEO/)
+  - [SNS（14本）](https://manapick.app/genre/marke/SNS/)
+  - [SNSマーケティング（1本）](https://manapick.app/genre/marke/SNS%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0/)
+  - [Webマーケ（9本）](https://manapick.app/genre/marke/Web%E3%83%9E%E3%83%BC%E3%82%B1/)
+  - [Web広告（4本）](https://manapick.app/genre/marke/Web%E5%BA%83%E5%91%8A/)
+  - [アクセス解析（4本）](https://manapick.app/genre/marke/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E8%A7%A3%E6%9E%90/)
+  - [ブランディング（6本）](https://manapick.app/genre/marke/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/)
+  - [マーケティング基礎（3本）](https://manapick.app/genre/marke/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%9F%BA%E7%A4%8E/)
+  - [メールマーケティング（2本）](https://manapick.app/genre/marke/%E3%83%A1%E3%83%BC%E3%83%AB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0/)
+- [Office・資料作成（56本）](https://manapick.app/genre/biz/)
+  - [Excel（11本）](https://manapick.app/genre/biz/Excel/)
+  - [Word（7本）](https://manapick.app/genre/biz/Word/)
+  - [タスク管理（3本）](https://manapick.app/genre/biz/%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86/)
+  - [プレゼン（9本）](https://manapick.app/genre/biz/%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3/)
+  - [ロジカルシンキング（3本）](https://manapick.app/genre/biz/%E3%83%AD%E3%82%B8%E3%82%AB%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/)
+  - [会議（5本）](https://manapick.app/genre/biz/%E4%BC%9A%E8%AD%B0/)
+  - [会議・ファシリテーション（3本）](https://manapick.app/genre/biz/%E4%BC%9A%E8%AD%B0%E3%83%BB%E3%83%95%E3%82%A1%E3%82%B7%E3%83%AA%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/)
+  - [業務効率化（2本）](https://manapick.app/genre/biz/%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96/)
+  - [資料作成（13本）](https://manapick.app/genre/biz/%E8%B3%87%E6%96%99%E4%BD%9C%E6%88%90/)
+- [資格・検定（261本）](https://manapick.app/genre/shikaku/)
+  - [AI検定（6本）](https://manapick.app/genre/shikaku/AI%E6%A4%9C%E5%AE%9A/)
+  - [CCNA（1本）](https://manapick.app/genre/shikaku/CCNA/)
+  - [G検定（11本）](https://manapick.app/genre/shikaku/G%E6%A4%9C%E5%AE%9A/)
+  - [IT（15本）](https://manapick.app/genre/shikaku/IT/)
+  - [ITパスポート（10本）](https://manapick.app/genre/shikaku/IT%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88/)
+  - [MOS（6本）](https://manapick.app/genre/shikaku/MOS/)
+  - [PMP（1本）](https://manapick.app/genre/shikaku/PMP/)
+  - [ケアマネジャー（1本）](https://manapick.app/genre/shikaku/%E3%82%B1%E3%82%A2%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A3%E3%83%BC/)
+  - [ネイリスト（4本）](https://manapick.app/genre/shikaku/%E3%83%8D%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/)
+  - [ビジネス実務法務検定試験（3本）](https://manapick.app/genre/shikaku/%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E5%AE%9F%E5%8B%99%E6%B3%95%E5%8B%99%E6%A4%9C%E5%AE%9A%E8%A9%A6%E9%A8%93/)
+  - [医療事務（2本）](https://manapick.app/genre/shikaku/%E5%8C%BB%E7%99%82%E4%BA%8B%E5%8B%99/)
+  - [衛生管理者（3本）](https://manapick.app/genre/shikaku/%E8%A1%9B%E7%94%9F%E7%AE%A1%E7%90%86%E8%80%85/)
+  - [介護職員初任者研修（1本）](https://manapick.app/genre/shikaku/%E4%BB%8B%E8%AD%B7%E8%81%B7%E5%93%A1%E5%88%9D%E4%BB%BB%E8%80%85%E7%A0%94%E4%BF%AE/)
+  - [介護福祉士（10本）](https://manapick.app/genre/shikaku/%E4%BB%8B%E8%AD%B7%E7%A6%8F%E7%A5%89%E5%A3%AB/)
+  - [看護師（2本）](https://manapick.app/genre/shikaku/%E7%9C%8B%E8%AD%B7%E5%B8%AB/)
+  - [管理栄養士（4本）](https://manapick.app/genre/shikaku/%E7%AE%A1%E7%90%86%E6%A0%84%E9%A4%8A%E5%A3%AB/)
+  - [管理業務主任者（5本）](https://manapick.app/genre/shikaku/%E7%AE%A1%E7%90%86%E6%A5%AD%E5%8B%99%E4%B8%BB%E4%BB%BB%E8%80%85/)
+  - [危険物乙4（19本）](https://manapick.app/genre/shikaku/%E5%8D%B1%E9%99%BA%E7%89%A9%E4%B9%994/)
+  - [基本情報技術者（9本）](https://manapick.app/genre/shikaku/%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1%E6%8A%80%E8%A1%93%E8%80%85/)
+  - [行政書士（17本）](https://manapick.app/genre/shikaku/%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB/)
+  - [国家公務員採用一般職試験（3本）](https://manapick.app/genre/shikaku/%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%8B%99%E5%93%A1%E6%8E%A1%E7%94%A8%E4%B8%80%E8%88%AC%E8%81%B7%E8%A9%A6%E9%A8%93/)
+  - [司法書士（4本）](https://manapick.app/genre/shikaku/%E5%8F%B8%E6%B3%95%E6%9B%B8%E5%A3%AB/)
+  - [歯科衛生士（1本）](https://manapick.app/genre/shikaku/%E6%AD%AF%E7%A7%91%E8%A1%9B%E7%94%9F%E5%A3%AB/)
+  - [社会福祉士（1本）](https://manapick.app/genre/shikaku/%E7%A4%BE%E4%BC%9A%E7%A6%8F%E7%A5%89%E5%A3%AB/)
+  - [社労士（23本）](https://manapick.app/genre/shikaku/%E7%A4%BE%E5%8A%B4%E5%A3%AB/)
+  - [食生活アドバイザー（2本）](https://manapick.app/genre/shikaku/%E9%A3%9F%E7%94%9F%E6%B4%BB%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B6%E3%83%BC/)
+  - [生成AIパスポート（6本）](https://manapick.app/genre/shikaku/%E7%94%9F%E6%88%90AI%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88/)
+  - [測量士補（2本）](https://manapick.app/genre/shikaku/%E6%B8%AC%E9%87%8F%E5%A3%AB%E8%A3%9C/)
+  - [第二種電気工事士（4本）](https://manapick.app/genre/shikaku/%E7%AC%AC%E4%BA%8C%E7%A8%AE%E9%9B%BB%E6%B0%97%E5%B7%A5%E4%BA%8B%E5%A3%AB/)
+  - [宅建（48本）](https://manapick.app/genre/shikaku/%E5%AE%85%E5%BB%BA/)
+  - [著作権（1本）](https://manapick.app/genre/shikaku/%E8%91%97%E4%BD%9C%E6%A8%A9/)
+  - [調理師（3本）](https://manapick.app/genre/shikaku/%E8%AA%BF%E7%90%86%E5%B8%AB/)
+  - [賃貸不動産経営管理士（3本）](https://manapick.app/genre/shikaku/%E8%B3%83%E8%B2%B8%E4%B8%8D%E5%8B%95%E7%94%A3%E7%B5%8C%E5%96%B6%E7%AE%A1%E7%90%86%E5%A3%AB/)
+  - [電験三種（3本）](https://manapick.app/genre/shikaku/%E9%9B%BB%E9%A8%93%E4%B8%89%E7%A8%AE/)
+  - [登録販売者（13本）](https://manapick.app/genre/shikaku/%E7%99%BB%E9%8C%B2%E8%B2%A9%E5%A3%B2%E8%80%85/)
+  - [二級ボイラー技士（3本）](https://manapick.app/genre/shikaku/%E4%BA%8C%E7%B4%9A%E3%83%9C%E3%82%A4%E3%83%A9%E3%83%BC%E6%8A%80%E5%A3%AB/)
+  - [日商PC検定（1本）](https://manapick.app/genre/shikaku/%E6%97%A5%E5%95%86PC%E6%A4%9C%E5%AE%9A/)
+  - [日本漢字能力検定（2本）](https://manapick.app/genre/shikaku/%E6%97%A5%E6%9C%AC%E6%BC%A2%E5%AD%97%E8%83%BD%E5%8A%9B%E6%A4%9C%E5%AE%9A/)
+  - [秘書検定（1本）](https://manapick.app/genre/shikaku/%E7%A7%98%E6%9B%B8%E6%A4%9C%E5%AE%9A/)
+  - [保育士（6本）](https://manapick.app/genre/shikaku/%E4%BF%9D%E8%82%B2%E5%A3%AB/)
+  - [薬剤師（1本）](https://manapick.app/genre/shikaku/%E8%96%AC%E5%89%A4%E5%B8%AB/)
+- [会計・経営系資格（71本）](https://manapick.app/genre/kaikei/)
+  - [FP（22本）](https://manapick.app/genre/kaikei/FP/)
+  - [USCPA（2本）](https://manapick.app/genre/kaikei/USCPA/)
+  - [ビジネス会計検定試験（3本）](https://manapick.app/genre/kaikei/%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E4%BC%9A%E8%A8%88%E6%A4%9C%E5%AE%9A%E8%A9%A6%E9%A8%93/)
+  - [公認会計士（1本）](https://manapick.app/genre/kaikei/%E5%85%AC%E8%AA%8D%E4%BC%9A%E8%A8%88%E5%A3%AB/)
+  - [税理士（2本）](https://manapick.app/genre/kaikei/%E7%A8%8E%E7%90%86%E5%A3%AB/)
+  - [中小企業診断士（2本）](https://manapick.app/genre/kaikei/%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%A8%BA%E6%96%AD%E5%A3%AB/)
+  - [簿記（39本）](https://manapick.app/genre/kaikei/%E7%B0%BF%E8%A8%98/)
+- [お金・投資（56本）](https://manapick.app/genre/money/)
+  - [iDeCo（5本）](https://manapick.app/genre/money/iDeCo/)
+  - [NISA（15本）](https://manapick.app/genre/money/NISA/)
+  - [ふるさと納税（6本）](https://manapick.app/genre/money/%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E/)
+  - [家計（6本）](https://manapick.app/genre/money/%E5%AE%B6%E8%A8%88/)
+  - [金融リテラシー（3本）](https://manapick.app/genre/money/%E9%87%91%E8%9E%8D%E3%83%AA%E3%83%86%E3%83%A9%E3%82%B7%E3%83%BC/)
+  - [資産形成（2本）](https://manapick.app/genre/money/%E8%B3%87%E7%94%A3%E5%BD%A2%E6%88%90/)
+  - [投資（9本）](https://manapick.app/genre/money/%E6%8A%95%E8%B3%87/)
+  - [年金（3本）](https://manapick.app/genre/money/%E5%B9%B4%E9%87%91/)
+  - [年末調整（3本）](https://manapick.app/genre/money/%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4/)
+  - [保険の見直し（4本）](https://manapick.app/genre/money/%E4%BF%9D%E9%99%BA%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97/)
+
+## ガイド記事（全177本）
+- [After Effectsは文字と映像に動きをつけるソフト。基本操作から3Dカメラまで無料YouTube動画6本の独学ロードマップ](https://manapick.app/guide/after-effects/)
+- [アガルート行政書士特集：1年合格のロードマップと全科目攻略法から、行政法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-gyosei/)
+- [アガルート社労士特集：試験制度と戦略的ロードマップから全科目攻略法、労働基準法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-sharoshi/)
+- [AI大学特集：Gemini完全ガイドから動画生成AIの比較、Claude CodeとGitHubの入口まで、7本を学ぶ順に並べる](https://manapick.app/guide/ai-daigaku/)
+- [AIでサボろうチャンネル特集：非エンジニアのAI自動化を、プロンプトの基礎からエージェントまで10本でたどる](https://manapick.app/guide/ai-de-saboro/)
+- [AIたろう特集：ChatGPT画像生成とMidjourneyの完全ガイドから、Sunoの音楽生成、Runwayの動画生成まで、5本を学ぶ順に並べる](https://manapick.app/guide/ai-taro/)
+- [あこ課長特集：宅建の権利関係と宅建業法を単元ごとに図解で押さえる、6本を学ぶ順に並べる](https://manapick.app/guide/ako-takken/)
+- [AWS認定クラウドプラクティショナーは90分・65問・100USD。公式試験ガイドの4分野に沿って学ぶ無料動画ロードマップ](https://manapick.app/guide/aws-cloud-practitioner/)
+- [AWS認定ソリューションアーキテクト アソシエイトの始め方。学習ロードマップと勉強法の動画3本で学ぶ独学プラン](https://manapick.app/guide/aws-saa/)
+- [ビジネス実務法務検定は3級・2級が90分の多肢選択式。IBTとCBTの受け方から決める無料動画ロードマップ](https://manapick.app/guide/biz-houmu/)
+- [二級ボイラー技士は4科目40問の国家試験。足切りの仕組みから始める独学ロードマップ](https://manapick.app/guide/boiler-2/)
+- [日商簿記2級は、商業簿記に工業簿記が加わる。1か月計画→勘定科目→工業簿記→連結会計で回す無料動画ロードマップ](https://manapick.app/guide/boki2/)
+- [日商簿記3級だけに絞る。仕訳と基礎を固める8週間プランの独学ガイド【無料YouTube動画18本】](https://manapick.app/guide/boki3-plan/)
+- [簿記3級で止まらない。FP・簿記2級まで一気に進む会計独学ロードマップ【無料YouTube動画9本】](https://manapick.app/guide/bookkeeping/)
+- [ブランディング入門。ブランドの定義と、自社の魅力を言語化する考え方を動画4本で学ぶロードマップ](https://manapick.app/guide/branding/)
+- [ビジネス英語は自己紹介と場面表現から固める。会議・メール・電話の型と会議の進み方を無料YouTube動画4本で学ぶロードマップ](https://manapick.app/guide/business-english/)
+- [ビジネス会計検定試験の始め方。財務諸表を読む力を3級から、勉強法と演習の動画3本で学ぶロードマップ](https://manapick.app/guide/business-kaikei/)
+- [Canva入門。プレゼン資料づくりを動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/canva/)
+- [CapCutは、無料版から始められてProは月額19.99ドル。PC版とスマホ版の基本操作からリール作成まで学ぶ無料動画ロードマップ](https://manapick.app/guide/capcut/)
+- [介護支援専門員（ケアマネジャー）を目指す人のための、受験資格と介護保険の基礎を動画2本で押さえるロードマップ](https://manapick.app/guide/care-manager/)
+- [社労士・宅建・ITパスポート、資格勉強は何から始める？計画→範囲→過去問の順で進めるロードマップ【無料YouTube動画】](https://manapick.app/guide/certification/)
+- [ChatGPTは、無料版から始められてPlusは月額20ドル。始め方→基本の使い方→便利機能→応用まで学ぶ無料動画ロードマップ](https://manapick.app/guide/chatgpt/)
+- [賃貸不動産経営管理士は年1回・50問の四肢択一。過去問の使い方から始める独学ロードマップ【無料YouTube動画2本】](https://manapick.app/guide/chintai-fudosan/)
+- [ChatGPTしか使っていない人へ。Claudeを「話す→任せる→作らせる」の3段階で仕事に使う無料動画ロードマップ【YouTube12本】](https://manapick.app/guide/claude/)
+- [CodexはChatGPTプランで使えるOpenAIのコーディングエージェント。CLIとIDE拡張の違いから無料YouTube動画5本で学ぶロードマップ](https://manapick.app/guide/codex/)
+- [撮ったままの色から抜け出す。DaVinci Resolveのカラーグレーディング動画3本のロードマップ](https://manapick.app/guide/color-grading/)
+- [Copilotは無料版・個人向け・職場向けで別物。「どれが自分用か」からWord/Excel連携まで学ぶ無料動画ロードマップ](https://manapick.app/guide/copilot/)
+- [Cursorの始め方。公式クイックスタートの順序と入門動画3本で進めるAIエディタ入門ロードマップ](https://manapick.app/guide/cursor/)
+- [脱線おじさん特集：ビジネス実務法務・情報セキュリティマネジメント・MOS Excel・衛生管理者・基本情報の勉強法と合格体験記、5本を学ぶ順に並べる](https://manapick.app/guide/dassen-ojisan/)
+- [集計の前に、手順から固める。データ分析の進め方入門を動画3本でつかむロードマップ](https://manapick.app/guide/data-analysis-process/)
+- [「データに騙される人」と「使いこなす人」の差はここ。データリテラシー入門を動画3本でつかむロードマップ](https://manapick.app/guide/data-literacy/)
+- [データサイエンス入門の始め方。全体像、統計と機械学習の基礎、統計検定データサイエンス基礎の目安を動画5本で学ぶロードマップ](https://manapick.app/guide/data-science/)
+- [グラフ選びで伝わり方が変わる。比べる・推移・割合で使い分ける動画3本のロードマップ](https://manapick.app/guide/data-visualization/)
+- [DaVinci Resolveは、無料版で編集・カラー・音声まで一つに集約する。無料動画4本の始め方ロードマップ](https://manapick.app/guide/davinci-resolve/)
+- [電験三種は理論・電力・機械・法規の4科目。科目合格を使いながら進める無料動画ロードマップ](https://manapick.app/guide/denken3/)
+- [第二種電気工事士は学科50問・120分と技能40分の2段階。学科の基礎から固める無料動画ロードマップ](https://manapick.app/guide/denkikoujishi-2shu/)
+- [動画編集の中の人特集：動画生成AIの比較から、Runway・Flow・アバター・音楽生成まで9本を学ぶ順に並べる](https://manapick.app/guide/douga-henshu-no-nakanohito/)
+- [「覚えてもすぐ忘れる」人のための、英単語の覚え方を動画でつかむロードマップ](https://manapick.app/guide/eigo-tango/)
+- [英会話は「順番→型→実践」で話せるようになるための独学ロードマップ](https://manapick.app/guide/eikaiwa/)
+- [英検の始め方。級の目安と4技能の勉強法、動画3本で進めるロードマップ](https://manapick.app/guide/eiken/)
+- [衛生管理者は毎月受けられる国家試験。第一種44問・第二種30問の違いから始める独学ロードマップ【無料YouTube動画2本】](https://manapick.app/guide/eisei-kanrisha/)
+- [『迷惑メールにしない』が先にくる。事例と定石で学ぶメールマーケティング動画2本のロードマップ](https://manapick.app/guide/email-marketing/)
+- [英検・TOEIC・TOEFL、結局どれを受けるべき？ 目的別の選び方を動画3本で比べるロードマップ](https://manapick.app/guide/english-exams/)
+- [英語が聞き取れないと感じる人のための、リスニング練習を動画3本で進めるロードマップ](https://manapick.app/guide/english-listening/)
+- [「単語は知っているのに言葉が出ない」人のための、英語スピーキング入門を動画3本でつかむロードマップ](https://manapick.app/guide/english-speaking/)
+- [英語の独学は「やる順番」で決まる。続ける仕組みまで設計した学習ロードマップ【無料YouTube動画4本】](https://manapick.app/guide/english/)
+- [Excelの独学、関数を暗記する前に「操作」を固める。基本機能→関数→時短→VBAで回す無料動画ロードマップ](https://manapick.app/guide/excel-basics/)
+- [エクセル統計、関数を覚える前に「使い方」を学ぶ。集計→分析→自動化まで進むロードマップ【無料YouTube動画4本】](https://manapick.app/guide/excel-data/)
+- [Excelのデータ整形入門。Power Queryを中心に分析まで進む動画3本のロードマップ](https://manapick.app/guide/excel-power-query/)
+- [基本情報技術者は科目Bで差がつく。科目A60問の知識と科目B20問のアルゴリズムを分けて回す無料動画ロードマップ](https://manapick.app/guide/fe/)
+- [Figma入門。基本操作とAI機能を動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/figma/)
+- [何から学べばいいか分からない人のための、金融リテラシー入門を動画3本でつかむロードマップ](https://manapick.app/guide/financial-literacy/)
+- [FP2級の始め方。75時間ルートと分野別講義、動画3本で進める独学ロードマップ](https://manapick.app/guide/fp2/)
+- [FP3級は「年金・保険・税金・相続」が一気にわかる入門資格。6分野を無料動画で一周する独学ロードマップ【YouTube12本・CBT対応】](https://manapick.app/guide/fp3/)
+- [ふるさと納税の始め方はこの順番。仕組みと控除の上限→寄附の手順→ワンストップ特例と確定申告の使い分け](https://manapick.app/guide/furusato/)
+- [G検定対策チャンネル特集：試験概要と勉強方法から、人工知能の概要と歴史、ニューラルネットワークまで、5本を学ぶ順に並べる](https://manapick.app/guide/g-kentei-taisaku/)
+- [G検定は、オンライン試験100分・145問程度。JDLAシラバスに沿って人工知能からディープラーニングまで学ぶ無料動画ロードマップ](https://manapick.app/guide/g-kentei/)
+- [GA4入門はこの順番。見るべき指標→標準レポート→探索レポート→生成AIとの連携まで無料動画ロードマップ](https://manapick.app/guide/ga4/)
+- [Geminiは無料でもここまで使える。始め方・主な機能・スマホ・NotebookLMの無料動画ロードマップ](https://manapick.app/guide/gemini/)
+- [生成AIパスポートは60分・60問。2026年は延べ13万名超が受けたオンライン試験で、2027年2月の新シラバス初回試験に向けた動画6本](https://manapick.app/guide/genai-passport/)
+- [ChatGPT・Gemini・Claude、何が違う？プロンプトのコツからCopilot活用まで、仕事に使う順番で学ぶ【無料動画7本】](https://manapick.app/guide/generative-ai/)
+- [Gitの独学、コマンド暗記から入ると挫折する。触る→基本操作→チーム開発で回す無料動画ロードマップ](https://manapick.app/guide/git-github/)
+- [GitHub Copilotの始め方。公式クイックスタートの前提と入門動画3本で進めるAIコーディングロードマップ](https://manapick.app/guide/github-copilot/)
+- [Googleスプレッドシートは、作る→関数で計算する→共有するの順で覚える。無料動画3本の独学ロードマップ](https://manapick.app/guide/google-sheets/)
+- [GTDで始めるタスク管理。公式の5ステップを動画3本で学ぶ実践ロードマップ](https://manapick.app/guide/gtd/)
+- [「忙しいのに成果が増えない」人のための、業務改善の進め方を動画でつかむロードマップ](https://manapick.app/guide/gyomu-kaizen/)
+- [行政書士の独学、民法から始めると遠回りになる。行政法→民法→基礎知識で回す無料動画ロードマップ【YouTube12本・2026年版】](https://manapick.app/guide/gyoseishoshi/)
+- [「ハングル」能力検定は年2回・5級から1級。級の選び方から始める韓国語の無料動画ロードマップ](https://manapick.app/guide/hangul-kentei/)
+- [はやたす特集：Pythonの学び方から完全攻略、データサイエンス実践と資格対策まで、8本を学ぶ順に並べる](https://manapick.app/guide/hayatasu/)
+- [ひかりのAI大学特集：Claude・Gemini・Copilotの入口からExcel・スプレッドシートの実務活用まで、7本を学ぶ順に並べる](https://manapick.app/guide/hikari-ai/)
+- [保育士試験は9科目すべて6割が条件。令和9年前期（2027年4月17・18日）へ向けた無料動画ロードマップ](https://manapick.app/guide/hoikushi/)
+- [保険料、払いすぎていませんか。公的保障から逆算する保険の見直し入門を動画3本で進めるロードマップ](https://manapick.app/guide/hoken-minaoshi/)
+- [ほんださん特集：FP3級の爆速講義で保険・年金・相続の基礎を押さえ、FP2級へ進む、6本を学ぶ順に並べる](https://manapick.app/guide/honda-fp/)
+- [iDeCoは2026年12月から企業年金がない会社員は月額62,000円まで拠出可能。基礎→上限と節税→受け取り方で学ぶ無料動画ロードマップ](https://manapick.app/guide/ideco/)
+- [いけともch特集：非エンジニアのバイブコーディング入門からClaude Code・Replit・Supabaseまで、6本を学ぶ順に並べる](https://manapick.app/guide/iketomo/)
+- [Instagram運用は「型→30日計画→アルゴリズム」で伸ばすための入門ロードマップ](https://manapick.app/guide/instagram/)
+- [医療事務の始め方。診療報酬とレセプトの基本、動画2本で学ぶロードマップ](https://manapick.app/guide/iryo-jimu/)
+- [ITパスポートは、総合600点でも落ちることがある。3分野すべて300点以上から逆算する無料動画ロードマップ](https://manapick.app/guide/it-passport/)
+- [JavaScript入門はこの順番。文法の基礎→DOM操作→ゲーム制作→Node.jsとReactへ進む無料動画ロードマップ](https://manapick.app/guide/javascript/)
+- [介護福祉士は、13科目すべてで得点を積み上げる。第39回（2027年1月31日）から逆算する無料動画ロードマップ](https://manapick.app/guide/kaigo-fukushishi/)
+- [お金が貯まりやすい家計管理は「家計簿→仕組み→見直し」の順で回す。無料動画4本のロードマップ](https://manapick.app/guide/kakei/)
+- [看護師国家試験の始め方。過去問解説と模擬試験、動画2本で学ぶロードマップ](https://manapick.app/guide/kangoshi/)
+- [漢検は1級から10級まで。級の目安と合格基準を押さえてから始める無料動画ロードマップ](https://manapick.app/guide/kanken/)
+- [管理栄養士国家試験は9科目。第41回（2027年2月28日）から逆算する独学ロードマップ【無料YouTube動画3本】](https://manapick.app/guide/kanri-eiyoshi/)
+- [管理業務主任者は例年12月上旬。科目別の順番で進める独学ロードマップ【無料YouTube動画4本】](https://manapick.app/guide/kanri-gyomu-shunin/)
+- [診断士かつ丼特集：G検定の全体像からJDLAシラバスの第1章・第3章・第4章・第5章まで、5本を学ぶ順に並べる](https://manapick.app/guide/katsudon/)
+- [KEITO特集：プロンプトの土台からChatGPT・Copilot・Claudeの総まとめ、Codexまで、6本を学ぶ順に並べる](https://manapick.app/guide/keito/)
+- [危険物乙4は、3科目すべて60点が条件。法令→物理化学→性質・消火で回す無料動画ロードマップ](https://manapick.app/guide/kikenbutsu-otsu4/)
+- [シン・超速！危険物ちゃんねる特集：危険物乙4の法令シリーズから物理と化学、危険物の性質まで、6本を学ぶ順に並べる](https://manapick.app/guide/kikenbutsu/)
+- [キノコード特集：生成AIの概念からPython・Claude Code・Cursorまで、初級者向けの10本を学ぶ順に並べる](https://manapick.app/guide/kinocode/)
+- [コアラ先生特集：iDeCoの基礎から新NISAの活用術、2026年決定版の完全ガイドまで、5本を学ぶ順に並べる](https://manapick.app/guide/koala-jiji/)
+- [こん特集：簿記3級の第1問・第2問・第3問を本番形式で攻略し、簿記2級の工業簿記へ進む、5本を学ぶ順に並べる](https://manapick.app/guide/kon-boki/)
+- [国家公務員採用一般職試験の始め方。教養試験の全体像と勉強法、動画2本で学ぶロードマップ](https://manapick.app/guide/koumuin-ippan/)
+- [こざりえ特集：宅建の学習計画から宅建業法・権利関係・法令上の制限の攻略まで、7本を学ぶ順に並べる](https://manapick.app/guide/kozarie-takken/)
+- [LINE公式アカウント集客入門。できることと公式セミナーで全体像をつかむ動画3本のロードマップ](https://manapick.app/guide/line-marketing/)
+- [「で、結局何が言いたいの？」と言われがちな人のための、ロジカルシンキング入門を動画3本でつかむロードマップ](https://manapick.app/guide/logical-thinking/)
+- [「数学が不安で手が止まる」人のための、機械学習の学び方を動画でつかむロードマップ](https://manapick.app/guide/machine-learning/)
+- [まめだい特集：FP3級のライフ・金融・タックス・不動産を分野ごとに完全攻略し、FP2級へ進む、5本を学ぶ順に並べる](https://manapick.app/guide/mameda-fp/)
+- [社会人の学び直しは「目的を1つ決める」ことから始まる。資格・AI・英語・お金の入口を無料動画10本で見渡す入門ガイド](https://manapick.app/guide/manabinaoshi/)
+- [マネトク特集：簿記3級の超入門と財務諸表から、試験の重要ポイント、簿記2級のロードマップと連結会計まで、5本を学ぶ順に並べる](https://manapick.app/guide/manetoku-boki/)
+- [マンション管理士は年1回・50問の四肢択一。法令と規約を横断する独学ロードマップ【無料YouTube動画4本】](https://manapick.app/guide/mansion-kanrishi/)
+- [Mappy Photo特集：Premiere Pro入門講座とAdobeの生成AIを、初級者向けの10本でたどる](https://manapick.app/guide/mappy-photo/)
+- [Web施策の前に基礎を押さえたい人のための、マーケティング基礎を動画3本で学ぶロードマップ](https://manapick.app/guide/marketing-basics/)
+- [会議ファシリテーション入門。進行役の進め方を動画5本で学ぶロードマップ](https://manapick.app/guide/meeting-facilitation/)
+- [Midjourneyは有料プラン制の画像生成AI。料金の仕組みとプロンプトの型から始める無料YouTube動画5本のロードマップ](https://manapick.app/guide/midjourney/)
+- [ミエルカ特集：GA4の教科書とSEOの基本から、テクニカルSEO、サーチコンソールの診断、GA4×生成AIまで、5本を学ぶ順に並べる](https://manapick.app/guide/mieruka/)
+- [mikimiki web スクール特集：ChatGPTからCanva・CapCutまで、超初心者向けの17本を学ぶ順に並べる](https://manapick.app/guide/mikimiki-web-school/)
+- [投資の前に、家計と制度を固める。NISA・お金の基本を学ぶ独学ロードマップ【無料YouTube動画9本】](https://manapick.app/guide/money-basics/)
+- [MOSは操作で決まる。CBT実技50分の押さえ方と、Word対策4本・Excelの勉強法と入門2本を回す無料動画6本のロードマップ](https://manapick.app/guide/mos/)
+- [n8n入門。ノードをつなぐ自動化を動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/n8n/)
+- [ネイリスト技能検定試験の始め方。級の違いと実技の進め方、動画2本で学ぶロードマップ](https://manapick.app/guide/nailist-kentei/)
+- [公的年金の始め方。2階建ての仕組みと年金制度の基本、動画2本で学ぶロードマップ](https://manapick.app/guide/nenkin/)
+- [年末調整の申告書、どこに何を書く？ 3つの申告書の書き方を動画3本で通すロードマップ](https://manapick.app/guide/nenmatsu-chosei/)
+- [新NISAは、年間360万円・非課税保有限度額1,800万円の枠から逆算する。無料動画4本の始め方ロードマップ](https://manapick.app/guide/nisa/)
+- [NotebookLM入門。資料を読み込ませて質問する使い方を動画3本で学ぶロードマップ](https://manapick.app/guide/notebooklm/)
+- [Notion入門。基本機能とタスク管理、動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/notion/)
+- [「資料が伝わらない」から卒業する。Word・PowerPoint独学ロードマップ、AI・Canva活用まで【無料YouTube動画9本】](https://manapick.app/guide/office-skills/)
+- [応用情報技術者試験の始め方。CBT化の変更点と科目A・科目B対策、動画3本のロードマップ](https://manapick.app/guide/ouyou-jouhou/)
+- [PerplexityとCometの始め方。出典つき回答の仕組みと入門動画3本で進めるAI検索ロードマップ](https://manapick.app/guide/perplexity/)
+- [PIVOT 公式チャンネル特集：AI・英語・会議・資料作成の12本を、テーマごとに学ぶ順に並べる](https://manapick.app/guide/pivot/)
+- [Power BIは、見た目から作ると壊れる。データ整形→モデリング→ダッシュボードで回す無料動画ロードマップ](https://manapick.app/guide/power-bi/)
+- [PowerPoint資料作成はこの順番。基本操作→見やすい文字とレイアウト→伝わるコツ→表と資料設計の仕上げ](https://manapick.app/guide/powerpoint/)
+- [Premiere Proを無料体験から始める。始め方・画面・カット編集・仕上げの無料動画ロードマップ](https://manapick.app/guide/premiere-pro/)
+- [「説明が長くなってしまう」人のための、プレゼンの話し方を動画でつかむロードマップ](https://manapick.app/guide/presentation-talk/)
+- [プレゼン資料の作り方。基本の型とCanva・AI活用、動画3本で学ぶロードマップ](https://manapick.app/guide/presentation/)
+- [プログラミングチュートリアル特集：Node.jsとGitHubの開発基盤から、Cursor・Bolt.newのAI駆動開発、Claude Codeの効率化まで、7本を学ぶ順に並べる](https://manapick.app/guide/programming-tutorial/)
+- [プロンプトエンジニアリング入門。指示の出し方の基礎と型、動画3本で学ぶロードマップ](https://manapick.app/guide/prompt-engineering/)
+- [英語の発音はこの順番。発音記号→音の仕組み→整理→シャドーイングで進む独学ロードマップ](https://manapick.app/guide/pronunciation/)
+- [プルメリア特集：登録販売者の基本の勉強法から章ごとの要点、漢方ゴロ合わせ、過去問演習まで、5本を学ぶ順に並べる](https://manapick.app/guide/purumeria/)
+- [Pythonは難しい？挫折ポイントを先回りする初心者ロードマップ【無料YouTube動画4本で環境構築からWebアプリまで】](https://manapick.app/guide/python/)
+- [Python3エンジニア認定基礎試験の始め方。勉強方法と第1章の講義、動画2本で学ぶロードマップ](https://manapick.app/guide/python3-basic-exam/)
+- [れくお特集：宅建業法の基礎概念から免許制度・宅建士、権利関係の物権変動、100問演習まで、5本を学ぶ順に並べる](https://manapick.app/guide/rekuo-takken/)
+- [リスキリング、何から始める？経産省の定義・分野の選び方・公的支援まで無料動画11本で整理する入門ロードマップ](https://manapick.app/guide/reskilling/)
+- [両学長特集：家計管理の土台から新NISA・iDeCoの制度理解、投資信託とETFの選び方まで、6本を学ぶ順に並べる](https://manapick.app/guide/ryogakucho/)
+- [さき特集：Geminiの資料作成からGensparkの自動化、ClaudeとClaude Code、プロンプトの基礎まで、5本を学ぶ順に並べる](https://manapick.app/guide/saki-ai/)
+- [さき特集：Instagramを0から始める設計と30日計画、今の伸ばし方と事例まで、6本を学ぶ順に並べる](https://manapick.app/guide/saki-insta/)
+- [独学ちゃんねる 桜田特集：簿記3級の入門シリーズから公式サンプル問題の演習まで、8本を学ぶ順に並べる](https://manapick.app/guide/sakurada/)
+- [サプー特集：Pythonの基礎文法からGit・SQL・データ分析・ローカルLLMまで、10本を学ぶ順に並べる](https://manapick.app/guide/sapu/)
+- [佐藤辰則特集：スマホで始めるX・ChatGPT・Gemini・Google翻訳・Gammaの使い方、6本を学ぶ順に並べる](https://manapick.app/guide/sato-sumaho-ai/)
+- [セイト先生特集：PythonとJavaScriptの長尺入門講座から、Git・GitHub、Reactまで、5本を学ぶ順に並べる](https://manapick.app/guide/seito-siid/)
+- [せかチャン特集：Webアプリの仕組みからPython・Javaの総集編、SQLとITパスポートまで、5本を学ぶ順に並べる](https://manapick.app/guide/sekachan/)
+- [SEOは、裏技ではなくGoogleの公式スターターガイドから逆算する。無料動画4本の始め方ロードマップ](https://manapick.app/guide/seo/)
+- [情報セキュリティマネジメント試験は科目A・科目Bを合わせて120分・60問。IPAの出題範囲に沿って学ぶ無料動画ロードマップ](https://manapick.app/guide/sg/)
+- [社労士の独学、10科目の広さに圧倒される前に。計画→労働法→一問一答で回す無料動画ロードマップ【YouTube12本・2026年版】](https://manapick.app/guide/sharoshi/)
+- [司法書士は筆記と口述の国家試験。令和8年度の日程と民法の核心から始める独学ロードマップ【無料YouTube動画4本】](https://manapick.app/guide/shihoshoshi/)
+- [色彩検定の始め方。検定の紹介、協会公式チャンネルの3級入門、2級解説講座の動画3本で学ぶロードマップ](https://manapick.app/guide/shikisai-kentei/)
+- [中小企業診断士の第1次試験は7科目・各100点。科目合格を使いながら進める無料動画ロードマップ](https://manapick.app/guide/shindanshi/)
+- [「何から始めればいいか分からない」人のための、資産形成の始め方を動画でつかむロードマップ](https://manapick.app/guide/shisan-keisei/)
+- [食生活アドバイザー検定の始め方。3級と2級の違いと勉強方法、動画2本で学ぶロードマップ](https://manapick.app/guide/shokuseikatsu-advisor/)
+- [「投稿しても反応がない」人のための、SNSマーケティングの始め方を動画でつかむロードマップ](https://manapick.app/guide/sns-marketing/)
+- [測量士補試験の始め方。独学の進め方と測量法の講義、動画2本で学ぶロードマップ](https://manapick.app/guide/sokuryoshi-ho/)
+- [「Excelの次はSQLだった」。データ分析のためのSQL入門を動画3本でつかむロードマップ](https://manapick.app/guide/sql-for-data/)
+- [SQLの独学、文法の暗記から入ると使えない。SELECT→集計→JOIN→ウィンドウ関数で回す無料動画ロードマップ](https://manapick.app/guide/sql/)
+- [数字にだまされない。統計の基礎を「全体像→読み方→仮説検定→Excel実践」で学ぶ無料動画ロードマップ](https://manapick.app/guide/statistics/)
+- [Sunoはテキストから曲を作る音楽生成AI。有料プランは商用利用可、料金と始め方を無料YouTube動画5本で学ぶロードマップ](https://manapick.app/guide/suno/)
+- [すーさん特集：基本情報技術者試験の概要とIT基礎から、基礎理論の講義と科目A・Bの過去問解説まで、6本を学ぶ順に並べる](https://manapick.app/guide/susan-kihon/)
+- [たけださん特集：社労士の開始時期別ロードマップと科目ザックリ解説で全体像をつかむ、6本を学ぶ順に並べる](https://manapick.app/guide/takeda-sharoshi/)
+- [宅建は週ごとに回す。2027年度・例年10月の試験へ逆算する12週間プランと週別チェックの独学ガイド](https://manapick.app/guide/takken-plan/)
+- [宅建の独学、順番を間違えると半年がムダになる。業法→権利関係→法令上の制限で回す無料動画ロードマップ【YouTube12本・2026年版】](https://manapick.app/guide/takken/)
+- [棚田行政書士の不動産大学特集：宅建の教材選びと学習計画から宅建業法の基礎固めまで、7本を学ぶ順に並べる](https://manapick.app/guide/tanada-takken/)
+- [てっちゃん先生特集：介護福祉士の「社会の理解」超入門から生活保護・介護保険、認知症の完全攻略まで、5本を学ぶ順に並べる](https://manapick.app/guide/tecchan-kaigo/)
+- [TOEFLが2026年1月に変わった。約2時間・スコア1〜6の新形式を動画3本でつかむロードマップ](https://manapick.app/guide/toefl/)
+- [TOEIC独学、単語帳から始めるとスコアが止まる。ロードマップ→教材→リスニングの無料動画ロードマップ【YouTube11本・2026年版】](https://manapick.app/guide/toeic/)
+- [登録販売者は、全体7割だけでは受からない。第3章40問と章ごとの足切りから逆算する無料動画ロードマップ](https://manapick.app/guide/touroku-hanbaisha/)
+- [投資信託とETFの違いの始め方。価格の決まり方と買い方、動画2本で学ぶロードマップ](https://manapick.app/guide/toushin-etf/)
+- [USCPA（米国公認会計士）の始め方。試験の仕組みと合格者の勉強法、動画2本で学ぶロードマップ](https://manapick.app/guide/uscpa/)
+- [サムネイル作りで迷子にならない。動画編集の独学ロードマップ、ソフト選びからデザインまで【無料動画9本】](https://manapick.app/guide/video-editing/)
+- [Vrew入門。AI自動字幕とテキスト編集を動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/vrew/)
+- [Web広告入門は種類の整理から。リスティング広告とCTR・CPC・コンバージョンを無料動画4本で学ぶロードマップ](https://manapick.app/guide/web-ads/)
+- [「作ってみたい」で止まっていた人の、Webアプリ開発入門を動画3本でつかむロードマップ](https://manapick.app/guide/web-app-dev/)
+- [マーケティング独学、何から見る？SEO・SNS・広告を順番に学ぶロードマップ【おすすめ無料動画9本】](https://manapick.app/guide/web-marketing/)
+- [Webの神様特集：JavaScriptの超入門からDOM操作、タイピングゲーム制作まで、5本を学ぶ順に並べる](https://manapick.app/guide/web-no-kamisama/)
+- [Wordの基本操作と体裁の整え方。表と文字位置の調整からお知らせ文書の完成まで無料YouTube動画5本で学ぶロードマップ](https://manapick.app/guide/word/)
+- [ユースフル特集：Excelの土台からPower BI、CopilotのAI活用まで、8本を学ぶ順に並べる](https://manapick.app/guide/youthful/)
+- [YouTube通常動画のサムネイル作り方。無料ソフトとPhotoshopの工程、文字加工と設計の見直しを動画5本で学ぶロードマップ](https://manapick.app/guide/youtube-thumbnail/)
+- [税理士試験の始め方。科目合格制の仕組みと独学の進め方を動画2本で学ぶロードマップ](https://manapick.app/guide/zeirishi/)
+- [ゼロからパソコン特集：ExcelとWordの基本操作から、表の作り方、文字のズレ解消、VLOOKUPまで、5本を学ぶ順に並べる](https://manapick.app/guide/zero-pc/)
+
+## 学習テーマ（全16件）
+- [エクセル統計の使い方｜無料動画でExcel分析を始める順番](https://manapick.app/learn/excel-statistics/)
+- [ChatGPTの始め方｜無料版を初めて使う手順とおすすめ動画](https://manapick.app/learn/chatgpt-getting-started/)
+- [YouTubeサムネイルの作り方｜初心者向け無料動画ロードマップ](https://manapick.app/learn/youtube-thumbnail/)
+- [Pythonは難しい？初心者が詰まる理由と無料動画の順番](https://manapick.app/learn/python-hard/)
+- [マーケティングをYouTubeで学ぶおすすめ無料動画｜初心者向け](https://manapick.app/learn/web-marketing-youtube/)
+- [Power BIの使い方｜初心者向け無料動画とExcelからの進め方](https://manapick.app/learn/power-bi/)
+- [社労士をYouTubeで学ぶおすすめ動画｜1年の勉強スケジュール](https://manapick.app/learn/sharoshi-1year/)
+- [AIプロンプトのコツ｜仕事で使う指示文を無料動画で学ぶ](https://manapick.app/learn/ai-prompt-tips/)
+- [Copilot活用事例｜Microsoft 365を仕事で使う無料動画](https://manapick.app/learn/copilot-use-cases/)
+- [資産運用を無料で勉強する順番｜NISA・投資信託の学習動画](https://manapick.app/learn/money-study-free/)
+- [FP3級の過去問を動画で学ぶ｜無料解説と公式模範解答](https://manapick.app/learn/fp3-past-questions/)
+- [秘書検定2級の日程確認と勉強法｜公式情報と無料動画](https://manapick.app/learn/secretary-test-schedule/)
+- [Python入門本の選び方｜無料動画との使い分けと学ぶ順番](https://manapick.app/learn/python-beginner-book/)
+- [ビジネス会計検定3級の勉強時間は？学習計画の立て方](https://manapick.app/learn/business-accounting-3-study-time/)
+- [社会人の学習｜働きながら続ける勉強法と無料動画の選び方](https://manapick.app/learn/shakaijin-gakushu/)
+- [勉強は何から始める？目的を決めて最初の1本を選ぶ手順](https://manapick.app/learn/benkyo-hajimekata/)
+
+## 学びニュース（全151件）
+- [2026-12-27 TBS・東京藝大・スクエニと組むGoogle、日本の作り手と進めたAI活用の1年を公表](https://manapick.app/news/2026-12-27-japan-creators-ai-1227b2/): 出典 Google Blog
+- [2026-12-27 Geminiの新モデル「Helium」がWorkspaceに登場、DocsやSheetsでも順次使えるように](https://manapick.app/news/2026-12-27-gemini-helium-google-workspace-1227a1/): 出典 Google Workspace Updates
+- [2026-12-27 AIエージェントの行動を事前に検査する「見張り役」、DeepMindが初期評価を公表](https://manapick.app/news/2026-12-27-deepmind-agent-security-1227c3/): 出典 Google Blog
+- [2026-12-25 Google、2026年のGeminiや検索などのAI活用ヒント70選を公開](https://manapick.app/news/2026-12-25-70-of-our-most-helpful-tips-and-prompts-of-2026-f4ae655403/): 出典 Google Blog
+- [2026-12-24 Googleが日本のクリエイターや企業と生成AI活用の提携成果を発表。TBSやスクエニ等の事例と透明性向上策を公開](https://manapick.app/news/2026-12-24-how-we-re-partnering-with-japan-s-creative-community-t-31eccb208f/): 出典 Google Blog
+- [2026-12-23 Google DeepMindがGeminiのモデル開発プロセスを公開　10万人超の社内検証や新モデルHeliumの成果](https://manapick.app/news/2026-12-23-how-we-got-gemini-back-to-the-frontier-c05100c725/): 出典 Google Blog
+- [2026-12-23 GMとGoogle Cloudが提携しGemini活用の車載AI「OnStar AI Assistant」を発表](https://manapick.app/news/2026-12-23-gm-is-building-its-new-in-car-onstar-assistant-with-go-7c1cf0ecc2/): 出典 Google Blog
+- [2026-12-20 コネクテッドシートでBigQueryクエリの再利用が可能に　30分超の処理や自動更新の利便性が向上](https://manapick.app/news/2026-12-20-more-reliable-refreshes-for-complex-bigquery-queries-i-64d0c57254/): 出典 Google Workspace Updates
+- [2026-12-20 Google Chat、会話リストにAIエージェントをまとめて管理・操作できる専用セクションを追加](https://manapick.app/news/2026-12-20-find-and-organize-your-ai-agents-in-the-new-agents-sec-47d5d48f87/): 出典 Google Workspace Updates
+- [2026-12-19 Google WorkspaceがMCPとCLIの機能を拡張、ChatやTasksの操作追加とStudioでのAI権限管理に対応](https://manapick.app/news/2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d/): 出典 Google Workspace Updates
+- [2026-12-19 Gemini Notebookにイマーシブ音声とコミック作成機能が追加。18歳以上のユーザーを対象に提供開始](https://manapick.app/news/2026-12-19-more-ways-to-learn-with-immersive-audio-overviews-and--4539ac769b/): 出典 Google Workspace Updates
+- [2026-12-19 Google Vidsのボイスオーバーに186の地域音声が追加され、84言語・47地域の216音声に対応](https://manapick.app/news/2026-12-19-choose-from-200-regional-voices-for-voiceovers-in-goog-0512447d4a/): 出典 Google Workspace Updates
+- [2026-12-18 Google、2026年にクリエイターと協働した生成AIツールの開発成果と今後の方針を発表](https://manapick.app/news/2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0/): 出典 Google Blog
+- [2026-12-18 Google ドキュメントとドライブのモバイルアプリでMarkdownファイルのネイティブ閲覧・編集・共同編集が可能に](https://manapick.app/news/2026-12-18-view-edit-and-collaborate-on-markdown-md-files-nativel-b90fe6f41d/): 出典 Google Workspace Updates
+- [2026-12-18 Google Workspaceの監査ログをGoogle Cloud Loggingへリアルタイム直接配信する機能が発表](https://manapick.app/news/2026-12-18-stream-google-workspace-audit-log-events-directly-to-g-0125fe2f8a/): 出典 Google Workspace Updates
+- [2026-12-18 Googleスプレッドシート、値フィルタで単一項目だけに1クリックで絞り込める「Only」ボタンを追加](https://manapick.app/news/2026-12-18-filter-data-to-a-single-value-in-one-click-in-google-s-a11748c236/): 出典 Google Workspace Updates
+- [2026-12-17 Google Chat APIが拡張されAIエージェントのリアルタイムメッセージストリーミングと会話セッション管理に対応](https://manapick.app/news/2026-12-17-ai-agents-in-google-chat-now-support-message-streaming-54821588c3/): 出典 Google Workspace Updates
+- [2026-12-16 Google Workspaceで開発基盤「Antigravity」の直接利用が可能に　AIツールを一元管理する「AI discovery hub」も新登場](https://manapick.app/news/2026-12-16-simplify-and-manage-google-antigravity-usage-for-googl-4e3b3cc6d2/): 出典 Google Workspace Updates
+- [2026-12-16 Google WorkspaceのiOS版Gmailアプリで1対1通話が可能に](https://manapick.app/news/2026-12-16-make-and-receive-1-1-calls-across-google-meet-in-gmail-347d354c39/): 出典 Google Workspace Updates
+- [2026-12-16 Googleが「Gemini Decision 2」を発表。マルチモーダル対応と低遅延を実現した最新意思決定モデル](https://manapick.app/news/2026-12-16-gemini-decision-2-a-frontier-decision-model-c876e3b0ce/): 出典 Google Blog
+- [2026-12-15 Google Workspace Studioが更新、ステップごとの手動承認やカスタムGmailラベルのトリガー化に対応](https://manapick.app/news/2026-12-15-more-control-over-workspace-studio-flows-with-per-step-ad5d31ec73/): 出典 Google Workspace Updates
+- [2026-12-14 Google Playで『Dispatch』や『REPLACED』が配信開始。GooglebookやPCなどマルチデバイスに対応](https://manapick.app/news/2026-12-14-dispatch-replaced-oku-and-more-indie-games-launch-on-g-8796f7abf1/): 出典 Google Blog
+- [2026-12-13 Geminiアプリにプラグイン機能、仕事・旅行・ビジネスの3種類が＠メンションで呼び出し可能に](https://manapick.app/news/2026-12-13-gemini-app-plugins-productivity-travel-business-aea465e1fb/): 出典 Google Workspace Updates
+- [2026-12-12 Web版Googleカレンダーで会議室の階数や管理者定義の設備で絞り込み・検索が可能に](https://manapick.app/news/2026-12-12-more-filter-and-search-options-for-meeting-rooms-in-go-1e10e10c31/): 出典 Google Workspace Updates
+- [2026-12-12 Googleが画像モデル「Nano Banana 3」を公開、2026年にGeminiで流行した14の画像トレンドも発表](https://manapick.app/news/2026-12-12-14-of-the-top-nano-banana-trends-of-2026-81712396f7/): 出典 Google Blog
+- [2026-12-12 Googleが医療AI研究の10年を振り返る発表　300件以上の論文公開と今後の評価手法を提示](https://manapick.app/news/2026-12-12-10-years-of-showing-our-work-in-health-and-ai-5543a982f0/): 出典 Google Blog
+- [2026-12-10 Google、Gemini Notebookに「Gemini 4」を導入。ハルシネーション93%削減やWeb検索OFF制御を追加](https://manapick.app/news/2026-12-10-raising-the-bar-on-quality-in-gemini-notebook-08814ecb4c/): 出典 Google Blog
+- [2026-12-10 Gemini Notebookの利用状況を管理コンソールで確認可能に、組織・個人単位の利用量を可視化](https://manapick.app/news/2026-12-10-gemini-notebook-usage-metrics-admin-reports/): 出典 Google Workspace Updates
+- [2026-12-10 Google DeepMind「AI for the Planet」デモデー、16チームが気候・農業・保全の成果を披露](https://manapick.app/news/2026-12-10-deepmind-ai-for-the-planet-demo-day/): 出典 Google DeepMind
+- [2026-12-09 Google Meetのメモ代行・文字起こし機能が25言語に対応拡大、タイ語やアラビア語など17言語を追加](https://manapick.app/news/2026-12-09-take-notes-for-me-and-meeting-transcripts-in-google-me-15df94166f/): 出典 Google Workspace Updates
+- [2026-12-09 Google Picsがモデル「Nano Banana 3」へ更新、レイヤー編集や背景削除などを提供開始](https://manapick.app/news/2026-12-09-google-pics-upgrades-to-nano-banana-3-with-layer-editi-ace4465975/): 出典 Google Workspace Updates
+- [2026-12-08 日本語で頼むと日本語のダッシュボードに。Sheets canvasが英語以外28言語に対応](https://manapick.app/news/2026-12-08-sheets-canvas-languages/): 出典 Google
+- [2026-12-08 コーディングエージェントの独立指数で1位に。Copilot FusionはOpus 5.5比で約3分の1のコスト](https://manapick.app/news/2026-12-08-copilot-fusion/): 出典 GitHub
+- [2026-12-07 YouTubeの急上昇トレンドをAIが先回りして掴む。分析ツール「YouTube Insights」提供開始](https://manapick.app/news/2026-12-07-youtube-insights/): 出典 Google
+- [2026-12-07 コードを書かずに2D・3Dゲームが作れる。Google Labsの実験ツール「Pillowfort」、日本でも提供開始](https://manapick.app/news/2026-12-07-pillowfort-game-creation/): 出典 Google
+- [2026-12-06 Google Meetのリアルタイム翻訳がGemini 4 Live Translateに進化――翻訳の待ち時間は3秒超から2秒未満へ](https://manapick.app/news/2026-12-06-google-meet-live-translate-gemini-4/): 出典 Google Workspace Updates
+- [2026-12-06 Google フォームのファイルアップロード質問が共有ドライブでも使えるように――応募書類や請求書の収集がチームのドライブで完結](https://manapick.app/news/2026-12-06-google-forms-file-upload-shared-drive/): 出典 Google Workspace Updates
+- [2026-12-05 Google スライドで暗号化されたPowerPointファイルを直接編集できる機能がベータ提供開始](https://manapick.app/news/2026-12-05-now-in-beta-directly-edit-client-side-encrypted-cse-mi-281cc853e3/): 出典 Google Workspace Updates
+- [2026-12-04 Google Meetハードウェアのホーム画面アジェンダが刷新、離れた場所からの視認性や会議室の即時予約機能が向上](https://manapick.app/news/2026-12-04-redesigned-homepage-agenda-for-google-meet-hardware-de-ff51c8bb5c/): 出典 Google Workspace Updates
+- [2026-12-04 Google Meet、Companionモードから会議室機器を操作する機能の管理者設定を先行提供開始](https://manapick.app/news/2026-12-04-pre-launch-admin-controls-to-manage-room-controls-on-g-46f71ee89f/): 出典 Google Workspace Updates
+- [2026-12-04 医療AIの開放モデル「MedGemma 2」公開。オフラインでも動作](https://manapick.app/news/2026-12-04-medgemma-2/): 出典 Google
+- [2026-12-04 欠席した会議を数分で把握。Google Meetに動画の要約が登場](https://manapick.app/news/2026-12-04-google-meet-video-recaps/): 出典 Google Workspace Updates
+- [2026-12-04 会話の途中でルール変更が可能に。Gemini APIに新機能](https://manapick.app/news/2026-12-04-gemini-api-mid-conversation/): 出典 Google
+- [2026-12-03 Excelの散布図の線が消えない。Googleスプレッドシートが直線・曲線つき散布図に対応](https://manapick.app/news/2026-12-03-google-sheets-scatter-chart/): 出典 Google Workspace Updates
+- [2026-12-03 録画中かが一目で分かる。Google Meetの記録バッジが「Capturing」に統合](https://manapick.app/news/2026-12-03-google-meet-capturing-badge/): 出典 Google Workspace Updates
+- [2026-12-03 「会話の間」が3分の1に。Google、音声AI「Gemini 4 Live」と70言語超の同時翻訳を発表](https://manapick.app/news/2026-12-03-google-gemini-4-live/): 出典 Google
+- [2026-12-01 AIは薬の候補を見分けられるか。OpenAIが医薬化学ベンチマーク「MedChemBench」を公開](https://manapick.app/news/2026-12-01-openai-medchembench/): 出典 OpenAI
+- [2026-12-01 履歴は残す、AI学習には使わせない。Google検索サービス履歴に選べる設定が登場](https://manapick.app/news/2026-12-01-google-search-history-ai-training-optout/): 出典 Google公式ブログ
+- [2026-12-01 Google Antigravity責任者が語る、エージェントにタスクを任せる開発の現在地](https://manapick.app/news/2026-12-01-google-antigravity-agent-coding/): 出典 Google公式ブログ
+- [2026-11-30 エージェントは2〜4時間の仕事の46%を自力で完遂。OpenAIの内部レポートが示す進歩の偏り](https://manapick.app/news/2026-11-30-openai-research-acceleration-jagged/): 出典 OpenAI公式ブログ
+- [2026-11-30 最上位モデルが費用3分の1以下で更新。GPT-6.2 AstraとSolが発表、API価格も2割低下](https://manapick.app/news/2026-11-30-openai-gpt-6-2-astra-sol/): 出典 OpenAI公式ブログ
+- [2026-11-30 ワークフローに推論を埋め込む『エージェントノード』登場。Copilotの11月更新](https://manapick.app/news/2026-11-30-microsoft-copilot-november-updates/): 出典 Microsoft Learn（Microsoft 365 Copilot リリースノート）
+- [2026-11-29 性能低下の調査はAIが1日17件。OpenAI、CodexのPerformance Factoryを公開](https://manapick.app/news/2026-11-29-openai-performance-factory/): 出典 OpenAI公式ブログ
+- [2026-11-29 最上位の標準価格の5分の1で、最上位に迫る性能。GPT-6.1 Sol発表、キャッシュ入力0.10ドル](https://manapick.app/news/2026-11-29-openai-gpt-6-1-sol/): 出典 OpenAI公式ブログ
+- [2026-11-29 コマンド実行の範囲を制限。OpenAIがCodexサンドボックスの設計を公開、既定でネットワーク無効](https://manapick.app/news/2026-11-29-openai-codex-sandbox/): 出典 OpenAI公式ブログ
+- [2026-11-28 AIの進歩は「次の単語の当てやすさ」で測れるか。OpenAIがパープレキシティの共通指標化を提案](https://manapick.app/news/2026-11-28-openai-perplexity-intelligence/): 出典 OpenAI公式ブログ
+- [2026-11-28 止めずに守るLinux防護「Shirudo」。OpenAIとCiscoがオープンソースで公開](https://manapick.app/news/2026-11-28-openai-cisco-shirudo/): 出典 OpenAI公式ブログ
+- [2026-11-28 丸ごと渡さなくていい。Gemini API、ページやセル範囲だけ読ませる「スライシング」に対応](https://manapick.app/news/2026-11-28-gemini-api-file-slicing/): 出典 Google公式ブログ
+- [2026-11-27 会議室のMeet端末、操作パネルの並びが12月から変わる。よく使う操作を前へ、管理者の設定は不要](https://manapick.app/news/2026-11-27-meet-hardware-panel-reorder/): 出典 Google Workspace Updates
+- [2026-11-27 Gemini 4 Hydrogenの作例6件をGoogleが公開。3Dの世界づくりからモデル比較まで](https://manapick.app/news/2026-11-27-gemini-4-hydrogen-builders/): 出典 Google公式ブログ
+- [2026-11-27 AIエージェントが系外惑星の「候補」探し。天文ファン2人の探索と専門家の独立確認をOpenAIが紹介](https://manapick.app/news/2026-11-27-astra-exoplanet-search/): 出典 OpenAI公式ブログ
+- [2026-11-26 汎用AIがタンパク質の設計者に。GPT-6が専門モデルなしで設計し、結合を実験で確認](https://manapick.app/news/2026-11-26-gpt6-protein-design/): 出典 OpenAI公式ブログ
+- [2026-11-25 WorkspaceのMCPサーバーとCLIが正式提供。AIエージェントがGmailやドライブを直接触る](https://manapick.app/news/2026-11-25-workspace-mcp-servers-cli-ga/): 出典 Google Workspace Updates
+- [2026-11-25 簡単な問題を、AIは毎回正解できるか。Googleが「Humanity's First Exam」を公開](https://manapick.app/news/2026-11-25-humanitys-first-exam-kaggle/): 出典 Google公式ブログ
+- [2026-11-25 開発者がGemini 4 Neonで作った5つの作例をGoogleが紹介。炎のシェーダーは5分未満](https://manapick.app/news/2026-11-25-gemini-4-neon-builders/): 出典 Google公式ブログ
+- [2026-11-24 Gemini Notebookのフラッシュカード機能が強化、画像自動追加やストップウォッチ機能などが追加](https://manapick.app/news/2026-11-24-new-study-enhancements-for-flashcards-in-gemini-notebo-0a64d511d3/): 出典 Google Workspace Updates
+- [2026-11-23 Google検索が財布を読んで答える。Personal IntelligenceにWallet接続可能に](https://manapick.app/news/2026-11-23-google-search-personal-intelligence-wallet-drive/): 出典 Google公式ブログ
+- [2026-11-23 「有料版だけの特権」が終わった。Google Meetの1080p送信が全ユーザーに開放](https://manapick.app/news/2026-11-23-google-meet-1080p-all-users/): 出典 Google Workspace Updates
+- [2026-11-23 AIエージェントの長文が区切って読める。Google Chatのアプリ投稿に「表」と「見出し」対応](https://manapick.app/news/2026-11-23-google-chat-tables-headings/): 出典 Google Workspace Updates
+- [2026-11-20 実行・保存もリージョン管理下に。Workspace StudioがData Regionsに正式対応](https://manapick.app/news/2026-11-20-workspace-studio-data-regions-ga/): 出典 Google Workspace Updates
+- [2026-11-20 Googleドキュメントのクライアントサイド暗号化機能でリアルタイム共同編集のベータ版が提供開始](https://manapick.app/news/2026-11-20-now-available-in-beta-collaborate-in-real-time-on-clie-e05ae42676/): 出典 Google Workspace Updates
+- [2026-11-20 作った素材は使い回せる。Google VidsのAI動画生成に「Assets」保存が登場](https://manapick.app/news/2026-11-20-google-vids-assets-reuse-media/): 出典 Google Workspace Updates
+- [2026-11-20 Google Chat、外部会話へのGoogle Vault対応を拡張。2027年2月中旬より順次適用](https://manapick.app/news/2026-11-20-expanded-google-vault-support-for-external-spaces-and--475ef49780/): 出典 Google Workspace Updates
+- [2026-11-19 Google Workspace Studioでフローのコラボレーション動作を制御する新管理者設定が追加](https://manapick.app/news/2026-11-19-new-admin-setting-to-control-collaboration-steps-in-wo-07567b301e/): 出典 Google Workspace Updates
+- [2026-11-19 「資料のリンクください」が消える。Google Meetが発表ファイルのリンク共有と権限変更を画面内に](https://manapick.app/news/2026-11-19-google-meet-share-presented-file-links/): 出典 Google Workspace Updates
+- [2026-11-19 Outlookで追加したゲストも漏れない。Googleカレンダーがゲスト追加をサービス間で自動同期](https://manapick.app/news/2026-11-19-google-calendar-guest-additions-sync/): 出典 Google Workspace Updates
+- [2026-11-19 Google、Web版カレンダーからGmail作成画面を直接開く機能更新を発表](https://manapick.app/news/2026-11-19-email-meeting-guests-from-google-calendar-with-the-ful-57620a6fd9/): 出典 Google Workspace Updates
+- [2026-11-18 「何ができるの？」を開いた瞬間に答える。Google Chatアプリにスタータープロンプト](https://manapick.app/news/2026-11-18-starter-prompts-for-google-chat-apps-85b6d1eb/): 出典 Google Workspace Updates
+- [2026-11-18 図表の番号直し、もう卒業していい。Googleドキュメントに自動採番と相互参照が来た](https://manapick.app/news/2026-11-18-inline-captions-cross-references-in-google-docs-3691cfce/): 出典 Google Workspace Updates
+- [2026-11-18 ノートが、そのまま触れるサイトになる。Gemini Notebookに「サイトを作って」が登場](https://manapick.app/news/2026-11-18-gemini-notebook-interactive-sites-5856d12f/): 出典 Google Workspace Updates
+- [2026-11-18 話しながら文字になる。ChatGPTの音声入力がリアルタイム化、10分制限も撤廃](https://manapick.app/news/2026-11-18-chatgpt-live-dictation/): 出典 ChatGPT リリースノート（OpenAI公式ヘルプ）
+- [2026-11-17 「GMT+9って現地では何時？」の暗算から解放。Googleカレンダーがタイムゾーン略称表示に](https://manapick.app/news/2026-11-17-time-zone-abbreviations-in-google-calendar-f43531f4/): 出典 Google Workspace Updates
+- [2026-11-17 通常のチャットには来ない新モデル。GPT-6.2 Astra／SolはWorkとCodex専用で登場](https://manapick.app/news/2026-11-17-gpt-6-2-astra-sol-work-codex/): 出典 OpenAI公式ヘルプ
+- [2026-11-17 ファイルの仕分けはAIに任せる時代へ。GoogleドライブのAI分類が正式版に](https://manapick.app/news/2026-11-17-gemini-data-classification-in-drive-ga-4cd3ebbc/): 出典 Google Workspace Updates
+- [2026-11-16 自分のGeminiの「必殺技」、チームに配れるようになった。スキル共有とDriveファイル添付が解禁](https://manapick.app/news/2026-11-16-share-skills-and-add-files-to-gemini-skills-085949c6/): 出典 Google Workspace Updates
+- [2026-11-16 直したくない所まで変わる問題。Google PicsがNano Banana 2.1で編集の忠実度アップ](https://manapick.app/news/2026-11-16-google-pics-nano-banana-2-1/): 出典 Google Workspace Updates
+- [2026-11-16 「誰が・どの端末で」まで追える。Classroomのログにアプリ名とデバイスIDが追加](https://manapick.app/news/2026-11-16-google-classroom-log-events-detail/): 出典 Google Workspace Updates
+- [2026-11-16 会議の連続で休めない。Googleカレンダーに「5分遅く始める／5分早く終わる」設定、カレンダーごとに](https://manapick.app/news/2026-11-16-google-calendar-event-buffer/): 出典 Google Workspace Updates
+- [2026-11-16 コードが書けなくても、もう自動化をあきらめなくていい。Apps ScriptにGeminiが正式搭載](https://manapick.app/news/2026-11-16-gemini-in-apps-script-generally-available-beae0a0b/): 出典 Google Workspace Updates
+- [2026-11-16 Wordファイル、変換の手間が消えた。Googleドキュメントの比較が.docxに直接対応](https://manapick.app/news/2026-11-16-compare-docx-files-in-google-docs-f2539572/): 出典 Google Workspace Updates
+- [2026-11-11 スプレッドシート、ファイルごと渡さなくていい。Sheets canvasが単独リンクで公開可能に](https://manapick.app/news/2026-11-11-publish-a-sheets-canvas-as-a-standalone-link-d58ce595ea/): 出典 Google Workspace Updates
+- [2026-11-11 Google Chatで番号付きリストと5階層の入れ子が使えるように。長い手順も崩れず伝わる](https://manapick.app/news/2026-11-11-organize-and-communicate-complex-information-with-numb-306142d7c7/): 出典 Google Workspace Updates
+- [2026-11-05 Google Vidsで最大15秒の動画生成、Gemini Omni 1.2 Flashが使えるように](https://manapick.app/news/2026-11-05-gemini-omni-1-2-flash-now-in-vids-with-15-second-gener-6aa8935159/): 出典 Google Workspace Updates
+- [2026-11-05 「暗号化のし忘れ」を仕組みで防ぐ。CSEの自動適用がベータ開始、ルールに合うファイルをその場で暗号化](https://manapick.app/news/2026-11-05-cse-policy-based-enforcement-beta/): 出典 Google Workspace Updates
+- [2026-10-23 GeminiアプリからNotebookを呼び出せるように。チャットで資料追加も質問も](https://manapick.app/news/2026-10-23-gemini-notebook-connected-app-gemini-app/): 出典 Google Workspace Updates
+- [2026-10-22 箱ひげ図がGoogle Sheets標準に。四分位も外れ値も自動計算](https://manapick.app/news/2026-10-22-google-sheets-box-and-whisker-charts/): 出典 Google Workspace Updates
+- [2026-10-22 Google Meetの音声翻訳が63言語に拡大。話す言語は自動で判別](https://manapick.app/news/2026-10-22-google-meet-speech-translation-63-languages/): 出典 Google Workspace Updates
+- [2026-10-21 話すだけで文書の下書きが整う。スマホのGoogleドキュメントに「Docs Live」](https://manapick.app/news/2026-10-21-google-docs-live-voice-mobile/): 出典 Google Workspace Updates
+- [2026-10-21 いきなり完成品は出さない。Gemini Notebookのスライド・動画概要が段階的に作れるように](https://manapick.app/news/2026-10-21-gemini-notebook-slide-deck-video-review/): 出典 Google Workspace Updates
+- [2026-10-21 Geminiアプリに「カスタマイズ」画面。スキルと40超の連携アプリを1か所で管理](https://manapick.app/news/2026-10-21-gemini-app-customize-hub/): 出典 Google Workspace Updates
+- [2026-10-19 会議が終わるとChatにまとめが自動投稿。決定事項と担当者までセットで](https://manapick.app/news/2026-10-19-google-chat-meeting-recaps/): 出典 Google Workspace Updates
+- [2026-10-19 「会話」でBigQueryデータを分析。Google SheetsのGeminiがダッシュボードまで作成](https://manapick.app/news/2026-10-19-gemini-sheets-bigquery-natural-language/): 出典 Google Workspace Updates
+- [2026-10-19 iPhoneのGoogle SheetsでもGeminiが使えるように。外出先で表をそのまま分析](https://manapick.app/news/2026-10-19-gemini-in-google-sheets-ios/): 出典 Google Workspace Updates
+- [2026-10-19 生徒のつまずきが見える。ClassroomでGemini Notebookの利用状況を要約](https://manapick.app/news/2026-10-19-classroom-gemini-notebook-insight-summaries/): 出典 Google Workspace Updates
+- [2026-10-12 会議後のお礼メールとToDo登録を自動で。Google Meetに「次のステップ」](https://manapick.app/news/2026-10-12-google-meet-post-meeting-next-steps/): 出典 Google Workspace Updates
+- [2026-10-05 Markdownファイルをそのまま編集。Googleドキュメントが変換なしに対応](https://manapick.app/news/2026-10-05-markdown-files-google-docs-drive/): 出典 Google Workspace Updates
+- [2026-10-05 Google Sheetsに株価チャート。高値・安値・終値を1つの印で表示](https://manapick.app/news/2026-10-05-google-sheets-stock-charts-hlc-ohlc/): 出典 Google Workspace Updates
+- [2026-10-01 Geminiの学習ツールが1か所に。「学生向けハブ」が教育機関アカウントでも利用可能に](https://manapick.app/news/2026-10-01-gemini-student-hub-workspace-education/): 出典 Google Workspace Updates
+- [2026-09-30 Geminiに再利用できる指示「スキル」登場。Gemは段階的に終了へ](https://manapick.app/news/2026-09-30-gemini-skills-replace-gems/): 出典 Google Workspace Updates
+- [2026-09-25 ウェブ版Googleカレンダー、タイムゾーン表示が最大3つに。海外との予定調整がラクに](https://manapick.app/news/2026-09-25-google-calendar-three-time-zones-web/): 出典 Google Workspace Updates
+- [2026-09-23 下書きに出典がつく。GoogleドキュメントのGeminiがNotebookの資料を参照](https://manapick.app/news/2026-09-23-google-docs-gemini-notebook-grounding/): 出典 Google Workspace Updates
+- [2026-09-22 ピボットテーブルの行と列、ドラッグで自由に並べ替え。Google Sheetsが対応](https://manapick.app/news/2026-09-22-google-sheets-pivot-manual-reorder-custom-sort/): 出典 Google Workspace Updates
+- [2026-09-22 会議の要点は1ページで。Google Meetの自動メモに「Quick notes」](https://manapick.app/news/2026-09-22-google-meet-quick-notes/): 出典 Google Workspace Updates
+- [2026-09-22 Geminiの学習用ノートブック、学校・職場のアカウントでも使えるように](https://manapick.app/news/2026-09-22-gemini-study-notebooks-workspace-accounts/): 出典 Google Workspace Updates
+- [2026-09-21 重いスプレッドシートの再計算を止められる。Google Sheetsに手動計算の設定](https://manapick.app/news/2026-09-21-google-sheets-manual-calculation-setting/): 出典 Google Workspace Updates
+- [2026-09-18 録音して、話しかけて、60秒動画で復習。Gemini Notebookに学習機能がまとめて追加](https://manapick.app/news/2026-09-18-gemini-notebook-back-to-school-learning-tools/): 出典 Google Workspace Updates
+- [2026-09-17 Geminiの「ノートブック」が学校と職場にも。テーマごとに資料と会話を整理](https://manapick.app/news/2026-09-17-notebooks-in-gemini-schools-organizations/): 出典 Google Workspace Updates
+- [2026-09-17 買った電子書籍をAIに読ませる。Gemini Notebookに本を追加して質問・クイズ作成](https://manapick.app/news/2026-09-17-gemini-notebook-expert-intelligence-play-books/): 出典 Google Workspace Updates
+- [2026-09-15 Gmail検索のAI概要、世界に拡大。ただし対象は英語設定の有料プラン](https://manapick.app/news/2026-09-15-gmail-search-ai-overviews-global-english/): 出典 Google Workspace Updates
+- [2026-09-10 Google Sheetsのセル上限が2倍、1ファイル最大2,000万セルに](https://manapick.app/news/2026-09-10-google-sheets-20-million-cells/): 出典 Google Workspace Updates
+- [2026-09-10 AndroidのGoogle SheetsでもGemini。データへの質問と要約に対応](https://manapick.app/news/2026-09-10-gemini-in-google-sheets-android/): 出典 Google Workspace Updates
+- [2026-09-09 ピボットの計算フィールドに専用エディタ。数式の誤りを入力中に確認](https://manapick.app/news/2026-09-09-google-sheets-pivot-calculated-field-editor/): 出典 Google Workspace Updates
+- [2026-09-08 Google SheetsのグラフでGoogle Fonts対応。Excelとの読み書きでもフォント保持](https://manapick.app/news/2026-09-08-google-sheets-chart-custom-web-fonts/): 出典 Google Workspace Updates
+- [2026-09-08 書きかけのメッセージ、端末を替えても消えない。Google Chatが下書きを自動保存](https://manapick.app/news/2026-09-08-google-chat-persistent-drafts/): 出典 Google Workspace Updates
+- [2026-09-02 長い報告書を「要約動画」に。Google VidsがドキュメントやPDFから自動作成](https://manapick.app/news/2026-09-02-google-vids-document-video-summaries/): 出典 Google Workspace Updates
+- [2026-09-02 文体の指示は一度だけ。WorkspaceのGemini、カスタム指示がGmailやスプレッドシートにも](https://manapick.app/news/2026-09-02-gemini-workspace-custom-instructions-more-apps/): 出典 Google Workspace Updates
+- [2026-09-01 Workspaceに画像生成・編集の「Google Pics」。ドキュメント内の画像も直接編集](https://manapick.app/news/2026-09-01-google-pics-ai-image-workspace-ga/): 出典 Google Workspace Updates
+- [2026-08-25 ピボットのグループ化、表から外しても消えない。Google Sheetsが設定を保存](https://manapick.app/news/2026-08-25-google-sheets-pivot-grouped-fields-persist/): 出典 Google Workspace Updates
+- [2026-08-24 DNAを回して、振り子を動かして学ぶ。Geminiアプリが動かせるシミュレーションと3Dモデルを作成](https://manapick.app/news/2026-08-24-gemini-app-interactive-simulations/): 出典 Google Workspace Updates
+- [2026-08-20 スライドからそのままプレゼン録画。Google Vids連携で文字起こし編集まで](https://manapick.app/news/2026-08-20-google-slides-record-with-google-vids/): 出典 Google Workspace Updates
+- [2026-08-19 メールもドライブも横断検索。Google Chatに「Ask Gemini」、予定やタスクも1か所で](https://manapick.app/news/2026-08-19-ask-gemini-in-google-chat/): 出典 Google Workspace Updates
+- [2026-08-17 先生のノートブックを丸ごとコピーして自分用に。Gemini Notebookに全体コピー機能](https://manapick.app/news/2026-08-17-gemini-notebook-make-a-copy/): 出典 Google Workspace Updates
+- [2026-08-13 言葉で頼むだけで表がミニアプリに。Google Sheetsに「Sheets canvas」登場](https://manapick.app/news/2026-08-13-google-sheets-canvas-interactive-mini-apps/): 出典 Google Workspace Updates
+- [2026-08-13 対面の会議でも自動メモ。Google Meetが要約とやることをドキュメントに保存](https://manapick.app/news/2026-08-13-google-meet-take-notes-in-person-meetings/): 出典 Google Workspace Updates
+- [2026-08-11 ExcelのテーブルがそのままSheetsのテーブルに。連動ピボットも保持して読み込み](https://manapick.app/news/2026-08-11-google-sheets-excel-table-pivot-import/): 出典 Google Workspace Updates
+- [2026-08-07 資料追加を自動化。Workspace StudioでGemini Notebookを常に最新に](https://manapick.app/news/2026-08-07-workspace-studio-add-source-gemini-notebook/): 出典 Google Workspace Updates
+- [2026-08-05 評価基準づくりをGeminiに下書きさせる。Classroomの課題作成画面からルーブリック作成](https://manapick.app/news/2026-08-05-google-classroom-gemini-rubric-generation/): 出典 Google Workspace Updates
+- [2026-08-04 ClassroomのGeminiがあらゆる年齢の生徒に拡大。授業内容に合わせた質問の入口も](https://manapick.app/news/2026-08-04-google-classroom-gemini-all-ages-starter-prompts/): 出典 Google Workspace Updates
+- [2026-08-03 発表画面の図もメモに残る。Google Meetの自動メモにスクリーンショット追加](https://manapick.app/news/2026-08-03-google-meet-notes-presentation-screenshots/): 出典 Google Workspace Updates
+- [2026-08-03 動画の「この場面」にコメント。Googleドライブが時間指定コメントに対応](https://manapick.app/news/2026-08-03-google-drive-video-timestamped-comments/): 出典 Google Workspace Updates
+- [2026-07-30 プロンプトと資料からクイズを自動作成。Google FormsのGeminiが対応](https://manapick.app/news/2026-07-30-use-gemini-in-google-forms-to-quickly-create-a-new-quiz-fae9c28f88/): 出典 Google Workspace Updates
+- [2026-07-30 Gmail、BCC受信スレッドの「全員に返信」前に警告。うっかり開示を防ぐ更新](https://manapick.app/news/2026-07-30-gmail-reply-all-bcc-warning/): 出典 Google Workspace Updates
+- [2026-07-29 Google Sheetsの散布図が進化。系列ごとに別のx軸を設定可能、Excel互換も向上](https://manapick.app/news/2026-07-29-create-and-import-scatter-charts-with-multiple-x-serie-348b704d47/): 出典 Google Workspace Updates
+- [2026-07-28 文書の中で画像も図表も作れる。Google DocsのGeminiに生成・編集機能](https://manapick.app/news/2026-07-28-generate-and-edit-visuals-with-gemini-in-google-docs-350b7a144a/): 出典 Google Workspace Updates
+- [2026-07-23 会議の調整役がひと目で分かる。Googleカレンダーのゲストリストに代理人情報を表示](https://manapick.app/news/2026-07-23-view-supporting-calendar-delegates-in-meeting-guest-li-8bfff6e561/): 出典 Google Workspace Updates
+- [2026-07-22 会議の録画・メモを探す手間が減る。Google Meetの記録がDriveで会議ごとに整理](https://manapick.app/news/2026-07-22-google-meet-drive-resources/): 出典 Google Workspace Updates
+- [2026-07-22 Gemini Alphaは「Gemini Beta」に名称変更。機能や設定への影響なし](https://manapick.app/news/2026-07-22-gemini-alpha-is-now-gemini-beta-11cac82b51/): 出典 Google Workspace Updates
+- [2026-07-21 過去のメモも録画も一画面で。Google Meetホームに会議資料のハブ](https://manapick.app/news/2026-07-21-google-meet-resource-hub/): 出典 Google Workspace Updates
+- [2026-07-21 先生・学習者・管理者で入口が変わる。Google Classroomのホームが役割別に刷新](https://manapick.app/news/2026-07-21-google-classroom-role-home/): 出典 Google Workspace Updates
+- [2026-07-20 列と折れ線を重ねる複合グラフに対応。Googleスプレッドシート、Excel取り込みも改善](https://manapick.app/news/2026-07-20-google-sheets-combo-charts/): 出典 Google Workspace Updates
+- [2026-07-16 ChatGPTデスクトップ版が画面を整理。ChatとCodexの切り替え、学習履歴への入口も更新](https://manapick.app/news/2026-07-16-chatgpt-desktop-workspaces/): 出典 OpenAI Help Center
+
+## 掲載動画（全1011本）
+### 生成AI
+- [【最新版】超初心者OK！ChatGPTの使い方・基礎をわかりやすく解説！(資料付き)](https://manapick.app/video/J9QdxiZb8P4/)（ChatGPT／31/35）
+- [【2026年版】ChatGPTの使い方完全ガイド｜1時間で初期設定・プロンプト・最新機能まで](https://manapick.app/video/4kAt5wXYckQ/)（ChatGPT／31/35）
+- [【完全版】Claudeの使い方入門・全機能をまるっと解説します！〈Projects / Skills / Cowork / Claude Codeまで〉](https://manapick.app/video/UdEIgP4B0Bs/)（Claude／30/35）
+- [【初心者】Claude Codeの全体像がたった9分で丸分かり！始め方～活用法まで解説](https://manapick.app/video/4NDb-X624gY/)（Claude／29/35）
+- [【最新版】Claude（クロード）完全解説！２０以上の便利機能をこの動画1本で全て解説](https://manapick.app/video/OhO0WcRP6Ow/)（Claude／28/35）
+- [プロンプトエンジニアリング超入門合併版｜今すぐ使えるテクニックを2時間で学べます](https://manapick.app/video/MNBAisqU5ZY/)（プロンプト／30/35）
+- [【完全マスター】絶対に覚えるべきGeminiの基礎を全部教えます](https://manapick.app/video/Mg8aoOEkll8/)（Gemini／31/35）
+- [【Claude Code超入門】超基本的なことをたった30分で学べます｜使い方からおすすめ設定、仕事の自動化まで全手順を解説](https://manapick.app/video/EpUWXT0Fcic/)（Claude／33/35）
+- [【初心者向け】Claudeで何ができる？概要がわかる完全入門／Claude Code／Claude Cowork【使い方・ChatGPTとの違いを解説】](https://manapick.app/video/umTYQ1LKvVI/)（Claude／33/35）
+- [【Claude Code完全入門】誰でも使えるツール／実行革命／ChatGPTとの違い／５体のAIエージェントで実演／願望の質＝アウトプットの質／Skills活用法／経営者こそ使うべき／言語化が全て](https://manapick.app/video/LRSSjGwsuv0/)（Claude／32/35）
+- [【脱初心者】AIへの指示出しがうまくいくプロンプトの基礎徹底解説するで！](https://manapick.app/video/3ZJJF_7UNSM/)（プロンプト／32/35）
+- [【🔰はじめてのChatGPT】ChatGPTの始め方・使い方をわかりやすく解説！超初心者でも簡単！](https://manapick.app/video/vkkZvCImHsU/)（ChatGPT／30/35）
+- [【1本で全て分かる】初心者でも簡単に自動化！究極のAIエージェント「n8n」の使い方・入門講座。（活用事例：ChatGPT/Google/Slack連携）](https://manapick.app/video/QvEdfnr4ge4/)（自動化／32/35）
+- [【超入門】初心者でもスグに使えるClaude Codeの基礎と神活用を徹底解説するで！](https://manapick.app/video/F6GHmnOuQZc/)（Claude／31/35）
+- [【AI初心者】ChatGPT基本の使い方 - ログイン〜やってみよう編 -](https://manapick.app/video/co6H7Hn0lz0/)（ChatGPT／31/35）
+- [【AI】あらゆるサービスを繋げて自動化できる神ツールn8n完全入門【プログラミング不要】](https://manapick.app/video/SPHnWPTql0s/)（自動化／31/35）
+- [【必視】バイブコーディング完全入門～非エンジニアがAIを活用してプログラムを作り自動化＆効率化を実現するためのロードマップ（レベル7）](https://manapick.app/video/hlCvp4Ivm-I/)（プロンプト／31/35）
+- [【無料】2026年はAIを学ぶべし！Google公式が出したAIスキル学習サイト『Google Skills』を徹底解説＆おすすめの無料講座7選！](https://manapick.app/video/2D4b3dJeRfY/)（AI資格／31/35）
+- [【これ1本でわかる】ChatGPTの便利機能まとめ！30種の使い方を網羅し脱初心者へ](https://manapick.app/video/8NW2U6iSUTM/)（ChatGPT／31/35）
+- [【初心者向け】ChatGPT使い方解説！iPhoneやiPadでChatGPTアプリを使う方法！【初心者向け / チャットGPTアプリ / チャットGPTスマホ】](https://manapick.app/video/f0g7CDRklXM/)（ChatGPT／29/35）
+- [【初心者向け】APIとは何か、実際の使い方や注意点が全部分かる動画【AI自動化】](https://manapick.app/video/M_F04xonPOA/)（自動化／31/35）
+- [【完全解説】Claudeの使い方を全て教えます！](https://manapick.app/video/-j4LXC_Tdrc/)（Claude／31/35）
+- [【保存版】Claude Codeを使うならデスクトップアプリ一択！初心者でも今日から使える完全入門｜ターミナル不要で業務自動化まで最短セットアップ講座を丁寧に解説【これ一本でOK】](https://manapick.app/video/1k6SJWF0AyM/)（Claude／31/35）
+- [【初心者向け】海外で人気の神ツール【make.com】の使い方講座。コレさえ見れば今日から使えます!!【テンプレ資料全て配布！】【入門編🔰】](https://manapick.app/video/KMSOwjhpyEE/)（自動化／31/35）
+- [【業務効率化】無駄な時間を減らせるAI活用法5選｜効果的な使い方を解説](https://manapick.app/video/ShlhU_mCpO8/)（自動化／30/35）
+- [【超実践】Claude初心者必見！Claudeの最新基本活用と神活用4選を紹介するで！](https://manapick.app/video/a49tuT-O6ag/)（Claude／30/35）
+- [【初心者必見】AI活用を0から学ぶ4つのステップ](https://manapick.app/video/mq-7-5lzuxw/)（自動化／30/35）
+- [【無料でも充分】ChatGPTでできること5選＋1！初心者向けにやさしく解説【初心者向け🔰】](https://manapick.app/video/0hFpqYLMPXY/)（ChatGPT／30/35）
+- [【初心者必見】ChatGPTから乗り換える人続出！今話題のAI「Claude」の超基本解説](https://manapick.app/video/TGnJwnYUi1o/)（Claude／30/35）
+- [【爆速Excel】Geminiで関数不要の活用術を3つ紹介](https://manapick.app/video/kboKn8LioPE/)（自動化／31/35）
+- [プロンプトの基礎: AIがどれだけ進化しても役に立ち続ける考え方とテクニック](https://manapick.app/video/yPfuZeY3-Go/)（プロンプト／30/35）
+- [【AIエンジニア安野氏】RAG（検索拡張生成）超入門 ／ AI時代の必須技術 ／ AIの「誤回答」防ぐ仕組みを解説](https://manapick.app/video/gA4BLUj6tAI/)（プロンプト／30/35）
+- [ChatGPTしか知らない人へ。Claude AIの使い方を初心者向けに全部見せます](https://manapick.app/video/u4z2xqe037Y/)（Claude／30/35）
+- [Copilotの特徴・機能・活用法を完全解説](https://manapick.app/video/jERgptRtkdE/)（Copilot／31/35）
+- [【保存版】今から始めるClaudeの最強活用術。真似するだけで生産性爆上がりします。](https://manapick.app/video/UzXIZfEWuMw/)（Claude／29/35）
+- [【初心者も使える】AI専門家がClaudeに熱狂している神機能3選（Claude Code・Skills・Claude in Chrome）](https://manapick.app/video/lHRoD9Z1vfM/)（Claude／29/35）
+- [Claude Code実践入門！普段よく使う機能や大事だと思うポイントについて解説してみた](https://manapick.app/video/zeUG3CzGo7A/)（Claude／29/35）
+- [【最新版】Claudeの神機能7選！初心者でもできるClaudeのおすすめの活用法を解説させていただきます！](https://manapick.app/video/GjB8LYtmsPg/)（Claude／29/35）
+- [【今さら聞けない？】生成AIとは？AIとどう違うの？（図解で簡単にわかりやすく解説）](https://manapick.app/video/YFtoy_tfYfc/)（自動化／29/35）
+- [Claude Cowork入門！AIエージェントに仕事を「丸投げ」する新時代の働き方（非エンジニア向け）](https://manapick.app/video/TJ_hET3AUwE/)（Claude／29/35）
+- [【実演あり】ExcelでAI活用して誰でも簡単に生産性を3倍以上にする方法【Copilot ChatGPT 業務効率化 中小企業】](https://manapick.app/video/vZgLhMfvcUo/)（自動化／28/35）
+- [【あなたは大丈夫？】ChatGPTやGeminiで絶対にやってはいけないこと3選！](https://manapick.app/video/C1GqClKoCqY/)（ChatGPT／28/35）
+- [【シニア向け】これは使わなきゃ損！ChatGPTの便利技7選【2025年最新版】](https://manapick.app/video/YnCTKg7F72E/)（ChatGPT／28/35）
+- [【実演あり】ExcelでAI活用して誰でも簡単に生産性を10倍以上にする方法【Copilot ChatGPT 中小企業】](https://manapick.app/video/VOYp3SA6XYs/)（自動化／28/35）
+- [英語初心者集まれ！ChatGPT英会話を日常に取り入れる５ステップ](https://manapick.app/video/Ew0_nenouKw/)（ChatGPT／31/35）
+- [【知っておきたい】LLMとは？生成AIとどういう関係？（図解で簡単にわかりやすく解説）](https://manapick.app/video/rK5jL-KNFi0/)（自動化／28/35）
+- [【最強の無料AI活用】Gemini×Googleスプレッドシートで業務自動化する使い方TOP5【業務効率化】](https://manapick.app/video/zMDc4TtHp6A/)（自動化／28/35）
+- [【プロンプトの"#"って何？】AIの精度を上げるマークダウン・XML・YAMLを解説【Markdown】](https://manapick.app/video/i2Z2TtUe9Kk/)（プロンプト／28/35）
+- [ChatGPTの始め方【入門ガイド1】初心者向けにアカウント登録からわかりやすく解説【2025年最新】](https://manapick.app/video/EpvqUuHq4Rc/)（ChatGPT／28/35）
+- [生成AI・ChatGPTって何なの？【超入門講座、初心者向け】](https://manapick.app/video/LnbTfZCI4aE/)（ChatGPT／28/35）
+- [ChatGPTだけで高品質なマニュアル作成を自動化する全手順を解説](https://manapick.app/video/5z4FN8NK7qM/)（自動化／28/35）
+- [2025年、AIスキルは必須？ 初心者向けの学習方法・リスキリング方法とは？](https://manapick.app/video/FT4CuSKcGiA/)（AI資格／28/35）
+- [【完全マスター】AI初心者にオススメ「Gemini」の使い方・基礎を徹底解説！](https://manapick.app/video/fZMQwtRNI70/)（Gemini／34/35）
+- [【初心者OK🔰】アンソロピック「Claude Cowork」使い方基礎講座！活用法まで分かりやすく解説！](https://manapick.app/video/NTFIFwmrjiw/)（Claude／33/35）
+- [【完全版】Googleの最強AIツールGeminiの使い方徹底解説【初心者必見】](https://manapick.app/video/SfCNwzANbUY/)（Gemini／33/35）
+- [【Seedanceの"3倍"安い】Kling 4.0の使い方15選！基礎から応用操作まで1本で完全解説](https://manapick.app/video/zeR-tgFPgLs/)（画像生成／32/35）
+- [【初心者必見】Googleの最強AI「「Gemini」の使い方・基礎を徹底解説！](https://manapick.app/video/O2Q0-JLpYtc/)（Gemini／32/35）
+- [【完全攻略】Googleの画像生成AI「Nano Banana Pro」の使い方を解説します](https://manapick.app/video/Pl-IaM0ftAk/)（画像生成／32/35）
+- [【40分でマスター】完全初心者でも”明日から実務で使える”Microsoft 365 Copilot完全攻略](https://manapick.app/video/9dUkUyHo8Hw/)（Copilot／32/35）
+- [【超簡単】今日からあなたをサポート！シニアにも好評！初心者OK!「Gemini」の使い方・チャットCPTとの比較・基礎をわかりやすく解説！今日から生活が変わる！【Google Gemini】](https://manapick.app/video/PLngsyLaEhw/)（Gemini／32/35）
+- [【完全マスター】AI初心者が学ぶべき「Gemini」の始め方・使い方をわかりやすく解説！](https://manapick.app/video/Dwj4IvLSZ-8/)（Gemini／32/35）
+- [【初心者向け】Claude in Excelの完全ガイド｜インストールから実務活用まで全部解説します！](https://manapick.app/video/cZZ7HNg1QW0/)（Claude／32/35）
+- [【完全解説】Geminiの使い方が全部わかる｜画像生成・Sparkまで](https://manapick.app/video/pXk-WYrzfYU/)（Gemini／31/35）
+- [【2026年最新】Copilotの神機能まとめ！スケジュール機能やエージェント機能など](https://manapick.app/video/XHPTmvBn9bM/)（Copilot／33/35）
+- [【AIエージェント活用術 vol.1】今さら聞けない！AIエージェント入門編／AIエージェントと従来の生成AIとの違い／全10回シリーズ　ゴールは自分で開発できるようになる！](https://manapick.app/video/d1o0lW9p3-Q/)（自動化／31/35）
+- [【初心者必見】Googleの最新AI「Gemini 3」の進化がすごい！今より使いこなすための神機能を日本一わかりやすく解説します！【無料AI】](https://manapick.app/video/Z8EJrh5g7eU/)（Gemini／31/35）
+- [【全員必見！】Claude自動化マスターへの完全ロードマップ](https://manapick.app/video/m30p5rrNZWw/)（自動化／31/35）
+- [【プロンプト＆Gem付】Gemini 3 画像生成・バナーも図解も作れるNano Banana Pro！ #webst8](https://manapick.app/video/QFGUnRiBx7s/)（画像生成／31/35）
+- [シニア＆超初心者のための「AI入門」Gemini（ジェミニ）を使ってみよう！ - シニア＆超初心者のためのスマホ寺子屋 by スマホアドバイザーはーにゃ](https://manapick.app/video/ZOWhaUQCJBo/)（Gemini／31/35）
+- [【2026最新！】Google最強AI「NotebookLM」使い方/全機能/活用法を徹底解説！超初心者さんOK！(資料・プロンプト付き)【Gemini Notebook】](https://manapick.app/video/Wok45BQMEV8/)（Gemini／31/35）
+- [【無料で使える】GoogleのAIアプリ「Gemini ジェミニ」使い方｜初心者必見](https://manapick.app/video/31JiybBMlck/)（Gemini／31/35）
+- [【2026最新！】Google最強AI「Gemini」使い方/全機能/活用法を徹底解説！超初心者さんOK！(資料・プロンプト付き)](https://manapick.app/video/o5kXK5JvIt8/)（Gemini／31/35）
+- [【脱初心者】非エンジニアでもわかる2026年最強生成AI「Claude」を完全解説します](https://manapick.app/video/n6T4a_AKldc/)（Claude／31/35）
+- [【基礎決定版】ChatGPTもGeminiもこれで使える！コスパ最強AI Gensparkで無駄作業を全部自動化する方法と基礎的な使い方も全部教えるで！【初心者】](https://manapick.app/video/ccT5x1TDMIo/)（自動化／31/35）
+- [Claude Code 超初心者 完全入門〜インストールから初タスクまで。Claude Coworkの使い方も説明](https://manapick.app/video/cezk7NeCDm0/)（Claude／31/35）
+- [【2026年最新版】超初心者も簡単！ChatGPTの始め方・使い方をわかりやすく解説！無料版を使い倒したい人に【保存版】](https://manapick.app/video/lYOzkLEe3lI/)（ChatGPT／31/35）
+- [まだChatGPT使ってるの？Google Geminiを使って30日で英語が話せる7ステップ勉強法](https://manapick.app/video/CynusOl-YuQ/)（Gemini／30/35）
+- [【超入門】新しくなったChatGPTの使い方｜Chat・Work・Codexの違いと仕事で使える基本を初心者向けに徹底解説](https://manapick.app/video/CPO8YdunVFc/)（ChatGPT／32/35）
+- [ChatGPTやClaude Codeと何が違う？非エンジニアでも使える「Cowork」の実践的な使い方を解説してみた](https://manapick.app/video/4RkObjgOpYI/)（Claude／30/35）
+- [【初心者向け】Geminiアプリ使い方解説！【iPhone / iPad / ジェミニ / Gemini Live】](https://manapick.app/video/6dtfq6v049g/)（Gemini／30/35）
+- [【MicrosoftのAI革命】企業で最も使われているCopilotのすごい使い方10選【プロンプト例文も解説！】【ChatGPT】](https://manapick.app/video/X5r-bif6ilY/)（Copilot／30/35）
+- [【無料で使える神ツール!!】Google AI Studioの始め方から活用事例まで初心者向けに簡単解説！AIチャットならこれ一択！](https://manapick.app/video/FoU5fzseT7M/)（画像生成／30/35）
+- [【Claude Codeインストール設定】Claudeとは？始め方・使い方を初心者向けに徹底解説 #webst8](https://manapick.app/video/e_uClIWChtw/)（Claude／30/35）
+- [【ChatGPT超えの成長】Google Gemini完全ガイド、2025年12月最新版！ この動画1本で使い方＆全機能を網羅！](https://manapick.app/video/T5ry8nlFAkg/)（Gemini／30/35）
+- [シニア＆超初心者のための「AI入門」Gemini（ジェミニ）で文章を作ってみよう - シニア＆超初心者のためのスマホ寺子屋 by スマホアドバイザーはーにゃ](https://manapick.app/video/p5vDDRT2wBY/)（Gemini／30/35）
+- [【超初心者向け】Geminiの始め方・使い方 〜Googleが作ったAI（人工知能）を体験〜▶︎スマホのトリセツ Android 第35回](https://manapick.app/video/PY4ipuISyAc/)（Gemini／30/35）
+- [【25分で完全解説】Claude Coworkで AI を「自分専用」にする方法。](https://manapick.app/video/t8qGGN6wYH8/)（Claude／30/35）
+- [【2025年最新】Geminiの使い方をゼロから初心者向けに解説！](https://manapick.app/video/l_CwyLbEo_c/)（Gemini／30/35）
+- [【最新20分で安心&最強に使い始められる】一番カンタンなClaude始め方・使い方 ・初期設定 ー 非エンジニア向け完全セットアップガイド🔰](https://manapick.app/video/_pI8iGXvyRI/)（Claude／30/35）
+- [【ChatGPTはもう古い】知らないと乗り遅れる。Googleの最新AIが異次元クラス！ChatGPTを超えた「Gemini 3.0 Pro」と「Nano Banana Pro 」が凄すぎる](https://manapick.app/video/Obpxflp5SFM/)（ChatGPT／29/35）
+- [【知らないと損】Google AI Studioの使い方！無料でGeminiの全パワーを解放する最強の方法](https://manapick.app/video/663b3qdIp-o/)（画像生成／32/35）
+- [【Copilot活用術 Vol.2】徹底解説Copilot in Word/Excel/PowerPointのビジネス活用法／ポイントはツールの使い分け＆組み合わせ／すぐに使えるプロンプトの実用例](https://manapick.app/video/heAUeY2fy-s/)（Copilot／29/35）
+- [【実演あり】CopilotだけできるAI仕事術５選！AI活用して生産性が爆上がりする具体的なプロンプトや神活用も解説します!【業務効率化・中小企業】](https://manapick.app/video/hV4Yu6RiDmQ/)（Copilot／29/35）
+- [【脱初心者】ChatGPTやGeminiのプロンプト（指示出し）のコツ！７つの最適解](https://manapick.app/video/qcui5UQV45U/)（プロンプト／29/35）
+- [完全自動で2000再生！秒で量産！ショート動画システム大公開！](https://manapick.app/video/03s0CUtBtjY/)（自動化／29/35）
+- [【Copilot TV】Copilot Chat - 実務テク 3 選　ユースフル x マイクロソフト コラボ企画](https://manapick.app/video/IK4cfGVowKI/)（Copilot／29/35）
+- [PixelスマホのGeminiを使って声だけでできるスマホ操作の使い方まとめ！Geminiがスマホのお手伝いさんになる](https://manapick.app/video/CUWI_-1NumU/)（Gemini／29/35）
+- [【Google Gemini Live】「音声通訳機能」たったワンタップの簡単操作ガイド](https://manapick.app/video/HuyOO_oxoic/)（Gemini／28/35）
+- [【2026年版】進化が止まらないCopilotの最新活用テクニック総まとめ！](https://manapick.app/video/l9rtp8i3Flw/)（Copilot／31/35）
+- [ChatGPT画像生成 完全ガイド！使い方から応用まですべて解説します](https://manapick.app/video/lcsyDhU_ETI/)（画像生成／31/35）
+- [【完全版】Microsoft Copilotの活用方法完全ガイド](https://manapick.app/video/8ZtKgSNDYw8/)（Copilot／28/35）
+- [ジェミニの始め方｜Googleの無料AIをスマホアプリで使ってみよう【初心者向け】](https://manapick.app/video/xGJ8NuoAejA/)（Gemini／28/35）
+- [Copilotの使い方｜初心者向けに基本操作と活用法10選を解説](https://manapick.app/video/v7OaEaPcGtc/)（Copilot／32/35）
+- [【2026年完全版】SunoAIの使い方と初心者でも思い通りの音楽が作れる活用事例15選を完全解説します](https://manapick.app/video/RnkdHXTD8Ds/)（Suno／28/35）
+- [【ついに解禁!】日本語版Apple Intelligenceの「超•便利」な使い方完全ガイド!【iOS18 4】](https://manapick.app/video/ukPGVIo3yGE/)（Siri AI／30/35）
+- [【初心者向け】Google翻訳の使い方を基礎から解説！外国語を簡単に翻訳できます！【海外旅行でも便利】](https://manapick.app/video/9SZhb4_cMCA/)（Google翻訳／28/35）
+- [【新・完全版】画像生成AI「Midjourney」の始め方・使い方を徹底解説！](https://manapick.app/video/38pRtUOybr8/)（Midjourney／31/35）
+- [【神ツール】GitHub Copilot 使い方入門！VSCodeで始めるAIコーディング革命](https://manapick.app/video/wzaDTDKZTt8/)（GitHub Copilot／30/35）
+- [Perplexity徹底解説｜できること・基本的な使い方・料金プランを1から解説](https://manapick.app/video/f_sr2DoGCCE/)（Perplexity／31/35）
+- [【2026年最新版】Google映像制作AI「Flow」の最新活用法15選を初心者にもわかりやすく完全解説【NanoBananaPro×Veo3.1】](https://manapick.app/video/LHikWuwD-t8/)（Google Veo／29/35）
+- [【2023年最新版】無料音声合成ソフト「VOICEVOX」を完全解説【基礎知識～使い方】](https://manapick.app/video/jPWmr58ltWI/)（VOICEVOX／31/35）
+- [ComfyUIフルコース｜ゼロから学ぶ約5時間の総集編（英語動画）](https://manapick.app/video/HkoRkNLWQzY/)（Stable Diffusion／31/35）
+- [OpenAI「Codex」完全ガイド【この動画1本ですべて理解できる】スキル作成・便利機能・AI自動化などの使い方を解説【初心者OK】](https://manapick.app/video/ESGl8Juwytc/)（OpenAI Codex／29/35）
+- [【無料で商用利用可】動画編集ソフトVREWの使い方を初心者向けに完全解説](https://manapick.app/video/8RJhUyKWP-A/)（Vrew／31/35）
+- [話題のAI資料作成ツール「Gamma」の使い方を登録からスライド完成まで手順に沿って解説！](https://manapick.app/video/z8BBXR43cvY/)（Gamma／32/35）
+- [DeepSeek V4.1 Flashの使い方｜1017版の料金・ベンチマークと3Dゲームの実力](https://manapick.app/video/HtccoMfBp2c/)（DeepSeek／30/35）
+- [【完全版】初心者OK！Bolt.newで1からフルスタックWebアプリケーション開発するためのBolt.new完全ガイド入門](https://manapick.app/video/FwDnhTSNuQA/)（Bolt.new／30/35）
+- [【完全無料】イーロン・マスクのAI「Grok」を徹底解説！Web版とアプリ版の違いも紹介](https://manapick.app/video/5yU8KEoowBU/)（Grok／30/35）
+- [【Gemma 4完全ガイド】スマホ・パソコンにワンクリックで導入して無料で使える！ Googleの超高性能なオープンAIモデルを徹底解説！](https://manapick.app/video/Ll43s_xTJH8/)（Gemma／30/35）
+- [商用利用にオススメ！Adobe Fireflyの使い方・初心者入門講座。（AI画像生成・AI動画生成）](https://manapick.app/video/x2xT57-n5UI/)（Adobe Firefly／31/35）
+- [【2026年最新】AIエージェント『Manus』の使い方を徹底解説！ブラウザの自動操作からアプリ開発まで](https://manapick.app/video/6j4m5D-hJ7k/)（Manus／29/35）
+- [【音声生成AIはこれ一択】初心者でも使いこなせる「ElevenLabs」全て解説します。](https://manapick.app/video/YyRv_uu8hh0/)（ElevenLabs／29/35）
+- [【話題】無料でオフラインAIが使える!!ローカルLLMを動かすollamaインストール方法【簡単解説】](https://manapick.app/video/ujQrgXxVrmE/)（Ollama／28/35）
+- [【最新】初心者向け! Figmaの基本とAIなど便利な使い方を完全解説 / UIデザイン・Webデザインに最適なデザインツール](https://manapick.app/video/akd5pyd4TnU/)（Figma(Figma AI)／31/35）
+- [【プロ級になれる！？】Runway Gen-4.5の最新活用法10選を完全解説します【他にない神機能は●●】](https://manapick.app/video/2-UybgJHbyw/)（Runway／32/35）
+- [初心者向けClineの使い方と無料で使う方法を解説！VSCode拡張で生成AIコーディング入門](https://manapick.app/video/AywVuYjkz6Q/)（Cline／31/35）
+- [【ゆる解説】話題のAIエージェント「OpenClaw」とは？／AIが自律的に行動／開発者がOpenAIに参加／情報流出の危険性も](https://manapick.app/video/1_gmmFLP-w4/)（OpenClaw／29/35）
+- [【Hailuo AI完全ガイド】映画レベルの動画を作れるAI「Hailuo 2.3」＆日本語CM動画を自動で作れるAIエージェント「Hailuo Agent」！](https://manapick.app/video/TW21cCPs1T0/)（Hailuo AI／32/35）
+- [【超便利】GoogleのAIモードがついに日本上陸！Chat GPTやPerplexityなど他AIと比較してどう？使い方・機能・性能など徹底解説します](https://manapick.app/video/xX6iEgeUie8/)（Google AI Mode／29/35）
+- [無料でも使える多機能・高品質動画生成AIツール「PixVerse(V4)」の概要と使い方を徹底解説！](https://manapick.app/video/Po8fdb8Z5xI/)（PixVerse／29/35）
+- [【過去一の衝撃】KlingAI3.0が動画制作の常識を破壊しました。使い方と新機能10選を徹底解説します。（動画3.0/Omni3.0/画像3.0）](https://manapick.app/video/SFLLwpTxD_Q/)（Kling AI／29/35）
+- [HeyGenのアバター機能すごいけど料金が…正直に全部話します](https://manapick.app/video/QeL6Q7GVlLY/)（HeyGen／31/35）
+- [【AI完全自動化】Replit Agentを使ったプログラミング方法を徹底解説【初心者OK】](https://manapick.app/video/AZkVzqPPFaE/)（Replit Agent／29/35）
+- [今日からはじめる Claude デスクトップ完全解説。Cowork統合後の必須設定と、AIを「自分専用」に育てる方法。](https://manapick.app/video/zh4OQqQOJzw/)（Claude／31/35）
+- [【2026年最新】Geminiで音声文字起こし解説！【ジェミニ使い方】](https://manapick.app/video/R7aUcsqDjsA/)（Gemini／28/35）
+- [【25分で完全解説】ChatGPTスキルは、AIに渡す「仕事のマニュアル」。作り方から実例8つまで。](https://manapick.app/video/DcSHyHYA69w/)（ChatGPT／31/35）
+- [【最新版】Gemini 使い方完全解説！基本から応用までこれ１本で網羅](https://manapick.app/video/VmTGSZa8BSM/)（Gemini／32/35）
+- [Claude Codeの仕組みをやさしく解説する動画](https://manapick.app/video/qfDYg8q_D_Y/)（Claude／29/35）
+- [【エクセル】日本語で指示するだけ！CopilotでExcelを自動操作する方法を完全解説（超わかりやすいエクセルEXCEL講座）](https://manapick.app/video/bc7aLyuPwMs/)（Copilot／29/35）
+- [【初心者OK🔰】ChatGPT「Codex」使い方入門完全ガイド‼️Tips/活用法まで分かりやすく解説！](https://manapick.app/video/9Tyg5HN27qw/)（OpenAI Codex／30/35）
+- [Notionとは何か？何がすごいのか？Notionの特徴と基本機能を1時間で徹底解説](https://manapick.app/video/Qk3GX6U-a0E/)（Notion AI／31/35）
+- [Runway Gen-3の使い方、完全ガイド！テキストから動画、イラストから動画、動画から動画、それぞれ解説します。プロンプトやキーワードも配布中。](https://manapick.app/video/66lepdjDHFA/)（Runway／28/35）
+- [VSCodeのGitHub Copilotをしっかり使いこなそう！](https://manapick.app/video/ASQt2cb-6Oc/)（GitHub Copilot／31/35）
+- [【2026年最新版】Suno V6の使い方を完全解説！登録から初めての1曲まで｜シンプルモード・カバー・Max Mode・最新機能を徹底攻略](https://manapick.app/video/cspy2bM1_BE/)（Suno／33/35）
+- [【無料で使える！】Veo3徹底解説！Google最新動画AI｜使い方・Flow・プロンプト例｜メリット・デメリット](https://manapick.app/video/EvB5np7BlJo/)（Google Veo／32/35）
+- [Excelとも神連携！本当に使えるCopilot活用法10選](https://manapick.app/video/NmSUp4Gezc8/)（Copilot／30/35）
+- [【これ最強！】遂に資料生成AI「Gamma」が驚愕レベルになったので使い方・活用法を徹底解説！](https://manapick.app/video/QEPjooQWRyw/)（Gamma／29/35）
+- [【遂にキタ！】素人でも自然言語でアプリ生成AI「bolt.new」が驚愕レベルなので徹底解説](https://manapick.app/video/amVbrnqh69A/)（Bolt.new／29/35）
+- [動画生成で失敗しない音声AIの選び方…最新ツールを徹底比較！](https://manapick.app/video/EdSf1gTkT9k/)（VOICEVOX／31/35）
+- [日本一わかりやすいLoRA学習！sd-scripts導入から学習実行まで解説！東北ずん子LoRAを作ってみよう！【Stable Diffusion】](https://manapick.app/video/N1tXVR9lplM/)（Stable Diffusion／31/35）
+- [【Codex完全ガイド】画像生成も音声入力もできる万能AIアプリの使い方を解説](https://manapick.app/video/uWg7ILnmGC8/)（OpenAI Codex／32/35）
+- [ComfyUIでControlNet入門｜SDXLとFluxのUnionモデルを使うワークフロー（英語動画）](https://manapick.app/video/k1DFCqWg3fU/)（Stable Diffusion／29/35）
+- [【Siri AI完全ガイド】新しいSiriが凄すぎる。初期設定から便利な使い方5選＋1を徹底解説](https://manapick.app/video/-WEylVZ2xVQ/)（Siri AI／33/35）
+- [【決定版】プロはみんなやってる！プロンプト初心者から中級者・上級者になるための必須テクニック8選｜ChatGPT・Gemini・Claude](https://manapick.app/video/SN2ilrxQ-N4/)（ChatGPT／29/35）
+- [誰でも使えるようにDeepLを完全解説します！](https://manapick.app/video/_52_OC7Z9wQ/)（DeepL／28/35）
+- [超初心者OK！ChatGPTの使い方・基礎をわかりやすく徹底解説(P100超資料付き)](https://manapick.app/video/KUNQa-MihNo/)（ChatGPT／31/35）
+- [ComfyUI導入に挫折したあなたへ！超初心者向けComfyUI導入方法](https://manapick.app/video/-ErJ0U9PCxw/)（Stable Diffusion／29/35）
+- [【2026年最新】Google翻訳アプリが超進化！会話をリアルタイム通訳できる！【Google翻訳使い方 / グーグル翻訳使い方会話】](https://manapick.app/video/BBepTpzEDYw/)（Google翻訳／29/35）
+- [【無料】「3秒で声をコピーできるAI」が完全に一線超えた / 技術解説【Qwen3-TTS】](https://manapick.app/video/KK6X09YLd8Q/)（Qwen／32/35）
+- [超初心者向けComfyUI入門！インストール後に覚えたい基本まとめ【2026年版】操作方法からエラー対応までこれ一本！](https://manapick.app/video/32GTMtYRgvI/)（ComfyUI／29/35）
+- [Claude Codeを日常業務で使いこなす！CLAUDE.mdの設定や最適なフォルダ設計を解説してみた](https://manapick.app/video/BORAq995Ye4/)（Claude／30/35）
+- [Claude Codeの開発効率を3倍に引き上げる7つの上級者向けTips](https://manapick.app/video/4AMjoQsOLOg/)（Claude／29/35）
+- [Claude Code開発を爆速化する厳選MCP 17選GitHub・Figma・AWSを自然言語で操作](https://manapick.app/video/P7jvV9ZQT6w/)（Claude／30/35）
+- [【大注目】AI搭載の次世代ブラウザ！あのPerplexityが作ったブラウザ『Comet』がヤバすぎた。おすすめ機能・使い方・活用方法まで徹底解説します！](https://manapick.app/video/LCQoxxefeUg/)（Perplexity／32/35）
+- [【2026年最新】今から始めるSunoAiの使い方 完全攻略ガイド](https://manapick.app/video/7fhhk2Dawoc/)（Suno／32/35）
+- [Claude時代に"非エンジニアが知るべき"最強データ基盤Supabase完全入門～登録から実践まで完全解説](https://manapick.app/video/f2QupJ2XFbc/)（Supabase／32/35）
+- [【初心者向け】Notion AIとは？5つの機能の使い方と料金、活用事例を解説【2026年最新】](https://manapick.app/video/4oNv3OW_Q9s/)（Notion AI／29/35）
+- [公式アンバサダーが本気で作ったNotion入門｜この1本で全てわかる](https://manapick.app/video/4rpNZ1qbZco/)（Notion AI／33/35）
+- [動画生成AIの最適解が判明しました！初心者からプロまで使える最強ツール構成を完全解説](https://manapick.app/video/RNJSErtgXm8/)（Kling AI／31/35）
+- [ローカルLLM三強比較！Gemma 4・Qwen3.6・GLM-5.1をX・Reddit評判と性能データで徹底解説](https://manapick.app/video/DHSMawXCkpY/)（Qwen／31/35）
+- [MidjourneyがV7にアップデート！使い方から新機能まで完全解説します！日本語音声入力も可能に。](https://manapick.app/video/wFHlG7wcRUQ/)（Midjourney／28/35）
+- [【性能ランキング世界1位】xAIの動画生成AI「Grok Imagine」徹底解説！ Sora/Veo級の映像を無料で作る方法！](https://manapick.app/video/0cYPwxg8le8/)（Grok／29/35）
+- [【2026年最新版】AIアバターの作り方とジャンル別活用術7選を完全解説します【DomoAI vs Heygen vs KlingAI】](https://manapick.app/video/zDV9yXyYvlo/)（HeyGen／28/35）
+- [【完全版】初心者でもできるAIアニメ作りの最適解と最新活用法を徹底解説【Domo AI×Kling 徹底比較】](https://manapick.app/video/dnowmijRY_8/)（Kling AI／28/35）
+- [無料でも使える動画生成AI「Veo 3.1」の完全ガイド!  ～Veo 3.1の使い方から作れる動画まで徹底解説、Google公式のAI映像制作ツール「Flow」の新機能も～](https://manapick.app/video/EMhYorxAjso/)（Google Veo／28/35）
+- [動画生成AIのおすすめ7選を活用別に完全解説します](https://manapick.app/video/4F23lk0mwLo/)（Runway／29/35）
+- [仕事で使えるManus活用事例15選｜アプリ開発・ブラウザー操作・業務の自動化まで](https://manapick.app/video/XjF4DQhrVRw/)（Manus／30/35）
+- [AGI完成!? 海外で激バズり中の「OpenClaw」とは？24時間稼働のAIエージェントを初心者向けに活用事例/インストール方法/安全性を徹底解説。](https://manapick.app/video/5qjpsgDTpYk/)（OpenClaw／28/35）
+- [イレブンラボ（Elevenlabs）の使い方解説！「AI声優」を使いこなせ！](https://manapick.app/video/jzXZb9kMYqM/)（ElevenLabs／32/35）
+- [Gammaの使い方解説！](https://manapick.app/video/blUeLIwAMBo/)（Gamma／29/35）
+- [【2026年最新】初めてのCursor入門！基本操作からAI機能の使い倒し方まで1から徹底解説](https://manapick.app/video/7qmeaLiZGfo/)（Cursor／32/35）
+- [なにコレ超便利！AI自動文字起こしアプリ『Notta』：録音/Web会議/ファイルから・iPhone/iPad/Macなど全部で使えるぞ](https://manapick.app/video/lqWUoRust0s/)（Notta／28/35）
+- [【2025年度最新】最も簡単な動画編集ソフト「Vrew」の使い方これ1本！初心者におすすめ＋20%オフクーポンも配布中！](https://manapick.app/video/eAYckIaGJUE/)（Vrew／30/35）
+- [【Suno v6 使い方】Q&Aで徹底解決！作曲の悩み・歌詞・音質改善のすべて](https://manapick.app/video/dP1xrOvx-jQ/)（Suno／32/35）
+- [Github Copilotの最新アプデが凄すぎた！AgentHQやSlack連携、Github完結の開発が便利すぎる！](https://manapick.app/video/oMm8tdYheZ4/)（GitHub Copilot／30/35）
+- [xAIのAIチャット「Grok」の全機能徹底解説！ ～Grok 4、コンパニオン機能(Ani)、DeepSearch、音声会話機能など～](https://manapick.app/video/nFLZL7jfGCE/)（Grok／29/35）
+- [【1時間で速習】Codex完全入門！IDE版・CLI版の使い方と違いを徹底解説｜ChatGPTユーザー必見](https://manapick.app/video/H5TGzM_PCW4/)（OpenAI Codex／29/35）
+- [【超便利‼️】ChatGPT「Codex」使い方基礎講座！活用法まで分かりやすく解説！](https://manapick.app/video/YMZ6YZelTO0/)（OpenAI Codex／29/35）
+- [【2026年最新】Notion AI初心者向け解説｜料金、基礎的な使い方、AIエージェントについて解説](https://manapick.app/video/mIUDzP0h-jg/)（Notion AI／31/35）
+- [日本一わかりやすいStableDiffusion WebUI AUTOMATIC1111(ローカル版)のインストール方法と基本的な使い方](https://manapick.app/video/8QIJMGW_-LM/)（Stable Diffusion／30/35）
+- [AIイラストのプロンプトの仕組みと構文をわかりやすく解説（Stable Diffusion）](https://manapick.app/video/mLXa1vY04Hg/)（Stable Diffusion／29/35）
+- [Kling AIの使い方を完全解説！プロンプトのコツ＆チュートリアルあり](https://manapick.app/video/MU8HFoxyQ6g/)（Kling AI／30/35）
+- [GoogleのオープンAIモデル「Gemma 4」が凄すぎるので徹底解説します](https://manapick.app/video/KJPmqpCwmZk/)（Gemma／29/35）
+- [無料で機密保持も完璧。オフラインで動くGoogle最新AI『Gemma 4』をビジネスで使う最強のメリット＆カンタンな導入方法を解説！](https://manapick.app/video/iVefoFsilsQ/)（Gemma／33/35）
+- [初心者でもわかる編集機能の使い方講座｜拡張・修正・合成まで徹底解説！レイヤーの概念もわかりやすく解説してます](https://manapick.app/video/BHgJH2Junxw/)（Midjourney／31/35）
+- [【2026年最新】初心者向けMidjourneyの使い方！Web版の見方と使い方、プロンプトの基礎から応用まで分かるパーフェクトガイド！](https://manapick.app/video/7E27R3rTKX4/)（Midjourney／32/35）
+- [Google翻訳の超進化で同時通訳に対応！もう英語学習不要](https://manapick.app/video/0aBk0R3SlYQ/)（Google翻訳／32/35）
+- [gpt-ossをLM Studioで動かしてみよう！〜初心者向け〜 Python SDKで動かす方法も解説！](https://manapick.app/video/cm140jJiwwc/)（LM Studio／30/35）
+- [【アレにも対応?!】iOS27ベータ版を実機で先行レビュー！Siri AIだけじゃない新機能が多すぎる15選+3!旧機種アップデも意味あり!](https://manapick.app/video/lwpzgpkXGCw/)（Siri AI／32/35）
+- [【確かに凄い】『Qwen3.6 27B』がClaude Opus 4.5並みと話題？！ローカルでも動かして解説](https://manapick.app/video/YxMue4MEyaA/)（Qwen／31/35）
+- [無料のローカル生成AIをOllamaで始める方法](https://manapick.app/video/G1MDYlbY-Ak/)（Ollama／32/35）
+- [【AI動画生成の最前線⁉︎】Runway Gen-4.5の天才的な活用術20選を完全解説します【アップデートがヤバイ】](https://manapick.app/video/8ne9BHSochA/)（Runway／28/35）
+- [GitHub Copilotアプリ入門｜公式ツアーで分かるエージェント型の使い方（英語動画）](https://manapick.app/video/LsA4vIX_3UY/)（GitHub Copilot／31/35）
+- [【注意点あり】Perplexityが作ったAIブラウザが、期待を超えた凄さなので「何ができるか」解説させて](https://manapick.app/video/R0jDcdFm8Fg/)（Perplexity／29/35）
+- [【AIを社員に】Claude Code Agent Teamsで1人起業する方法を解説します【Claude Opus 4.6】](https://manapick.app/video/6u-euXGNl-o/)（Claude／29/35）
+- [【2026年最新】最も簡単な動画編集ソフト「Vrew」の使い方これ1本！基本操作からAIテキスト生成までマスターしよう！](https://manapick.app/video/NAZOfwvx5kA/)（Vrew／32/35）
+- [効率爆上がり！会話の記録&文字起こしはAIで簡単！初心者も使えるNotta Memoの使い方🔰AI ボイスレコーダー](https://manapick.app/video/Q8KF_UtYap8/)（Notta／29/35）
+- [自然言語で動画が編集できる！Kling O1の活用事例20個を徹底解説。（モーションコントロール）](https://manapick.app/video/vIA0Ey8RzSA/)（Kling AI／30/35）
+- [【保存版】サクッとAIでアプリを作る『バイブコーディング』の教科書。素人でも誰でも高度なAIアプリが作れる。おすすめのAIツールと実際の作り方の実演付き。](https://manapick.app/video/1G-efr1uUM0/)（Google AI Studio／28/35）
+- [日本語がめちゃくちゃ流暢な音声AI「ElevenLabs」完全ガイド](https://manapick.app/video/aW7HKndRhyI/)（ElevenLabs／31/35）
+- [16GB MacでローカルLLM 3モデルを実測｜仕事に使えた範囲と限界](https://manapick.app/video/XmuNQ8mOnrw/)（Ollama／30/35）
+- [ChatGPTだけではもう足りない。Claude Sonnet 5で仕事が変わる 35分で完全攻略](https://manapick.app/video/YDjfUCgG8A4/)（Claude／31/35）
+- [【ジャンルも全て解説】非エンジニアがAIコーディング始めるならどれ？オススメツールを教えます](https://manapick.app/video/IDE0mfO9nzc/)（Lovable／28/35）
+- [【無料】リアルすぎてドン引き…！日本人のAI音声ツール8選を徹底比較してみました！](https://manapick.app/video/V61uT165m_o/)（VOICEVOX／29/35）
+- [Sunoの使い方、完全ガイド2026！ 始め方から使い方まで全て解説します。Sunoで使用できるプロンプトも配布中。](https://manapick.app/video/FIT36wCElC8/)（Suno／31/35）
+- [中国AI【DeepSeek】の謎に迫る! "なぜ世界が慌てるのか？"一日で92兆円が飛んだ理由は？中国の狙いとは？](https://manapick.app/video/eI50iOE5XMo/)（DeepSeek／29/35）
+- [【革命】AIエージェント「Manus」の使い方を徹底解説！【誰でもアプリが作れる】](https://manapick.app/video/8Jqm1_R33Z4/)（Manus／28/35）
+- [DeepSeekをローカル上で安全に使う方法：Ollama（オラマ）を使用。日本語ファインチューニング版も試してみよう](https://manapick.app/video/Zpv3CyLGehM/)（DeepSeek／30/35）
+- [AI文字起こしツールNottaの機能と活用法｜議事録作成を効率化](https://manapick.app/video/fVSXBbH4x0A/)（Notta／28/35）
+- [最強のバイブコーディングツール「Replit」入門！自分専用AIツールを爆速開発する方法](https://manapick.app/video/tvC_OHujAYc/)（Replit Agent／30/35）
+- [AIアバターはどれがおすすめ？「DomoAI・HeyGen・Kling」その他6つのツールの無料枠・料金・性能を徹底比較しました。](https://manapick.app/video/bO9GCpmoJkc/)（HeyGen／29/35）
+- [コンテンツ量産！？｜AIアバターでSNS動画を量産する最新手法](https://manapick.app/video/cHcGvEmRq64/)（HeyGen／28/35）
+- [初めてでも大丈夫！ComfyUIの基本的な使い方](https://manapick.app/video/JTDmwWsoaMw/)（ComfyUI／32/35）
+- [Cursor完全入門｜初心者や非エンジニアでも分かる！Cursor使い方ガイド](https://manapick.app/video/epTwqBnA4M4/)（Cursor／33/35）
+- [バイブコーディング超入門【合併版】｜AIでアプリ開発？Cursorの使い方から実践まで全10回を徹底解説](https://manapick.app/video/39NmkDQSk7c/)（Cursor／32/35）
+- [【Figma AI徹底解説】Webデザインのプロが教える時短＆高品質デザインのコツ【最新ワイヤーフレーム術】](https://manapick.app/video/R-QHxQYIL4k/)（Figma(Figma AI)／29/35）
+- [無料の神ツール「Google AI Studio」徹底解説【この動画1本で理解できる】Gemini 2.5 Proの活用方法やBuild Apps機能など](https://manapick.app/video/J4NhtqReyl8/)（Google AI Studio／29/35）
+- [無料で使える自分だけのAI！？導入方法・使い方解説【ローカルLLM】](https://manapick.app/video/xCIeZswufy4/)（LM Studio／32/35）
+- [【2026年】Midjourney完全ガイド！始め方から使い方まですべて解説します！](https://manapick.app/video/n2FndBpH3rQ/)（Midjourney／31/35）
+- [Zapier AI入門｜無料版の自動化とAIプレビューを実演](https://manapick.app/video/4v4GPvb8ax8/)（Zapier／31/35）
+- [【2026最新】Adobe Fireflyの始め方【画像・動画生成AI】](https://manapick.app/video/y95COIGReo4/)（Adobe Firefly／29/35）
+- [Napkin AIで“文章を貼るだけ”で図解を自動生成【プロンプト不要のインフォグラフィック】](https://manapick.app/video/KuBsc0ZnRkc/)（画像生成／28/35）
+- [【今更聞けない】ChatGPTの使い方と活用術５選‼️必須の設定や注意点も！](https://manapick.app/video/JhmZ50MuVWs/)（ChatGPT／29/35）
+- [【Adobe】2026年最新生成クレジット徹底解説【Firefly/Photoshop/Illustratorなど生成AI利用に必須】](https://manapick.app/video/0lNPSC50xLU/)（Adobe Firefly／30/35）
+- [【翻訳アプリ】DeepLの効果的な使い方〜Google翻訳よりすごい！英語上達・ビジネス・英会話に役立つ活用法をご紹介＆デモ解説](https://manapick.app/video/G1JzV95abC4/)（DeepL／26/35）
+- [【知らなきゃ損】ZapierのMCPサーバーが公開されたので試した結果、マジで良かったので導入解説します！これは今後より活用されそうです](https://manapick.app/video/ZDMYP91TxWw/)（Zapier／28/35）
+- [【Supabase入門】Todoアプリを作りながらSupabaseをNext.jsとTypescriptで学んでみよう](https://manapick.app/video/CZlZgRo0bZ4/)（Supabase／28/35）
+- [タスク自動化ツールZapierの使い方～初心者でも「タスク自動化」を簡単に実現！](https://manapick.app/video/aJtrwyfJSTo/)（Zapier／30/35）
+- [【保存版】NotebookLMの基本の使い方3選＆ChatGPTとの違いを実演解説](https://manapick.app/video/teOG3B-bRQE/)（Gemini／31/35）
+- [【2024最新】30分マスター講座 Figmaの基本と便利な使い方！ | WEBデザインツール](https://manapick.app/video/xZMR-ZNY08c/)（Figma(Figma AI)／31/35）
+### プログラミング・IT
+- [【最新版】Python超入門講座（合併版）｜Pythonの超基本的な部分をたった1時間で学べます【プログラミング初心者向け入門講座】](https://manapick.app/video/HCZNs3AyFM8/)（Python／28/35）
+- [【2026年最新】宇宙一簡単なPython入門講座！インストール〜全基礎文法【Windows/Mac対応】](https://manapick.app/video/iqNBNzlO_-4/)（Python／28/35）
+- [【総集編】Python入門講座｜Pythonの基礎を3時間でしっかり学べます！高校生・プログラミング初心者向け](https://manapick.app/video/hv0w4ZCT-uQ/)（Python／28/35）
+- [【Python入門】8分で挫折知らず！プログラミングの基礎を完全攻略](https://manapick.app/video/-LY25_7ZFpg/)（Python／30/35）
+- [13分でわかる！Python入門｜環境構築～プログラム実行まで](https://manapick.app/video/bc9lLCbi0Po/)（Python／30/35）
+- [【Python入門】プログラミングの基本を2時間半で学ぶ！〜初心者用チュートリアル〜 Python速習](https://manapick.app/video/tCMl1AWfhQQ/)（Python／29/35）
+- [【永久保存版】Python入門完全攻略](https://manapick.app/video/W1cnEb8LwVU/)（Python／29/35）
+- [【PythonでWebアプリ作成】Flask入門 ！この動画１本でWebアプリが作れちゃう！ 〜 Pythonプログラミング初心者用 〜](https://manapick.app/video/EQIAzH0HvzQ/)（Web開発／29/35）
+- [PythonでWebアプリ開発のロードマップ｜Webアプリ開発できること40アイデア、学習の順番やフレームワークなども紹介](https://manapick.app/video/wROQIvFAFRI/)（Web開発／28/35）
+- [【初心者でもわかる！】Gitの使い方講座](https://manapick.app/video/cyOTQzI2AFU/)（Git／32/35）
+- [【永久保存版】宇宙一簡単なJavaScript入門講座！プログラミング初心者でもこれ1本でOK](https://manapick.app/video/ZE484EEuQ8k/)（JavaScript／31/35）
+- [【Git入門講座 合併版】この動画1本でGitとGitHubの基礎をゼロからマスター！【初心者向け】](https://manapick.app/video/WHwuNP4kalU/)（Git／30/35）
+- [【わかりやすい！Git操作】初心者向けのGitの基本 〜 30分で入門！](https://manapick.app/video/6SLMB7BPG9E/)（Git／30/35）
+- [【GitHub入門】初心者向け！GitHubでチーム開発するための基本操作を解説！](https://manapick.app/video/Dz95iUNt-fg/)（Git／30/35）
+- [【AI活用に大活躍】非エンジニアのためのGit+GitHub入門【コマンド暗記不要です/GitHub Desktop】](https://manapick.app/video/Uml3jEPWIKo/)（Git／30/35）
+- [【最強のプログラミング勉強法×技術キャッチアップ方法】メガベンチャー、外資ITで働く現役エンジニアが今初心者に戻るならこう勉強する。](https://manapick.app/video/XyZhUfxXozM/)（インフラ／30/35）
+- [非エンジニアもそろそろ向き合う必要あり！GithubがなぜAIエージェント時代に必須のスキルなのか？基本的な考え方や使い方を徹底解説](https://manapick.app/video/EZINHGqu2Cw/)（Git／30/35）
+- [Webアプリが動く仕組みや開発できる言語の違いを初心者向けに解説【JavaWeb入門講座1】Webアプリケーションとは](https://manapick.app/video/IcTHcOYsrwo/)（Web開発／30/35）
+- [Python学習ロードマップを40分で徹底解説｜作りたいもの別のおすすめ学習方法、学習時間を初心者向けに解説](https://manapick.app/video/olqOGLymDbw/)（Python／30/35）
+- [【超入門】初心者向けJavaScript解説！これから学習を始める方必見【Webデザイン・プログラミング】](https://manapick.app/video/acSw8M7jQ2o/)（JavaScript／29/35）
+- [【永久保存版】世界一簡単なReact入門講座｜JavaScript初心者は必見！クイズアプリを作って学ぼう](https://manapick.app/video/TgU-FT2WdS4/)（JavaScript／29/35）
+- [【プログラミング入門】SQLの基本を解説！データベース操作の学ぼう！〜VTuberと学習〜【初心者向け】](https://manapick.app/video/WSYFuq6jbzo/)（SQL／29/35）
+- [【初心者向け】JavaScriptで簡単なタイピングゲームを作ってみよう！基礎文法が実践的に学べる入門講座【プログラミング】](https://manapick.app/video/nE_ZIGhTlrQ/)（JavaScript／29/35）
+- [【2026年最新】Git+GitHubの使い方入門講座｜初心者向けにAI活用法も！｜Windows / Mac対応](https://manapick.app/video/kxba5sd-oWc/)（Git／29/35）
+- [【必須】GitHub入門ガイド｜Claude Code・Antigravity連携まで解説](https://manapick.app/video/Q_l_mkQJrB8/)（Git／29/35）
+- [Git/GitHub入門を一気に学べる高速解説30分！基本的な使い方と覚えるべきコマンド](https://manapick.app/video/Dqgyc_S3L0s/)（Git／29/35）
+- [【ネットワークエンジニア入門編】ワイヤーシャークの基礎はこれでバッチリ！](https://manapick.app/video/r7vDMdyU1lU/)（インフラ／29/35）
+- [【データベース入門】SQLServer【基礎編】　ざっくりわかるノウハウ講座](https://manapick.app/video/FsAmhz8NqFw/)（SQL／29/35）
+- [【データベース入門】Oracle【基礎編】　ざっくりわかるノウハウ講座](https://manapick.app/video/jM44gDLpjPw/)（SQL／29/35）
+- [個人開発のためのGit入門〜最短距離で学ぶソースコード管理の使い方〜](https://manapick.app/video/Zpw-XFydjUc/)（Git／29/35）
+- [【Java入門講座 総集編】超初心者歓迎！Javaの基本文法がすべてマスターできる！](https://manapick.app/video/BBKVCkdqS8g/)（Java／28/35）
+- [JavaScript入門・完全版コース／プログラミング初心者向け、コスパ最強講座](https://manapick.app/video/ig3GosWuKF0/)（JavaScript／28/35）
+- [初めてのNode.js入門！環境構築からWebサーバーを作ってみよう！](https://manapick.app/video/nSXnif14lVo/)（JavaScript／28/35）
+- [【初心者向け】JavaScriptのメソッドを使ってみよう！DOM操作の基本解説 クリックイベントの設定・クラス操作のやり方 【プログラミング入門】](https://manapick.app/video/6L7RmLIlkjs/)（JavaScript／28/35）
+- [【GitHub入門】Webアプリを作りながらGitHub開発フローを習得してみよう](https://manapick.app/video/cOTBf8bHsXo/)（Git／28/35）
+- [【超入門】初心者でも安心！JavaScript学習入門（前編）データに関する基礎知識【Webデザイン・プログラミング】](https://manapick.app/video/7wEuRdsnBs4/)（JavaScript／28/35）
+- [【JavaDB3】SQLとは何かがわかる初心者向け入門動画](https://manapick.app/video/b1PaI72vYyw/)（SQL／28/35）
+- [【完全版】これ1本でGitをマスターできる初心者チュートリアル！](https://manapick.app/video/V7WAxif7yT4/)（Git／28/35）
+- [【ネットワークエンジニア入門編】超簡単！これでLANケーブルが切れても大丈夫！気軽に冗長化してみよう](https://manapick.app/video/ZGRo6UcT5QU/)（インフラ／28/35）
+- [【仕事を自動化したい人へ】できること50例とPython学習ロードマップを丁寧に解説｜初心者向け入門動画](https://manapick.app/video/xoL2Q3zjn3k/)（Python／31/35）
+- [【初心者プログラマ必見】しっかりマスターできる「GitHubの使い方講座」](https://manapick.app/video/ZEc0PFPm7Pk/)（Git／31/35）
+- [【Cursor入門】初心者OK！AIを使ってアプリ開発する方法を全て解説します ~AI駆動開発入門~](https://manapick.app/video/rAsovLKXCXo/)（Web開発／30/35）
+- [【完全解説】Pythonでできること10選+具体例50個](https://manapick.app/video/9caZqGPIY8A/)（Web開発／30/35）
+- [【超初心者向け】はじめてのWebサービス、アプリの作り方をわかりやすく解説](https://manapick.app/video/gnl_q-4Gl2M/)（Web開発／30/35）
+- [【完全攻略】Google Colaboratoryの使い方【Pythonの環境構築は不要】](https://manapick.app/video/uT5J6PLTpMY/)（Python／29/35）
+- [【初心者向け】これでコードをなくさない！VSCodeでの初めてのGitHubアップロード（push）入門【2025年最新版】](https://manapick.app/video/GoTaEs1yyUM/)（Git／29/35）
+- [【完全版】この動画1本で機械学習実装（Python）の基礎を習得！忙しい人のための速習コース](https://manapick.app/video/okpRV08-svw/)（Python／28/35）
+- [非エンジニアでも5分で簡単にAIアプリを作る方法を徹底解説。Google AI Studioを使ったAIアプリ開発](https://manapick.app/video/_KI4E6KVcmk/)（Web開発／28/35）
+- [【たった1動画】Python初心者入門講座！Pythonとは？から分かる](https://manapick.app/video/4iQjQ8z09mo/)（Python／28/35）
+- [PythonをWindowsにインストールして実行する方法を1から丁寧に解説 【Python超入門講座1-2】](https://manapick.app/video/hMCThPJ9kaE/)（Python／28/35）
+- [【エンジニア直伝！】情報セキュリティマネジメントの勉強法をまとめてみた #資格 #it資格 #勉強](https://manapick.app/video/Z-R9Nhn1kf0/)（情報セキュリティマネジメント試験／28/35）
+- [AWSはこの順番で学びなさい！最新版の学習ロードマップを作りました！](https://manapick.app/video/bRIIf5EcDkY/)（AWS認定 ソリューションアーキテクト／29/35）
+- [【AWS認定クラウドプラクティショナー】初心者歓迎！サービス要点まとめ（前編）](https://manapick.app/video/Ahpuf2qc5g8/)（AWS認定 クラウドプラクティショナー／29/35）
+- [0から学ぶGit/GitHub！初心者でもこの動画でAI時代に必須なGit/GitHubを理解できます！](https://manapick.app/video/Zk-INRORkFo/)（Git／31/35）
+- [【Python基礎】APIからデータを取得してPandasで処理する方法](https://manapick.app/video/yWRRnYrtBns/)（Python／28/35）
+- [【2026年春最新】Claude Code(クロードコード)を使うなら知っておきたいGitHub超入門｜しくみ・導入・使い方をやさしく解説！](https://manapick.app/video/a_ETr9zrkQg/)（Git／31/35）
+- [【AWS クラウドプラクティショナー】どんな資格？取得メリット、合格の近道、頻出概念を解説！](https://manapick.app/video/aQx3804fhQg/)（インフラ／28/35）
+- [【2025年版/男性ボイス】情報セキュリティマネジメント試験 重要用語聞き流し【シラバス Ver.4.1】#情報セキュリティマネジメント試験 #voicevox #voicevox解説 #青山龍星](https://manapick.app/video/5fEKhO9OvFA/)（情報セキュリティマネジメント試験／29/35）
+- [【超初心者向け】AWSとは？現役エンジニアが鬼わかりやすく徹底解説](https://manapick.app/video/KuR-lcoqrQY/)（AWS認定 クラウドプラクティショナー／28/35）
+- [【Q&A方式】基本情報技術者、科目Bの対策法まとめました【合格者が語ります！】](https://manapick.app/video/SeLkpdUeJss/)（基本情報技術者／28/35）
+- [【2週間で合格】Python3エンジニア認定基礎試験の勉強方法【難易度&勉強時間も解説】](https://manapick.app/video/l6bUroqVrIg/)（Python3エンジニア認定基礎試験／29/35）
+- [AWS SAA（ソリューションアーキテクトアソシエイト）の勉強法！ #AWS #IT #クラウド #資格 #試験 #勉強 #エンジニア #転職 #就職](https://manapick.app/video/CDQpPPsDeIw/)（AWS認定 ソリューションアーキテクト／28/35）
+- [100本ノックで基礎力を向上させよう！プログラミング初心者向けの厳選100問を出題！](https://manapick.app/video/v5lpFzSwKbc/)（Python／30/35）
+- [Next.js App RouterでHono RPCを使って型安全なAPI開発を実現する方法](https://manapick.app/video/ukFY6uP7woo/)（Web開発／30/35）
+- [Playwright x Github Actionsで実現する「レビューしやすい」E2Eテストレポート / 西田貴之さん #stac2025](https://manapick.app/video/-ANLoKtuSqA/)（Web開発／29/35）
+- [Next.jsが本当に目指しているものとは](https://manapick.app/video/Pdv-O5SNoZY/)（Web開発／28/35）
+- [SQL完全攻略：ウィンドウ関数（順位系）](https://manapick.app/video/Wz8oIGgFNNE/)（SQL／28/35）
+- [【T2】実際に使うSQLの書き方 徹底解説](https://manapick.app/video/8S-_SypyX_Q/)（SQL／31/35）
+- [【仕事で使える！SQLのノウハウ！】うぷ主がよく書くSQLのノウハウを解説！ 周りと差を付けろ！ 一見意味のない構文...そして高速化と集計を覚えるべき便利な理由！ No.126](https://manapick.app/video/VKm6t_u3DAY/)（SQL／29/35）
+- [情報セキュリティマネジメント試験の概要・合格方法・活用方法や魅力をITコンサルタントがわかりやすく解説｜LEC東京リーガルマインド](https://manapick.app/video/3aUoko1JNLs/)（情報セキュリティマネジメント試験／29/35）
+- [Python3エンジニア認定基礎試験 1章 食欲をそそってみようか](https://manapick.app/video/1Q4u3-7cBqc/)（Python3エンジニア認定基礎試験／30/35）
+- [【SQL入門】PostgreSQLでデータベース操作を学ぼう！〜 初心者向け 〜](https://manapick.app/video/AoGmv8ljC0Y/)（SQL／31/35）
+- [初心者歓迎！クラウド関連語句まとめ](https://manapick.app/video/DvARWPB4xJ4/)（AWS認定 クラウドプラクティショナー／31/35）
+- [【入門】AWSとは？初めて学ぶ方に向けて超わかりやく解説！](https://manapick.app/video/8L02BagQUU4/)（AWS認定 クラウドプラクティショナー／30/35）
+- [【これで合格できた！】AWS SAA ソリューションアーキテクトアソシエイトの勉強法](https://manapick.app/video/F4mVwBMQhIs/)（AWS認定 ソリューションアーキテクト／29/35）
+- [Python実践試験の合否状況・学習方法・試験に受かるためのコツ（人気セミナー動画）](https://manapick.app/video/-JEIhhh7T6U/)（Python3エンジニア認定実践試験／31/35）
+- [【2025年版/ずんだもん】情報セキュリティマネジメント試験 重要用語聞き流し【シラバス Ver.4.1】#情報セキュリティマネジメント試験 #voicevox #ずんだもん #ずんだもんと学ぶ](https://manapick.app/video/lZV5NTxvXks/)（情報セキュリティマネジメント試験／29/35）
+- [Python 3 エンジニア認定基礎試験 模擬試験の勉強法と問題解説【11/26キャリアセミナー２of２】](https://manapick.app/video/DntZIedP-hc/)（Python3エンジニア認定基礎試験／28/35）
+### 動画編集・クリエイティブ
+- [【2025年最新】1本で丸わかり！初心者にも優しいYouTube動画編集のやり方を徹底解説！【Premiere Pro】](https://manapick.app/video/jSNPN5NnB_E/)（Premiere Pro／28/35）
+- [【Premie Pro初心者必見！】動画編集基礎編 2025年版 プレミアプロの始め方・シーケンス設定をわかりやすく解説](https://manapick.app/video/w2GE8Ix_8Dc/)（Premiere Pro／28/35）
+- [【Premiere】初心者向け：基本操作とカット編集を覚えよう #1 | アドビ公式](https://manapick.app/video/4Up669PRU2M/)（Premiere Pro／28/35）
+- [【2026年最新版】CapCutの使い方&編集方法を0から完全解説！動画編集初心者でも大丈夫！#CapCut使い方 #キャップカット使い方#capcut操作方法#cupcut無料#](https://manapick.app/video/Fb60hQ7S2j4/)（CapCut／33/35）
+- [【完全攻略 2026最新】PC版CapCutの使い方｜これ1本でOK・初心者向け・動画編集](https://manapick.app/video/v1kG3Hj2178/)（CapCut／33/35）
+- [【PremierePro入門講座#1】超初心者向けプレミアプロの始め方「新規プロジェクト・シーケンス・素材取り込み方法」](https://manapick.app/video/FuTxs7Oa1wY/)（Premiere Pro／32/35）
+- [【Premiere Pro初心者講座】自動文字起こし機能の使い方徹底解説「フルテロップも簡単！」](https://manapick.app/video/C9GymZxUrF4/)（Premiere Pro／32/35）
+- [【2024年保存版】初心者のためのCapCut基本操作方法 | おすすめの編集手順で解説します！これだけ見れば完全攻略 | 動画編集アプリCapCut](https://manapick.app/video/pDVgzHN0K5A/)（CapCut／31/35）
+- [【PremierePro入門講座#4】超初心者向け動画編集方法「色補正/テロップ/自動字幕/効果/音調整」](https://manapick.app/video/2UXELfCN_-4/)（Premiere Pro／31/35）
+- [【PremierePro入門講座#2】超初心者向けプレミアプロ画面の見方と役割](https://manapick.app/video/FbyqAix7pJ8/)（Premiere Pro／31/35）
+- [【2025年最新】アフターエフェクト初心者が最初に覚える２０の基本！After Effects基本操作〜応用まで幅広く完全攻略！【永久保存版】](https://manapick.app/video/zxM1wqaNGM8/)（After Effects／31/35）
+- [【2026最新Adobe Premiere入門講座#1】超初心者向けプレミアの始め方「新規プロジェクト・シーケンス・素材取り込み方法」](https://manapick.app/video/E6saieglSmA/)（Premiere Pro／31/35）
+- [【無料】Capcutの使い方＆動画編集方法を完全解説！初心者→プロ級ショート動画をの作り方を教えます｜パソコン版](https://manapick.app/video/zJxDgQt1taE/)（CapCut／31/35）
+- [動画編集のやり方はこれ1本でok！【Premiere Pro 2025 使い方】【初心者向け完全版🔰】](https://manapick.app/video/yh6xVo1JGas/)（Premiere Pro／31/35）
+- [【2025年最新】アフターエフェクト初心者向け基本講座！After Effectsの始め方〜アニメーションの作り方まで完全攻略！【永久保存版】](https://manapick.app/video/L_GiaUy_fDo/)（After Effects／31/35）
+- [【2025年】今から動画編集を始めるならこのソフト！プロが徹底解説！【おすすめ】](https://manapick.app/video/MAk0ZCNCgV0/)（Premiere Pro／30/35）
+- [【完全保存版】パソコン版CapCut基本操作解説！初心者向け基本操作から応用のAI機能まで！これだけ見ればすぐ編集できる！無料で使える最強の動画編集ソフト！](https://manapick.app/video/wtFv5rJmPh0/)（CapCut／30/35）
+- [【有料動画編集ソフト卒業】無料で使えるパソコン版CapCutの使い方・手順を完全解説！](https://manapick.app/video/u9eA5yDs1i0/)（CapCut／30/35）
+- [プレミアプロ！たった2時間で動画編集初心者も動画が作れる！編集ソフト使い方講座・永久保存版！【動画編集・Premiere Pro・超初心者講座】](https://manapick.app/video/wg0imY8Q3wM/)（Premiere Pro／30/35）
+- [【完全版】スマホ編集アプリCapCutの使い方とリールの作成方法を教えます！](https://manapick.app/video/qMulhtOD4nc/)（CapCut／30/35）
+- [【完全版】アフターエフェクト初心者必見！今すぐ使えるアニメーション必須エフェクト25選](https://manapick.app/video/n93GulYeWlg/)（After Effects／30/35）
+- [【CapCut PC版】テキスト編集 全機能まとめ｜初心者向け完全ガイド](https://manapick.app/video/4b_hl-AXejs/)（CapCut／30/35）
+- [【超絶優良級】完全初心者でもこの動画1本で動画編集ができるようになります【Premiere・YouTube編集】](https://manapick.app/video/Z3NSPOQ1jd4/)（Premiere Pro／29/35）
+- [【2024年最新版】超初心者OK!「CapCut AI」の使い方をわかりやすく解説](https://manapick.app/video/MRTAlHTLSAw/)（CapCut／29/35）
+- [【スマホ1つでOK】初心者でも簡単！CapCutの編集方法を徹底解説！](https://manapick.app/video/vDwUaeJY8y4/)（CapCut／29/35）
+- [【初心者向け】2025年版 - この動画1本でPremiere Proをマスターできます ※今日からあなたも動画編集者です](https://manapick.app/video/u47MHfOyrrg/)（Premiere Pro／28/35）
+- [初心者必見！After Effectsの基本操作とアニメーションを作ってみよう #1 | アドビ公式](https://manapick.app/video/pc3MoF0_TnE/)（After Effects／28/35）
+- [【最新】Pr新エフェクト90種を全紹介！各エフェクトの動きや内容を徹底解説！（ビデオエフェクト編）](https://manapick.app/video/SAsWVXwpUdc/)（Premiere Pro／28/35）
+- [【2026年最新】これ1本で全てわかる！初心者にも優しいYouTube動画編集のやり方を徹底解説！【Premiere】](https://manapick.app/video/SuO6qzEX-R0/)（Premiere Pro／28/35）
+- [【完全無料】はじめてのDavinci Resolve！無料版を使った動画編集初心者向け編集チュートリアル！超入門20分解説。【2025年最新版ダビンチリゾルブの使い方】](https://manapick.app/video/vjFZXXPA888/)（DaVinci／32/35）
+- [【MV制作】有名ボカロMVの作者が作り方を1から全て徹底解説します！【After Effects】【ぬヴェントス先生/Coloso】](https://manapick.app/video/rAHC_p4G2ng/)（After Effects／31/35）
+- [【DaVinci Resolve】15分間で完全攻略！改｜超初心者向け](https://manapick.app/video/WP31TWXtvlU/)（DaVinci／31/35）
+- [【AfterEffects】15分でわかる静止画MADの作り方講座！【チュートリアル】](https://manapick.app/video/efzTU1yzjss/)（After Effects／31/35）
+- [【無料版】ダビンチリゾルブ使い方基礎 | 素材の取り込み、カット、音楽・テロップ入れ、音量調整、書き出しまで網羅 |初めてのDaVinci Resolve動画編集 | 初心者入門チュートリアル](https://manapick.app/video/sNKBe3CPdOs/)（DaVinci／31/35）
+- [【超入門】2026年動画編集始めるならコレ！ダビンチリゾルブ完全攻略ガイド【DaVinci Resolve20】](https://manapick.app/video/-0V40QSgr6g/)（DaVinci／31/35）
+- [【初心者OK】無料Affinityだけでサムネイルを作る方法｜YouTube用デザイン講座](https://manapick.app/video/nVbhz29JMn8/)（デザイン／31/35）
+- [【初心者OK】無料Affinityだけでサムネイルを作る方法後編｜YouTube用デザイン講座](https://manapick.app/video/7ymY_3uLZzM/)（デザイン／31/35）
+- [テキストアニメーション15選 / After Effects CC2024 使い方講座](https://manapick.app/video/H2BKpouB0Y0/)（After Effects／30/35）
+- [【超初心者向け】たった12分でわかる！動画編集の基本ステップ解説🎬✨ダビンチリゾルブ](https://manapick.app/video/viCA3JYJwSw/)（DaVinci／30/35）
+- [【ダビンチリゾルブ19 】インストール完全解説：ダウンロード～初期設定まで解説](https://manapick.app/video/Mbx95ssfFyE/)（DaVinci／30/35）
+- [2025年のYouTubeが爆発的に伸びるサムネイルの作り方完全攻略](https://manapick.app/video/XozGuvi2gLQ/)（デザイン／30/35）
+- [【超初心者向け】2024年版サムネイルの作り方完全攻略！【Photoshop】](https://manapick.app/video/mslQdf9yNqI/)（デザイン／30/35）
+- [【完全無料】YouTubeのサムネイルを作る方法｜Davinci Resolve【初心者向け】](https://manapick.app/video/cIG90MOfcSQ/)（デザイン／30/35）
+- [【素材付き】動画編集の基本が25分で使えるDaVinci Resolve 19 完全初心者ガイド | KCS](https://manapick.app/video/O56_6A6r8wQ/)（DaVinci／30/35）
+- [【保存版】思わずクリックしたくなる「サムネイル」大鉄則／開設わずか半年で1.3億回再生を果たしたフォーマットイン型動画戦略とは？／ショート動画のアルゴリズムを見極めろ（NewSchool Movie）](https://manapick.app/video/9sPAQJyjeoY/)（デザイン／29/35）
+- [完全無料！YouTubeサムネイル “超”基本の作り方🔰作成から設定まで完全攻略！｜Wondershare Filmora](https://manapick.app/video/L3jzl9C6Hnw/)（デザイン／29/35）
+- [【超初心者向け】Davinci Resolve使い方解説！元動画も無料配布！【動画編集ソフト・Youtuber・基本的な編集】](https://manapick.app/video/n0SdZ9X3V4s/)（DaVinci／29/35）
+- [【2026年】マルチテキストの時代が来ます。使い方・活用例を徹底解説！【DaVinci Resolve】](https://manapick.app/video/I0WNU46GH6U/)（DaVinci／29/35）
+- [【完全保存版・改】認定トレーナーが教えるDaVinci Resolve 20のパーフェクトガイド！無料プラグインも配布！](https://manapick.app/video/Mx4-2ROT-RQ/)（DaVinci／28/35）
+- [【2024年最新版】CapCutでバズる動画作成全手順！Instagramリール作成・完全攻略ガイド（TikTok/YouTubeショートにもOK!）](https://manapick.app/video/rSNN6dkzkB4/)（CapCut／28/35）
+- [3Dレイヤーとカメラ-基礎-【AfterEffects/チュートリアル】](https://manapick.app/video/6HmI5kc2nJw/)（After Effects／28/35）
+- [【最新】動画編集効率化のカギ！字幕とText+の違い、メリット、デメリットを徹底解説 | DaVInci Resolve動画編集](https://manapick.app/video/1i3tXfHM7Xs/)（DaVinci／28/35）
+- [DaVinci Resolve 18 入門講座 #1｜動画編集の基礎（エディットページ）](https://manapick.app/video/ZTbh928Qk3o/)（DaVinci／28/35）
+- [50モーション完全解説 / Adobe After Effects](https://manapick.app/video/LpE-5QH-rgQ/)（After Effects／28/35）
+- [【必見】神サムネ師に学ぶ！サムネイルの作り方andデザイン講座【白亜リラ様/Vtuber毒ヶ衣ちなみ】](https://manapick.app/video/Ed3SOpJKy5g/)（デザイン／28/35）
+- [【Premiere Pro】ゲーム実況動画の作り方【超初心者向け】](https://manapick.app/video/BNo7AFYf3sw/)（Premiere Pro／28/35）
+- [色彩検定®２級 独学 解説講座 1](https://manapick.app/video/DZH_j334SSU/)（色彩検定／28/35）
+- [【Premiere初心者講座】映りこんでしまった個人情報などのモノにモザイクやぼかしをかける方法【2026最新版】](https://manapick.app/video/rFlsILN19ro/)（Premiere Pro／30/35）
+- [【Premiere初心者講座】映りこんでしまった人の顔だけにモザイクやぼかしをかける方法【2026最新版】](https://manapick.app/video/D8S-FKYfqzA/)（Premiere Pro／31/35）
+- [【Premiere講座】動画編集初心者VTuberにPremiereを教えて1時間でMVを作らせてみた！](https://manapick.app/video/Em77F5191L0/)（Premiere Pro／29/35）
+- [【完全解説】DaVinci Resolve Fusionの正体｜5つの基礎ノードで世界が変わる](https://manapick.app/video/CWEFGWiKmL0/)（DaVinci／29/35）
+- [【超初心者向け】ゼロから始めるDaVinci Resolveの使い方！ - ダビンチリゾルブ](https://manapick.app/video/hyYwopKCIhc/)（DaVinci／29/35）
+- [色彩検定は超役立つスキル【資格勉強法】](https://manapick.app/video/-5yA-CUphP8/)（色彩検定／29/35）
+- [【保存版】Webデザイン独学勉強法を徹底解説](https://manapick.app/video/cTDTETumGxc/)（Webクリエイター能力認定試験／31/35）
+- [【脱・基礎レベル】中級者向けカラーグレーディングの上達方法｜DaVinci Resolve](https://manapick.app/video/rjwXam-veuw/)（DaVinci／30/35）
+- [カラーグレーディングがうまくいかないときは「深度マップ」を使う! #davinciresolve ](https://manapick.app/video/8gPMjkw90Do/)（DaVinci／29/35）
+- [【衝撃】なぜLUTを使わずに色を戻すのか？カラースペース変換が絶対に必要な理由｜DaVinci Resolve](https://manapick.app/video/mddTNrmTdQo/)（DaVinci／30/35）
+- [【DaVinci Resolve20】プロが教える「失敗しない」書き出し設定方法！- ダビンチリゾルブ](https://manapick.app/video/RE8WxRvmn6Y/)（DaVinci／29/35）
+- [Davinci Resolve Fusionチュートリアル【50分・完全版】Text+ノードだけでつくるFusionテキストアニメーション15選](https://manapick.app/video/mP2f7M98RVc/)（DaVinci／29/35）
+- [教えて！色彩先生　第1話「色とは？」](https://manapick.app/video/DbrYHwRTVRc/)（色彩検定／29/35）
+### 語学・英語
+- [【英語初心者へ】独学で話せるようになる勉強法。何を、どの順番でやるべきか全部話します](https://manapick.app/video/qATcO0yjTdI/)（英会話／28/35）
+- [英会話力が成長した多忙の社会人が3ヶ月間何をやっていたか聞いてみた](https://manapick.app/video/3ghj8rPFpTs/)（英会話／28/35）
+- [英語を独学で伸ばしたい人へ｜迷わない参考書ルートと学習手順（完全版）](https://manapick.app/video/SCYKjFCslLk/)（TOEIC／28/35）
+- [【何年かかる？】英語力ゼロからペラペラ英会話を独学で作る勉強法のロードマップ完全解説（40代/50代/初心者/留学なし純ジャパ/かっこいい）](https://manapick.app/video/DBUpkM6X-JM/)（英会話／33/35）
+- [英語力は“やる順番”でほぼ勝負がつくゾ！話せるようになるロードマップをワシが教えたる！](https://manapick.app/video/MYBhnoRnj8E/)（英会話／32/35）
+- [TOEIC完全初心者が2ヶ月で600点を取るための勉強ロードマップ【2024最新版】](https://manapick.app/video/aRKYpz19vPE/)（TOEIC／32/35）
+- [初心者でも3ヶ月で英語が話せるようになる勉強方法](https://manapick.app/video/3fk1LsjHZnk/)（英会話／31/35）
+- [【40-50代初心者向け】英語をゼロからビジネスレベルにするロードマップ完全解説（リーディング/リスニング/英検/TOEIC）](https://manapick.app/video/HSvVylbAtEQ/)（英会話／31/35）
+- [【完全版】英会話は50パターンで完成するから、もうやるしかねーだろ卍【例文100個付き】](https://manapick.app/video/ucuqQIWz_mE/)（英会話／30/35）
+- [【完全独学】日本でお金をかけず誰でもできる！３つの方法🗣🌎【留学なし】](https://manapick.app/video/Vu7f6m6kMFI/)（英会話／30/35）
+- [【徹底解説】独学で英語が話せるようになる具体的なロードマップ](https://manapick.app/video/Zy9D2j7i5mo/)（英会話／30/35）
+- [900点超えした社会人のTOEIC勉強法✏️📖 | 英語を楽しく学ぶコツ | iPad | 教材の紹介etc…](https://manapick.app/video/MJ2QPpN7ea8/)（TOEIC／29/35）
+- [【語学の最短学習法】語学は”勉強”するな／最初に押さえるべきフレーズ30／スピーキングはスポーツだ／フレーズから単語・文法へ／言語の持つ力／Kazu Languagesさん【PIVOT TALK】](https://manapick.app/video/Q5GDR7P39GE/)（英会話／29/35）
+- [ゼロからTOEIC９００点以上取れる学習ルートを丁寧に解説してみた【ずんだもん＆ゆっくり解説】](https://manapick.app/video/_mpsyWJkafk/)（TOEIC／29/35）
+- [【最強の英語独学】1日15分〜で英会話ができるようになる方法 【初心者必見🔰】](https://manapick.app/video/YNt0zGpLoVY/)（ビジネス英語／29/35）
+- [【NG英語学習法】オンライン英会話から始めるのはNG／今さら聞けないギモンをタロサックが解説／最強の教材はこれだ／自己紹介のコツ【ENGLISH SKILL SET】](https://manapick.app/video/QCNWXqXQo8I/)（ビジネス英語／29/35）
+- [16【60歳からの英会話】ネイティブが毎日使う！簡単なひとことフレーズ100選](https://manapick.app/video/Ng7KVO2IQl8/)（英会話／28/35）
+- [【英語マスター最短ルート】日常会話から始めるな／英語学習には順番がある 発音→文法→単語／AtsueigoのATSU直伝／簡単な英会話は難しい【ENGLISH SKILL SET】](https://manapick.app/video/MUnXa93vsTQ/)（英会話／28/35）
+- [[4ヶ国語話者]1日15分で英語話せるようになるで](https://manapick.app/video/FzZX8YRtceo/)（ビジネス英語／28/35）
+- [【言語学習の最強ツール】Kazu Languagesさん／英語学習の鍵はルーティン化／決まった時間に決まった量／完璧は目指さない／オススメツール3選／YouTubeで学ぶ【PIVOT TALK】](https://manapick.app/video/iqK2bQTs78A/)（英会話／28/35）
+- [どんな大人でも半年以内に英語をマスターしてしまう方法【5つの鉄則】](https://manapick.app/video/he52-4tu9ic/)（ビジネス英語／28/35）
+- [【遠回りすんな卍】英語の伸びしろは「やる順番」で決まんだよ！最速で話せる英語学習ルート大公開](https://manapick.app/video/j2rTSlnrLT8/)（英会話／28/35）
+- [TOEIC860点突破までの最短ルート【忙しい人向け】スコア400点UP](https://manapick.app/video/Hg1WxQ67CVw/)（TOEIC／28/35）
+- [英語初心者が6ヶ月でTOEIC730点を取るための勉強メニュー2026](https://manapick.app/video/AOWJnwLYbec/)（TOEIC／28/35）
+- [【英語 初心者】プロ通訳30年の私が0から英語の勉強を始めるなら”この3つだけ”やります！](https://manapick.app/video/qJGAhSIPx7Y/)（英会話／28/35）
+- [【2026年最新版】TOEIC初心者がまず買うべきおススメ参考書３選！](https://manapick.app/video/otEIqLAn9Q8/)（TOEIC／28/35）
+- [【英語発音完全ガイド】学校では教わらない発音上達法／YouTuberだいじろーが解説／初中級者必見 まずは母音を攻略せよ／盆踊りのリズムを捨てろ／エミネムも歌える【ENGLISH SKILL SET】](https://manapick.app/video/o6ARRGrW3BA/)（発音／32/35）
+- [【TOEIC完全ロードマップ】これで伸びなかったら諦めてください。推奨教材と勉強方法を全て解説します](https://manapick.app/video/yZBvdoTDjBE/)（TOEIC／32/35）
+- [【初心者向け】3ヶ月でTOEIC600点完全ロードマップ](https://manapick.app/video/agOKPlMJkx4/)（TOEIC／32/35）
+- [アメリカ英語発音入門  完全ガイド 【超有料級】](https://manapick.app/video/nEpewJsEgUg/)（発音／30/35）
+- [【TOEIC】リスニング苦手な人がスルーしてるのはこれです【勉強法を実演解説】](https://manapick.app/video/iBb_dheAOZI/)（TOEIC／30/35）
+- [いちばん最初に覚える英単語300 ( 🇯🇵日→🇺🇸英 ) 〜日常英会話の5割をカバー☆初心者向け☆聞き流し英語](https://manapick.app/video/06FUV3w64rE/)（発音／30/35）
+- [【最短最速】１日10分。気づいたら英語話せるようになる勉強法](https://manapick.app/video/JL9M16hYTaY/)（発音／30/35）
+- [【永久保存版】たった30分で発音記号を完全攻略【速習まとめ】](https://manapick.app/video/Qe3EmiFWgGM/)（発音／29/35）
+- [54【初心者向け】ネイティブが毎日使う本当に通じる英語フレーズ100選](https://manapick.app/video/SK6HoD5Zido/)（発音／29/35）
+- [【永久保存版】ビジネスで使う英語表現100選｜テキスト無料配布中](https://manapick.app/video/m2qZP4x4ils/)（ビジネス英語／29/35）
+- [ビジネス英語自己紹介【完全版】！リアルな自己紹介例文4つ・徹底解説](https://manapick.app/video/qASYpgauXRs/)（ビジネス英語／29/35）
+- [【TOEIC 910】英語学習のコツ6選｜もっと早く知りたかった勉強法🔰 英会話｜study vlog](https://manapick.app/video/s4do_fCv8fo/)（TOEIC／29/35）
+- [【英会話超初心者】失敗知らず - 3ヶ月で話せるようになるロードマップ （学び順）](https://manapick.app/video/lUAU7PwjfQI/)（英会話／29/35）
+- [ゼロから英語を学び直すための勉強ロードマップ【基礎固め・インプット編】](https://manapick.app/video/UTg6SWDM9rc/)（英会話／29/35）
+- [英語力ゼロから1年でTOEIC900点確実にとる勉強法【完全ロードマップ】](https://manapick.app/video/lC_84KlQLbo/)（英会話／29/35）
+- [ゼロから始める〜超初心者向け・英会話207フレーズ 〜シンプル＆ゆっくり発音【177】](https://manapick.app/video/j6DZgTj9ma0/)（英会話／28/35）
+- [【たった30分】最速で話せる英語が身につく神トレーニング](https://manapick.app/video/fOZB77wGakE/)（ビジネス英語／28/35）
+- [オススメの英語発音の勉強法を語る【一人でいる時にできる】](https://manapick.app/video/EIKASNxTtNI/)（発音／28/35）
+- [日本語がペラペラなアメリカ人に日本語の発音を教えてもらってみた](https://manapick.app/video/iJQEvmeGhJ8/)（発音／28/35）
+- [【死ぬほど効果あり】英語が口から出てこない？中学英語でネイティブ発音になる7日間プログラム](https://manapick.app/video/jj7fEmlvsAg/)（発音／28/35）
+- [英会話おすすめ神教材7選🔰初心者〜中級者用「初めからこの教材で独学しとけば良かった...」](https://manapick.app/video/JsVGO6JfEHE/)（英会話／28/35）
+- [【神回】30歳まで英語ゼロ→ネイティブと会話できるレベルになった驚きの勉強法｜田中渓](https://manapick.app/video/GKSUkQrz74Y/)（ビジネス英語／29/35）
+- [【かんたんロードマップ】今年こそ英語を本気で勉強する！と決めた人が最初に見る動画](https://manapick.app/video/T--Je6S6WOw/)（英会話／29/35）
+- [対話形式〜実践 みじかい英語リスニング【273】](https://manapick.app/video/eUBmEHlhP2g/)（ビジネス英語／28/35）
+- [【超有料級】たった2時間で発音学習を完全攻略｜総集編](https://manapick.app/video/trsT0mKwTkQ/)（発音／28/35）
+- [【丸パクリOK】初心者でも3ヶ月で英語が話せるようになる方法](https://manapick.app/video/NYVkhnLeUAM/)（英会話／28/35）
+- [【英会話 初心者】ネイティブが最初に覚える英会話200フレーズ【第2回】20フレーズずつ完全マスター！[146]](https://manapick.app/video/CggvnPsDjtg/)（英会話／30/35）
+- [英検準1級合格のための勉強法‼️英単語の効率的な覚え方⌇4技能全ての勉強法を解説します⌇改訂版](https://manapick.app/video/LmbLijdLhiQ/)（英検／28/35）
+- ["独学韓国語勉強法"完全独学でも９割取る！ハングル検定勉強法📖|テキスト・ノート紹介|한국어 공부](https://manapick.app/video/NLT6fkbV5p8/)（「ハングル」能力検定／28/35）
+- [【韓国語勉強法】ゼロからペラペラまでの最短ルートを教えます！](https://manapick.app/video/lTZDUgxF1YI/)（「ハングル」能力検定／31/35）
+- [このスピードを乗り越えて](https://manapick.app/video/FcKbNbxKXH0/)（TOEIC／28/35）
+- [英語ミーティングでのリアルな英会話／字幕なし・英語字幕・日本語字幕](https://manapick.app/video/7YsTthxVuE0/)（ビジネス英語／29/35）
+- [Shadowing Practice | C1 (Advanced) 60 Sentences & Phrases for Business English | American Accent](https://manapick.app/video/XSxDHkmRHPA/)（発音／29/35）
+- [【韓国語勉強法🇰🇷】働きながら1年半でTOPIK6級合格した方法📝🔥【留学なし❌】](https://manapick.app/video/YlqFZsDdiwI/)（「ハングル」能力検定／28/35）
+- [【初心者向け】TOEFLとは？試験の特徴と対策方法を徹底解説！](https://manapick.app/video/ycuKpvTPatU/)（TOEFL対策／31/35）
+- [【決定版】2026年の改訂版TOEFLを最速で徹底解説](https://manapick.app/video/xz9942ZfX1s/)（TOEFL対策／30/35）
+### データ分析・DX
+- [【40分で学習】Excel基本操作でこんなに分析できるって知ってた？｜Excelでデータ分析](https://manapick.app/video/ok8-ekot_dc/)（Excel／31/35）
+- [【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで](https://manapick.app/video/pzkyp1nsDTo/)（BI／31/35）
+- [【一本でマスター】Excelパワークエリの基本をこの一本でマスター！パワークエリ超入門講座2025！](https://manapick.app/video/_O656uOUmiE/)（Excel／31/35）
+- [【エクセル初心者】VLOOKUP関数①(基本のしくみと使い方)](https://manapick.app/video/x1hpSd-vqYo/)（Excel／30/35）
+- [＜リメイク＞【Power BI入門】30分で分かる！Power BIとは？基本的な使い方「５ステップ」](https://manapick.app/video/yPjQiNob4Kk/)（BI／30/35）
+- [【驚きのスピード】20分でExcelダッシュボード作成！初心者でも簡単！（エクセル/資料作成）](https://manapick.app/video/84iHq8eUekY/)（Excel／29/35）
+- [Power BI 使い方の基礎を解説します！Excelの次にはコレ！？無料で使えるMicrosoft社のデータ分析ツール『Power BI』の基礎を徹底解説します！Excelにも繋がるスキルです！](https://manapick.app/video/e3alvLCbBtY/)（BI／29/35）
+- [【Pythonプログラミング】Pandasの基本 〜表形式データ・データ分析〜 初心者向けのDataFrameの操作入門！](https://manapick.app/video/HYWQbAdsG6s/)（Excel／29/35）
+- [【Power BI入門】20分で分かる！Power BIの基本的な使い方「５ステップ」](https://manapick.app/video/tFrjr3IiIlM/)（BI／29/35）
+- [【Pythonプログラミング】scikit-learnで機械学習！〜 入門編・初心者向け 〜](https://manapick.app/video/oJdG7srNDKU/)（データサイエンス／29/35）
+- [【永久保存版】Python×データサイエンス入門完全攻略【基礎を徹底解説】](https://manapick.app/video/Wb2uLMOsZsg/)（データサイエンス／29/35）
+- [【入門編】10分で理解できるExcelとPower BIの違い（Power BIでできること）](https://manapick.app/video/y7thqWTdXSk/)（Excel／28/35）
+- [【初心者向け】仕事で使える！定番のデータ分析手法8選](https://manapick.app/video/p_4yYbtB6yc/)（Excel／28/35）
+- [【保存版】Power BIとは？3ステップで分かるダッシュボード作成の新常識](https://manapick.app/video/sciRUiUaEZw/)（BI／28/35）
+- [Claude in Excelが実務最強すぎる！面倒な集計・分析・考察をAIで自動化する方法を徹底解説](https://manapick.app/video/JUenjPMW2V4/)（Excel／28/35）
+- [Excelデータ分析のプロセスを初心者が10分で理解できる](https://manapick.app/video/42N3FI3SNGQ/)（Excel／28/35）
+- [統計検定 データサイエンス基礎　～初心者が合格する為に見る動画～](https://manapick.app/video/Ytek_K-DBEE/)（データサイエンス／28/35）
+- [【Excel講座】スタイリッシュなダッシュボードのかんたん作成★初心者でもサクッと作れる！](https://manapick.app/video/PJd_O3Iw7O4/)（Excel／32/35）
+- [「仮説検定」を世界一わかりやすく解説│共通テスト対策【高校数学】データの分析・統計的な推測・帰無仮説・対立仮説](https://manapick.app/video/xg3mAYn83ao/)（統計／29/35）
+- [統計検定®２級の全知識【中学の数学からはじめる統計検定®２級講座】](https://manapick.app/video/L3Kt-y15jSM/)（統計／28/35）
+- [【総集編】教養としての統計4選](https://manapick.app/video/-u7MMzz3BZM/)（統計／28/35）
+- [[数学1][統計学]仮説検定の考え方(改訂版)　 初心者必見！仮説検定を徹底的に解説[データの分析]](https://manapick.app/video/XxW7juTPDBs/)（統計／28/35）
+- [36分でぜんぶ学ぶ 統計学・機械学習の基礎を一気に習得 最短コンパクト学習：ｔ検定、分散分析、カイ二乗検定、回帰分析、重回帰分析、Ｐ値と帰無仮説、正規分布、分散と標準偏差、確率分布](https://manapick.app/video/EVajWVs8CIs/)（データサイエンス／28/35）
+- [30分でわかる! エクセル統計分析 超入門!!〜データ分析の基本〜](https://manapick.app/video/i0PcFwkHyak/)（統計／28/35）
+- [Power BI 使い方 超入門｜まず知っておきたい基礎知識をこの1本で](https://manapick.app/video/nn4RPPR8X1w/)（BI／30/35）
+- [【完全終了】一生Pythonを習得できない人の勉強法TOP7](https://manapick.app/video/3yXmq-GPLsA/)（データサイエンス／29/35）
+- [【10分で解説】統計学の歴史と3つの分類【超入門編】| Chall-edge](https://manapick.app/video/GpssU3oishc/)（統計／28/35）
+- [【Power BI入門】複雑な式は不要！効率爆上げの新常識6選｜Excel派必見](https://manapick.app/video/0d0kC_8wx7s/)（BI／28/35）
+- [【エクセル】ピボットテーブルをAIで一発生成！「集計して」と入力するだけで完成する方法」（超わかりやすいエクセルEXCEL講座）](https://manapick.app/video/I2w5KpvPQDk/)（Excel／28/35）
+- [【統計学超入門】聞き流して学ぶデータサイエンス｜記述統計の基礎から推測統計学の考え方までわかりやすく解説](https://manapick.app/video/GOJ01pkv2b4/)（統計／29/35）
+- [【エクセル】GeminiでExcelのマクロ（VBA）を作る！ChatGPT・Claudeとの違いも徹底比較（超わかりやすいエクセルEXCEL講座）](https://manapick.app/video/-b2jmF653sw/)（Excel／28/35）
+- [20分でぜんぶ学ぶ 統計学・機械学習の基礎を一気に習得 最短コンパクト学習：P値と帰無仮説（仮説検定）、ｔ検定、分散分析、カイ二乗検定、回帰分析、重回帰分析](https://manapick.app/video/9N8JfpLIKBs/)（データサイエンス／28/35）
+- [商品企画のための“売上構造を整理するダッシュボード”を作る｜Power BI 実務](https://manapick.app/video/lh9eW-PHpPU/)（BI／30/35）
+- [ビジュアル化より、データ整形とモデリングの重要性](https://manapick.app/video/nFIFErYcgB0/)（BI／30/35）
+- [Power BIで学ぶスタースキーマ設計｜Financial Sampleで実践モデリング](https://manapick.app/video/rDRtQq8OQ0g/)（BI／30/35）
+- [【Power BI応用】DAXクエリとは？自動で必要なデータを取得する方法！](https://manapick.app/video/kBbywyeSOnA/)（BI／29/35）
+- [実践スキルが身につく本](https://manapick.app/video/VJRJNV8OTEM/)（Excel／29/35）
+- [Googleスプレッドシートの使い方・作り方（初心者向け）集計・グラフ・関数【音速パソコン教室】](https://manapick.app/video/rglDju_CsVM/)（スプレッドシート／29/35）
+- [【一撃でマスター】ゼロから学ぶSQL完全攻略【PostgreSQL】](https://manapick.app/video/zFNPZ3cmJlE/)（SQL／30/35）
+- [SQLの基本をたった1時間で学べます](https://manapick.app/video/v-Mb2voyTbc/)（SQL／30/35）
+- [【完全版】Googleスプレッドシートの使い方 初心者向け｜入力・関数・グラフ・共有まで、17分で全部わかる ＼ツールを使う時、1番最初に見る動画／](https://manapick.app/video/tda7CPdaxVs/)（スプレッドシート／32/35）
+- [【SQL入門 完全版】データベースの基礎からJOIN, サブクエリまで！これ1本でSQLをマスター](https://manapick.app/video/lgeWCnqWI1g/)（SQL／32/35）
+- [【徹底解説】スプレッドシートの超基本〜超使える関数を教えます！](https://manapick.app/video/rlWx7qK1mAU/)（スプレッドシート／31/35）
+- [【用語解説付き】今さら聞けないSQL超入門！！](https://manapick.app/video/Z46ipQmATL0/)（SQL／29/35）
+- [スプレッドシートで会社の売上表を作り、関数で集計して共有で渡すまでの基礎研修](https://manapick.app/video/lbMU56BMyr8/)（スプレッドシート／31/35）
+- [【基本情報/応用情報】【SQL入門】SELECT文を完全マスター！データ取得の基本〜応用まで徹底イラスト解説（初心者向け）](https://manapick.app/video/u8v16QE03wY/)（SQL／31/35）
+- [「基礎集計」と「可視化」を使いこなそう！【生成AI時代のデータ分析・超入門】](https://manapick.app/video/tuVuuiOkgus/)（可視化／31/35）
+- [2時間弱で分かる!!全人類の「統計リテラシー」超入門](https://manapick.app/video/vObgvS7qR4E/)（データリテラシー／29/35）
+- [データ分析で使い分けるべきグラフ８選4-19 データの可視化](https://manapick.app/video/sOOUc78brek/)（可視化／31/35）
+- [【初心者OK】一番かんたんなデータ分析のやり方をExcel×Microsoft Copilot実演します！](https://manapick.app/video/b0qZmYp6Juw/)（データ分析の進め方／30/35）
+- [ピボットテーブルで集計・分析の基本！使い方を初心者向けに解説](https://manapick.app/video/RtUaI4oETxA/)（Excelデータ分析／29/35）
+- [初学者から2時間で習得！Excelデータ分析・完全講義](https://manapick.app/video/xz151IIp6us/)（Excelデータ分析／29/35）
+- [データ分析の基本｜初心者が知っておきたい6つのステップ](https://manapick.app/video/XK_Uv4hUhpY/)（データ分析の進め方／31/35）
+- [AI時代の必須スキル！「データリテラシー」はなぜこれほど注目されるのか？](https://manapick.app/video/hAlGX00RENQ/)（データリテラシー／28/35）
+- [【DS検定】データサイエンス「データ可視化①」グラフ作成前の必須設計！方向性定義・軸出し・データ加工を完全解説【第27講】](https://manapick.app/video/62LvNkOrgvA/)（可視化／31/35）
+- [マンガでわかる　ビジネス統計超入門【エクセル実践】③グラフを使ったデータの可視化](https://manapick.app/video/s-WpexluGoo/)（可視化／30/35）
+- [【データサイエンスの基礎解説】国語＋数学の総合格闘技／仮説の重要性／データ分析の本質／数字はデータではない／データの隠れた意味／世界報道自由度ランキングを読み解く【グロースX・松本健太郎】](https://manapick.app/video/C-xGl2lZ52Q/)（データサイエンス基礎／28/35）
+### Webマーケ・SNS運用
+- [Webマーケティングとは？初心者がまず学ぶべき全体像をプロがわかりやすく紹介【9分で理解】](https://manapick.app/video/kt5GIVHtCPM/)（Webマーケ／30/35）
+- [SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】](https://manapick.app/video/vn1BTbqlvY4/)（SEO／32/35）
+- [【初心者向け】X（旧Twitter）の使い方・始め方を分かりやすく徹底解説！](https://manapick.app/video/mbD0velciHI/)（SNS／30/35）
+- [【マーケティングとは？】ＵＳＪを劇的に変えた、たった１つの考え方｜日本一わかりやすい「マーケティング講座」です。](https://manapick.app/video/z9EUo-T5v6Q/)（Webマーケ／29/35）
+- [【初心者向け】3ヶ月以内で5アカウント万垢にして分かったフォロワー1万人を獲得するインスタ運用3ステップ全解説](https://manapick.app/video/lpD2Evcn-UA/)（SNS／29/35）
+- [【SEO初心者が分かる！】2025年SEO対策超入門【新常識】](https://manapick.app/video/cR0rIszRLAw/)（SEO／29/35）
+- [【第4回】SEOライティングの大原則【Webライティング講座】](https://manapick.app/video/L-I10HwCAzw/)（SEO／28/35）
+- [【初心者向け】Web広告の基礎用語／30分で徹底解説します【事例解説つき】](https://manapick.app/video/Y8pKDHVuc0U/)（Webマーケ／28/35）
+- [初心者でもできるSNS運用代行の始め方を全部教えます！](https://manapick.app/video/9PQBrTyuqRE/)（SNS／28/35）
+- [【神講座】もしもゼロからSEOを学ぶなら、何から身につけるべき？](https://manapick.app/video/DArA1s54Myc/)（SEO／28/35）
+- [【最新】超初心者さんOK！Canva使い方入門・基礎をわかりやすく解説](https://manapick.app/video/wVf1wuIFH3A/)（SNS／33/35）
+- [Xエックス（旧ツイッター）アプリの使い方解説。初心者入門者向け。【Twitter / iPhone・iPad】](https://manapick.app/video/Ju0w7JxgMc8/)（SNS／32/35）
+- [GA4（Googleアナリティクス4）の見るべき指標や使い方を完全解説！](https://manapick.app/video/hWVqaNkmHzE/)（SEO／31/35）
+- [【非エンジニア向けCursor入門】AIが文書作成をフルサポート！ プログラミングじゃない使い方教えます](https://manapick.app/video/VyC1QaEtNoc/)（SEO／31/35）
+- [【これ1本で完璧！】初心者向けインスタグラムの始め方「ゼロから完全解説」投稿方法や設定、収益化のやり方まで！【永久保存版】](https://manapick.app/video/4f9c1uD_D98/)（SNS／30/35）
+- [【神授業】Webマーケティングなんて初心者でも楽勝！この1本で基礎をマスターせよ](https://manapick.app/video/nhrxZ-v-8ro/)（Webマーケ／29/35）
+- [【ついにきた！】今インスタがかつてないほど伸ばしやすくなってる理由を解説します](https://manapick.app/video/7Yl9Qcbajq0/)（SNS／29/35）
+- [【完全版】GA4分析のプロが語るGoogleアナリティクス4の教科書（初心者向け）](https://manapick.app/video/li6FCoes5VE/)（SEO／29/35）
+- [【2024年版】サーチコンソールの設定方法・使い方（初心者向け）](https://manapick.app/video/jQT7HvOHCt4/)（SEO／29/35）
+- [【私ならこうする】総フォロワー50万人インスタ運用者が30日で1万フォロワー目指すならこれやります！](https://manapick.app/video/u_IeGvUe3LU/)（SNS／28/35）
+- [【コンテンツマーケ新常識】オウンドメディア運営者必見/10年で変わったSEOの常識/1つのテーマで記事を量産せよ/SEOのパイオニアが解説](https://manapick.app/video/Sc-gjJ0oriE/)（SEO／28/35）
+- [【そのままやって！】30日でフォロワー1000人まで行く方法はこれ☝️週ごとにやること解説します！](https://manapick.app/video/TNKREC43DTk/)（SNS／28/35）
+- [【2026年最新】Instagramはどう伸ばす！？アルゴリズム・戦略を徹底解説【資料付き】](https://manapick.app/video/mBvQeK3_txM/)（SNS／28/35）
+- [【初心者向け】インスタ×アフィリエイト"最短3ヶ月"で月5万円収益化するための3ステップ](https://manapick.app/video/A86LDDZguI4/)（SNS／28/35）
+- [【2026年最新】今バズりにバズってるインスタアカウント20選と伸びてる理由を解説します！](https://manapick.app/video/pn3WP72ZOwE/)（SNS／28/35）
+- [【最新版】超初心者OK! Instagram（インスタグラム）の始め方・基礎講座【登録/プロフィール書き方/投稿のコツ/リールのコツ/ストーリーズ活用法/リール】](https://manapick.app/video/HCTLLBpY3qQ/)（SNS／32/35）
+- [【超完全解説】インスタが0からでも大成功する手順を全て解説します！](https://manapick.app/video/HKfOmhPgwgo/)（SNS／30/35）
+- [【神授業】デジタルマーケティングの基礎はこれで完璧！Webマーケティングとの違いも完全理解](https://manapick.app/video/H7_QKu9m218/)（Webマーケ／29/35）
+- [SEO対策の基本を1から解説｜初心者向け完全ガイド](https://manapick.app/video/15uUa_hJWWk/)（SEO／29/35）
+- [【神授業】Meta広告の運用攻略はこれ見りゃOK！初心者にもわかりやすく徹底解説｜Facebook広告](https://manapick.app/video/EngQ-eJQF7A/)（Webマーケ／28/35）
+- [【初心者向け】Webマーケティングとは？広告・SEO・SNSが“1枚の図”でつながる！最初に知るべき全体像と学ぶ順番を徹底解説！](https://manapick.app/video/F1cM29eD26k/)（Webマーケ／29/35）
+- [構造化データの書き方〜SEO・AI検索に強いマークアップとは〜](https://manapick.app/video/vOFZOtU3Xao/)（SEO／29/35）
+- [【SEO対策】検索流入が激増する！プロのSEO初期分析フォーマットを全公開【サイト診断・競合比較・キーワード選定】](https://manapick.app/video/luCRUVbVI1Q/)（SEO／31/35）
+- [【Google広告】知らずに損している設定5選｜Google推奨でもオフにすべき項目を運用10年以上のプロが解説](https://manapick.app/video/F4dqkrmBPEc/)（Webマーケ／29/35）
+- [Googleサーチコンソールの見方【診断編】SEOの問題点を見つけるインデックスレポート・Core Web Vitals活用法](https://manapick.app/video/EzGWibHKsDI/)（SEO／28/35）
+- [【テクニカルSEOとは】AI検索時代にも重要なクロール・インデックス・レンダリングの基本](https://manapick.app/video/ppsGy2jJsSU/)（SEO／30/35）
+- [[プロから学ぼう] AI活用による広告運用「戦略・クリエイティブ・分析」3つの活用術 by Xnurta - Amazon Ads](https://manapick.app/video/ooLjRPEZqF0/)（Webマーケ／30/35）
+- [SEOの初心者が始める前に知るべきこと](https://manapick.app/video/2Iz7ejGJ1_Q/)（SEO／31/35）
+- [GA4×生成AI活用｜データ接続から分析・改善まで実例で徹底解説【2026年版】](https://manapick.app/video/QnMsbHUrE78/)（アクセス解析／33/35）
+- [Web広告の種類と運用について10分で分かりやすく解説！](https://manapick.app/video/zS44-dFaxRw/)（Web広告／29/35）
+- [GA4の教科書｜基礎から探索レポート活用まで、これ見たら"なんとなく分析"から卒業できます](https://manapick.app/video/wv85_VWFY50/)（アクセス解析／30/35）
+- [いまさら聞けないWeb広告の種類・仕組み・リスクを解説](https://manapick.app/video/vXdIyGCah4o/)（Web広告／30/35）
+- [GA4とは？初期設定・使い方からプロが見る指標まで徹底解説](https://manapick.app/video/9jgFX31063g/)（アクセス解析／31/35）
+- [【初心者必見】広告運用の実務で覚えるべき広告用語を徹底解説](https://manapick.app/video/B2jhTZeRFgs/)（Web広告／32/35）
+- [【初心者必見】GA4レポート画面の見方を徹底解説！これでアクセス解析が一気にわかる](https://manapick.app/video/Tf7b9vEHPis/)（アクセス解析／31/35）
+- [今さら聞けない「リスティング広告」の基本。仕組みから始め方、AI時代の活用術まで徹底解説](https://manapick.app/video/bvXJHULQ38c/)（Web広告／31/35）
+- [【初心者向け】ブランディング戦略とは？価格で選ばれないお店のつくり方とブランドの基本を解説](https://manapick.app/video/fIqJun_DoCk/)（ブランディング／30/35）
+- [メールって効果ある？事例から学ぶ「成功するメールマーケティング」完全ガイド](https://manapick.app/video/q-3PoBJvUp0/)（メールマーケティング／30/35）
+- [メールマーケティングの教科書 誰でも成果を生み出せるメルマガの定石  BtoB編　WACUL安藤氏](https://manapick.app/video/hlT6Qgsix2s/)（メールマーケティング／30/35）
+- [【できる！ブランディング塾】1時間目：ブランディングとは何か？](https://manapick.app/video/TxLoTGLV6f4/)（ブランディング／28/35）
+- [マーケティングとは？（4P分析 STP分析 なども分かりやすく解説）](https://manapick.app/video/feilpqyMc8U/)（マーケティング基礎／29/35）
+- [【ブランドとは何か？信頼による差別化だ】ブランドの歴史／ブランドはストーリー？／世界観ではない／人気ではない／アテンションではない／高価ではない／時価総額ではない／ブランド構築の方程式](https://manapick.app/video/Wo_eeLwbIQw/)（ブランディング／30/35）
+- [ブランドとは何か／勝てるコンセプトの作り方／ブランディングの進め方／2024年のトレンド／ターゲットの定め方／日本のブランディング／60人のヤクザと夜逃げ](https://manapick.app/video/kU_rbKKmeiw/)（ブランディング／30/35）
+- [あなたのその"価値"、それで合ってますか？](https://manapick.app/video/61tcWcx0JgI/)（ブランディング／28/35）
+- [【できる！ブランディング塾】3時間目：ブランディングデザインの進め方](https://manapick.app/video/aguL8dml2nQ/)（ブランディング／28/35）
+- [【最新版】LINE公式アカウントで出来ること・使い方を徹底解説](https://manapick.app/video/ncp_TokyLE4/)（LINE集客／30/35）
+- [#591.【最新2026年版】LINE公式アカウント完全攻略セミナー](https://manapick.app/video/yGNGd42vQec/)（LINE集客／32/35）
+- [マーケティング基礎講座#1 基本概念-マーケティングの定義-【MBA独学】](https://manapick.app/video/SOYcFmtfasM/)（マーケティング基礎／28/35）
+- [【10分でわかる】マーケティングミックス（4P）とは？売れる仕組みをつくる4つの戦略を初心者向けに解説！](https://manapick.app/video/u8VSOgQFt18/)（マーケティング基礎／29/35）
+- [【企業のSNSマーケティング】社内の体制から分析まで活用のノウハウを全て公開](https://manapick.app/video/CS_YBAWnzFQ/)（SNSマーケティング／28/35）
+### Office・資料作成
+- [【パワポ】技術不要！誰でも「見やすい」「伝わる資料」がつくれる7つのコツ](https://manapick.app/video/Qfn49-nP6lY/)（資料作成／28/35）
+- [【初心者・自己流さん必見！】Word文書の基本（最適な作り方）](https://manapick.app/video/HAcJ4ldjdn4/)（資料作成／31/35）
+- [【2025年最新】Geminiでパワポ・スライド資料を爆速作成する裏ワザを解説します](https://manapick.app/video/vri3RfONGfM/)（資料作成／30/35）
+- [【パワポから乗り換え!?】Canvaプレゼン資料作成の使い方・完全攻略](https://manapick.app/video/NR2OJBsF27w/)（プレゼン／30/35）
+- [【2023年最新版】Excel初心者向け超入門講座！30分完全ガイド - 最も大事なエクセル基本知識を手に入れよう](https://manapick.app/video/H6UK3gM2RgE/)（Excel／30/35）
+- [【資料の垢抜け】文字だけで見やすい！資料の作り方｜10分でわかる【パワポ】](https://manapick.app/video/GkIDiXMEgUM/)（資料作成／30/35）
+- [【Excel基本】初心者が最初に覚える関数12選｜社会人の常識！](https://manapick.app/video/cfGKFhSE6uA/)（Excel／29/35）
+- [【Excelの基本】まず覚えるべき機能15選＜初心者・入門＞](https://manapick.app/video/UMoU8Z9J2_k/)（Excel／29/35）
+- [【たった１動画】ExcelVBAマクロ初心者入門講座！エクセルVBAマクロとは？から分かる](https://manapick.app/video/v3ritv9QMYc/)（Excel／29/35）
+- [PowerPoint使い方【 基礎講座】初心者のパワーポイント](https://manapick.app/video/0TdlM1DnH8E/)（資料作成／29/35）
+- [【Geminiだけで作れる】Google最強AIのパワポ・スライド作成の進化がスゴすぎたので解説します](https://manapick.app/video/9HopfxlcK_M/)（プレゼン／29/35）
+- [【神アプデ】Google最強の無料AI「Gemini」でパワポ・スライド資料を一瞬で作成できる使い方を公開します【生成AI】](https://manapick.app/video/aO4vXJbHJHs/)（資料作成／29/35）
+- [【ついに解禁！】スライド作成機能がGemini公式リリース！高品質な資料を作る「プロンプト」のコツを解説](https://manapick.app/video/X4QcKrHsci0/)（プレゼン／29/35）
+- [PowerPointの入門！初心者向け基礎解説動画](https://manapick.app/video/DvhdArbZQ9Y/)（資料作成／29/35）
+- [基本の4つを押さえるだけで今日からプレゼン力が3倍上がる](https://manapick.app/video/COopQRP6VYg/)（資料作成／28/35）
+- [【これだけマスターすれば一人前】プロが教える! Excelの超時短テクニック15選【15分の動画で人生が変わる！】](https://manapick.app/video/EeTDWqHV8Vo/)（Excel／28/35）
+- [【エクセル初心者】30分で基本操作が一通りできるようになる♪](https://manapick.app/video/ylpV_0CvEQg/)（Excel／28/35）
+- [【Excel&Word入門編】プロが教える求人でよく見る「基本的なPCスキル」とは？【転職】](https://manapick.app/video/jUQG-U2GOrw/)（Excel／28/35）
+- [【初心者脱却】キレイな資料の作り方！【パワポ】](https://manapick.app/video/hQRV4XOh4qM/)（プレゼン／30/35）
+- [【Wordの使い方】初心者のためのワード講座　Word文書作成の超入門](https://manapick.app/video/xLyflLmz5qI/)（Word／30/35）
+- [Word初心者【基礎講座】練習用データ付2024年完全版](https://manapick.app/video/PyJU6Ba53XE/)（Word／29/35）
+- [【ワード】表の作り方。30分で自由に表が作れるようになる♪](https://manapick.app/video/GP6z9ubBg20/)（Word／29/35）
+- [【ワードの文字がズレる】簡単にそろえる方法あります！覚えてソンなし♪](https://manapick.app/video/5bk8FDQaWy4/)（Word／28/35）
+- [【資料作成】コンサルの表の作り方| 簡単！3ステップ【パワポ】](https://manapick.app/video/MGH74IJb7j8/)（資料作成／28/35）
+- [【センス不要】一瞬で伝わる！図解の作り方【資料】](https://manapick.app/video/TNlMd7PyDYo/)（プレゼン／28/35）
+- [【Word入門】はじめてのワード](https://manapick.app/video/-xZ0agEbuxo/)（Word／28/35）
+- [Wordでお知らせ文書を作る方法◆実践で作って慣れよう◆自宅がパソコン教室◆白紙から始めて完成まで1操作毎に分かりやすく解説◆操作マニュアル有◆作成方法、作り方、清掃のお知らせ、ビジネス文書、社外文書](https://manapick.app/video/tz9FGaZdLjU/)（Word／28/35）
+- [ワード嫌い！のための「超かんたん ワード使い方」初心者でも1時間で「ビジネス文書」が作れる！](https://manapick.app/video/lBuzEvmc1z0/)（Word／28/35）
+- [【神アプデ】最新版Geminiでパワポ・スライド資料作成が一瞬で終わる方法を解説します](https://manapick.app/video/VY82g_vQzEM/)（資料作成／30/35）
+- [【パワポ不要!?】2026年最新Canva・CanvaAIスライド資料作成機能！使い方を徹底解説](https://manapick.app/video/02GApICU6UE/)（プレゼン／29/35）
+- [【Excelが爆速化！】知らないとヤバい超時短術！Excelショートカットキー集【時短】](https://manapick.app/video/O6YicntQ6Og/)（Excel／28/35）
+- [【保存版】エクセル入門・基礎　／　一度は見て！　意外と知らないことが多い基礎、この映像で大丈夫になるよ。](https://manapick.app/video/JqUIqwBXu3U/)（Excel／28/35）
+- [【Copilot×PowerPoint】社内資料を一瞬で量産する資料作成術](https://manapick.app/video/zjIsJ8LvCq0/)（資料作成／31/35）
+- [【Excel初心者】すぐに使える！便利技10選](https://manapick.app/video/n9EUidU8YeM/)（Excel／28/35）
+- [【20分で完全解説】今日からはじめる Claude Design。パワポを卒業して、専属デザインシステムを構築する方法。](https://manapick.app/video/07JbFCoZgn4/)（プレゼン／31/35）
+- [【保存版】読みやすいパワポ資料の作り方4選│センスは不要、ロジックで激変！#PowerPoint #デザイン #初心者](https://manapick.app/video/XLIxZ2FJnNU/)（資料作成／30/35）
+- [【強い組織の資料作成はここが違う】ビジネスはアウトプットが9割 資料作成は「スキルの総合格闘技」だ／AI時代だからこそ言語化･アウトプットが重要／成果を生むパワポ術「キメヘン」「QAR」とは？](https://manapick.app/video/Xp48lPTmwvU/)（資料作成／31/35）
+- [【Excel】夢のような関数『LET』！使い方と活用例！【解説】](https://manapick.app/video/qlDx6mIUMJU/)（Excel／29/35）
+- [会議の成功は会議前に決まっている／最強ファシリテーションスキル／会議がうまい人になるための方法](https://manapick.app/video/gfFYfEp7nbo/)（プレゼン／29/35）
+- [【アベプラ平石 仕切り方の極意】会議の成果を最大化する技術／ファシリテーション3つの要／いい議論の作り方／根回しも必要／会議参加者を集中させる方法／聞き方のヒント【テレビ朝日 平石直之】](https://manapick.app/video/RVFliw9lVgg/)（会議／29/35）
+- [会議の進行役が実は超重要なワケ。大事な5つの力とは？](https://manapick.app/video/k46xiy6mVOY/)（会議／31/35）
+- [【マネジメント技術大全⑥会議と意思決定の技術】ムダと感じる会議とは？／会議の6点セット／議論の目的／最高の会議とは？／議論の7つのポイント／意思決定のあり方](https://manapick.app/video/oxHe9C6r094/)（会議／31/35）
+- [【実演】現役コンサルが教える！会議ファシリテーション4つの極意【コロニーコンサル転職】](https://manapick.app/video/_54-sCNF3ss/)（会議／29/35）
+- [【会議の進め方】ファシリテーター次第で話し合いの質が変わる|進行力を3倍上げるポイントと必要スキルとは（コミュニケーション力・情報整理力）](https://manapick.app/video/2_DRfNT8Al4/)（会議／29/35）
+- [ロジカルシンキング講座　～論理的思考を世界一分かりやすく～](https://manapick.app/video/yFH8Ah8dLUA/)（ロジカルシンキング／29/35）
+- [【これで完璧！】世界一分かりやすいGTD（Getting Things Done）実践法【ゼロから始めるタスク管理】](https://manapick.app/video/BtsIflyfFJU/)（タスク管理／29/35）
+- [Notionマスター講座: 最強のタスク管理術 GTD 完全ガイド【テンプレート配布】](https://manapick.app/video/Ay6zsghPjGg/)（タスク管理／29/35）
+- [これが業務改善の基本。具体的な改善手順を大公開！](https://manapick.app/video/rZLplXJzNNM/)（業務効率化／29/35）
+- [世界で一番やさしい会議の教科書｜クソ会議に終止符を](https://manapick.app/video/GHGzD2Ih8zw/)（会議・ファシリテーション／28/35）
+- [【明日から使える！】仕事を超絶ラクに進めるためのタスク管理テクニック4選【ゼロから始めるタスク管理】](https://manapick.app/video/5kX3bYm85c4/)（タスク管理／28/35）
+- [管理職が学ぶべきファシリテーション超入門（年200回登壇、リピート9割超の研修講師）](https://manapick.app/video/OTEjVYq46os/)（会議・ファシリテーション／28/35）
+- [ロジカルシンキングの基礎と考え方](https://manapick.app/video/sytVNFie60c/)（ロジカルシンキング／31/35）
+- [【ロジカルシンキング超基本概念】MECEの超入門・超基本解説【論理的思考苦手なあなたへ】](https://manapick.app/video/gUlWtN8oSxA/)（ロジカルシンキング／30/35）
+- [【ファシリテーターの極意 前編】マッキンゼーの先輩から教わった超生産的な会議の仕方。](https://manapick.app/video/gIe3yWATtLk/)（会議・ファシリテーション／28/35）
+- [【現場改善】業務改善は「どうしたい？」ではなく「どうしていた？」から始める｜現状調査が重要な4つの理由と、調べ方の手順](https://manapick.app/video/X3czzLu_Rjg/)（業務効率化／29/35）
+- [【話し方】プレゼンが上手い人は、なぜ流れるように話ができるのか？プレゼン上手い人が無意識にやっている「紙芝居メソッド」とは？](https://manapick.app/video/XJpM-eFVmnM/)（プレゼン／30/35）
+### 資格・検定
+- [【2026年宅建】今年の宅建に受かりたい人は絶対見て！１月から勉強を始めた人向けに合格までのロードマップを徹底解説します](https://manapick.app/video/AETcTrEOu9A/)（宅建／31/35）
+- [【宅建】『権利関係』完全攻略法！合格率80%超の人気講師こざりえが完全解説！](https://manapick.app/video/q_sq-j7emo8/)（宅建／30/35）
+- [【宅建】『法令上の制限』最短攻略法！合格率80%超の講師こざりえが完全解説 [2026年版]](https://manapick.app/video/5tdn5EbXs1o/)（宅建／30/35）
+- [【2025年最新・完全保存版】超まとめ　ITパスポート最強勉強法 #ITパスポート, #ITパスポート試験,　#iパス](https://manapick.app/video/9H9oS26DWLY/)（IT／30/35）
+- [【６月スタートで宅建合格スケジュール】まだ間に合う！今から勉強始めて今年宅建に合格する勉強法を初心者向けに徹底解説講義。](https://manapick.app/video/8vc73pNm2Fc/)（宅建／28/35）
+- [【１月スタートで宅建合格するスケジュール】受験生必見！モデルとなる理想的な学習スケジュールを初心者向けに解説講義。参考書や問題集の使い方。](https://manapick.app/video/NI89wq7-L1Y/)（宅建／30/35）
+- [【完全版】爆速合格ロードマップ！！ITパスポートに最速で合格するためのステップやコツをまとめて紹介！](https://manapick.app/video/2_2o2_E9WeM/)（IT／30/35）
+- [【宅建】『宅建業法』最短合格、攻略法！合格率80%超の講師こざりえが完全解説 [2026年版]](https://manapick.app/video/LY7OXeGd6cQ/)（宅建／29/35）
+- [【ITパスポート講座 総集編】超初心者歓迎！この1本でストラテジ分野がマスターできる！](https://manapick.app/video/GWdOCRAFO88/)（IT／29/35）
+- [【全エンジニアが取るべき】G検定を資格のプロが完全解説【メリット・難易度・勉強方法】](https://manapick.app/video/y-m0r4x1AYQ/)（AI検定／29/35）
+- [サクッと覚える！「ITパスポート」2025年 用語まとめ 直前対策](https://manapick.app/video/zG6DrXxV9P0/)（IT／28/35）
+- [【 最新版は概要欄から！ 宅建 】たった2時間で完全攻略！『宅建業法』 (前編)](https://manapick.app/video/qlU2jzHGBsI/)（宅建／28/35）
+- [【ITパスポート】IT業界未経験でも1週間で実際に受かった！最速合格のための勉強法！！【資格】](https://manapick.app/video/S4YYKe-cWfg/)（IT／28/35）
+- [【令和６年宅建勉強スタート号！】まずはここから！宅建業法の超キホンを超初心者向けにわかりやすく解説。業、取引、あっせん、分譲などの用語の意味も掘り下げて解説講義。](https://manapick.app/video/o-7v95794Ec/)（宅建／28/35）
+- [試験に出るとこだけ重点対策！AI-900（Azure AI Fundamentals）資格取得対策講座](https://manapick.app/video/m9Xka7Vszok/)（AI検定／28/35）
+- [【宅建受験生必見】一発合格ロードマップ完全版！試験本番までのスケジュールと戦略をこざりえが徹底解説 ！](https://manapick.app/video/_rIozAfVG3A/)（宅建／31/35）
+- [【宅建業法1-1宅建業について：インプット編】宅建業のキホンを初心者向けに解説。わかって合格る宅建士基本テキスト最強とコラボ講義。](https://manapick.app/video/bexpE7oPpAg/)（宅建／30/35）
+- [【宅建 2027 宅建業法 #0】合格者は何点とってる？宅建の入門講義](https://manapick.app/video/PDLLLRb49nM/)（宅建／29/35）
+- [インターネットの仕組み入門～IPアドレス・DNS・MACアドレス【高校情報１・基本情報技術者・ITパスポート】高校情報Ⅰ教科書完全準拠版](https://manapick.app/video/A11m1lWiUrs/)（IT／29/35）
+- [【2023年版】基本情報技術者試験完全攻略（科目B解説編）](https://manapick.app/video/oDtA78nwQMM/)（IT／29/35）
+- [３日で宅建に合格した”科学的根拠のある„究極の勉強法を教えます【問題集丸ごと暗記術】](https://manapick.app/video/OGkEQ1_OhRw/)（宅建／29/35）
+- [【宅建】9割が間違える勉強法。最短合格する人の勉強法](https://manapick.app/video/tB94vJAT5wY/)（宅建／29/35）
+- [【４月スタート宅建合格スケジュールを公開】まだ間に合います！今から勉強始めて今年宅建試験に合格する方法を初心者向けに解説します。](https://manapick.app/video/PiFJDzsTSxg/)（宅建／29/35）
+- [【全体像】基本情報技術者試験受験者が知っておくべきITの基礎知識](https://manapick.app/video/q7J1D2HIUec/)（IT／28/35）
+- [サクッと覚える！「ITパスポート」2025年 略語まとめ 直前対策](https://manapick.app/video/hzn1ff1YoQ0/)（IT／28/35）
+- [サクッと覚える！「基本情報技術者」2025年 用語まとめ 直前対策](https://manapick.app/video/oICD_NBGzLA/)（IT／28/35）
+- [情報セキュリティ入門（ファイアウォール・マルウェア・認証認可など）出典：文部科学省 情報Ⅰ教員研修用教材（概要欄参照）　【高校情報１授業・基本情報技術者・ITパスポート・共通テスト】](https://manapick.app/video/GB0-JdTttY8/)（IT／28/35）
+- [ITパスポート１か月で合格した方法【勉強方法やおすすめ参考書も解説】](https://manapick.app/video/TIQtQmXsPhU/)（IT／28/35）
+- [【アルゴリズム入門】基本情報サンプル問題(科目B)問10](https://manapick.app/video/FOzvW3ryyLo/)（IT／28/35）
+- [Eng)study vlog, ITパスポート1週間前〜当日のvlog📖💙仕事しながら2ヶ月で合格した私の勉強法🦋](https://manapick.app/video/JlnOkrcNSfI/)（IT／28/35）
+- [【初心者向け】今からAIを学ぶ人のための最短ロードマップ](https://manapick.app/video/KNP04gsTSKQ/)（AI検定／31/35）
+- [【宅建勉強方法】独学3ヶ月で合格できた勉強方法│自己採点40点│使用テキスト│模試の使い方](https://manapick.app/video/Fw7zf2o3ijw/)（宅建／28/35）
+- [最先端でAI活用したいならこのステップで学習してください！AI活用のプロがAI初心者からAIを使いこなすまでの学習法を解説します](https://manapick.app/video/fhJsHbep3TM/)（AI検定／28/35）
+- [【資格完全版】数多くの資格試験を攻略した河野玄斗が実践する勉強法！この勉強法はきっとあなたの助けになります！【河野玄斗/資格/勉強】](https://manapick.app/video/ER56G8-s7XM/)（基本情報技術者／31/35）
+- [【最新版】基本情報技術者試験の概要と勉強法を解説](https://manapick.app/video/JxZQkPLaMI8/)（基本情報技術者／30/35）
+- [【完全保存版・行政書士試験】行政法総論全66問を解説付きで一気にマスター！【プロ講師が読む一問一答・聞き流し・過去問】](https://manapick.app/video/hKccSxvAv7I/)（行政書士／30/35）
+- [【AI家庭教師】NotebookLMで勉強効率を向上させる使い方解説丨スライド・動画生成で「読むだけ」を卒業](https://manapick.app/video/RuTKt3Gg9WE/)（AI検定／30/35）
+- [宅建 2025 権利関係 #1【契約】宅建試験でよく出る用語をまとめました。有効、無効、取消し、停止条件付き契約、期間の計算など解説します。図を描いてイメージすることが、権利関係の勉強には必要です。](https://manapick.app/video/fWLUloj1ym4/)（宅建／30/35）
+- [【超有料級の宅建講座】「借地借家法」の重要論点を全て解説します](https://manapick.app/video/v9uQK48geAo/)（宅建／30/35）
+- [【完全保存版・行政書士試験】行政手続法全49問を解説付きで一気にマスター！【プロ講師が読む一問一答・聞き流し・過去問】](https://manapick.app/video/GLbyuCuqRmQ/)（行政書士／30/35）
+- [【超有料級の宅建講座】「抵当権」の重要論点を全て解説します](https://manapick.app/video/zVz2WaHd23o/)（宅建／30/35）
+- [【超有料級の宅建講座】「不動産登記法」の重要論点を全て解説します](https://manapick.app/video/Vnd-uFGUnvY/)（宅建／30/35）
+- [【超有料級の宅建講座】「賃貸借」の重要論点を全て解説します](https://manapick.app/video/gdJEaiw5eVA/)（宅建／30/35）
+- [【完全保存版・行政書士試験】行政不服審査法全39問を解説付きで一気にマスター！【プロ講師が読む一問一答・聞き流し・過去問】](https://manapick.app/video/wjcPvn0-dnk/)（行政書士／30/35）
+- [【完全保存版・宅建試験】宅建業法（35条書面・37条書面）全50問を解説付きで一気にマスター！【重要事項説明書・契約書・プロ講師が読む一問一答・聞き流し】](https://manapick.app/video/GbHUFUIdOj8/)（宅建／30/35）
+- [【必見】行政書士試験に1年で合格するための完全ロードマップを豊村講師が解説！](https://manapick.app/video/--X-SXQFEL0/)（行政書士／30/35）
+- [令和6年度　ITパスポート 1番わかるオンライン講座【YouTubeで完全無料】第38回 テクノロジ分野全体像　#itパスポート #iパス](https://manapick.app/video/l8qU882-aQ8/)（ITパスポート／30/35）
+- [【行政書士】2026年合格への第一歩！１発合格に導く学習ロードマップと勉強法【スタディング】](https://manapick.app/video/sK447WD9Mtk/)（行政書士／30/35）
+- [【今日から動け】1月スタート社労士合格ロードマップ!初学者・経験者別! 8か月でやるべきこと全部話します!](https://manapick.app/video/R1YE_emvPkU/)（社労士／30/35）
+- [【永久保存版】仕事をしながら独学で社労士に合格した勉強法をお伝えします【難易度/合格率/使用教材】](https://manapick.app/video/k7NBpYmlzzc/)（社労士／30/35）
+- [史上最高レベルかも？！【2025年　東海・北陸 ①】問題解説 プルメリア流　登録販売者　試験対策講座](https://manapick.app/video/DjC1h5FHc_I/)（登録販売者／30/35）
+- [40代から目指す最強資格（士業）コスパ　行政書士が解説](https://manapick.app/video/6R6pQ9pBQew/)（行政書士／29/35）
+- [【A試験_基礎理論】01. n進数の概念 | 基本情報技術者試験](https://manapick.app/video/YZYxu6RyQIA/)（基本情報技術者／29/35）
+- [宅建 2025 宅建業法 #5【宅地建物取引士1】宅建士登録の欠格事由や宅建士になるための3ステップを学習します。宅建士と免許の欠格事由は同じものもあります。図を使ってわかりやすく解説！ヤマ場がんばろ](https://manapick.app/video/ylszSZJuZFQ/)（宅建／29/35）
+- [【完全保存版・社労士試験】労働基準法全50問を解説付きで一気にマスター！【プロ講師が読む一問一答・聞き流し・過去問】](https://manapick.app/video/iFEAbny_97s/)（社労士／29/35）
+- [宅建 2025 権利関係 #26【借地借家法1　借地】借主ファーストの普通借地権について学びます。存続期間/借地権の更新/建物の再築/建物買取請求権について解説。賃貸借との比較をしながら学習しましょう](https://manapick.app/video/iDXhkWVWmIk/)（宅建／29/35）
+- [宅建 2025 権利関係 #2【制限行為能力者1】未成年者・成年被後見人・被保佐人・被補助人についてわかりやすく解説します。免許や宅建士の欠格事由にもかかわってくる単元です。これを機に復習もしましょう](https://manapick.app/video/ZIrVMajktQA/)（宅建／29/35）
+- [【完全保存版・宅建試験】権利関係（不動産登記法・区分所有法・借地借家法）全50問を解説付きで一気にマスター！【プロ講師が読む一問一答・聞き流し・過去問】](https://manapick.app/video/Etxpz6spJos/)（宅建／29/35）
+- [宅建 2025 権利関係 #8【時効1】取得時効について解説します。民法でよく出る、地上権、賃借権、地役権についても図解してます。占有・承継・相続・第三者売買等。大事なのは占有開始時の善意か悪意かです](https://manapick.app/video/eshugFdEoew/)（宅建／29/35）
+- [【完全保存版】行政書士試験の全科目攻略法を徹底解説します！（初学者必見）](https://manapick.app/video/7B66Q92tJQ4/)（行政書士／29/35）
+- [超！わかる解説  令和6年 完全版 問1-100 【ITパスポート】](https://manapick.app/video/kBkar9e0M60/)（ITパスポート／29/35）
+- [【完全保存版】社労士試験の全科目攻略法を徹底解説！](https://manapick.app/video/eUlpi-Fd7hw/)（社労士／29/35）
+- [合格への早道！【一発合格できる　基本の勉強法】プルメリア流　登録販売者　試験対策講座](https://manapick.app/video/7Q6nL-DbAzE/)（登録販売者／29/35）
+- [【社労士試験】1年で合格するための戦略的ロードマップを大公開！](https://manapick.app/video/VWwKo93UJ5Y/)（社労士／29/35）
+- [【地方自治法#1】同じ行政法でも別世界！？実はサクッと対策できる地方公共団体の種類を、基礎から応用まで条文を軸にわかりやすく徹底解説！(行政書士/独学/無料講義/令和7年/2025年度/ぱんだ塾)](https://manapick.app/video/CmK0coUqAso/)（行政書士／29/35）
+- [直前でもOK！【漢方ゴロ合わせ　総集編】プルメリア流　登録販売者　試験対策講座](https://manapick.app/video/-mjBq5lxzyI/)（登録販売者／29/35）
+- [まずはココから！【第１章　要点まとめ①】プルメリア流　医薬品 登録販売者　試験対策講座](https://manapick.app/video/BY20iEJUrsg/)（登録販売者／29/35）
+- [【宅建】『権利関係』攻略法！たった1時間半で完全解説！ [2025年版]](https://manapick.app/video/GVGIUFWNOmY/)（宅建／29/35）
+- [【宅建】『宅建業法』攻略法！たった1時間で完全解説！ [2025年版]](https://manapick.app/video/SBpv5RM5yNY/)（宅建／29/35）
+- [【社労士とは？試験に初めて挑む人へ】試験制度や対策のポイントなどまとめて完全解説します！](https://manapick.app/video/zPs5YJ9E8IA/)（社労士／29/35）
+- [【特別公開】社労士試験 労働基準法(賃金)の基礎を徹底解説！](https://manapick.app/video/q6GHdJ75ln8/)（社労士／29/35）
+- [【全受験生必見！】登録販売者試験の勉強法【完全版】](https://manapick.app/video/TEh-WO9-KIY/)（登録販売者／29/35）
+- [２０２６宅建【宅建業法完全解説】前半１時間３０分](https://manapick.app/video/6lvGfO1ZZiY/)（宅建／29/35）
+- [Lesson 01　フォント・段落　　【MOS対策講座】　Word 365](https://manapick.app/video/HTF_rIyvxdc/)（MOS／29/35）
+- [【宅建６ヵ月合格ロードマップ】コレだったら迷わない！ スケジュールを大公開　◆資料は無料でDL◆](https://manapick.app/video/IEGEZgMr4t8/)（宅建／29/35）
+- [どれだけ勉強すればいいの？社労士受験生必見！完全初学者が半年間の独学で合格レベルに達する為のロードマップ](https://manapick.app/video/KXKywfDamuo/)（社労士／29/35）
+- [【宅建】2月からで十分。最短合格ロードマップを全部見せます。](https://manapick.app/video/HBBmSuOOHd0/)（宅建／29/35）
+- [2026年完全最新版【宅建業法】『宅建業とは』を完全解説](https://manapick.app/video/yzZvD99PuYE/)（宅建／29/35）
+- [◆改正点に要注意！  ２時間で超短マスター！ 出るとこ集中講座  宅建業法  宅建2025年◆　今からでも大逆転できる！ 今年のヤマを総ざらい！  独学者必見](https://manapick.app/video/TFfwlYi8VsA/)（宅建／28/35）
+- [【２時間で超短マスター！ 出るとこ集中講座  権利関係  宅建2025年】　今からでも大逆転できる！ 今年のヤマを総ざらい！  独学者必見　民法、借地借家法、区分所有法、不動産登記法](https://manapick.app/video/KGTipMv5v_g/)（宅建／28/35）
+- [【2026年最新版】合格率100%の超入門編 - 初心者でも簡単に資格取得【MOS エクセル 365】](https://manapick.app/video/GEWNW6kqxLg/)（MOS／28/35）
+- [【最速】科目B公式過去問を徹底解説(基本情報技術者試験)](https://manapick.app/video/0kvNR4HbMm4/)（基本情報技術者／28/35）
+- [MOS合格率１００％！ワード講座　必ず質問されることが３つあります。それを知るだけで、試験対策が楽になる。](https://manapick.app/video/t7i-1kqzCTE/)（MOS／28/35）
+- [【超まとめ】ITパスポート令和7年最新の注目用語＆出題傾向を1本の動画にまとました！【徹底解説】 #itパスポート試験 #itパスポート #iパス](https://manapick.app/video/tCrI1TcDa_M/)（ITパスポート／28/35）
+- [【令和6年度】科目A問題解説_基本情報技術者試験](https://manapick.app/video/xhZrwdZSFqc/)（基本情報技術者／28/35）
+- [社労士独学におすすめのテキスト｜実際に8冊買ってレビュー！初心者向きは？](https://manapick.app/video/YVmXxWZzWCY/)（社労士／28/35）
+- [1年で社労士GET！挫折しない学習スケジュールをプロ講師が徹底解説！](https://manapick.app/video/UGB7-2hGyLE/)（社労士／28/35）
+- [【2026年社労士試験突破シリーズ01】独学で合格した私の社労士試験の衝撃勉強法、教えます【元予備校教師ゆかねぇ先生】](https://manapick.app/video/0-Ilw3ateEg/)（社労士／28/35）
+- [令和7年・ITパスポート過去問解説／ストラテジ系 問1〜5](https://manapick.app/video/KegOB3htyiY/)（ITパスポート／28/35）
+- [基本の３大成分を整理しましょう！プルメリア流　第３章【内服アレルギー用薬】登録販売者　試験対策講座](https://manapick.app/video/W9l3I2KT4u0/)（登録販売者／28/35）
+- [宅建試験【最新版】『宅建業法100問』完全解説](https://manapick.app/video/B_UYH1lfoWY/)（宅建／28/35）
+- [【令和5年度】科目A問題解説_基本情報技術者試験](https://manapick.app/video/LjI_phbH7No/)（基本情報技術者／28/35）
+- [【科目ザックリ解説01】はじめの一歩！労働基準法の全体像を解説！](https://manapick.app/video/yFLKgeYU7IU/)（社労士／28/35）
+- [【超！わかる解説】ITパスポート 令和5年 春 完全版 問1-100](https://manapick.app/video/zQ7fFsv2_0M/)（ITパスポート／28/35）
+- [【超具体的！】14日間で「秘書検定2級」に独学で合格する勉強法 [勉強スケジュール有り学生・社会人の初心者にもオススメ！]](https://manapick.app/video/DRG2S2gOtVc/)（秘書検定／28/35）
+- [【登録販売者試験対策】3章で失敗しない勉強法を伝授します](https://manapick.app/video/tKeEQog2kVc/)（登録販売者／28/35）
+- [【科目ザックリ解説04】雇用保険法をスッキリ攻略！初学者が最初につかむべき全体像](https://manapick.app/video/u_OrkAEbkjg/)（社労士／28/35）
+- [【科目ザックリ解説03】労災保険法のしくみとポイントを一気に把握！ゼロからでもつかめる全体像](https://manapick.app/video/nGY_lIMdG2o/)（社労士／28/35）
+- [【Ｒ６行政書士試験対策】民法問題１０１－１５０　まとめシリーズ第三弾　基礎力アップ！](https://manapick.app/video/NUrELJmTzmI/)（行政書士／28/35）
+- [【勉強法】現役講師が教える登録販売者試験の必勝法【独学】年齢や学歴に関係なく登録販売者資格を取れます。](https://manapick.app/video/xz36D1szJOk/)（登録販売者／28/35）
+- [【3章1回目 登録販売者試験】 テキスト解説〜かぜ薬　諸症状・薬の働き〜](https://manapick.app/video/yA7M8XVu5KM/)（登録販売者／28/35）
+- [登録販売者 試験対策 第一章① 医薬品に共通する特性と基本的な知識 解説と過去問 独学勉強法 一発合格！第１回目](https://manapick.app/video/8MYB5bXgBsg/)（登録販売者／28/35）
+- [【宅建・聞き流しOK】権利関係 全40問総まとめ！重要論点を一気に解説【一問一答】](https://manapick.app/video/Gz1UiSzoDyc/)（宅建／28/35）
+- [【3章2回目 登録販売者試験】 テキスト解説〜かぜ薬　主な配合成分Part1〜](https://manapick.app/video/5gVyHQg8T-w/)（登録販売者／28/35）
+- [【アルゴリズム入門】基本情報サンプル問題(科目B)問3(令和5年度公開分)](https://manapick.app/video/r53P6r1wWeQ/)（基本情報技術者／28/35）
+- [テキスト代１万円！？社労士受験生必見！完全初学者が半年間の独学で合格レベルに達する為の５原則](https://manapick.app/video/ep1AJ-4m6vg/)（社労士／28/35）
+- [令和7年・ITパスポート過去問解説／ストラテジ系 問6〜10](https://manapick.app/video/4HXa71_9kAk/)（ITパスポート／28/35）
+- [MOSワード 試験によくでる表作成解説・MOS対策講座](https://manapick.app/video/PYF7gwrfGrU/)（MOS／28/35）
+- [【社労士試験 勉強法】合格者に勉強アドバイス＆成功の秘訣を聞いてみた。](https://manapick.app/video/xv0K6-NEw5U/)（社労士／28/35）
+- [【令和７年社労士試験】択一式試験の解答解説／労働基準法・労働安全衛生法１-５【過去問解説/聞き流し】](https://manapick.app/video/2_Ux533Pshc/)（社労士／28/35）
+- [【3章5回目 登録販売者試験】 テキスト解説〜解熱鎮痛薬 Part1〜](https://manapick.app/video/VEvEWuLwlJo/)（登録販売者／28/35）
+- [ITパスポート解説【令和7年度】マネジメント系 （問36〜問55）](https://manapick.app/video/y_IpI1gDWWY/)（ITパスポート／28/35）
+- [【権利関係苦手でも大丈夫】宅建独学合格ロードマップ【宅建2024】【勉強法】](https://manapick.app/video/wD9Y9ZCN__M/)（宅建／28/35）
+- [宅建試験【宅建業法】宅地建物取引士（宅建士）を完全解説](https://manapick.app/video/vzRf-THSLBM/)（宅建／28/35）
+- [2026年完全最新版【宅建業法】『免許制度』を完全解説](https://manapick.app/video/Dgr5roen25s/)（宅建／28/35）
+- [【体験講義】行政書士 スピードマスター講座 民法～債権法の基礎～](https://manapick.app/video/3WB-lNAJalA/)（行政書士／28/35）
+- [【基本情報技術者試験】2025年公開問題ゆるゆる完全解説［全問まとめ］](https://manapick.app/video/_gkZ8VgHl50/)（基本情報技術者／28/35）
+- [【宅建2026  宅建業法２－１   免許制度・各種届出】　スッキリこれだけ！ 重要ポイント最短マスター　宅建ワンコイン講座](https://manapick.app/video/fpUeHXlMsx0/)（宅建／28/35）
+- [【2025年改訂版】危険物乙4「危険物の性質」を20分で完全解説｜特殊引火物〜動植物油類まで網羅｜聞き流しOK・試験直前対策にも！](https://manapick.app/video/YRnaxaX46pY/)（危険物乙4／31/35）
+- [[セルフネイル🔰初心者] 知らないと損するベースジェルの作り方をプロが徹底解説（反り爪、下地作り）](https://manapick.app/video/zqz3bnvSg9I/)（ネイリスト／31/35）
+- [【初心者向け】AI完全攻略勉強法を分かりやすく解説！](https://manapick.app/video/GqY8S2x5Cfc/)（AI検定／31/35）
+- [【完全版】危険物乙4法令全項目解説｜試験前の最終確認＆一夜漬けに最適！聞き流しOK](https://manapick.app/video/GQDaMzpChvg/)（危険物乙4／30/35）
+- [【完全版】危険物乙4対策「物理と化学」の総まとめ！全項目を動画一本にで解説。聞き流し、試験前の最終確認(一夜漬け)にも最適。](https://manapick.app/video/j86E0sCjkDs/)（危険物乙4／30/35）
+- [【令和７年宅建の法改正まとめ】今年はココが狙われる！宅建業法の最新法改正を今年受験する人向けに徹底解説](https://manapick.app/video/a9-E4yamsds/)（宅建／28/35）
+- [【セルフネイル🔰初心者】21年のプロがジェルの始め方を解説！（ネイル、サロン級、やり方）](https://manapick.app/video/s3a-IhbL58s/)（ネイリスト／30/35）
+- [危険物乙4「物理と化学」#1｜初心者・文系OK！ゼロから学べる試験対策講座【全5回】](https://manapick.app/video/M0yD8bhe0HQ/)（危険物乙4／30/35）
+- [【2026年版】危険物乙４物理・化学完全解説【これだけ見ればOK】](https://manapick.app/video/1VwJZILhTK8/)（危険物乙4／30/35）
+- [【介護福祉士試験】社会の理解ー超入門　一発合格したければ、まずこれを見よ](https://manapick.app/video/kNXEZgZbTrs/)（介護福祉士／30/35）
+- [【介護福祉士試験】生活保護  社会の理解・超入門　ド基礎　一撃マスター解説](https://manapick.app/video/5n2aDZcq9gE/)（介護福祉士／30/35）
+- [【全5回】#2 危険物乙4「法令」じっくり完全解説 Part2 　指定数量、製造所等の種類、製造所等の設置・変更、危険物取扱者、保安講習　聞くだけ！#危険物取扱者  #危険物乙4](https://manapick.app/video/qo95qq3osy0/)（危険物乙4／30/35）
+- [【全5回】#3 危険物乙4「法令」じっくり完全解説 Part3 　危険物保安監督者等、保安距離、保有空地、定期点検、保安検査、予防規程　聞くだけ！#危険物取扱者  #危険物乙4](https://manapick.app/video/Tx3kVmtlBqk/)（危険物乙4／30/35）
+- [【保存版】G検定の勉強方法を完全解説【対策・参考書も漏れなく紹介】](https://manapick.app/video/Km5AH-HAeaw/)（G検定／30/35）
+- [【保存版】介護福祉士試験の全13科目攻略法を徹底解説！](https://manapick.app/video/FlUXxQlwTVg/)（介護福祉士／30/35）
+- [【前半パートを完全公開！】ネイリスト検定2級 タイムトライアル　音声解説付き！](https://manapick.app/video/axL4A5ZBaWE/)（ネイリスト／29/35）
+- [ITパスポート合格講座 テクノロジ系  基礎理論編](https://manapick.app/video/0U3X245ppms/)（ITパスポート／30/35）
+- [【完全解説】生成AIパスポート試験2026｜出題範囲・勉強法・受験の流れをゼロから解説](https://manapick.app/video/dUDu1tJXfvo/)（生成AIパスポート／30/35）
+- [【完全解説】G検定とは？難易度・勉強法・合格率？#01 #G検定 #G検定2026 #AI資格昇進](https://manapick.app/video/qq0yVKl8gLY/)（G検定／30/35）
+- [ジェルネイル初心者さんがやりがちな５つの間違い💅上手く塗る方法やコツ知ってた⁉️【ネイリストASKA】](https://manapick.app/video/IKk-HHGr88Y/)（ネイリスト／29/35）
+- [【完全イメージ化】電気のきほん【１６ステップ】（オームの法則、電圧、電流、抵抗、電子の発見について、他）](https://manapick.app/video/UTQsmY_WSdE/)（電験三種／29/35）
+- [【2026年版】危険物乙４法令完全解説【これだけ見ればOK】](https://manapick.app/video/dt8KebHJixc/)（危険物乙4／29/35）
+- [現役医療学生の勉強法📚☡✍🏻底辺から薬剤師へ💊✨️ 1日 10時間以上継続する秘訣⭐️必勝アイテム🎀](https://manapick.app/video/oraipAWaaX0/)（管理栄養士／29/35）
+- [【管理栄養士国家試験対策】大事なところ聞き流し part 1~4【基礎栄養学】](https://manapick.app/video/48vJljjuiR0/)（管理栄養士／29/35）
+- [【乙4 2026 法令①】危険物最短合格！！超わかりやすい入門講義](https://manapick.app/video/dnGFYhUeZZ4/)（危険物乙4／29/35）
+- [【乙4】今から捨ててはいけない単元の試験範囲を完全解説します【乙4勉強法】【例題あり】【危険物取扱者試験乙4対策】](https://manapick.app/video/XI0gFdbDKC0/)（危険物乙4／29/35）
+- [【2026年版】危険物乙４危険物の性質並びにその火災予防及び消火の方法完全解説](https://manapick.app/video/tKdmXsUZCt0/)（危険物乙4／29/35）
+- [【乙4 2026 物理化学①】危険物最短合格！！超わかりやすい入門講義＃１](https://manapick.app/video/tgFudUqc6ss/)（危険物乙4／29/35）
+- [【介護福祉士試験】毎年必ず出る！介護保険　超入門](https://manapick.app/video/NP3Tzr65BLM/)（介護福祉士／29/35）
+- [【乙4 2026 性質消火①】危険物最短合格！！超わかりやすい入門講義＃１](https://manapick.app/video/q9k_ny_0_Qc/)（危険物乙4／29/35）
+- [【乙4 2026 物理化学②】危険物最短合格！！超わかりやすい入門講義＃２](https://manapick.app/video/2rgwHebQjo8/)（危険物乙4／29/35）
+- [基礎からわかる電験三種「理論」｜完全合格講義 理論 第1回（前半）](https://manapick.app/video/FPGrGERcN6w/)（電験三種／29/35）
+- [宅建試験【権利関係】『物権変動』を攻略する極意を完全解説](https://manapick.app/video/KtMbo0HBpEY/)（宅建／29/35）
+- [人工知能の概要と歴史を徹底解説【G検定対策講座 #2】](https://manapick.app/video/sT25P4bO03U/)（G検定／29/35）
+- [【必見】G検定の試験概要と勉強方法を徹底解説【G検定対策講座 #1】](https://manapick.app/video/zkWbif35-ww/)（G検定／29/35）
+- [【完全版】危険物乙4の最短効率の勉強法を4つの戦略から解説](https://manapick.app/video/OCf-CdBqe00/)（危険物乙4／29/35）
+- [【G検定完全解説 第1章】人工知能とは？｜JDLAシラバスで最短合格ロード #G検定 #JDLA #人工知能 #聞き流し](https://manapick.app/video/cO1n3wibX-k/)（G検定／29/35）
+- [完全独学で社労士一発合格！テキストと過去問を繰り返した勉強法｜社労士 合格体験記](https://manapick.app/video/xyACMu52no4/)（社労士／29/35）
+- [人工知能における問題を徹底解説【G検定対策講座 #3】](https://manapick.app/video/XZ5bRKlu9ZE/)（G検定／29/35）
+- [ニューラルネットワークとディープラーニングについて徹底解説 【G検定対策講座 #10】](https://manapick.app/video/tzwuMPUiB-Y/)（G検定／29/35）
+- [【行政書士 独学スケジュール】今日から8ヶ月で合格！使う教材と挫折しないロードマップ（2026年最新版）](https://manapick.app/video/MnSQXzWAqvM/)（行政書士／29/35）
+- [【ディープラーニングの学習①】誤差関数と正則化について徹底解説 【G検定対策講座 #11】](https://manapick.app/video/KLzVV4Ggq-w/)（G検定／29/35）
+- [【G検定完全解説 第5章】ディープラーニングの要素技術｜JDLAシラバスで最短合格ロード #G検定 #JDLA #聞き流し](https://manapick.app/video/OVogLFbSVMQ/)（G検定／29/35）
+- [【独学行政書士試験攻略】行政書士 独学で合格できる！最短ロードマップと効果的な勉強法](https://manapick.app/video/4AL92CHbkv8/)（行政書士／29/35）
+- [【合格難易度S】東大卒は10日で保育士試験に合格できるのか【音楽の実技も】](https://manapick.app/video/AOnNA2FW_Os/)（保育士／28/35）
+- [【乙4　必見！重要問題　合否を分ける最重要問題】危険物取扱者　乙種第四類　合格講座　 #乙４](https://manapick.app/video/FCt6KQw7ZqI/)（危険物乙4／28/35）
+- [【旧版・新版へは概要欄から！】行政上の不服申立て（行政不服審査法）が心底わかる動画](https://manapick.app/video/vhRF_v08oLA/)（行政書士／28/35）
+- [【まだ間に合う！】電験三種　最短で合格する勉強法５選【電験合格率アップ】](https://manapick.app/video/0sm6l9zeqlU/)（電験三種／28/35）
+- [【介護福祉士試験】介護保険　入門　こうやって一撃でマスター](https://manapick.app/video/di0Lrj0FqUQ/)（介護福祉士／28/35）
+- [生成AIパスポート試験 02生成AIモデルの誕生と現在までの流れ 2026年試験 新シラバス対応 短期学習で合格！出るとこだけの聞き流し #生成AIパスポート #生成AIパスポート試験 #解説](https://manapick.app/video/uby_r56v8Nc/)（生成AIパスポート／28/35）
+- [生成AIパスポート試験 01AIの概要 2026年試験 新シラバス対応 短期学習で合格！出るとこだけの聞き流し #生成AIパスポート #生成AIパスポート試験 #解説](https://manapick.app/video/bEl1virLnBs/)（生成AIパスポート／28/35）
+- [介護福祉士「超」直前講座2026](https://manapick.app/video/zh_81BaPx1g/)（介護福祉士／28/35）
+- [単発解説 7. 経口血糖降下薬【管理栄養士国家試験対策】](https://manapick.app/video/G8iEsPOviSk/)（管理栄養士／28/35）
+- [生成AIパスポート試験 03生成AIの動向 2026年試験 新シラバス対応 短期学習で合格！出るとこだけの聞き流し #生成AIパスポート #生成AIパスポート試験 #解説](https://manapick.app/video/scijBUJelmo/)（生成AIパスポート／28/35）
+- [【番外動画】『独学3ヶ月で一発合格しました!!』令和7年前期保育士試験/勉強法/2児のママ/育休中#保育士 #保育士試験#保育士試験一発合格 ](https://manapick.app/video/IvI6fPix0a0/)（保育士／28/35）
+- [生成AIパスポート試験 05AIに関するガイドライン等 2026年試験 新シラバス対応 短期学習で合格！出るとこだけの聞き流し #生成AIパスポート #生成AIパスポート試験 #解説](https://manapick.app/video/btMOF00Qlho/)（生成AIパスポート／28/35）
+- [【医療事務向け｜入門】診療報酬請求事務（レセプト請求）とは？医療費の計算の基本を解説](https://manapick.app/video/LUrBXr8xlRU/)（医療事務／28/35）
+- [【介護福祉士試験】一度に６科目網羅した神動画です！「認知症」完全攻略講座](https://manapick.app/video/vk1ZsGKblOY/)（介護福祉士／28/35）
+- [【令和７年】鬼ムズだったと話題の関西広域連合の問題をピックアップ解説！【登録販売者試験】](https://manapick.app/video/KVBd6swphN0/)（登録販売者／28/35）
+- [乙4　危険物取扱者試験　新・予想問題②　解説付き・答え読み上げつき＃乙4　＃物理化学　＃法令　＃性質　＃危険物　＃模擬試験　＃過去問　＃危険物取扱者](https://manapick.app/video/1HWojHECLUY/)（危険物乙4／28/35）
+- [第38回（2026年）介護福祉士国家試験の合格基準・出題基準を解説します](https://manapick.app/video/AOGfdD8QjDQ/)（介護福祉士／28/35）
+- [【管理栄養士国家試験対策】大事なところ聞き流し part 1【基礎栄養学】](https://manapick.app/video/c1l4ivIGb20/)（管理栄養士／28/35）
+- [【独学】保育士試験の一発合格の勉強法【ノート大公開】](https://manapick.app/video/_LAohIPw8qs/)（保育士／28/35）
+- [【危険物乙4】〈初心者〉🔰勉強法！](https://manapick.app/video/yTRrji7e5rQ/)（危険物乙4／28/35）
+- [＜桜子先生のぷりてぃ講座＞保育士試験の正しい学習方法](https://manapick.app/video/oHD6WdVKJsY/)（保育士／28/35）
+- [【G検定完全解説 第3章】機械学習の具体的手法｜JDLAシラバスで最短合格ロード #G検定 #JDLA #人工知能 #聞き流し](https://manapick.app/video/li0H_I070Ig/)（G検定／28/35）
+- [生成AIパスポート試験対策講座 試験直前ファイナルチェック](https://manapick.app/video/MvnZWxhZQsY/)（生成AIパスポート／28/35）
+- [【保育士試験】覚えなくてはならない保育の基礎をサクッと解説！](https://manapick.app/video/J0aBPcHuZ9k/)（保育士／28/35）
+- [【2026年合格】目指すならコレ！2024年 介護福祉士試験対策【第36回】午前問題 過去問解説【スキマ時間を活用】聞き流し学習 総集編](https://manapick.app/video/G1QPYCPxyQY/)（介護福祉士／28/35）
+- [【民法｜先取特権とは】行政書士試験に出る重要知識をわかりやすく解説！｜基礎から理解する担保物権の仕組み](https://manapick.app/video/cz0HbwW9zkE/)（行政書士／28/35）
+- [【G検定完全解説 第4章】ディープラーニングの概要｜JDLAシラバスで最短合格ロード #G検定 #JDLA #人工知能 #聞き流し](https://manapick.app/video/BcDOE-DHLHM/)（G検定／28/35）
+- [Lesson 14　校閲　【MOS対策講座】　Word 365](https://manapick.app/video/b89SGRLOhjc/)（MOS／28/35）
+- [超！わかる解説  令和7年 完全版 問1-100 【ITパスポート】](https://manapick.app/video/_jr_9VKZ0fg/)（ITパスポート／28/35）
+- [【2週間で合格！】MOS Excelの勉強法を資格廃人が解説！ #資格 #試験 #勉強 #excel #Microsoft](https://manapick.app/video/Yz6vqPsNJM8/)（MOS／28/35）
+- [【参考書を丸ごと１冊覚える方法】エクセルのスケジュール表を無料配布します！宅建合格までのロードマップを公開して解説します。大量記憶表ダウンロードできます。](https://manapick.app/video/MpVoaibTNGk/)（宅建／31/35）
+- [【宅建講座】借地借家法の一問一答で合格力UP！最重要ポイントを徹底解説](https://manapick.app/video/RHDk7vjY8cU/)（宅建／30/35）
+- [【完全保存版・社労士試験】労働安全衛生法全30問を解説付きで一気にマスター！【プロ講師が読む一問一答・聞き流し・過去問】](https://manapick.app/video/11l-10gvfsg/)（社労士／30/35）
+- [宅建 2025 権利関係 #4【意思表示1】詐欺・強迫・虚偽表示を数パターンに分けて、詳しく解説します。第三者の取り扱いに注意！取消、無効、善意、悪意、用語もチェックです。図も書いてイメージしましょう](https://manapick.app/video/92qG1YbUzQQ/)（宅建／29/35）
+- [【危険物乙4 法令対策 #1】「危険物とは？」「指定数量」をじっくり解説｜聞くだけで理解！全5回シリーズ｜危険物取扱者試験対策](https://manapick.app/video/HrE2b97QIRk/)（危険物乙4／29/35）
+- [【特別公開】行政書士試験『基礎法学』総集編！](https://manapick.app/video/hlLviSYU6UA/)（行政書士／29/35）
+- [【最新：宅建おすすめ参考書７選】こんなに違う！令和８年宅建試験の合格を目指す方へ、おすすめの参考書、テキスト、問題集を初心者向けに解説講義。](https://manapick.app/video/hDp9eVqs1-w/)（宅建／29/35）
+- [【完全保存版！マンション管理士・管理業務主任者試験2024】建築・設備の数字にまつわる重要項目全38問＋解説を爆速で一気にマスター！【工藤美香講師が読む一問一答・聞き流し・過去問】](https://manapick.app/video/u3TP7aQRTG8/)（管理業務主任者／30/35）
+- [【合格！第二種電気工事士】主婦の独学勉強法・費用・試験当日の全記録](https://manapick.app/video/FGyA5jDuZ0E/)（第二種電気工事士／29/35）
+- [【２級ボイラー技師】復習用まとめ動画1〜ボイラーの基本的事項〜【独学合格講座】](https://manapick.app/video/oVNov_xQzL4/)（二級ボイラー技士／29/35）
+- [【賃貸不動産経営管理士試験】「もう過去問を勉強しても意味がない！」って本当？今後の難化に向けて、ベストな活用法を解説【工藤美香講師】](https://manapick.app/video/hd5hIJ2vt8A/)（賃貸不動産経営管理士／28/35）
+- [【資格100個マンが解説】衛生管理者の勉強法&合格体験記](https://manapick.app/video/_ZhgjtMFaBE/)（衛生管理者／28/35）
+- [【完全版】教養試験の勉強法・参考書を徹底解説【公務員試験】数的処理・文章理解・社会科学・時事・人文科学・自然科学](https://manapick.app/video/ii8EdGjKIl8/)（国家公務員採用一般職試験／28/35）
+- [【行政書士試験】記述抜き196点を実現！直前期の「5時間でできるオススメ勉強法」。不安を可視化する「つぶしたノート」、商法会社法の爆速復習法をご紹介します。](https://manapick.app/video/jpSqsLlJAU0/)（行政書士／28/35）
+- [2027年度合格目標【社労士超入門】労働基準法](https://manapick.app/video/z3KvIVPAvnw/)（社労士／29/35）
+- [【令和7年度】科目B問題解説_基本情報技術者試験](https://manapick.app/video/Yhl7mCsOyeM/)（基本情報技術者／28/35）
+- [【ITパスポート】計算問題全12分野を完全解説！](https://manapick.app/video/icTs8f7CzYI/)（ITパスポート／29/35）
+- [【2026年7月最新】ついに完全CBT化！応用情報・高度試験の変更点と新スケジュール徹底解説](https://manapick.app/video/GBXantggKhU/)（IT／29/35）
+- [《丸暗記ナシ！》漢字の覚え方を漢検準1級の東大＆早稲田女子が伝授✨【小中学校〜漢検勉強法】// How to learn kanji](https://manapick.app/video/SGDuTqt_CiU/)（日本漢字能力検定／30/35）
+- [【2026年 対応】猿でも分かる‼️第2種電気工事士 筆記講義【第1講】電線の種類#第2種電気工事士#けみちる ](https://manapick.app/video/ZXwfO1Wq5D4/)（第二種電気工事士／31/35）
+- [【食生活アドバイザーの資格】試験の難易度・勉強方法・試験情報を解説！これから食育の資格を目指す人におすすめ。](https://manapick.app/video/1bYPhfjuj0Q/)（食生活アドバイザー／30/35）
+- [【測量士補試験】独学で合格する方法を紹介](https://manapick.app/video/31XUJZnp04U/)（測量士補／28/35）
+- [【日商PC検定データ活用3級】Aパターン｜文書作成3級の解き方解説その①｜文書を構成する、表の編集、解き方のコツ](https://manapick.app/video/8poYdEqGiAs/)（日商PC検定／33/35）
+- [【完全版】教養試験の勉強法・参考書を完全解説！！【公務員試験】](https://manapick.app/video/GJzcpg7s5Ek/)（国家公務員採用一般職試験／29/35）
+- [第２種電気工事士試験　独学 ２か月で９０点以上で１発合格だった筆記試験の勉強法のご紹介](https://manapick.app/video/QRrilUtH5dU/)（第二種電気工事士／28/35）
+- [【39回試験対応】耳で覚える『社会の理解』①｜福祉に係る法律や制度まとめ【介護福祉士試験対策】](https://manapick.app/video/he5_UUdXiG8/)（介護福祉士／28/35）
+- [【ビジネス実務法務検定試験】サクッと！ビジ法３級［第1章 勉強法と全体像］#オンライン木村ゼミ](https://manapick.app/video/_RvytXBYJY0/)（ビジネス実務法務検定試験／28/35）
+- [【漢字検定準1級】読み① これが読めなきゃ始まらない！（漢検準1級合格対策問題）](https://manapick.app/video/tovRBn_ws64/)（日本漢字能力検定／28/35）
+- [最短合格２級ボイラー技士試験　鋳鉄製ボイラー 編](https://manapick.app/video/CNxDmkMLNsM/)（二級ボイラー技士／30/35）
+- [【管理業務主任者試験】4月から勉強をスタートする方へ！1発合格するための完全ガイド！｜アガルートアカデミー](https://manapick.app/video/RjD6Hv0DWNc/)（管理業務主任者／29/35）
+- [調理師試験合格講座　26　栄養学　1　#調理師#調理師免許#栄養学](https://manapick.app/video/vSh4byOJ6JQ/)（調理師／26/35）
+- [【介護職員初任者研修とは？】仕事内容と資格の取得方法、就職先を解説！｜みんジョブ](https://manapick.app/video/R7bo3KDMz-8/)（介護職員初任者研修／28/35）
+- [【99点合格の法学部直伝！】ビジネス実務法務3級の勉強法＆合格体験記 #資格 #勉強 #ビジネス実務法務](https://manapick.app/video/dM0EVBvCyt8/)（ビジネス実務法務検定試験／29/35）
+- [『宅建業法』攻略法！合格率80%超の講師こざりえが完全解説 [2025年版]](https://manapick.app/video/MNNB2bwFWiQ/)（宅建／29/35）
+- [ビジネス実務法務2級の勉強法＆合格体験記 #資格 #勉強 #ビジネス実務法務](https://manapick.app/video/Zw_t7DFXpWw/)（ビジネス実務法務検定試験／28/35）
+- [マンション管理士・管理業務主任者試験『改正区分所有法』の重要論点を2時間半でスピード攻略！](https://manapick.app/video/roWiFeLUVkE/)（管理業務主任者／31/35）
+- [マンション管理士2026 主要論点161問｜法令・規約・民法・設備の横断総復習・一問一答](https://manapick.app/video/ev5n-rWi8kg/)（管理業務主任者／30/35）
+- [勉強の仕方・勉強時間と試験レポ！自宅オンラインで受験不可](https://manapick.app/video/8sd5s7XCsdU/)（食生活アドバイザー／28/35）
+- [【そのまま研修に使えます】診療報酬の基本を30分で｜1点10円・点数表のしくみ・レセプト・施設基準（医療機関の新人教育／製薬・医療機器メーカーの研修用）](https://manapick.app/video/A4V3YFNQfn8/)（医療事務／31/35）
+- [これ1本で合格に近づく！マンション管理士試験・管理業務主任者試験の科目別勉強法を解説！](https://manapick.app/video/3ipjQ1EHGGk/)（管理業務主任者／31/35）
+- [実はNG！？絶対にやってはいけない勉強法ランキングTOP5！｜アガルートアカデミー](https://manapick.app/video/fqi5mjR2iUo/)（賃貸不動産経営管理士／28/35）
+- [2級ボイラー技士の最短攻略法！ #ビルメン #ボイラー技士 #設備管理 #資格 #試験](https://manapick.app/video/zayMq-wk680/)（二級ボイラー技士／28/35）
+- [#1 難しい公式なんていらない。筆記試験を楽々突破したいなら、ここがスタートです。](https://manapick.app/video/IwpAPx1q0Zo/)（第二種電気工事士／30/35）
+- [たった1ヶ月で独学一発合格できる勉強法大公開❗️(合格率、参考書など)](https://manapick.app/video/wqW0D-lGU-w/)（衛生管理者／28/35）
+- [これ勉強するな！社会人・大学生が2026年試験を楽に合格する方法](https://manapick.app/video/aQBibeQQk9U/)（国家公務員採用一般職試験／31/35）
+- [【2027】第114回709 看護師国家試験 過去問解説 第9回 一般問題（全10問）](https://manapick.app/video/UDP0kmwhVCQ/)（看護師／31/35）
+- [【2027】701 看護師国家試験 模擬試験＜第1弾＞ 全60問](https://manapick.app/video/eaRcr8VIX20/)（看護師／29/35）
+- [【薬剤師国家試験対策】薬剤の高分子の分類を完全攻略！天然・半合成・合成の見分け方](https://manapick.app/video/CPNhwkxI0BE/)（薬剤師／30/35）
+- [【保存修復学】歯科衛生士国家試験過去問完全聞き流し](https://manapick.app/video/wNBQekQGnyw/)（歯科衛生士／28/35）
+- [【１問出るのに９割が知らない】民法177条の核心（司法書士試験・行政書士試験）](https://manapick.app/video/fucQTA59fnE/)（司法書士／30/35）
+- [傾向の変化あり？ 学習経験が短い方でも十分戦える試験へ【令和8年司法書士試験択一式分析会】【ねももりch／根本正次】](https://manapick.app/video/ZxR48pFt-6A/)（司法書士／29/35）
+- [【CCNA 200-301】CCNA 認定 出題範囲の総まとめ｜6分野を例題つきで解説（v1.1）](https://manapick.app/video/IQGI_Zjzbhs/)（CCNA／32/35）
+- [PMP Risk Management: The 5 Answers They Keep Testing](https://manapick.app/video/w5k1AglFAu0/)（PMP／30/35）
+- [【2027ケアマネ試験完全講座5】要介護認定と保険給付｜申請・判定・自己負担を総整理](https://manapick.app/video/RNcT0aiivYU/)（ケアマネジャー／33/35）
+- [【保育士試験過去問】「観察学習、アンダーマイニング、最近接、オペラント」保育の心理学 問7 令和8年前期](https://manapick.app/video/bIk32uF9yNk/)（保育士／29/35）
+- [社福士試験対策1【試験概要と対策】](https://manapick.app/video/UCyh5EiycYg/)（社会福祉士／28/35）
+- [（令和8年版）【講義動画｜行政書士・民法・140】売主は知らん顔できない？契約不適合責任を条文順に整理（追完請求・代金減額請求・1年の通知期限）](https://manapick.app/video/NbxAR267YVc/)（行政書士／29/35）
+- [会社を守るために知っておくべき労働条件の基礎](https://manapick.app/video/KctXjEWLvVA/)（社労士／32/35）
+- [店長は管理監督者？社労士解説！](https://manapick.app/video/BppQFtIbHQE/)（社労士／28/35）
+- [たった2時間で完全攻略！『宅建業法』 (前編)](https://manapick.app/video/MDt7-7MhOHM/)（宅建／28/35）
+- [子のいない夫婦、夫の遺産は妻が全部もらえるとは限らない｜兄弟姉妹の取り分を0円にする遺言書](https://manapick.app/video/CCr7UoDZnXs/)（司法書士／33/35）
+- [相続手続きの流れは？期限のある手続きは？司法書士が解説！ #相続 #司法書士 #やまぐち中央事務所 #相続手続き](https://manapick.app/video/vGo2MpygRss/)（司法書士／31/35）
+- [その引用、本当に大丈夫？学校だより・研究紀要で使える著作権法第32条の条件](https://manapick.app/video/EW-kelWvvhg/)（著作権／30/35）
+- [問１測量法をマスターしよう・前編](https://manapick.app/video/cEYf1yumgoA/)（測量士補／31/35）
+- [12月から始める！社労士試験の最短合格ルートと超効率的な勉強法を徹底解説！](https://manapick.app/video/UO_O6Bsoh00/)（社労士／31/35）
+- [【緊急回答：それは絶対やらないで！】今年賃貸不動産経営管理士と宅建を受験する人に絶対にやらないでほしい勉強法を初心者向けに解説します。](https://manapick.app/video/1d0ANPjwgKI/)（賃貸不動産経営管理士／29/35）
+- [まるっとわかる！衛生管理者合格学習法](https://manapick.app/video/scrpDXab9c0/)（衛生管理者／29/35）
+- [調理師試験合格講座　70回目　食文化概論　7　独学合格をサポートします　#調理師　#調理師免許　#調理師免許の勉強　#食文化概論　#郷土料理](https://manapick.app/video/w8OwYohSrWE/)（調理師／26/35）
+- [【調理師免許】料理人に必要な資格を５つ厳選！京都調理師専門学校が解説](https://manapick.app/video/2Zn4ynXymZ4/)（調理師／31/35）
+### 会計・経営系資格
+- [FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ）](https://manapick.app/video/n3STyxX_Ixg/)（FP／30/35）
+- [【FP3級解説】 FP3級のライフ分野をたった1時間で完全攻略！【FP3級勝組道場 (ライフプランニングと資金計画編)】](https://manapick.app/video/2s4LHNuVhaU/)（FP／30/35）
+- [【2025.5｜3級学科】CBT公表分　読み上げと解答動画です。聞き流しもOK！2級勉強中の方にも基礎のおさらいにオススメ！　FP技能士3級　ファイナンシャルプランナー　過去問実践](https://manapick.app/video/5SUv1DVJzdc/)（FP／30/35）
+- [✧第1回✧【簿記3級】入門①（簿記とは？）](https://manapick.app/video/JpwV_NNn7aI/)（簿記／29/35）
+- [✧第2回✧【簿記3級】入門②（決算書・5要素）](https://manapick.app/video/ZMwlUpXMZLQ/)（簿記／29/35）
+- [✧第3回✧【簿記3級】入門③（一連の流れ）](https://manapick.app/video/bpo-eZZxDVc/)（簿記／29/35）
+- [【初心者も必見】簿記3級の次に「簿記2級・1級」を学ぶ5つのメリット【お金の勉強初級編】：（アニメ動画）第358回](https://manapick.app/video/UDLDRi88QP0/)（簿記／29/35）
+- [【FP2級】ここからFP2級に簡単合格！FPの職業倫理と関連法規から始まるNo.1FP講師のプロ講義（完全A01）](https://manapick.app/video/9KWoXenAfhc/)（FP／29/35）
+- [FP3級爆速講義 #9 ３級はこれだけでOK！保険のしくみがよくわかる神講義（保険）](https://manapick.app/video/cVnQvW3B8vE/)（FP／29/35）
+- [【簿記3級】超入門：簿記って何？まず最初に全体像をつかむ｜講義#1](https://manapick.app/video/z5rWQfDiXCk/)（簿記／29/35）
+- [【必見】日商簿記2級を1ヶ月で高得点合格へ✏️全社会人におすすめの勉強法紹介！](https://manapick.app/video/E-QJu2JZnz8/)（簿記／29/35）
+- [【保存版】簿記の参考書4冊をプロが徹底比較【簿記3級　簿記2級】](https://manapick.app/video/c8rGupMvZuI/)（簿記／29/35）
+- [【簿記2級】最短で合格した勉強法。勉強時間を徹底解説します。【資格取得】](https://manapick.app/video/RN8dNXTjuI0/)（簿記／29/35）
+- [【簿記】超危険！簿記に落ちる勉強法７選！合格するためのポイントも解説！](https://manapick.app/video/ZjNC4tAGNsY/)（簿記／29/35）
+- [【簿記2級】工業簿記　入門講座【たった20分】【商業簿記との違い】](https://manapick.app/video/N_E53APT_Hc/)（簿記／29/35）
+- [【FP3級解説】 FP3級の金融分野をたった1時間で完全攻略！【FP3級勝組道場 (金融資産運用編)】](https://manapick.app/video/BnEW9zTDMIc/)（FP／29/35）
+- [【中小企業診断士一次試験】経済学の勉強法完全版！初学者が92点獲得した勉強方法](https://manapick.app/video/uIoVqx4quME/)（中小企業診断士／29/35）
+- [FP3級爆速講義 #1 ここから始まるFP3級爆速合格！試験頻出のFPのNG行為とは？（ライフ）](https://manapick.app/video/r9noktjw13w/)（FP／28/35）
+- [【FP3級 聞き流し動画】～ライフプランニング編～聞くだけで学習できるFP解説動画！](https://manapick.app/video/v5fscClujBM/)（FP／28/35）
+- [【税理士試験】独学で1年で3科目合格した勉強法५✍🏻| 使用教材・勉強量・文房具など](https://manapick.app/video/lwzNTcR9gkU/)（税理士／28/35）
+- [【簿記3級】仕訳完全攻略【覚え方3選】【第1問】](https://manapick.app/video/IHaIo6g7nHs/)（簿記／28/35）
+- [【簿記初心者向け】しい・くり・くり・しい徹底解説！売上原価の算定](https://manapick.app/video/qLS41VN8g7Y/)（簿記／28/35）
+- [【簿記３級】20時間と1100円で合格した勉強法。取っても意味ない？【資格】](https://manapick.app/video/bbttncDzP6s/)（FP／28/35）
+- [【税理士試験】簿記論合格までにやったこと全部公開！格安通信講座と独学で挑む社会人受験生](https://manapick.app/video/WqI3CPrUeVE/)（税理士／28/35）
+- [【1ヶ月合格ロードマップ】日商簿記2級に独学で受かる勉強法](https://manapick.app/video/ts2uhJue6B4/)（簿記／28/35）
+- [【FP2級完全攻略】YouTubeで勉強！75時間で初学者がFP2級に余裕で合格する最短ルート](https://manapick.app/video/Hfu1EYhfqLE/)（FP／28/35）
+- [【FP2級解説】 FP2級のライフ分野をたった2時間で完全攻略！【FP2級勝組道場 入門編(ライフプランニングと資金計画)】](https://manapick.app/video/ribR8jgWSks/)（FP／28/35）
+- [初心者向けに徹底解説！FP3級おすすめ参考書の選び方【CBT対応】](https://manapick.app/video/FTi2C9IicTg/)（FP／30/35）
+- [【超入門】簿記の基本を25分で完全理解！初心者でも全体の流れと基礎がスッキリ理解できる【日商簿記3級対策】](https://manapick.app/video/reHqDGh4r2Y/)（簿記／30/35）
+- [【簿記3級講義】#1独学で一発合格する勉強法｜初心者向けの効果的な学習方法【ネット試験対応】](https://manapick.app/video/BGoAy4FX7nI/)（簿記／29/35）
+- [【2025.5｜3級実技】CBT公表分　答え合わせと解説動画です。2級勉強中の方にも基礎のおさらいにオススメ！　FP技能士3級　ファイナンシャルプランナー　過去問実践](https://manapick.app/video/7D7pwFiwzlc/)（FP／29/35）
+- [【FP3級解説】 FP3級のタックス分野をたった1時間で完全攻略！【FP3級勝組道場 (タックスプランニング編)】](https://manapick.app/video/dIz0kwwVQ4g/)（FP／29/35）
+- [【FP3級解説】 FP3級の不動産分野をたった1時間で完全攻略！【FP3級勝組道場 (不動産編)】](https://manapick.app/video/k-3uCfcnqVU/)（FP／29/35）
+- [【ＦP3級・実技・相続①】相続税ここだけは抑えておこう！頻出問題と過去問解説+要点まとめ（相続編）※贈与は別の動画で](https://manapick.app/video/YTNavC9fGRc/)（FP／29/35）
+- [【日商簿記2級】勘定科目完全攻略！全111個徹底解説！](https://manapick.app/video/mUNgVYpUrVA/)（簿記／29/35）
+- [【最初の1ヶ月で差がつく！】独学者の必勝ロードマップ_第386回 #中小企業診断士](https://manapick.app/video/gSeA4wRyNUk/)（中小企業診断士／29/35）
+- [【損益勘定を分かりやすく解説】＊日商簿記3級試験対策＊決算書、第2問対策](https://manapick.app/video/X51wElcq4fc/)（簿記／28/35）
+- [【日商簿記２級】『商業簿記　第１６回』連結会計①（連結財務諸表/支配獲得日の連結会計/子会社の完全所有/子会社の部分所有/投資差額消去/のれん）](https://manapick.app/video/ZeLXdC3D_CM/)（簿記／28/35）
+- [【工業簿記】応用問題が暗記せず解けるようになる講座【CPA会計学院・特別講義】](https://manapick.app/video/S1jz4k8Ht1o/)（簿記／28/35）
+- [【訂正版】2024年5月公表分FP3級学科試験「前編」聞くだけで学習できる解説動画！](https://manapick.app/video/VftNaDx7GUY/)（FP／28/35）
+- [【最新】2024年5月公表分FP3級学科試験「後編」見るだけで学習できる解説動画！](https://manapick.app/video/AsUOgcxcFUQ/)（FP／28/35）
+- [✧仕訳問題15問✧【簿記3級】第1問サンプル1の解答・解説//簿記3級模擬試験](https://manapick.app/video/cNq5nmgBPJo/)（簿記／28/35）
+- [【ここが出る！】日商簿記3級 2025年度試験の重要ポイントを徹底解説！（統一試験・ネット試験共通）](https://manapick.app/video/i7N0rdQYZoM/)（簿記／28/35）
+- [【日商簿記3級】仕訳完全攻略！仕訳問題全100問徹底解説！](https://manapick.app/video/YCgdq8a_q0o/)（簿記／28/35）
+- [【簿記3級】仕訳が得意になる！暗記に頼らない効率的な勉強法｜初心者・独学者向け【CPAラーニング】](https://manapick.app/video/qQhzIjtLkP4/)（簿記／28/35）
+- [【簿記3級講義】#4簿記の全体像（総勘定元帳・仕訳帳・試算表）を初心者向けに徹底解説｜ネット試験対策【CPAラーニング】](https://manapick.app/video/H9mfFPqTP00/)（簿記／28/35）
+- [【アニメ簿記３級講義】「仕訳」と「総勘定元帳」を解説！簿記の基礎知識](https://manapick.app/video/pbevNGQrRVk/)（簿記／28/35）
+- [【FP3級過去問解説】2024年5月実技試験](https://manapick.app/video/4WWa5jrUcEE/)（FP／28/35）
+- [【2024.5｜3級学科】問題文と答えの読み上げです。聞き流しもOK！2級勉強中の方にも基礎のおさらいにオススメ！　CBT公表分　FP技能士3級　ファイナンシャルプランナー　過去問実践](https://manapick.app/video/5JcxZtzxnj0/)（FP／28/35）
+- [スッキリ2級【商簿】 ワンポイントWeb解説｜簿記一巡｜スッキリわかる日商簿記２級 商業簿記 2026年度版/2025年度版](https://manapick.app/video/DgYDcmLhDVk/)（簿記／28/35）
+- [✧第9回✧【FP3級】私的保険の基礎（第2章PART1）](https://manapick.app/video/mXwOOMXuyaU/)（FP／29/35）
+- [【FP3級】相続の重要論点から相続分の計算問題まで、初学者に基礎の基礎から優しく解説（爆速講義F1）](https://manapick.app/video/lenv7hZRvQw/)（FP／29/35）
+- [なぜタイムテーブルの数字が答えになるの？連結修正仕訳との違いを完全解説【簿記2級】](https://manapick.app/video/ba14VBjmvOo/)（簿記／29/35）
+- [【簿記3級】勘定科目を完全解説！【初心者でも安心の入門講座】vol.107](https://manapick.app/video/w40zRfN1P0w/)（簿記／30/35）
+- [【公認会計士試験完全版】会計士試験最短攻略！実践した勉強法を解説！【河野玄斗/資格/勉強】](https://manapick.app/video/bpU_0L9ARkw/)（公認会計士／28/35）
+- [USCPA 合格者の勉強法｜効果ありの方法と遠回りの方法を実例で解説@USCPAどこチャンネル #uscpa #米国公認会計士 #勉強法  #合格者](https://manapick.app/video/H49QdgF0ZiU/)（USCPA／30/35）
+- [USCPA試験の難易度は？合格率・勉強時間・科目別しんどさを整理＠USCPAどこチャンネル](https://manapick.app/video/skT4wh1lpfU/)（USCPA／30/35）
+- [仕訳問題10問！ビジネス会計検定試験®３級（簿記学習者にもおすすめ）](https://manapick.app/video/Z6V4GFu5eMk/)（ビジネス会計検定試験／28/35）
+- [ビジネス会計検定試験３級２級の勉強方法ガイド（財務諸表が読めるようになる資格）〔ZAIMの教室〕](https://manapick.app/video/V4NBzm47lQw/)（ビジネス会計検定試験／30/35）
+- [簿記3級　決算整理仕訳完全攻略【コツ5つ】【第3問】](https://manapick.app/video/f4tubok-wzs/)（簿記／32/35）
+- [【簿記3級】第2問　完全攻略【コツ3つ】【勘定記入】](https://manapick.app/video/kbgcILxToks/)（簿記／32/35）
+- [【日商簿記3級】 第17回 帳簿②(補助簿について)『現金出納帳・当座預金出納帳・小口現金出納帳・仕入帳・買掛金元帳・売上帳・売掛金元帳・手形記入帳・商品有高帳』](https://manapick.app/video/bZziHAUFe3w/)（簿記／31/35）
+- [【財務諸表】日商簿記3級（損益計算書・貸借対照表）〜図解でわかりやすく解説〜](https://manapick.app/video/UVMmLP7CJrY/)（簿記／30/35）
+- [【日商簿記３級】精算表猛特訓！！めちゃ大事](https://manapick.app/video/Q-5LibuGix0/)（簿記／30/35）
+- [✧精算表✧【簿記3級】第3問サンプル2の解き方//簿記3級模擬試験](https://manapick.app/video/Wq0YcRNyVtM/)（簿記／29/35）
+- [【精算表を分かりやすくゆっくり解説】＊日商簿記3級試験対策＊](https://manapick.app/video/BScSbfVvGwg/)（簿記／29/35）
+- [【簿記3級】第2問対策！買掛金と補助元帳の「つながり」をパズル感覚で完全攻略｜実務30年のプロが教える未来をつくる会計](https://manapick.app/video/FR3N0tsye4o/)（簿記／29/35）
+- [【簿記3級】第2問対策：3伝票から「仕訳日計表」を10分で集計するコツ！｜実務30年のプロが教える未来をつくる会計](https://manapick.app/video/hb7LB6lvMik/)（簿記／29/35）
+- [【簿記3級】第2問対策：保険料の勘定記入を完全攻略！再振替仕訳から決算、次期繰越までの「時の流れ」を掴む実務的講義](https://manapick.app/video/MUNbcCOKs5A/)（簿記／29/35）
+- [【簿記3級】第2問対策：商品有高帳を完全攻略！移動平均法の「単価マジック」と返品処理の罠を実務家が徹底解説](https://manapick.app/video/8DsIu9_cwwE/)（簿記／29/35）
+- [【簿記とセットで！】ビジネス会計検定3級の勉強法&合格体験記](https://manapick.app/video/qQ4IjOSwxpQ/)（ビジネス会計検定試験／28/35）
+### お金・投資
+- [【2026年決定版】これ一本でわかる！知識ゼロからNISAを始める完全ガイド｜投資の基本から買い方まで解説](https://manapick.app/video/NtyOvIPipak/)（NISA／33/35）
+- [【これ一本でわかる】完全投資初心者が知識ゼロから新NISAを始められる入門動画！2024年版](https://manapick.app/video/64sjQHaRj9I/)（NISA／32/35）
+- [【完全図解】投資初心者のための新NISA活用術！知らないとヤバい理由をわかりやすく解説します](https://manapick.app/video/VTbepCbuFwc/)（NISA／32/35）
+- [【これ一本でわかる！】投資初心者でもスグに新NISAを始められる超入門動画！2025年版](https://manapick.app/video/J7MqGeEJFoM/)（NISA／32/35）
+- [初心者必見！来月スタートの新NISA「始め方」「投資枠の違い」「毎月いくら投資する？」気になる疑問を聞いた【Nスタ解説】｜TBS NEWS DIG](https://manapick.app/video/I4zjE8wUME0/)（NISA／31/35）
+- [【再放送】【初心者向け】投資信託とETFの違いを分かりやすく解説。高配当株好きはETFがおすすめ！【株式投資編】：（アニメ動画）第100回](https://manapick.app/video/gM1QW-qvJDY/)（投資／31/35）
+- [はじめての確定拠出年金iDecoや企業型DCについて初心者向けに解説^^【お金の勉強　株式投資編】：（アニメ動画）第492回](https://manapick.app/video/mxXZokjtVyo/)（NISA／31/35）
+- [【完全ガイド】eMAXIS Slim全世界株式(オールカントリー)の入門知識を総まとめ！“なんとなくオルカン投資”は卒業しよう](https://manapick.app/video/oVfnsBeS1XE/)（投資／31/35）
+- [新NISA完全解説！始め方と制度内容を初心者向けに分かりやすく教えます](https://manapick.app/video/KKb1WNtrFmc/)（NISA／31/35）
+- [【初心者向け】投資信託とETFの違いを分かりやすく解説。高配当株好きはETFがおすすめ！【株式投資編】：（アニメ動画）第100回](https://manapick.app/video/UFW7XdMvdOc/)（投資／30/35）
+- [本当にそんなにスゴイのか？新NISAが税制改正でどう変わろうとしているのか解説します！](https://manapick.app/video/blqr_9Ecz9U/)（NISA／29/35）
+- [【アニメで解説】iDeCo(イデコ)を初心者にもわかりやすく！～基礎編～](https://manapick.app/video/-imMwJqBKm4/)（NISA／30/35）
+- [【家計管理】80万回以上再生された家計簿の書き方の徹底解説 【保存版】](https://manapick.app/video/5AmpuQsZh1Q/)（家計／30/35）
+- [【超初心者向け】投資1年目に本気で伝えたい、10のルールとは？これを知れば投資の失敗を避けられます](https://manapick.app/video/UK27sXFc-3A/)（投資／30/35）
+- [【超初心者向け】2024年からの新NISA制度のポイントを、投資経験ゼロでも分かるようにまるごと解説！](https://manapick.app/video/FMsSLZkif4E/)（NISA／29/35）
+- [【歴史が変わる】新NISAのココがスゴイ5選【株式投資編】：（アニメ動画）第408回](https://manapick.app/video/V-Yf9DEZW6Y/)（NISA／28/35）
+- [【自然に貯まる】お金を貯めるための必須設定5選！節約主婦の貯まる仕組み作り/貯金術](https://manapick.app/video/pkV0teAuj-g/)（家計／28/35）
+- [【節約ミニマリスト主婦】お金が貯まる暮らし12の習慣︱節約術︱ミニマルな暮らし](https://manapick.app/video/6lbzidwiVaY/)（家計／28/35）
+- [【ひろゆき】全世代においてNISAをやった方がいい時代になって来ています、NISAを知らない人が損しないように僕が細かく説明します【NISA 投資 インデックスファンド 株 証券口座 貯金 金融庁】](https://manapick.app/video/6wmlo3ACKd8/)（NISA／28/35）
+- [【初心者向け】投資信託の買い方！仕組みと始め方を分かりやすく解説](https://manapick.app/video/fSgqgvjHYoI/)（投資／28/35）
+- [【初心者向け】家計簿の項目分けの方法｜お金が貯まる](https://manapick.app/video/6_6P6qJ9lvE/)（家計／28/35）
+- [【積立NISA】後悔・失敗しました。初心者の主婦が5年やったリアルな投資状況・銘柄](https://manapick.app/video/TKMOTT5GoXE/)（NISA／30/35）
+- [【貯まる家計簿】シンプルな家計簿の書き方](https://manapick.app/video/64tlyWtEBsY/)（家計／28/35）
+- [NISAの買い方で損している人、実はめっちゃ多いです。NISAの資産運用術お伝えします。](https://manapick.app/video/0e3XPSUzI5Q/)（NISA／28/35）
+- [会社員は上限6.2万円へ！年収別の節税額まで全部計算](https://manapick.app/video/r68MrNsGNbc/)（NISA／31/35）
+- [【一気に学べる】お金が貯まる人になる！「家計管理」の重要ポイント【切り抜き超まとめ】](https://manapick.app/video/1bwU3YVpo6Y/)（家計／28/35）
+- [資産配分は「崩れるのが自然」。リバランスは「儲け」ではなく「リスク管理」というジレンマ（上源 悠詞）【楽天証券 トウシル】](https://manapick.app/video/u4EO47IyCYc/)（投資／30/35）
+- [【出口戦略】FPが本当に勧める取り崩し率は3%『4%ルールが日本で通用しない理由』](https://manapick.app/video/ytJUn9gFo7c/)（投資／29/35）
+- [iDeCoを一時金で受け取った後、どうするのが正解か？](https://manapick.app/video/1nT4yDcsRSk/)（投資／29/35）
+- [【うまく使ったもん勝ち】このルールを知らずに特定口座の確定申告は無茶！複数の特定口座を持っている人は必見！譲渡損失の繰越控除／損益通算／配当控除](https://manapick.app/video/qlKf-_v-T78/)（投資／29/35）
+- [【世界一やさしい】iDeCoの入門知識や知っておくべき情報を解説！NISAとの比較、おすすめ銘柄、受け取り方の出口戦略も完全ガイド](https://manapick.app/video/EOeNtyNdLVw/)（iDeCo／32/35）
+- [【iDeco 始め方】40,50代が今からiDeCoやるならコレだけで老後安泰](https://manapick.app/video/Oqc9PzI_RTc/)（iDeCo／31/35）
+- [ふるさと納税って、なに？仕組みを図解（2,000円で返礼品・手続き・最近の変更）｜まな と 先生のお金の話 #5](https://manapick.app/video/9wzVTqPEWt0/)（ふるさと納税／33/35）
+- [ふるさと納税とは？仕組み・やり方を動画で分かりやすく解説！](https://manapick.app/video/JT9egXTyIUE/)（ふるさと納税／31/35）
+- [【完全版】iDeCo（イデコ）とは？メリット・デメリット・始め方まで初心者向けに徹底解説！🌱](https://manapick.app/video/DODMqmll4NI/)（iDeCo／28/35）
+- [ふるさと納税 完全ガイド｜仕組み・上限・手順を初めてでも分かるように解説](https://manapick.app/video/5mNqFxPxkHc/)（ふるさと納税／30/35）
+- [【図解】iDeCoの始め方｜申し込みに必要なものと6つの手順を初心者向けに解説](https://manapick.app/video/VZu9yHKV-mU/)（iDeCo／31/35）
+- [ふるさと納税の上限はいくら？やり方・ワンストップ特例・住民税の確かめ方まで1本で【2026年】](https://manapick.app/video/IabqDYtYIt4/)（ふるさと納税／33/35）
+- [iDeCoまるわかり｜仕組み・2026年12月からの変更・税金・受け取り・手数料・NISAとの違いを丁寧に解説](https://manapick.app/video/9KAtcy8srb4/)（iDeCo／33/35）
+- [ふるさと納税 ワンストップ特例【医療費控除で確定申告する方】申請書は無効!?寄附の書き忘れで4万8千円が消える](https://manapick.app/video/5LwczUT1j90/)（ふるさと納税／33/35）
+- [「年金制度の基本」をわかりやすく解説します](https://manapick.app/video/NSz6P6oRaRs/)（年金／33/35）
+- [ふるさと納税の仕組みとやり方を初心者にもわかりやすく解説します！](https://manapick.app/video/-cNFYfqABrU/)（ふるさと納税／33/35）
+- [年金の2階建てってどういうこと？　（初心者向け）](https://manapick.app/video/GBZtAjuOLs8/)（年金／28/35）
+- [【医療保険・がん保険は要らない？】無駄な保険の見極め方／保険営業の不都合な真実／公的保険は最強だが、落とし穴も／がん治療にかかるお金の中身／医療保険が必要なケースも【ビジネス虎の巻】](https://manapick.app/video/kmOzNx2sg2Y/)（保険の見直し／32/35）
+- [投資初心者が最初に学ぶべき基礎用語10選！NISA／投資信託／S&P500・オルカン／配当金など](https://manapick.app/video/CQz5dT3Bdm4/)（資産形成／31/35）
+- [保険を正しく見直そう](https://manapick.app/video/zhBuR9GLedM/)（保険の見直し／31/35）
+- [【金融の授業】高校生が学んでいる金融リテラシーを一般向けに解説します！～0章・概要編～](https://manapick.app/video/b1kFe2RC4gc/)（金融リテラシー／30/35）
+- [ムダな保険料をSTOP！FPが教える本当に必要な保障の見極め方。](https://manapick.app/video/0-LocChLjLo/)（保険の見直し／30/35）
+- [これが肝心！保険の見直し手順](https://manapick.app/video/PbgtRqt3AB4/)（保険の見直し／28/35）
+- [資産形成の基本｜初心者が最初に知るべき5つのポイント](https://manapick.app/video/sQDf5rlRodk/)（資産形成／29/35）
+- [【令和8年（2026）年末調整①】扶養控除等申告書の書き方（記入例）｜簡易な申告書｜年収の壁の改正に要注意](https://manapick.app/video/KbeGaPnxJXE/)（年末調整／31/35）
+- [【令和9年分】年末調整の書き方│3つの申告書を分かりやすく解説！](https://manapick.app/video/NzfJJXu6QbQ/)（年末調整／30/35）
+- [第1回はじめてのマネーレッスン（①金融リテラシーとは）](https://manapick.app/video/fMswZCCBGTQ/)（金融リテラシー／28/35）
+- [ゼロから学べる！金融知識＜お金の基礎編＞](https://manapick.app/video/zaoRatax1ok/)（金融リテラシー／27/35）
+- [年金はどうなる?しくみ・もらえる額・2025年の改正を約8分で整理【ざっくり解説】](https://manapick.app/video/AO_d5r9QD0o/)（年金／33/35）
+- [【全員対象】令和8年の年末調整は今年も改正！会社員も個人事業主もミスしない書き方を解説✍️](https://manapick.app/video/j4zjdDVE0ks/)（年末調整／30/35）

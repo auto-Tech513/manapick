@@ -241,6 +241,7 @@
 - [免責事項](https://manapick.app/disclaimer/)
 - [プライバシーポリシー](https://manapick.app/privacy/)
 - [サイトマップ](https://manapick.app/sitemap.xml)
+- [全ページ一覧（llms-full.txt）](https://manapick.app/llms-full.txt)
 - [姉妹サイト（AIツール比較）](https://ai.manapick.app/)
 - [姉妹サイト（資格・検定比較）](https://license.manapick.app/)
 - [姉妹サイト（職業情報）](https://career.manapick.app/)

@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -225,6 +225,7 @@ const lines = [
   `- [免責事項](${absoluteUrl(siteUrl, "/disclaimer/")})`,
   `- [プライバシーポリシー](${absoluteUrl(siteUrl, "/privacy/")})`,
   `- [サイトマップ](${absoluteUrl(siteUrl, "/sitemap.xml")})`,
+  `- [全ページ一覧（llms-full.txt）](${absoluteUrl(siteUrl, "/llms-full.txt")})`,
   "- [姉妹サイト（AIツール比較）](https://ai.manapick.app/)",
   "- [姉妹サイト（資格・検定比較）](https://license.manapick.app/)",
   "- [姉妹サイト（職業情報）](https://career.manapick.app/)",
@@ -237,5 +238,95 @@ const lines = [
   ""
 ];
 
+// ===== llms-full.txt（全ページ一覧、2026-12-27 指示259・評価チーム横断確定で新設） =====
+// llms.txt はキュレーション型のまま併置し、こちらは公開ページの全件を載せる。
+// 有料商品ページと購入者ページ、マイページは有料漏れ検査（check-paid-canary）の
+// 規則により llms 系ファイルへ一切載せない。サイトマップ掲載範囲と一致させる。
+const guideFiles = (await readdir(path.join(repoRoot, "content/guides"))).filter((name) => name.endsWith(".ts")).sort();
+const fullGuides = [];
+for (const name of guideFiles) {
+  const src = await readFile(path.join(repoRoot, "content/guides", name), "utf8");
+  const slug = src.match(/slug:\s*"([^"]+)"/)?.[1];
+  const title = src.match(/title:\s*"([^"]+)"/)?.[1];
+  const genre = src.match(/genre:\s*"([^"]+)"/)?.[1] ?? "";
+  if (slug && title) fullGuides.push({ slug, title, genre });
+}
+const intentsSrc = await readFile(path.join(repoRoot, "lib/learning-intents.ts"), "utf8");
+const fullIntents = [...intentsSrc.matchAll(/slug:\s*"([^"]+)",\s*\n\s*query:[^,]+,\s*\n\s*title:\s*"([^"]+)"/g)].map((m) => ({
+  slug: m[1],
+  title: m[2].replace(/\s*\|\s*Manapick$/, "")
+}));
+const glossarySrc = await readFile(path.join(repoRoot, "content/glossary.ts"), "utf8");
+const glossaryCount = (glossarySrc.match(/^\s*\{\s*term:\s*"/gm) || []).length;
+const subCounts = new Map();
+for (const video of publishedVideos) {
+  const key = `${video.genre}/${video.sub}`;
+  subCounts.set(key, (subCounts.get(key) || 0) + 1);
+}
+const fullLines = [
+  "# Manapick 全ページ一覧",
+  "",
+  "> Manapick（https://manapick.app）の公開ページ全件の一覧です。要約版は llms.txt を参照してください。",
+  "> 動画はYouTube上で公開されているものを掲載し、YouTubeへのリンクまたはYouTube公式プレーヤーで紹介します。ダウンロードや再配布は扱いません。",
+  "",
+  "## 主要ページ",
+  `- [トップ](${absoluteUrl(siteUrl, "/")})`,
+  `- [YouTube学習動画おすすめ](${absoluteUrl(siteUrl, "/youtube-learning/")})`,
+  `- [学習ロードマップ一覧](${absoluteUrl(siteUrl, "/guide/")})`,
+  `- [チャンネル特集](${absoluteUrl(siteUrl, "/guide/channels/")})`,
+  `- [学びニュース一覧](${absoluteUrl(siteUrl, "/news/")})`,
+  `- [学習テーマ一覧](${absoluteUrl(siteUrl, "/learn/")})`,
+  `- [用語集（${glossaryCount}語）](${absoluteUrl(siteUrl, "/glossary/")})`,
+  `- [用語カード](${absoluteUrl(siteUrl, "/glossary/cards/")})`,
+  `- [YouTube学習動画の独自集計データ](${absoluteUrl(siteUrl, "/research/youtube-learning-data/")})`,
+  `- [アフィリエイトについて](${absoluteUrl(siteUrl, "/affiliate/")})`,
+  `- [事業・広告のご案内](${absoluteUrl(siteUrl, "/business/")})`,
+  `- [お問い合わせ](${absoluteUrl(siteUrl, "/contact/")})`,
+  `- [運営者情報](${absoluteUrl(siteUrl, "/operator/")})`,
+  `- [免責事項](${absoluteUrl(siteUrl, "/disclaimer/")})`,
+  `- [プライバシーポリシー](${absoluteUrl(siteUrl, "/privacy/")})`,
+  `- [用語クイズ](${absoluteUrl(siteUrl, "/quiz/")})`,
+  `- [ランキング](${absoluteUrl(siteUrl, "/ranking/")})`,
+  `- [最近追加・更新した動画](${absoluteUrl(siteUrl, "/new/")})`,
+  `- [7日学習プラン](${absoluteUrl(siteUrl, "/study-plan/")})`,
+  `- [今日の1本診断](${absoluteUrl(siteUrl, "/start/")})`,
+  `- [manapi商店](${absoluteUrl(siteUrl, "/shop/")})`,
+  `- [採点方法](${absoluteUrl(siteUrl, "/about-score/")})`,
+  `- [よくある質問](${absoluteUrl(siteUrl, "/faq/")})`,
+  `- [Manapick Network](${absoluteUrl(siteUrl, "/network/")})`,
+  `- [すべてのページ](${absoluteUrl(siteUrl, "/all/")})`,
+  "",
+  "## ジャンルとトピック別ページ",
+  ...publishedGenres.flatMap((genre) => [
+    `- [${displayGenreName(genre)}（${genreCounts[genre.key]}本）](${absoluteUrl(siteUrl, `/genre/${genre.key}/`)})`,
+    ...[...subCounts.entries()]
+      .filter(([key]) => key.startsWith(`${genre.key}/`))
+      .sort(([a], [b]) => a.localeCompare(b, "ja"))
+      .map(([key, count]) => `  - [${key.split("/")[1]}（${count}本）](${absoluteUrl(siteUrl, `/genre/${key}/`).replace(/\(/g, "%28").replace(/\)/g, "%29")})`)
+  ]),
+  "",
+  `## ガイド記事（全${fullGuides.length}本）`,
+  ...fullGuides.map((guide) => `- [${guide.title}](${absoluteUrl(siteUrl, `/guide/${guide.slug}/`)})`),
+  "",
+  `## 学習テーマ（全${fullIntents.length}件）`,
+  ...fullIntents.map((intent) => `- [${intent.title}](${absoluteUrl(siteUrl, `/learn/${intent.slug}/`)})`),
+  "",
+  `## 学びニュース（全${news.length}件）`,
+  ...news
+    .slice()
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id))
+    .map((item) => `- [${item.publishedAt} ${item.headline}](${absoluteUrl(siteUrl, `/news/${item.id}/`)}): 出典 ${item.sourceName}`),
+  "",
+  `## 掲載動画（全${publishedVideos.length}本）`,
+  ...publishedGenres.flatMap((genre) => [
+    `### ${displayGenreName(genre)}`,
+    ...publishedVideos
+      .filter((video) => video.genre === genre.key)
+      .map((video) => `- [${video.title}](${absoluteUrl(siteUrl, videoPath(video.ytid))})（${video.sub}／${video.score === null ? "スコア準備中" : `${video.score}/35`}）`)
+  ]),
+  ""
+];
+
 await mkdir(path.join(repoRoot, "public"), { recursive: true });
 await writeFile(path.join(repoRoot, "public/llms.txt"), lines.join("\n"));
+await writeFile(path.join(repoRoot, "public/llms-full.txt"), fullLines.join("\n"));
