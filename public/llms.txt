@@ -8,9 +8,9 @@
 - [プログラミング・IT（78本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
 - [語学・英語（62本）](https://manapick.app/genre/english/)
-- [データ分析・DX（56本）](https://manapick.app/genre/data/)
-- [Webマーケ・SNS運用（59本）](https://manapick.app/genre/marke/)
-- [Office・資料作成（55本）](https://manapick.app/genre/biz/)
+- [データ分析・DX（57本）](https://manapick.app/genre/data/)
+- [Webマーケ・SNS運用（60本）](https://manapick.app/genre/marke/)
+- [Office・資料作成（56本）](https://manapick.app/genre/biz/)
 - [資格・検定（261本）](https://manapick.app/genre/shikaku/)
 - [会計・経営系資格（71本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（56本）](https://manapick.app/genre/money/)
@@ -27,6 +27,9 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-27 TBS・東京藝大・スクエニと組むGoogle、日本の作り手と進めたAI活用の1年を公表](https://manapick.app/news/2026-12-27-japan-creators-ai-1227b2/): 出典 Google Blog
+- [2026-12-27 Geminiの新モデル「Helium」がWorkspaceに登場、DocsやSheetsでも順次使えるように](https://manapick.app/news/2026-12-27-gemini-helium-google-workspace-1227a1/): 出典 Google Workspace Updates
+- [2026-12-27 AIエージェントの行動を事前に検査する「見張り役」、DeepMindが初期評価を公表](https://manapick.app/news/2026-12-27-deepmind-agent-security-1227c3/): 出典 Google Blog
 - [2026-12-25 Google、2026年のGeminiや検索などのAI活用ヒント70選を公開](https://manapick.app/news/2026-12-25-70-of-our-most-helpful-tips-and-prompts-of-2026-f4ae655403/): 出典 Google Blog
 - [2026-12-24 Googleが日本のクリエイターや企業と生成AI活用の提携成果を発表。TBSやスクエニ等の事例と透明性向上策を公開](https://manapick.app/news/2026-12-24-how-we-re-partnering-with-japan-s-creative-community-t-31eccb208f/): 出典 Google Blog
 - [2026-12-23 Google DeepMindがGeminiのモデル開発プロセスを公開　10万人超の社内検証や新モデルHeliumの成果](https://manapick.app/news/2026-12-23-how-we-got-gemini-back-to-the-frontier-c05100c725/): 出典 Google Blog
@@ -34,9 +37,6 @@
 - [2026-12-20 コネクテッドシートでBigQueryクエリの再利用が可能に　30分超の処理や自動更新の利便性が向上](https://manapick.app/news/2026-12-20-more-reliable-refreshes-for-complex-bigquery-queries-i-64d0c57254/): 出典 Google Workspace Updates
 - [2026-12-20 Google Chat、会話リストにAIエージェントをまとめて管理・操作できる専用セクションを追加](https://manapick.app/news/2026-12-20-find-and-organize-your-ai-agents-in-the-new-agents-sec-47d5d48f87/): 出典 Google Workspace Updates
 - [2026-12-19 Google WorkspaceがMCPとCLIの機能を拡張、ChatやTasksの操作追加とStudioでのAI権限管理に対応](https://manapick.app/news/2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d/): 出典 Google Workspace Updates
-- [2026-12-19 Gemini Notebookにイマーシブ音声とコミック作成機能が追加。18歳以上のユーザーを対象に提供開始](https://manapick.app/news/2026-12-19-more-ways-to-learn-with-immersive-audio-overviews-and--4539ac769b/): 出典 Google Workspace Updates
-- [2026-12-19 Google Vidsのボイスオーバーに186の地域音声が追加され、84言語・47地域の216音声に対応](https://manapick.app/news/2026-12-19-choose-from-200-regional-voices-for-voiceovers-in-goog-0512447d4a/): 出典 Google Workspace Updates
-- [2026-12-18 Google、2026年にクリエイターと協働した生成AIツールの開発成果と今後の方針を発表](https://manapick.app/news/2026-12-18-what-artists-taught-us-about-creative-tools-in-2026-9c77a1b5e0/): 出典 Google Blog
 
 ## ジャンル別AEOインデックス
 ### 生成AI（240本）
@@ -99,10 +99,10 @@
 4. TOEIC完全初心者が2ヶ月で600点を取るための勉強ロードマップ【2024最新版】（語学・英語 / TOEIC / 32/35 / 23分 / publishedAt=2024-02-28T11:00:02Z） https://manapick.app/video/aRKYpz19vPE/
 5. 【TOEIC完全ロードマップ】これで伸びなかったら諦めてください。推奨教材と勉強方法を全て解説します（語学・英語 / TOEIC / 32/35 / 21分 / publishedAt=2026-04-28T09:31:55Z） https://manapick.app/video/yZBvdoTDjBE/
 
-### データ分析・DX（56本）
+### データ分析・DX（57本）
 - [ジャンルページ](https://manapick.app/genre/data/)
 - [ガイド](https://manapick.app/guide/excel-data/)
-- 主なトピック: BI / Excel / Excelデータ分析 / SQL / スプレッドシート / データサイエンス / データリテラシー / データ分析の進め方 / 可視化 / 統計
+- 主なトピック: BI / Excel / Excelデータ分析 / SQL / スプレッドシート / データサイエンス / データサイエンス基礎 / データリテラシー / データ分析の進め方 / 可視化 / 統計
 - ロードマップ: データ分析・DXロードマップ
   - STEP1（初級）: Excelでデータ分析の入口を体験し、分析の考え方をつかむ。｜動画: 【40分で学習】Excel基本操作でこんなに分析できるって知ってた？｜Excelでデータ分析 / 【驚きのスピード】20分でExcelダッシュボード作成！初心者でも簡単！（エクセル/資料作成） / 【Excel講座】スタイリッシュなダッシュボードのかんたん作成★初心者でもサクッと作れる！
   - STEP2（中級）: Excel/BIの基本を体系化し、実務に転用する土台を作る。｜動画: 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで / ＜リメイク＞【Power BI入門】30分で分かる！Power BIとは？基本的な使い方「５ステップ」 / Power BI 使い方の基礎を解説します！Excelの次にはコレ！？無料で使えるMicrosoft社のデータ分析ツール『Power BI』の基礎を徹底解説します！Excelにも繋がるスキルです！
@@ -114,10 +114,10 @@
 4. 【初心者向け】Power BIでダッシュボード入門｜基本操作からレポート作成まで（データ分析・DX / BI / 31/35 / 37分 / publishedAt=2025-03-07T11:45:06Z） https://manapick.app/video/pzkyp1nsDTo/
 5. 【一本でマスター】Excelパワークエリの基本をこの一本でマスター！パワークエリ超入門講座2025！（データ分析・DX / Excel / 31/35 / 54分 / publishedAt=2025-06-07T10:09:52Z） https://manapick.app/video/_O656uOUmiE/
 
-### Webマーケ・SNS運用（59本）
+### Webマーケ・SNS運用（60本）
 - [ジャンルページ](https://manapick.app/genre/marke/)
 - [ガイド](https://manapick.app/guide/web-marketing/)
-- 主なトピック: LINE集客 / SEO / SNS / Webマーケ / Web広告 / アクセス解析 / ブランディング / マーケティング基礎 / メールマーケティング
+- 主なトピック: LINE集客 / SEO / SNS / SNSマーケティング / Webマーケ / Web広告 / アクセス解析 / ブランディング / マーケティング基礎 / メールマーケティング
 - ロードマップ: Webマーケ・SNS運用ロードマップ
   - STEP1（初級）: Webマーケティングの全体像を短時間でつかみ、学ぶ順番を決める。｜動画: Webマーケティングとは？初心者がまず学ぶべき全体像をプロがわかりやすく紹介【9分で理解】 / 【マーケティングとは？】ＵＳＪを劇的に変えた、たった１つの考え方｜日本一わかりやすい「マーケティング講座」です。 / 【神授業】Webマーケティングなんて初心者でも楽勝！この1本で基礎をマスターせよ
   - STEP2（中級）: SEOの基本と具体策を押さえ、AI時代の集客を理解する。｜動画: SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】 / SEOの初心者が始める前に知るべきこと / GA4（Googleアナリティクス4）の見るべき指標や使い方を完全解説！
@@ -129,7 +129,7 @@
 4. 【最新版】超初心者OK! Instagram（インスタグラム）の始め方・基礎講座【登録/プロフィール書き方/投稿のコツ/リールのコツ/ストーリーズ活用法/リール】（Webマーケ・SNS運用 / SNS / 32/35 / 25分 / publishedAt=2025-08-24T10:30:09Z） https://manapick.app/video/HCTLLBpY3qQ/
 5. SEOとは？初心者向けに対策の基本を完全解説【2026年最新版｜AI時代に選ばれるサイト作り】（Webマーケ・SNS運用 / SEO / 32/35 / 72分 / publishedAt=2026-01-27T03:01:10Z） https://manapick.app/video/vn1BTbqlvY4/
 
-### Office・資料作成（55本）
+### Office・資料作成（56本）
 - [ジャンルページ](https://manapick.app/genre/biz/)
 - [ガイド](https://manapick.app/guide/office-skills/)
 - 主なトピック: Excel / Word / タスク管理 / プレゼン / ロジカルシンキング / 会議 / 会議・ファシリテーション / 業務効率化 / 資料作成
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画1008本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画1011本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)

@@ -1,5 +1,180 @@
 [
   {
+    "id": "2026-12-27-deepmind-agent-security-1227c3",
+    "headline": "AIエージェントの行動を事前に検査する「見張り役」、DeepMindが初期評価を公表",
+    "description": "Google DeepMindは、AIエージェントの行動を実行前に検査するセキュリティ監視エージェントの初期評価を公表しました。テストではプロンプトインジェクションの成功を約3分の1に抑え、社内ワークフローの約99%の行動は中断なく通過したとしています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "AIエージェントに作業を任せる場面が増える中で、悪意のある指示の紛れ込み（プロンプトインジェクション）への対策は、利用者にも関係するテーマです。防御の仕組みと実測値が公式に示されました。",
+    "facts": [
+      "Google DeepMindは、AIエージェントの行動を実行前に検査する、組み込み型のセキュリティ監視エージェントの初期評価を公表した。",
+      "監視は、ルールベースのコードとOpen Source InsightsなどのGoogleのツールを、選択的なAIの推論と組み合わせて行う。",
+      "Gray Swan AIによるGemini 3.8 Flashでのテストでは、既存の安全対策と併用して、プロンプトインジェクションの成功をほぼ3分の1に減らした。",
+      "Googleの社内の実ワークフローでは、ほぼ99%のアクションが中断なく通過した。"
+    ],
+    "sections": [
+      {
+        "heading": "何が公表されたか",
+        "paragraphs": [
+          "Google DeepMindは、AIエージェントの行動を実行前に検査するセキュリティ監視エージェントについて、初期評価の結果を公表しました。エージェントが自律的に作業を進める場面で、外部から紛れ込む悪意のある指示への能動的な防御を狙う仕組みです。",
+          "詳細はDeepMindの公式記事とホワイトペーパーで公開されています。"
+        ]
+      },
+      {
+        "heading": "監視の仕組み",
+        "paragraphs": [
+          "監視エージェントは、ルールベースのコードと、Open Source InsightsなどのGoogleのツールを組み合わせ、必要な場面ではAIの推論も選択的に使って、エージェントの行動を実行前に検査します。",
+          "常にAIで全件を深く見るのではなく、決まったルールで処理できる部分と、AIの判断が要る部分を分ける設計が、速さと確実さの両立を狙ったものと読めます。"
+        ]
+      },
+      {
+        "heading": "テストの結果",
+        "paragraphs": [
+          "Gray Swan AIによるテスト（対象はGemini 3.8 Flash）では、既存の安全対策とあわせて使うことで、プロンプトインジェクションの成功をほぼ3分の1に減らしたと報告されています。",
+          "一方で、Googleの社内の実ワークフローでは、ほぼ99%のアクションが中断なく通過しました。止める力と、通常の作業を妨げないことの両方が測られています。"
+        ]
+      },
+      {
+        "heading": "エージェントを使う人への見方",
+        "paragraphs": [
+          "AIエージェントに調べものや作業を任せる使い方が広がるほど、途中で紛れ込む指示への対策は重要になります。今回の公表は初期評価であり、対象モデルや条件が限られた結果として読むのが適切です。",
+          "利用者の立場では、エージェントに渡す資料や接続先の範囲を意識し、重要な操作の前には確認を挟む使い方が、引き続き基本になります。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "ChatGPTの使い方ガイド",
+        "href": "/guide/chatgpt/"
+      },
+      {
+        "label": "プロンプトエンジニアリングのガイド",
+        "href": "/guide/prompt-engineering/"
+      }
+    ],
+    "publishedAt": "2026-12-27",
+    "lastChecked": "2026-12-27",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+  },
+  {
+    "id": "2026-12-27-japan-creators-ai-1227b2",
+    "headline": "TBS・東京藝大・スクエニと組むGoogle、日本の作り手と進めたAI活用の1年を公表",
+    "description": "Googleは2026年12月23日、日本のクリエイティブコミュニティと進めた生成AIの取り組みを公表しました。TBSの映像制作、東京藝術大学の教育、スクウェア・エニックスのゲームなど、分野をまたいだ事例が並びます。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "生成AIが日本の映像・教育・ゲームの現場でどう使われているか、具体的な事例で知ることができます。AIを学ぶ人にとって、制作現場での活用の形と、著作権や透明性への向き合い方を考える材料になります。",
+    "facts": [
+      "Googleは2026年12月23日、2026年に日本のクリエイティブコミュニティと進めた生成AIの取り組みを振り返る記事を公表した。",
+      "TBSは、ドラマ・映画シリーズ『VIVANT』で、Veoを含むGoogleの生成メディアAIを制作に活用している。",
+      "東京藝術大学とは「Create with AI」プログラムで連携し、学生がGemini・Veo・音楽生成モデルLyriaを使った制作を行った。",
+      "スクウェア・エニックスとは生成AIを使った体験「Gemini Quest」に取り組み、福田美術館とはVeoで名画に動きを付ける「Moving Paintings」を公開した。",
+      "デジタル透かし技術SynthIDの検証機能が拡張され、Geminiアプリ内で画像・動画・音声がAIで生成・編集されたかを確認できるようになった。"
+    ],
+    "sections": [
+      {
+        "heading": "公表された取り組みの全体像",
+        "paragraphs": [
+          "Googleは2026年12月23日、2026年に日本のアート、テレビ・映画、学術、ゲームの各分野のパートナーと進めた取り組みを公表しました。生成AIで表現の新しい道を開くことと、作り手とその作品への敬意を持って責任あるAIを築くことの両立がテーマです。",
+          "記事は日本カントリーマネージャーの奥山真司氏の署名で公開され、分野ごとに具体的な連携先と内容が紹介されています。"
+        ]
+      },
+      {
+        "heading": "映像・教育・ゲームの事例",
+        "paragraphs": [
+          "映像では、TBSがドラマ・映画シリーズ『VIVANT』で、Veoを含む生成メディアAIを制作に使っていることが紹介されています。制作チームがAIで新しいワークフローや視覚表現を試す様子が、制作の未来の形として示されています。",
+          "教育では、東京藝術大学との「Create with AI」プログラムで、企画から制作までの全段階にAIをパートナーとして取り入れ、学生がGemini、Veo、音楽生成モデルのLyriaを使って作品を作りました。ゲームではスクウェア・エニックスと生成AI体験「Gemini Quest」に取り組み、京都の福田美術館とは、Veoで古典の名画に動きを付ける「Moving Paintings」を公開しています。"
+        ]
+      },
+      {
+        "heading": "作り手の権利と透明性への対応",
+        "paragraphs": [
+          "責任あるAIの面では、作り手の正当な権利を守りながらAIの可能性を実現する方針が示され、透明性と信頼を育てる実践的な方法に注力するとしています。",
+          "具体例として、デジタル透かし技術SynthIDの検証機能の拡張が挙げられています。Geminiアプリの中で、画像・動画・音声ファイルがAIで生成または編集されたものかを確認できるようになりました。あわせて、AI開発チームへの知的財産に関する明確な方針と継続的な教育の支援も続けるとしています。"
+        ]
+      },
+      {
+        "heading": "2027年に向けて",
+        "paragraphs": [
+          "Googleは、2027年以降もパートナーと密に話し合いながら新しいクリエイティブツールを築き、作り手を支え、業界全体で価値を分かち合う持続可能な枠組みに取り組み続けるとしています。",
+          "生成AIを学ぶ人にとっては、ツールそのものだけでなく、権利への配慮や生成物の見分け方まで含めて理解することが、現場で使う力につながります。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AIの学び方ガイド",
+        "href": "/guide/generative-ai/"
+      },
+      {
+        "label": "Midjourneyの使い方ガイド",
+        "href": "/guide/midjourney/"
+      }
+    ],
+    "publishedAt": "2026-12-27",
+    "lastChecked": "2026-12-27",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/"
+  },
+  {
+    "id": "2026-12-27-gemini-helium-google-workspace-1227a1",
+    "headline": "Geminiの新モデル「Helium」がWorkspaceに登場、DocsやSheetsでも順次使えるように",
+    "description": "Googleは2026年12月18日、新モデルGemini HeliumをGoogle Workspace向けに提供開始したと発表しました。Geminiアプリに加え、Docs・Sheets・Slides・Apps Scriptの一部機能へ順次広がります。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "仕事や学習で使うドキュメントや表計算の中で、推論が強化された新しいAIモデルが使えるようになります。複数ステップの作業や分析の下書きなど、日常の知識労働の進め方が変わる可能性があります。",
+    "facts": [
+      "Googleは2026年12月18日、速度と効率を保ちながら知能を高めた新モデルGemini Heliumを、Google Workspaceの顧客向けに提供開始した。",
+      "Gemini Heliumは、Geminiアプリと、Google Docs・Sheets・Slides・Apps Scriptの一部のGemini機能で利用できる。",
+      "Geminiアプリでは即日利用可能で、Workspace各機能への展開は2026年12月18日から15日を超える場合があるextended rollout（段階的な展開）で進む。",
+      "対象は、対象機能へのアクセス権を持つGoogle WorkspaceおよびGoogle AIの加入者で、対応する市場と言語から順次広がる。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか",
+        "paragraphs": [
+          "Googleは2026年12月18日、新しいAIモデル「Gemini Helium」をGoogle Workspaceの顧客向けに提供開始したと発表しました。発表では、Heliumは大量の処理と複雑な日常タスクに優れ、より速い支援、より信頼できる応答、より強い推論を届けると説明されています。",
+          "Geminiアプリでは、四半期レビューの資料とメモを分析して要約とアクション項目を表にまとめる、2つの提案書の違いを比較する、顧客の声をテーマ別に整理する、といった使い方の例が示されています。"
+        ]
+      },
+      {
+        "heading": "どこで使えるか",
+        "paragraphs": [
+          "利用できる場所は、Geminiアプリ（Web・モバイル・デスクトップ）と、Workspaceの一部機能です。具体的には、Google Docsでの共同編集、Google Sheetsでのスプレッドシート作成、Google Slidesでのプレゼンテーションやスライドの生成・編集、Google Apps ScriptのIDEでのコーディングが挙げられています。",
+          "対象のユーザーには、展開に合わせて自動的にHeliumが届きます。管理者向けには、管理コンソールのGemini設定でアクセスを管理でき、Heliumも既存の管理対象に含まれると案内されています。"
+        ]
+      },
+      {
+        "heading": "提供の進み方",
+        "paragraphs": [
+          "Geminiアプリでは即日利用可能とされています。一方、Docs・Sheets・Slides・Apps Scriptの対象機能については、2026年12月18日から始まるextended rolloutで、機能が見えるようになるまで15日を超える場合があるとされています。",
+          "対象は、対象機能へのアクセス権を持つGoogle WorkspaceとGoogle AIの加入者で、対応する市場と言語で順次提供されます。個人のGoogleアカウントでは、プロンプトに適したモデルのときに自動のモデル選択でHeliumが使われる場合があると案内されています。"
+        ]
+      },
+      {
+        "heading": "学びと仕事への見方",
+        "paragraphs": [
+          "ドキュメントや表計算の中でAIを使う場面では、モデルが新しくなることで、長い資料の要約や比較、表の作成といった作業の下書きの質が変わる可能性があります。自分の環境で使えるようになったかどうかは、Geminiアプリや各アプリのGemini機能で確認できます。",
+          "なお、今回の発表はWorkspace向けの提供開始の案内です。料金やプランごとの細かな条件は、公式ヘルプの案内で確認するのが確実です。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Geminiの使い方ガイド",
+        "href": "/guide/gemini/"
+      },
+      {
+        "label": "NotebookLMの使い方ガイド",
+        "href": "/guide/notebooklm/"
+      }
+    ],
+    "publishedAt": "2026-12-27",
+    "lastChecked": "2026-12-27",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+  },
+  {
     "id": "2026-12-25-70-of-our-most-helpful-tips-and-prompts-of-2026-f4ae655403",
     "headline": "Google、2026年のGeminiや検索などのAI活用ヒント70選を公開",
     "description": "Googleは2026年に共有されたGemini、検索、ChromeなどのAIツールに関する活用ヒント70選を公表。履歴書作成や翻訳、データ入力、アプリ構築までの具体的なアイデアがまとめられています。",

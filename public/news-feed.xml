@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AIエージェントの行動を事前に検査する「見張り役」、DeepMindが初期評価を公表</title>
+      <link>https://manapick.app/news/2026-12-27-deepmind-agent-security-1227c3/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-27-deepmind-agent-security-1227c3/</guid>
+      <description>Google DeepMindは、AIエージェントの行動を実行前に検査するセキュリティ監視エージェントの初期評価を公表しました。テストではプロンプトインジェクションの成功を約3分の1に抑え、社内ワークフローの約99%の行動は中断なく通過したとしています。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>TBS・東京藝大・スクエニと組むGoogle、日本の作り手と進めたAI活用の1年を公表</title>
+      <link>https://manapick.app/news/2026-12-27-japan-creators-ai-1227b2/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-27-japan-creators-ai-1227b2/</guid>
+      <description>Googleは2026年12月23日、日本のクリエイティブコミュニティと進めた生成AIの取り組みを公表しました。TBSの映像制作、東京藝術大学の教育、スクウェア・エニックスのゲームなど、分野をまたいだ事例が並びます。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Geminiの新モデル「Helium」がWorkspaceに登場、DocsやSheetsでも順次使えるように</title>
+      <link>https://manapick.app/news/2026-12-27-gemini-helium-google-workspace-1227a1/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-27-gemini-helium-google-workspace-1227a1/</guid>
+      <description>Googleは2026年12月18日、新モデルGemini HeliumをGoogle Workspace向けに提供開始したと発表しました。Geminiアプリに加え、Docs・Sheets・Slides・Apps Scriptの一部機能へ順次広がります。</description>
+      <category>生成AI</category>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Google、2026年のGeminiや検索などのAI活用ヒント70選を公開</title>
       <link>https://manapick.app/news/2026-12-25-70-of-our-most-helpful-tips-and-prompts-of-2026-f4ae655403/</link>
