@@ -165,6 +165,9 @@ import careManagerGuide from "@/content/guides/care-manager";
 import englishSpeakingGuide from "@/content/guides/english-speaking";
 import sqlForDataGuide from "@/content/guides/sql-for-data";
 import webAppDevGuide from "@/content/guides/web-app-dev";
+import gyomuKaizenGuide from "@/content/guides/gyomu-kaizen";
+import eigoTangoGuide from "@/content/guides/eigo-tango";
+import shisanKeiseiGuide from "@/content/guides/shisan-keisei";
 import brandingGuide from "@/content/guides/branding";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
@@ -393,7 +396,10 @@ export const guides: readonly Guide[] = [
   careManagerGuide,
   englishSpeakingGuide,
   sqlForDataGuide,
-  webAppDevGuide
+  webAppDevGuide,
+  gyomuKaizenGuide,
+  eigoTangoGuide,
+  shisanKeiseiGuide
 ];
 
 export function guidePath(slug: string) {
