@@ -125,7 +125,7 @@ export const stableDiffusionGuide: Guide = {
     },
     {
       label: "無料か有料か迷うとき",
-      text: "公式のライセンスページ（stability.ai/license、2026年12月28日確認）では、年間収益が100万米ドル未満の研究者・開発者・小規模事業者・クリエイターはCommunity Licenseの対象で、100万米ドルを超える組織はEnterprise Licenseが必要とされています。Core Modelsに含まれないモデルや、他社が追加学習したモデルは、それぞれのライセンスに従います。商用で使う前に、使うモデルごとに配布ページの条件を確認してください。"
+      text: "公式のライセンスページ（stability.ai/license、2026年12月28日確認）では、年間収益が100万米ドル未満の研究者・開発者・小規模事業者・クリエイターはCommunity Licenseの対象、年間収益が100万米ドルを超える企業などはEnterprise License（個別見積もり）とされています。ちょうど100万米ドルの場合はページに明記がないため、Stability AIへ確認してください。一方、同社の公式Membership発表（stability.ai/news-updates/introducing-stability-ai-membership、同日確認）には、個人・研究向けの無償枠、月額20米ドルのProfessional（セルフホストでの商用利用を含む）、大企業向けEnterpriseの3区分が載っており、収益の基準は書かれていません。ライセンスページの「100万米ドル未満は無償で商用利用できる」という説明とは食い違って見えるため、どちらの条件が自分に当てはまるかは、使う時点で両ページとStability AIの案内を確認してください。Core Modelsに含まれないモデルや、他社が追加学習したモデルは、それぞれのライセンスに従います。商用で使う前に、使うモデルごとに配布ページの条件を確認してください。"
     },
     {
       label: "次の一歩",
