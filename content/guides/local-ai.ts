@@ -44,7 +44,7 @@ export const localAiGuide: Guide = {
       videos: [
         {
           ytid: "Ll43s_xTJH8",
-          why: "Gemma 4の4つのモデルの種類とベンチマークを押さえ、Google AI Studio、LM Studio、Google AI Edge Galleryでの使い方を9分で紹介する動画です。全体像をつかむ入口になります"
+          why: "動画公開時点（2026年4月）の説明によるGemma 4のモデルの種類とベンチマークを押さえ、Google AI Studio、LM Studio、Google AI Edge Galleryでの使い方を9分で紹介する動画です。全体像をつかむ入口になります。現在のGoogle DeepMindの公式ページでは、E2B、E4B、12B、26B A4B、31Bのサイズが掲載されており、動画の内容と異なる点があります"
         },
         {
           ytid: "KJPmqpCwmZk",
