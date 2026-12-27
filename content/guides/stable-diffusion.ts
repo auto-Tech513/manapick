@@ -8,7 +8,7 @@ export const stableDiffusionGuide: Guide = {
     "Stable Diffusionの画像生成を、ComfyUIの導入、プロンプトの仕組み、ControlNetによる構図の指定、LoRA学習やフルコースの順に動画で学ぶロードマップです。古い動画と現行の動画の見分け方も整理します。",
   publishedAt: "2026-12-28",
   intro:
-    "Stable Diffusionは、自分のPCで画像を生成できる画像生成AIです。現在はノードをつないで組み立てるComfyUIが主流の使い方になっています。このロードマップでは、ComfyUIの導入、プロンプトの仕組み、ControlNetで構図を指定する方法、さらにLoRA学習とフルコースの順に動画を並べ、ローカル環境で画像生成を始める流れを整理します。",
+    "Stable Diffusionは、自分のPCで画像を生成できる画像生成AIです。ノードをつないで組み立てるComfyUIは、公式リポジトリでこの方式の画像生成ツールとして紹介されています。このロードマップでは、ComfyUIの導入、プロンプトの仕組み、ControlNetで構図を指定する方法、さらにLoRA学習とフルコースの順に動画を並べ、ローカル環境で画像生成を始める流れを整理します。",
   learnPoints: [
     "ComfyUIの導入手順と、導入で止まりやすい点がわかる",
     "プロンプトの仕組みと構文の基礎がわかる",
@@ -141,7 +141,7 @@ export const stableDiffusionGuide: Guide = {
     {
       question: "ComfyUIとAUTOMATIC1111はどちらから始めるべきですか？",
       answer:
-        "このガイドはComfyUIから始める順にしています。フルコースの動画でも、AUTOMATIC1111系ではなく現在の主流であるComfyUIへの移行として見ることが勧められています。AUTOMATIC1111の動画は2023年2月時点の内容で、手順が現行と異なる部分があります。"
+        "このガイドはComfyUIから始める順にしています。フルコースの動画でも、AUTOMATIC1111系ではなく、ComfyUIへの移行として見ることが勧められています。AUTOMATIC1111の動画は2023年2月時点の内容で、手順が現行と異なる部分があります。"
     },
     {
       question: "ControlNetとLoRAは何が違いますか？",
