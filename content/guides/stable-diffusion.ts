@@ -3,7 +3,7 @@ import type { Guide } from "@/lib/guides";
 export const stableDiffusionGuide: Guide = {
   slug: "stable-diffusion",
   genre: "ai",
-  title: "Stable Diffusionを自分のPCで動かす。Stability AIのCore Modelsなら条件つきで無償で試せるモデルで、ComfyUIの導入からプロンプト・ControlNetまでの動画ロードマップ",
+  title: "Stable Diffusionを自分のPCで動かす。商用利用の条件はモデルごとに確認が要る、ComfyUIの導入からプロンプト・ControlNetまでの動画ロードマップ",
   description:
     "Stable Diffusionの画像生成を、ComfyUIの導入、プロンプトの仕組み、ControlNetによる構図の指定、LoRA学習やフルコースの順に動画で学ぶロードマップです。古い動画と現行の動画の見分け方も整理します。",
   publishedAt: "2026-12-28",
@@ -125,7 +125,7 @@ export const stableDiffusionGuide: Guide = {
     },
     {
       label: "無料か有料か迷うとき",
-      text: "Stability AIのCommunity Licenseでは、Core Modelsは研究・非商用に加え、年間売上が100万米ドル（相当額）未満の個人・組織なら商用利用も無償です。年間売上が100万米ドルを超えるのは、商用で使う場合に限って有料のEnterprise Licenseが必要になることがある、という条件です。研究目的のみの利用なら、組織の売上額にかかわらず無償です。ただし研究でCore Modelsやその派生物を使い、その成果を製品やサービスなど商用目的に使う場合は、Stability AIへの登録が必要で、売上が基準を超えると有料契約が必要になる場合があります（stability.ai/license、2026年12月時点）。他のモデルは個別のライセンスの場合があるため、仕事で使う前に、使うモデルごとの公式のライセンスを確認してください"
+      text: "個人の学習や研究だけなら、Stability AIのCore Modelsは無償の枠で使えるとされています。迷いやすいのは仕事など商用で使う場合で、公式ページの説明が一致していません。stability.ai/licenseでは、年間売上が100万米ドル未満ならCore Modelsの商用利用も無償で、超える場合はEnterprise Licenseが必要とされています。一方、2026年12月14日付のStability AIの発表（Membership）では、月20米ドルのProfessionalが、コアモデル全体のセルフホストでの商用利用の対象として案内されています。この発表には100万米ドルの基準への言及がなく、どちらの条件が現在あなたの利用に適用されるかは、公式ページだけでは判断できませんでした。また、Core Modelsに含まれないモデルは、個別のライセンスに従います。商用で使う前に、使うモデルごとに、公式のライセンス・Membershipのページと同意する契約書を確認し、不明な点はStability AIへ問い合わせてください（確認したのは、いずれも公式サイトのstability.ai/license、/core-models、/news-updates/introducing-stability-ai-membership）"
     },
     {
       label: "次の一歩",
