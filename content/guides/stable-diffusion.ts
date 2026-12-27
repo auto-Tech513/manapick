@@ -3,7 +3,7 @@ import type { Guide } from "@/lib/guides";
 export const stableDiffusionGuide: Guide = {
   slug: "stable-diffusion",
   genre: "ai",
-  title: "Stable Diffusionを自分のPCで動かす。個人利用・研究なら無償で試せるモデルで、ComfyUIの導入からプロンプト・ControlNetまでの動画ロードマップ",
+  title: "Stable Diffusionを自分のPCで動かす。Stability AIのCore Modelsなら条件つきで無償で試せるモデルで、ComfyUIの導入からプロンプト・ControlNetまでの動画ロードマップ",
   description:
     "Stable Diffusionの画像生成を、ComfyUIの導入、プロンプトの仕組み、ControlNetによる構図の指定、LoRA学習やフルコースの順に動画で学ぶロードマップです。古い動画と現行の動画の見分け方も整理します。",
   publishedAt: "2026-12-28",
@@ -125,7 +125,7 @@ export const stableDiffusionGuide: Guide = {
     },
     {
       label: "無料か有料か迷うとき",
-      text: "Stability AIの案内では、個人利用・研究向けの無償枠と、商用利用の会員プランが分かれています（2026年12月時点）。旧モデルには個別のライセンスもあるため、仕事で使う前に、使うモデルごとの公式のライセンスを確認してください"
+      text: "Stability AIのCommunity Licenseでは、Core Modelsは研究・非商用に加え、年間売上が100万米ドル（相当額）未満の個人・組織なら商用利用も無償です。それを超える場合は別途の契約が必要です（stability.ai/license、2026年12月時点）。他のモデルは個別のライセンスの場合があるため、仕事で使う前に、使うモデルごとの公式のライセンスを確認してください"
     },
     {
       label: "次の一歩",

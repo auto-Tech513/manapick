@@ -362,7 +362,7 @@
 - [測量士補試験の始め方。独学の進め方と測量法の講義、動画2本で学ぶロードマップ](https://manapick.app/guide/sokuryoshi-ho/)
 - [「Excelの次はSQLだった」。データ分析のためのSQL入門を動画3本でつかむロードマップ](https://manapick.app/guide/sql-for-data/)
 - [SQLの独学、文法の暗記から入ると使えない。SELECT→集計→JOIN→ウィンドウ関数で回す無料動画ロードマップ](https://manapick.app/guide/sql/)
-- [Stable Diffusionを自分のPCで動かす。個人利用・研究なら無償で試せるモデルで、ComfyUIの導入からプロンプト・ControlNetまでの動画ロードマップ](https://manapick.app/guide/stable-diffusion/)
+- [Stable Diffusionを自分のPCで動かす。Stability AIのCore Modelsなら条件つきで無償で試せるモデルで、ComfyUIの導入からプロンプト・ControlNetまでの動画ロードマップ](https://manapick.app/guide/stable-diffusion/)
 - [数字にだまされない。統計の基礎を「全体像→読み方→仮説検定→Excel実践」で学ぶ無料動画ロードマップ](https://manapick.app/guide/statistics/)
 - [Sunoはテキストから曲を作る音楽生成AI。有料プランは商用利用可、料金と始め方を無料YouTube動画5本で学ぶロードマップ](https://manapick.app/guide/suno/)
 - [すーさん特集：基本情報技術者試験の概要とIT基礎から、基礎理論の講義と科目A・Bの過去問解説まで、6本を学ぶ順に並べる](https://manapick.app/guide/susan-kihon/)
