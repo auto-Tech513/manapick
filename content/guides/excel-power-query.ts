@@ -67,6 +67,7 @@ faq: [
 { question: "動画はどの順番で見るべきですか？", answer: "分析の流れ（STEP1）、Power Queryの基本（STEP2）、集計と統計分析（STEP3）の順を勧めます。" }
 ],
 relatedLinks: [
+{ label: "Excelの無料YouTube動画一覧（データ分析・DX）", href: "/genre/data/Excel/" },
 { label: "Excelデータ活用のロードマップ", href: "/guide/excel-data/" },
 { label: "Power BIのロードマップ", href: "/guide/power-bi/" },
 { label: "統計のロードマップ", href: "/guide/statistics/" }

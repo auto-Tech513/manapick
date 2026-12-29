@@ -124,6 +124,10 @@ const excelDataGuide = {
   ],
   relatedLinks: [
     {
+      label: "Excelの無料YouTube動画一覧（データ分析・DX）",
+      href: "/genre/data/Excel/"
+    },
+    {
       label: "Pythonロードマップ",
       href: "/guide/python/"
     },
