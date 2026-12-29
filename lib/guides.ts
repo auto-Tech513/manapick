@@ -173,6 +173,7 @@ import snsMarketingGuide from "@/content/guides/sns-marketing";
 import presentationTalkGuide from "@/content/guides/presentation-talk";
 import stableDiffusionGuide from "@/content/guides/stable-diffusion";
 import manusGuide from "@/content/guides/manus";
+import dokugakuKokkaShikakuGuide from "@/content/guides/dokugaku-kokka-shikaku";
 import localAiGuide from "@/content/guides/local-ai";
 import brandingGuide from "@/content/guides/branding";
 import cursorGuide from "@/content/guides/cursor";
@@ -411,7 +412,8 @@ export const guides: readonly Guide[] = [
   presentationTalkGuide,
   stableDiffusionGuide,
   manusGuide,
-  localAiGuide
+  localAiGuide,
+  dokugakuKokkaShikakuGuide
 ];
 
 export function guidePath(slug: string) {
