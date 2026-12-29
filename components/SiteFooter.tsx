@@ -63,7 +63,8 @@ const legalLinks: FooterLink[] = [
   { label: "広告・アフィリエイト", href: "/affiliate/" },
   { label: "法人向けメニュー", href: "/business/" },
   { label: "免責事項", href: "/disclaimer/" },
-  { label: "お問い合わせ", href: "/contact/" }
+  { label: "お問い合わせ", href: "/contact/" },
+  { label: "Googleでお気に入りに追加", href: "https://www.google.com/preferences/favorites?q=manapick.app", external: true }
 ];
 
 function FooterAnchor({ link }: { link: FooterLink }) {
