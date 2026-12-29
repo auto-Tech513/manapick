@@ -207,7 +207,7 @@
   - [年末調整（3本）](https://manapick.app/genre/money/%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4/)
   - [保険の見直し（5本）](https://manapick.app/genre/money/%E4%BF%9D%E9%99%BA%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97/)
 
-## ガイド記事（全180本）
+## ガイド記事（全181本）
 - [After Effectsは文字と映像に動きをつけるソフト。基本操作から3Dカメラまで無料YouTube動画6本の独学ロードマップ](https://manapick.app/guide/after-effects/)
 - [アガルート行政書士特集：1年合格のロードマップと全科目攻略法から、行政法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-gyosei/)
 - [アガルート社労士特集：試験制度と戦略的ロードマップから全科目攻略法、労働基準法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-sharoshi/)
@@ -244,6 +244,7 @@
 - [DaVinci Resolveは、無料版で編集・カラー・音声まで一つに集約する。無料動画4本の始め方ロードマップ](https://manapick.app/guide/davinci-resolve/)
 - [電験三種は理論・電力・機械・法規の4科目。科目合格を使いながら進める無料動画ロードマップ](https://manapick.app/guide/denken3/)
 - [第二種電気工事士は学科50問・120分と技能40分の2段階。学科の基礎から固める無料動画ロードマップ](https://manapick.app/guide/denkikoujishi-2shu/)
+- [独学で取れる国家資格4つ｜受験資格に制限がない宅建・行政書士・危険物乙4・ITパスポートの試験条件](https://manapick.app/guide/dokugaku-kokka-shikaku/)
 - [動画編集の中の人特集：動画生成AIの比較から、Runway・Flow・アバター・音楽生成まで9本を学ぶ順に並べる](https://manapick.app/guide/douga-henshu-no-nakanohito/)
 - [「覚えてもすぐ忘れる」人のための、英単語の覚え方を動画でつかむロードマップ](https://manapick.app/guide/eigo-tango/)
 - [英会話は「順番→型→実践」で話せるようになるための独学ロードマップ](https://manapick.app/guide/eikaiwa/)
