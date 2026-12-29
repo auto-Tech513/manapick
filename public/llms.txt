@@ -27,6 +27,8 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2026-12-29 Google検索のAIモードで新年の目標を続ける6つの提案。語学はGoogle翻訳の練習機能、家計連携は米国のみ](https://manapick.app/news/2026-12-29-google-search-resolutions-2027-5d3e81/): 出典 Google Blog
+- [2026-12-29 Googleが音声AIの新モデル2つを公開。話しながら聞けるDuplex 1は開発者向け、Live 1はGeminiアプリでも提供](https://manapick.app/news/2026-12-29-gemini-live-duplex-1-7b20f4/): 出典 Google Blog
 - [2026-12-27 TBS・東京藝大・スクエニと組むGoogle、日本の作り手と進めたAI活用の1年を公表](https://manapick.app/news/2026-12-27-japan-creators-ai-1227b2/): 出典 Google Blog
 - [2026-12-27 Geminiの新モデル「Helium」がWorkspaceに登場、DocsやSheetsでも順次使えるように](https://manapick.app/news/2026-12-27-gemini-helium-google-workspace-1227a1/): 出典 Google Workspace Updates
 - [2026-12-27 AIエージェントの行動を事前に検査する「見張り役」、DeepMindが初期評価を公表](https://manapick.app/news/2026-12-27-deepmind-agent-security-1227c3/): 出典 Google Blog
@@ -35,8 +37,6 @@
 - [2026-12-23 Google DeepMindがGeminiのモデル開発プロセスを公開　10万人超の社内検証や新モデルHeliumの成果](https://manapick.app/news/2026-12-23-how-we-got-gemini-back-to-the-frontier-c05100c725/): 出典 Google Blog
 - [2026-12-23 GMとGoogle Cloudが提携しGemini活用の車載AI「OnStar AI Assistant」を発表](https://manapick.app/news/2026-12-23-gm-is-building-its-new-in-car-onstar-assistant-with-go-7c1cf0ecc2/): 出典 Google Blog
 - [2026-12-20 コネクテッドシートでBigQueryクエリの再利用が可能に　30分超の処理や自動更新の利便性が向上](https://manapick.app/news/2026-12-20-more-reliable-refreshes-for-complex-bigquery-queries-i-64d0c57254/): 出典 Google Workspace Updates
-- [2026-12-20 Google Chat、会話リストにAIエージェントをまとめて管理・操作できる専用セクションを追加](https://manapick.app/news/2026-12-20-find-and-organize-your-ai-agents-in-the-new-agents-sec-47d5d48f87/): 出典 Google Workspace Updates
-- [2026-12-19 Google WorkspaceがMCPとCLIの機能を拡張、ChatやTasksの操作追加とStudioでのAI権限管理に対応](https://manapick.app/news/2026-12-19-new-workspace-mcp-and-cli-updates-and-workspace-studio-c015e9c10d/): 出典 Google Workspace Updates
 
 ## ジャンル別AEOインデックス
 ### 生成AI（240本）
