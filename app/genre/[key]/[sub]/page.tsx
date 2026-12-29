@@ -113,8 +113,7 @@ export default async function SubGenrePage({ params }: SubGenrePageProps) {
   const prItems = guidePrLinks[key] ?? [];
   const title = `${sub}の勉強におすすめの無料YouTube動画｜見る順ロードマップ`;
   const description = introText(sub, list.length, stats);
-  // dateModified は出さない：このページには更新日（掲載動画の採点確認日の最新値）を表示していないため、
-  // 構造化データだけに日付を載せない（表示内容との照合 2026-11-22）。表示に更新日を足すときに合わせて戻す。
+  // dateModified は、見出しの下に表示している最終確認日（掲載動画の採点確認日の最新値）と同じ値（2026-12-29）
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -125,6 +124,7 @@ export default async function SubGenrePage({ params }: SubGenrePageProps) {
         description,
         inLanguage: "ja",
         mainEntityOfPage: pageUrl,
+        ...(stats.latestConfirmed ? { dateModified: stats.latestConfirmed } : {}),
         image: ogImage,
         author: {
           "@id": absoluteUrl("/#organization")
@@ -217,6 +217,12 @@ export default async function SubGenrePage({ params }: SubGenrePageProps) {
               <div className="sub-topic-stat">
                 <strong>{stats.latestPublished.replace(/-/g, "/")}</strong>
                 <span>最新の動画</span>
+              </div>
+            ) : null}
+            {stats.latestConfirmed ? (
+              <div className="sub-topic-stat">
+                <strong><time dateTime={stats.latestConfirmed}>{stats.latestConfirmed.replace(/-/g, "/")}</time></strong>
+                <span>最終確認日</span>
               </div>
             ) : null}
           </div>
