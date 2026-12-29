@@ -407,8 +407,9 @@
 - [社会人の学習｜働きながら続ける勉強法と無料動画の選び方](https://manapick.app/learn/shakaijin-gakushu/)
 - [勉強は何から始める？目的を決めて最初の1本を選ぶ手順](https://manapick.app/learn/benkyo-hajimekata/)
 
-## 学びニュース（全153件）
+## 学びニュース（全154件）
 - [2026-12-29 Google検索のAIモードで新年の目標を続ける6つの提案。語学はGoogle翻訳の練習機能、家計連携は米国のみ](https://manapick.app/news/2026-12-29-google-search-resolutions-2027-5d3e81/): 出典 Google Blog
+- [2026-12-29 アナリティクスのAsk AdvisorにGoogleトレンドの検索関心度が追加、ベータ版は英語設定が対象](https://manapick.app/news/2026-12-29-google-analytics-ask-advisor-google-trends-7c41d2/): 出典 Google Marketing Platform Blog
 - [2026-12-29 Googleが音声AIの新モデル2つを公開。話しながら聞けるDuplex 1は開発者向け、Live 1はGeminiアプリでも提供](https://manapick.app/news/2026-12-29-gemini-live-duplex-1-7b20f4/): 出典 Google Blog
 - [2026-12-27 TBS・東京藝大・スクエニと組むGoogle、日本の作り手と進めたAI活用の1年を公表](https://manapick.app/news/2026-12-27-japan-creators-ai-1227b2/): 出典 Google Blog
 - [2026-12-27 Geminiの新モデル「Helium」がWorkspaceに登場、DocsやSheetsでも順次使えるように](https://manapick.app/news/2026-12-27-gemini-helium-google-workspace-1227a1/): 出典 Google Workspace Updates
