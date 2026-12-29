@@ -1,3 +1,4 @@
+import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import AdSlot from "@/components/AdSlot";
@@ -161,6 +162,7 @@ export default function NewsPage() {
         </div>
       </section>
       <PrBand page="/news/" placement="news-index-band" />
+      <PopularPages limit={12} prefix="/news/" inset />
     </main>
   );
 }

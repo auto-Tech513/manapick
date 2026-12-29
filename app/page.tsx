@@ -1,3 +1,4 @@
+import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import ManapickApp from "@/components/ManapickApp";
 import LatestNewsBand from "@/components/LatestNewsBand";
@@ -319,6 +320,9 @@ export default function Home() {
             ))}
           </div>
         </div>
+      </section>
+      <section className="lb-sec">
+        <PopularPages limit={24} />
       </section>
       <div className="stamp-mark-row">
         <StampMark stampId="s1" />

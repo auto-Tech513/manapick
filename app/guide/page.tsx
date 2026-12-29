@@ -1,3 +1,4 @@
+import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
@@ -116,6 +117,7 @@ export default function GuideIndexPage() {
         </Link>
       </section>
       <PrBand page="/guide/" placement="guide-index-band" />
+      <PopularPages limit={12} prefix="/guide/" inset />
     </main>
   );
 }
