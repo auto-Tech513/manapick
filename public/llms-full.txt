@@ -305,7 +305,7 @@
 - [こん特集：簿記3級の第1問・第2問・第3問を本番形式で攻略し、簿記2級の工業簿記へ進む、5本を学ぶ順に並べる](https://manapick.app/guide/kon-boki/)
 - [国家公務員採用一般職試験の始め方。教養試験の全体像と勉強法、動画2本で学ぶロードマップ](https://manapick.app/guide/koumuin-ippan/)
 - [こざりえ特集：宅建の学習計画から宅建業法・権利関係・法令上の制限の攻略まで、7本を学ぶ順に並べる](https://manapick.app/guide/kozarie-takken/)
-- [共通テスト2027の時間割と日程！ リスニングだけは1分の遅刻でも受けられない、入室の締切と平均点の発表日まで](https://manapick.app/guide/kyotsu-test-2027/)
+- [共通テスト2027の時間割と日程！ リスニングだけは1分の遅刻でもアウト、入室の締切と平均点の発表日](https://manapick.app/guide/kyotsu-test-2027/)
 - [LINE公式アカウント集客入門。できることと公式セミナーで全体像をつかむ動画3本のロードマップ](https://manapick.app/guide/line-marketing/)
 - [機密情報をクラウドに送らずAIを使う方法。Gemma 4とDeepSeekをローカルで動かす動画ロードマップ](https://manapick.app/guide/local-ai/)
 - [「で、結局何が言いたいの？」と言われがちな人のための、ロジカルシンキング入門を動画3本でつかむロードマップ](https://manapick.app/guide/logical-thinking/)

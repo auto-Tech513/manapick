@@ -200,6 +200,10 @@ export type Guide = {
     text: string;
   }[];
   conclusionClosing: string;
+  /** 日程・時刻・金額など、答えそのものが表になるガイドだけで使う（動画の順番の説明より先に出す） */
+  answerTitle?: string;
+  directAnswer?: string;
+  factTables?: readonly { title: string; head: readonly string[]; rows: readonly (readonly string[])[]; note?: string }[];
   reasonTitle?: string;
   reasonParagraphs: readonly string[];
   steps: readonly {

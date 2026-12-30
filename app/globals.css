@@ -9573,6 +9573,37 @@ img {
   font-weight: 900;
 }
 
+.guide-fact-table {
+  min-width: 0;
+  margin-top: 22px;
+}
+
+.guide-fact-table h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.guide-fact-table .guide-table {
+  min-width: 0;
+}
+
+.guide-fact-table .guide-table th,
+.guide-fact-table .guide-table td {
+  padding: 8px 10px;
+  font-size: 0.95rem;
+}
+
+.guide-fact-table .guide-table th,
+.guide-fact-table .guide-table td:first-child:not(:nth-last-child(2)) {
+  white-space: nowrap;
+}
+
+.guide-fact-note {
+  margin: 8px 0 0;
+  font-size: 0.875rem;
+}
+
 .guide-step-summary,
 .guide-advice-list {
   display: grid;

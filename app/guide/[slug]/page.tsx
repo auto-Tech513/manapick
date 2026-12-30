@@ -124,7 +124,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
   const stumbleRows = guideStumbleRows(guide);
   const studyPlans = guideStudyPlans(guide, totalMinutes);
   const relatedLinks = guideRelatedLinks(guide);
-  const directAnswer = guideDirectAnswer(guide, totalVideos, totalMinutes);
+  const directAnswer = guide.directAnswer ?? guideDirectAnswer(guide, totalVideos, totalMinutes);
   const quickFaq = guide.faq.slice(0, 4);
   const remainingFaq = guide.faq.slice(4);
   // STEP の一覧の中ほどに置く手動枠の位置。STEP が4つ以上のときだけ（3つ以下では前後の枠と1画面に並ぶため置かない）
@@ -239,10 +239,26 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <section className="guide-section guide-intro-section" aria-labelledby="guide-overview-title">
           <div className="guide-answer-box">
             <p className="section-eyebrow">結論先出し</p>
-            <h2 id="guide-answer-title">まず何をすればいい？</h2>
+            <h2 id="guide-answer-title">{guide.answerTitle ?? "まず何をすればいい？"}</h2>
             <p>{strongText(directAnswer)}</p>
             <p>{guide.conclusionClosing}</p>
           </div>
+          {(guide.factTables ?? []).map((table) => (
+            <div className="guide-fact-table" key={table.title}>
+              <h3>{table.title}</h3>
+              <div className="guide-table-wrap">
+                <table className="guide-table">
+                  <thead><tr>{table.head.map((cell) => <th scope="col" key={cell}>{cell}</th>)}</tr></thead>
+                  <tbody>
+                    {table.rows.map((row) => (
+                      <tr key={row.join("|")}>{row.map((cell, index) => <td key={index} data-label={table.head[index]}>{cell}</td>)}</tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              {table.note ? <p className="guide-fact-note">{table.note}</p> : null}
+            </div>
+          ))}
           <div className="guide-quick-faq" aria-labelledby="guide-quick-faq-title">
             <h2 id="guide-quick-faq-title">このページのQ&amp;A</h2>
             <div className="guide-faq-list">
@@ -281,7 +297,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <details className="guide-toc">
             <summary>目次</summary>
             <ol>
-              <li><a href="#guide-answer-title">まず何をすればいい？</a></li>
+              <li><a href="#guide-answer-title">{guide.answerTitle ?? "まず何をすればいい？"}</a></li>
               <li><a href="#guide-quick-faq-title">このページのQ&amp;A</a></li>
               <li><a href="#guide-reason-title">なぜこの順番か</a></li>
               <li><a href="#guide-videos-title">各STEPの厳選動画</a></li>
@@ -550,7 +566,7 @@ function guideLearnPoints(guide: Guide) {
 }
 
 function guideStumbleRows(guide: Guide) {
-  if (guide.stumbleTable && guide.stumbleTable.length >= 3) return guide.stumbleTable.slice(0, 3);
+  if (guide.stumbleTable && guide.stumbleTable.length >= 3) return guide.stumbleTable.slice(0, 5);
 
   return guide.stumblingBlocks.slice(0, 3).map((item) => ({
     stumble: item.label,
