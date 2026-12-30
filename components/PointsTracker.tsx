@@ -99,7 +99,9 @@ export default function PointsTracker() {
     const popupsBefore = readPopups();
     // 初回紹介（指示245）：この端末で初めてのページ表示（ポップアップ状態の pv がまだ0）で、
     // ポイント画面以外なら、ポイント系の表示より優先して1回だけ出す。
-    const welcomeEligible = !isPointsPage && !readWelcomeShown() && popupsBefore.pv === 0;
+    // 検索やSNSから記事に直接来た人の本文を隠さないため、初回の案内はトップページだけで出す（2026-12-30）
+    const isTop = pathname === "/";
+    const welcomeEligible = isTop && !isPointsPage && !readWelcomeShown() && popupsBefore.pv === 0;
     const decision = decidePopup(popupsBefore, {
       balanceBefore: before.balance,
       balance: points.balance,
@@ -122,7 +124,7 @@ export default function PointsTracker() {
       }, WELCOME_DELAY_MS);
       return () => window.clearTimeout(welcomeTimer);
     }
-    if (!decision.show) return;
+    if (!decision.show || (popupsBefore.pv === 0 && !isTop)) return;
 
     const showTimer = window.setTimeout(() => {
       if (decision.show === "earn") {

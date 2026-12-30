@@ -27,6 +27,7 @@ import type { GuidePrLink } from "@/lib/pr-links";
 import { siteStats } from "@/lib/site-stats";
 import AdSlot from "@/components/AdSlot";
 import ArticleTerms from "@/components/ArticleTerms";
+import NewsShareBar from "@/components/NewsShareBar";
 import { META_DESCRIPTION_MAX, META_DESCRIPTION_MIN, fitMetaDescription } from "@/lib/meta-description";
 
 type GuidePageProps = {
@@ -407,6 +408,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
         ) : null}
 
         <ArticleTerms title={guide.title} body={JSON.stringify([guide.intro, guide.steps, guide.faq])} />
+
+        <NewsShareBar title={guide.title} url={absoluteUrl(`/guide/${guide.slug}/`)} />
 
         <section className="guide-section guide-section-muted" aria-labelledby="guide-cta-title">
           <h2 id="guide-cta-title">関連ロードマップ</h2>

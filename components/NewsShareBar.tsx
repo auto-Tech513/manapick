@@ -23,12 +23,17 @@ export default function NewsShareBar({ title, url }: NewsShareBarProps) {
   }
 
   async function share() {
-    awardSharePoint();
-    if (navigator.share) {
-      await navigator.share({ title, url });
+    if (!navigator.share) {
+      awardSharePoint();
+      await copyUrl();
       return;
     }
-    await copyUrl();
+    try {
+      await navigator.share({ title, url });
+      awardSharePoint();
+    } catch {
+      // 共有画面を閉じただけのときは何もしない
+    }
   }
 
   async function copyUrl() {
@@ -45,8 +50,8 @@ export default function NewsShareBar({ title, url }: NewsShareBarProps) {
   return (
     <div className="news-share-bar" aria-label="この記事を共有">
       <div>
-        <strong>あとで読める場所へ</strong>
-        <span>共有先を選べます</span>
+        <strong>このページを共有</strong>
+        <span>家族や友だちに送る・あとで読む</span>
       </div>
       <div className="news-share-actions">
         <button type="button" className="is-primary" onClick={share}>共有</button>
@@ -65,6 +70,14 @@ export default function NewsShareBar({ title, url }: NewsShareBarProps) {
           onClick={awardSharePoint}
         >
           LINE
+        </a>
+        <a
+          href={`https://b.hatena.ne.jp/entry/panel/?url=${encodedUrl}&btitle=${encodedTitle}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={awardSharePoint}
+        >
+          はてブ
         </a>
         <button type="button" onClick={copyUrlWithPoint}>{copied ? "コピー済み" : "URLコピー"}</button>
       </div>
