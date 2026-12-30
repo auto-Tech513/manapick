@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "term": "特例対象個人",
+    "body": "住宅ローン控除で、控除限度額が上乗せされる人です。40歳未満で配偶者がいる人、40歳以上で40歳未満の配偶者がいる人、19歳未満の扶養親族がいる人をいい、判定は居住年の12月31日の状況で行います。",
+    "href": "/guide/jutaku-loan-koujo/",
+    "label": "住宅ローン控除のガイド",
+    "sourceName": "国税庁 タックスアンサー No.1211-1",
+    "sourceUrl": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm"
+  },
+  {
+    "term": "災害レッドゾーン",
+    "body": "土砂災害特別警戒区域、地すべり防止区域、急傾斜地崩壊危険区域、浸水被害防止区域、および勧告に従わないものとして公表の対象となった災害危険区域です。入居日が2028年以降の場合、この区域の新築住宅は住宅ローン減税の対象外になります。",
+    "href": "/guide/jutaku-loan-koujo/",
+    "label": "住宅ローン控除のガイド",
+    "sourceName": "国土交通省 住宅ローン減税",
+    "sourceUrl": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk2_000017.html"
+  },
+  {
+    "term": "調理業務従事証明書",
+    "body": "調理師試験の受験資格となる2年以上の調理業務の経験を、勤務先の代表者が証明する書類です。受験者本人は記入や修正ができません。複数の職場で経験を積んだ場合は、職場ごとに必要です。",
+    "href": "/guide/chorishi/",
+    "label": "調理師試験のガイド",
+    "sourceName": "沖縄県 令和9年度調理師試験実施要領",
+    "sourceUrl": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/027/372/r9cho.pdf"
+  }
+]
