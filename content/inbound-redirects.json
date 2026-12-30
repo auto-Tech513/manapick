@@ -22,5 +22,107 @@
   "to": "/genre/english/",
   "reason": "品質ラウンド第4バッチ（2026-11-14）で掲載2本となりサブカテゴリページ基準（3本以上）未満",
   "checkedAt": "2026-11-14"
+ },
+ {
+  "from": "/video/P3uuxoN35V8/",
+  "to": "/genre/video/After Effects/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/nkzi5jnhBOQ/",
+  "to": "/genre/shikaku/宅建/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/DTCwUOd08-I/",
+  "to": "/genre/ai/Copilot/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/jz4dJh32RIk/",
+  "to": "/genre/kaikei/簿記/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/L1IyOn9NoSo/",
+  "to": "/genre/ai/自動化/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/_wWQYzVbgpU/",
+  "to": "/genre/ai/ChatGPT/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/93pwkoYJjFE/",
+  "to": "/genre/shikaku/宅建/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/7DkEl0kiD9g/",
+  "to": "/genre/ai/ChatGPT/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/Omk-B1_DumY/",
+  "to": "/genre/ai/Copilot/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/zmIuwSo7mEA/",
+  "to": "/genre/ai/画像生成/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/iJSRJBUz0Mo/",
+  "to": "/genre/video/CapCut/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/UTLuSmlRMlk/",
+  "to": "/genre/video/CapCut/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/iSQ0BRX0L4M/",
+  "to": "/genre/video/After Effects/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/M4UjGiUrGaM/",
+  "to": "/genre/data/Excel/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/SOg2c8WrdT0/",
+  "to": "/genre/marke/SEO/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/IEco7QIxZwc/",
+  "to": "/genre/ai/ChatGPT/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "from": "/video/uXc7H0feIK0/",
+  "to": "/genre/ai/ChatGPT/",
+  "reason": "掲載を終えた動画。Google に登録されたまま404だったため、同じ分野の一覧へ送る（Search Console 2026-12-30）",
+  "checkedAt": "2026-12-30"
  }
 ]
