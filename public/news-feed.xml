@@ -5,7 +5,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI会話の9割は仕事の外！ Googleが6,000万件を分析、学びは成人の利用の約17%で仕事より多い</title>
+      <link>https://manapick.app/news/2026-12-30-google-ai-economy-atlas-2-60-million-3f8a1c/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-30-google-ai-economy-atlas-2-60-million-3f8a1c/</guid>
+      <description>Googleは12月15日、AI利用6,000万件・151か国を分析した「ATLAS 2.0」の結果を公表しました。会話の9割は仕事の外で、学びは成人の約17%。18〜34歳は45〜64歳の2倍の利用率です。</description>
+      <category>生成AI</category>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>WorkspaceのBusinessプランにGeminiエージェント登場！ 既存契約は管理者がオプトインするまで使えない</title>
+      <link>https://manapick.app/news/2026-12-30-workspace-business-gemini-agent-opt-in-7d2e94/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-30-workspace-business-gemini-agent-opt-in-7d2e94/</guid>
+      <description>Googleは12月16日、Gemini for businessを対象のGoogle Workspace Businessプランに含めると発表しました。新規は12月11日から、既存契約は管理者のオプトインで12月16日から順次です。</description>
+      <category>仕事術</category>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>最長8時間の録音を文字起こし！ GoogleのGemini Transcribe 1は93言語に対応、YouTubeの自動字幕にも</title>
+      <link>https://manapick.app/news/2026-12-30-gemini-transcribe-1-8-hour-93-languages-b6c50d/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2026-12-30-gemini-transcribe-1-8-hour-93-languages-b6c50d/</guid>
+      <description>Googleは12月10日、音声認識モデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開しました。録音は最長8時間・93言語、ライブ向けは88言語で、YouTubeの自動字幕にも使われます。</description>
+      <category>生成AI</category>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>アクセス急減、原因は自分のサイト？ それとも世の中？ GoogleアナリティクスのAIがトレンドまで見て答える！</title>
       <link>https://manapick.app/news/2026-12-29-google-analytics-ask-advisor-google-trends-7c41d2/</link>
