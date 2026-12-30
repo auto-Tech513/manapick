@@ -5,14 +5,14 @@
 
 ## 公開中の10ジャンル
 - [生成AI（240本）](https://manapick.app/genre/ai/)
-- [プログラミング・IT（78本）](https://manapick.app/genre/prog/)
+- [プログラミング・IT（79本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
 - [語学・英語（62本）](https://manapick.app/genre/english/)
-- [データ分析・DX（58本）](https://manapick.app/genre/data/)
+- [データ分析・DX（59本）](https://manapick.app/genre/data/)
 - [Webマーケ・SNS運用（61本）](https://manapick.app/genre/marke/)
 - [Office・資料作成（57本）](https://manapick.app/genre/biz/)
 - [資格・検定（261本）](https://manapick.app/genre/shikaku/)
-- [会計・経営系資格（71本）](https://manapick.app/genre/kaikei/)
+- [会計・経営系資格（72本）](https://manapick.app/genre/kaikei/)
 - [お金・投資（59本）](https://manapick.app/genre/money/)
 
 ## 採点方法
@@ -54,7 +54,7 @@
 4. 【完全版】Googleの最強AIツールGeminiの使い方徹底解説【初心者必見】（生成AI / Gemini / 33/35 / 31分 / publishedAt=2026-03-11T11:15:03Z） https://manapick.app/video/SfCNwzANbUY/
 5. 【初心者向け】Claudeで何ができる？概要がわかる完全入門／Claude Code／Claude Cowork【使い方・ChatGPTとの違いを解説】（生成AI / Claude / 33/35 / 32分 / publishedAt=2026-04-27T09:30:02Z） https://manapick.app/video/umTYQ1LKvVI/
 
-### プログラミング・IT（78本）
+### プログラミング・IT（79本）
 - [ジャンルページ](https://manapick.app/genre/prog/)
 - [ガイド](https://manapick.app/guide/python/)
 - 主なトピック: AWS認定 クラウドプラクティショナー / AWS認定 ソリューションアーキテクト / Git / Java / JavaScript / Python / Python3エンジニア認定基礎試験 / Python3エンジニア認定実践試験 / SQL / Web開発 / インフラ / 基本情報技術者 / 情報セキュリティマネジメント試験
@@ -99,7 +99,7 @@
 4. TOEIC完全初心者が2ヶ月で600点を取るための勉強ロードマップ【2024最新版】（語学・英語 / TOEIC / 32/35 / 23分 / publishedAt=2024-02-28T11:00:02Z） https://manapick.app/video/aRKYpz19vPE/
 5. 【TOEIC完全ロードマップ】これで伸びなかったら諦めてください。推奨教材と勉強方法を全て解説します（語学・英語 / TOEIC / 32/35 / 21分 / publishedAt=2026-04-28T09:31:55Z） https://manapick.app/video/yZBvdoTDjBE/
 
-### データ分析・DX（58本）
+### データ分析・DX（59本）
 - [ジャンルページ](https://manapick.app/genre/data/)
 - [ガイド](https://manapick.app/guide/excel-data/)
 - 主なトピック: BI / Excel / Excelデータ分析 / SQL / スプレッドシート / データサイエンス / データサイエンス基礎 / データリテラシー / データ分析の進め方 / 可視化 / 統計
@@ -159,7 +159,7 @@
 4. 【CCNA 200-301】CCNA 認定 出題範囲の総まとめ｜6分野を例題つきで解説（v1.1）（資格・検定 / CCNA / 32/35 / 16分 / publishedAt=2026-10-28T11:00:19Z） https://manapick.app/video/IQGI_Zjzbhs/
 5. 会社を守るために知っておくべき労働条件の基礎（資格・検定 / 社労士 / 32/35 / 26分 / publishedAt=2026-11-01T09:39:16Z） https://manapick.app/video/KctXjEWLvVA/
 
-### 会計・経営系資格（71本）
+### 会計・経営系資格（72本）
 - [ジャンルページ](https://manapick.app/genre/kaikei/)
 - [ガイド](https://manapick.app/guide/bookkeeping/)
 - 主なトピック: FP / USCPA / ビジネス会計検定試験 / 中小企業診断士 / 公認会計士 / 税理士 / 簿記
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画1017本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画1020本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
