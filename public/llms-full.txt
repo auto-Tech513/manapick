@@ -207,7 +207,7 @@
   - [年末調整（3本）](https://manapick.app/genre/money/%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4/)
   - [保険の見直し（5本）](https://manapick.app/genre/money/%E4%BF%9D%E9%99%BA%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97/)
 
-## ガイド記事（全184本）
+## ガイド記事（全185本）
 - [After Effectsは文字と映像に動きをつけるソフト。基本操作から3Dカメラまで無料YouTube動画6本の独学ロードマップ](https://manapick.app/guide/after-effects/)
 - [アガルート行政書士特集：1年合格のロードマップと全科目攻略法から、行政法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-gyosei/)
 - [アガルート社労士特集：試験制度と戦略的ロードマップから全科目攻略法、労働基準法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-sharoshi/)
@@ -305,6 +305,7 @@
 - [こん特集：簿記3級の第1問・第2問・第3問を本番形式で攻略し、簿記2級の工業簿記へ進む、5本を学ぶ順に並べる](https://manapick.app/guide/kon-boki/)
 - [国家公務員採用一般職試験の始め方。教養試験の全体像と勉強法、動画2本で学ぶロードマップ](https://manapick.app/guide/koumuin-ippan/)
 - [こざりえ特集：宅建の学習計画から宅建業法・権利関係・法令上の制限の攻略まで、7本を学ぶ順に並べる](https://manapick.app/guide/kozarie-takken/)
+- [共通テスト2027の時間割と日程！ リスニングだけは1分の遅刻でも受けられない、入室の締切と平均点の発表日まで](https://manapick.app/guide/kyotsu-test-2027/)
 - [LINE公式アカウント集客入門。できることと公式セミナーで全体像をつかむ動画3本のロードマップ](https://manapick.app/guide/line-marketing/)
 - [機密情報をクラウドに送らずAIを使う方法。Gemma 4とDeepSeekをローカルで動かす動画ロードマップ](https://manapick.app/guide/local-ai/)
 - [「で、結局何が言いたいの？」と言われがちな人のための、ロジカルシンキング入門を動画3本でつかむロードマップ](https://manapick.app/guide/logical-thinking/)

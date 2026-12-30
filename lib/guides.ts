@@ -179,6 +179,7 @@ import brandingGuide from "@/content/guides/branding";
 import jutakuLoanKoujoGuide from "@/content/guides/jutaku-loan-koujo";
 import shakaiFukushishiGuide from "@/content/guides/shakai-fukushishi";
 import chorishiGuide from "@/content/guides/chorishi";
+import kyotsuTest2027Guide from "@/content/guides/kyotsu-test-2027";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
 import githubCopilotGuide from "@/content/guides/github-copilot";
@@ -419,7 +420,8 @@ export const guides: readonly Guide[] = [
   dokugakuKokkaShikakuGuide,
   jutakuLoanKoujoGuide,
   shakaiFukushishiGuide,
-  chorishiGuide
+  chorishiGuide,
+  kyotsuTest2027Guide
 ];
 
 export function guidePath(slug: string) {
