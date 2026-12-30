@@ -207,7 +207,7 @@
   - [年末調整（3本）](https://manapick.app/genre/money/%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4/)
   - [保険の見直し（5本）](https://manapick.app/genre/money/%E4%BF%9D%E9%99%BA%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97/)
 
-## ガイド記事（全181本）
+## ガイド記事（全184本）
 - [After Effectsは文字と映像に動きをつけるソフト。基本操作から3Dカメラまで無料YouTube動画6本の独学ロードマップ](https://manapick.app/guide/after-effects/)
 - [アガルート行政書士特集：1年合格のロードマップと全科目攻略法から、行政法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-gyosei/)
 - [アガルート社労士特集：試験制度と戦略的ロードマップから全科目攻略法、労働基準法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-sharoshi/)
@@ -231,6 +231,7 @@
 - [社労士・宅建・ITパスポート、資格勉強は何から始める？計画→範囲→過去問の順で進めるロードマップ【無料YouTube動画】](https://manapick.app/guide/certification/)
 - [ChatGPTは、無料版から始められてPlusは月額20ドル。始め方→基本の使い方→便利機能→応用まで学ぶ無料動画ロードマップ](https://manapick.app/guide/chatgpt/)
 - [賃貸不動産経営管理士は年1回・50問の四肢択一。過去問の使い方から始める独学ロードマップ【無料YouTube動画2本】](https://manapick.app/guide/chintai-fudosan/)
+- [調理師試験は「アルバイト2年」でも受けられる？沖縄県の令和9年度要領は週4日×6時間以上、喫茶店は数えない](https://manapick.app/guide/chorishi/)
 - [ChatGPTしか使っていない人へ。Claudeを「話す→任せる→作らせる」の3段階で仕事に使う無料動画ロードマップ【YouTube12本】](https://manapick.app/guide/claude/)
 - [CodexはChatGPTプランで使えるOpenAIのコーディングエージェント。CLIとIDE拡張の違いから無料YouTube動画5本で学ぶロードマップ](https://manapick.app/guide/codex/)
 - [撮ったままの色から抜け出す。DaVinci Resolveのカラーグレーディング動画3本のロードマップ](https://manapick.app/guide/color-grading/)
@@ -288,6 +289,7 @@
 - [医療事務の始め方。診療報酬とレセプトの基本、動画2本で学ぶロードマップ](https://manapick.app/guide/iryo-jimu/)
 - [ITパスポートは、総合600点でも落ちることがある。3分野すべて300点以上から逆算する無料動画ロードマップ](https://manapick.app/guide/it-passport/)
 - [JavaScript入門はこの順番。文法の基礎→DOM操作→ゲーム制作→Node.jsとReactへ進む無料動画ロードマップ](https://manapick.app/guide/javascript/)
+- [住宅ローン控除は2030年入居まで延長！でも省エネ基準が最低ラインの新築は、建築確認が2028年だと対象外に](https://manapick.app/guide/jutaku-loan-koujo/)
 - [介護福祉士は、13科目すべてで得点を積み上げる。第39回（2027年1月31日）から逆算する無料動画ロードマップ](https://manapick.app/guide/kaigo-fukushishi/)
 - [お金が貯まりやすい家計管理は「家計簿→仕組み→見直し」の順で回す。無料動画4本のロードマップ](https://manapick.app/guide/kakei/)
 - [看護師国家試験の始め方。過去問解説と模擬試験、動画2本で学ぶロードマップ](https://manapick.app/guide/kangoshi/)
@@ -354,6 +356,7 @@
 - [せかチャン特集：Webアプリの仕組みからPython・Javaの総集編、SQLとITパスポートまで、5本を学ぶ順に並べる](https://manapick.app/guide/sekachan/)
 - [SEOは、裏技ではなくGoogleの公式スターターガイドから逆算する。無料動画4本の始め方ロードマップ](https://manapick.app/guide/seo/)
 - [情報セキュリティマネジメント試験は科目A・科目Bを合わせて120分・60問。IPAの出題範囲に沿って学ぶ無料動画ロードマップ](https://manapick.app/guide/sg/)
+- [社会福祉士は受験手数料24,300円に！第39回は2027年2月7日、「0点の科目群」があると不合格](https://manapick.app/guide/shakai-fukushishi/)
 - [社労士の独学、10科目の広さに圧倒される前に。計画→労働法→一問一答で回す無料動画ロードマップ【YouTube12本・2026年版】](https://manapick.app/guide/sharoshi/)
 - [司法書士は筆記と口述の国家試験。令和8年度の日程と民法の核心から始める独学ロードマップ【無料YouTube動画4本】](https://manapick.app/guide/shihoshoshi/)
 - [色彩検定の始め方。検定の紹介、協会公式チャンネルの3級入門、2級解説講座の動画3本で学ぶロードマップ](https://manapick.app/guide/shikisai-kentei/)
