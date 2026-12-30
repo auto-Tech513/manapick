@@ -1,3 +1,4 @@
+import BridgeLinks from "@/components/BridgeLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import FoldSection from "@/components/FoldSection";
@@ -297,6 +298,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
 
       <NetworkContextBand genreKey={NEWS_GENRE[item.category] ?? "biz"} skipHrefs={item.relatedLinks.map((link) => link.href)} />
 
+      <BridgeLinks path={`/news/${item.id}/`} />
       <NewsShareBar title={item.headline} url={url} />
     </main>
   );

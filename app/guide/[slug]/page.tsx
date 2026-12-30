@@ -1,3 +1,4 @@
+import BridgeLinks from "@/components/BridgeLinks";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
@@ -409,6 +410,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
         <ArticleTerms title={guide.title} body={JSON.stringify([guide.intro, guide.steps, guide.faq])} />
 
+        <BridgeLinks path={`/guide/${guide.slug}/`} />
         <NewsShareBar title={guide.title} url={absoluteUrl(`/guide/${guide.slug}/`)} />
 
         <section className="guide-section guide-section-muted" aria-labelledby="guide-cta-title">

@@ -1,3 +1,4 @@
+import BridgeLinks from "@/components/BridgeLinks";
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Image from "next/image";
@@ -601,6 +602,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
               ) : null}
 
         <div id="vd-network" className="vd-anchor">
+          <BridgeLinks path={`/video/${video.ytid}/`} />
           <NetworkContextBand genreKey={video.genre} sub={video.sub} skipHrefs={linkedSisterHrefs} />
         </div>
 
