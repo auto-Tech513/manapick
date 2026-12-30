@@ -4,6 +4,7 @@ import FoldSection from "@/components/FoldSection";
 import { notFound } from "next/navigation";
 import { Fragment } from "react";
 import AdSlot from "@/components/AdSlot";
+import ArticleTerms from "@/components/ArticleTerms";
 import BrandLogo from "@/components/BrandLogo";
 import NewsShareBar from "@/components/NewsShareBar";
 import { absoluteUrl } from "@/lib/manapick";
@@ -242,6 +243,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
               {index === 1 ? <AdSlot slot="1438236565" placement="news-mid-sections" /> : null}
             </Fragment>
           ))}
+          <ArticleTerms title={item.headline} body={JSON.stringify(item)} />
         </article>
 
         <aside className="news-article-aside" aria-label="出典と次の学習">

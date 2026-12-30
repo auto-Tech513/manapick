@@ -101,6 +101,7 @@ export default function GlossaryPage() {
               <h3>{item.term}</h3>
               <p>{item.body}</p>
               <Link href={item.href}>{item.label}へ</Link>
+              {item.sourceUrl ? <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">出典：{item.sourceName}</a> : null}
             </article>
           ))}
         </div>

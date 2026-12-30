@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import LinkText from "@/components/LinkText";
 import Phrase from "@/components/Phrase";
 import StampMark from "@/components/StampMark";
 import { notFound } from "next/navigation";
@@ -25,6 +26,7 @@ import {
 import type { GuidePrLink } from "@/lib/pr-links";
 import { siteStats } from "@/lib/site-stats";
 import AdSlot from "@/components/AdSlot";
+import ArticleTerms from "@/components/ArticleTerms";
 import { META_DESCRIPTION_MAX, META_DESCRIPTION_MIN, fitMetaDescription } from "@/lib/meta-description";
 
 type GuidePageProps = {
@@ -245,7 +247,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {quickFaq.map((item) => (
                 <details key={item.question}>
                   <summary>{item.question}</summary>
-                  <p>{item.answer}</p>
+                  <p><LinkText text={item.answer} /></p>
                 </details>
               ))}
             </div>
@@ -397,12 +399,14 @@ export default async function GuidePage({ params }: GuidePageProps) {
               {remainingFaq.map((item) => (
                 <details key={item.question}>
                   <summary>{item.question}</summary>
-                  <p>{item.answer}</p>
+                  <p><LinkText text={item.answer} /></p>
                 </details>
               ))}
             </div>
           </section>
         ) : null}
+
+        <ArticleTerms title={guide.title} body={JSON.stringify([guide.intro, guide.steps, guide.faq])} />
 
         <section className="guide-section guide-section-muted" aria-labelledby="guide-cta-title">
           <h2 id="guide-cta-title">関連ロードマップ</h2>

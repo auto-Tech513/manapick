@@ -1,11 +1,16 @@
+import extraJson from "./glossary-extra.json";
+
 export type GlossaryTerm = {
   term: string;
   body: string;
   href: string;
   label: string;
+  /** 出典（2026-12-30 以降に足した語） */
+  sourceName?: string;
+  sourceUrl?: string;
 };
 
-export const glossaryTerms: GlossaryTerm[] = [
+const baseTerms: GlossaryTerm[] = [
   { term: "Manapickスコア", body: "学習動画を7軸35点で見るための独自スコアです。視聴前の期待値をそろえる目的で使います。", href: "/about-score/", label: "採点方法" },
   { term: "7軸35点", body: "実用性、正確性・鮮度、分かりやすさなど7項目を各5点で確認するManapickの採点形式です。", href: "/about-score/", label: "採点方法" },
   { term: "採点済み", body: "運営者が視聴、またはYouTube上の公開情報（タイトル・概要欄・チャプター・公開日・再生回数）の確認にもとづき、7軸35点で採点した状態です。", href: "/about-score/", label: "採点方法" },
@@ -843,3 +848,5 @@ export const glossaryTerms: GlossaryTerm[] = [
   { term: "販売士", body: "日本商工会議所が実施するリテールマーケティング（販売士）検定の合格者に与えられる称号です。小売業の類型やマーチャンダイジングなど5科目で構成され、1級〜3級があります。", href: "/genre/shikaku/", label: "資格" },
   { term: "LinuC", body: "NPO法人 LPI-Japan が企画・運営する Linux 技術者認定資格です。レベル1（基本操作とシステム管理）からシステムアーキテクトまで段階があり、実務に即した知識とスキルを認定します。", href: "/genre/shikaku/", label: "資格" },
 ];
+
+export const glossaryTerms: GlossaryTerm[] = [...baseTerms, ...(extraJson as GlossaryTerm[])];
