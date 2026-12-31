@@ -2,6 +2,8 @@ import BridgeLinks from "@/components/BridgeLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import FoldSection from "@/components/FoldSection";
+import ZukaiFigure, { ReadableP, SmartListView, strongNumbers } from "@/components/Zukai";
+import { zukaiFor } from "@/lib/zukai";
 import { notFound } from "next/navigation";
 import { Fragment } from "react";
 import AdSlot from "@/components/AdSlot";
@@ -234,9 +236,10 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
           {item.sections.map((section, index) => (
             <Fragment key={section.heading}>
               <FoldSection className="news-detail-fold" titleId={`news-section-${index + 1}`} title={section.heading}>
-                {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                {zukaiFor(`/news/${item.id}/`).filter((entry) => entry.at === index).map((entry) => <ZukaiFigure key={entry.z.title} z={entry.z} />)}
+                {section.paragraphs.map((paragraph) => <ReadableP key={paragraph} text={paragraph} r={strongNumbers} />)}
                 {section.bullets?.length ? (
-                  <ul>{section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>
+                  <SmartListView items={section.bullets} r={strongNumbers} fallback={<ul>{section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>} />
                 ) : null}
               </FoldSection>
               {/* 手動枠（2026-11-27 広告配置の原則で関連ニュース後から移設）：本文の節と節の切れ目。

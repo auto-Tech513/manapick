@@ -479,7 +479,15 @@ export default async function GuidePage({ params }: GuidePageProps) {
 }
 
 function GuidePrSection({ guide }: { guide: Guide }) {
-  const prItems = guidePrLinks[guide.genre] ?? [];
+  // 分野ぶん全部（多いと60点以上）を並べると、宅建のページに看護師の教材が並ぶなど選びにくい。
+  // このガイドの題名・説明に近いものを先に6点見せ、残りは「ほかの教材も見る」に畳む（2026-12-31。点数は減らさない）
+  const guideText = [guide.slug, guide.title, guide.description, ...guide.learnPoints ?? []].join(" ");
+  const grams = (text: string) => Array.from(new Set(Array.from({ length: Math.max(0, text.length - 1) }, (_, i) => text.slice(i, i + 2)).filter((gram) => /^[一-龠ァ-ヶーA-Za-z0-9]{2}$/.test(gram))));
+  const common = /教材|講座|資格|試験|検定|問題|テキ|キス|スト|対策|学習|勉強|無料|動画|入門|完全|攻略|2026|2027|20|02|26|27/;
+  const closeness = (item: (typeof guidePrLinks)[string][number]) => grams(item.label).filter((gram) => !common.test(gram) && guideText.includes(gram)).length / Math.sqrt(grams(item.label).length + 1);
+  const prItems = [...(guidePrLinks[guide.genre] ?? [])].map((item, order) => ({ item, order, near: closeness(item) })).sort((a, b) => b.near - a.near || a.order - b.order).map((entry) => entry.item);
+  const firstItems = prItems.slice(0, 6);
+  const moreItems = prItems.slice(6);
   const moneyNote = guide.genre === "money" ? (
     <p className="guide-pr-note">※教材・講座の紹介です。特定の金融商品の推奨ではありません。</p>
   ) : null;
@@ -497,10 +505,20 @@ function GuidePrSection({ guide }: { guide: Guide }) {
           <span className="guide-pr-badge">PR</span>
         </div>
         <div className="guide-pr-grid">
-          {prItems.map((item) => (
+          {firstItems.map((item) => (
             <GuidePrCard key={item.url} genre={guide.genre} item={item} placement="guide" />
           ))}
         </div>
+        {moreItems.length ? (
+          <details className="guide-pr-more">
+            <summary>ほかの教材・講座も見る（あと{moreItems.length}点）</summary>
+            <div className="guide-pr-grid">
+              {moreItems.map((item) => (
+                <GuidePrCard key={item.url} genre={guide.genre} item={item} placement="guide" />
+              ))}
+            </div>
+          </details>
+        ) : null}
         {moneyNote}
       </section>
     );

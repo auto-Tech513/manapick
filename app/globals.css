@@ -15484,3 +15484,9 @@ article li .text-sm {
 .youtube-video-body strong {
   text-wrap: wrap !important;
 }
+
+/* 教材の続き（2026-12-31）：近いものを先に見せ、残りは畳む */
+.guide-pr-more { margin-top: 14px; }
+.guide-pr-more > summary { cursor: pointer; padding: 14px 16px; border: 1px solid #d5dcea; border-radius: 12px; background: #fff; color: #1a2233; font-weight: 700; font-size: 1rem; line-height: 1.6; }
+.guide-pr-more > summary:focus-visible { outline: 3px solid #1f3a8a; outline-offset: 2px; }
+.guide-pr-more[open] > summary { margin-bottom: 14px; }
