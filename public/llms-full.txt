@@ -81,10 +81,11 @@
   - [プロンプト（7本）](https://manapick.app/genre/ai/%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88/)
   - [画像生成（7本）](https://manapick.app/genre/ai/%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90/)
   - [自動化（17本）](https://manapick.app/genre/ai/%E8%87%AA%E5%8B%95%E5%8C%96/)
-- [プログラミング・IT（79本）](https://manapick.app/genre/prog/)
+- [プログラミング・IT（82本）](https://manapick.app/genre/prog/)
   - [AWS認定 クラウドプラクティショナー（4本）](https://manapick.app/genre/prog/AWS%E8%AA%8D%E5%AE%9A%20%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%BC/)
-  - [AWS認定 ソリューションアーキテクト（3本）](https://manapick.app/genre/prog/AWS%E8%AA%8D%E5%AE%9A%20%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%88/)
+  - [AWS認定 ソリューションアーキテクト（4本）](https://manapick.app/genre/prog/AWS%E8%AA%8D%E5%AE%9A%20%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%88/)
   - [Git（16本）](https://manapick.app/genre/prog/Git/)
+  - [Google Cloud Associate Cloud Engineer（1本）](https://manapick.app/genre/prog/Google%20Cloud%20Associate%20Cloud%20Engineer/)
   - [Java（1本）](https://manapick.app/genre/prog/Java/)
   - [JavaScript（8本）](https://manapick.app/genre/prog/JavaScript/)
   - [Python（16本）](https://manapick.app/genre/prog/Python/)
@@ -94,7 +95,7 @@
   - [Web開発（10本）](https://manapick.app/genre/prog/Web%E9%96%8B%E7%99%BA/)
   - [インフラ（4本）](https://manapick.app/genre/prog/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9/)
   - [基本情報技術者（1本）](https://manapick.app/genre/prog/%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1%E6%8A%80%E8%A1%93%E8%80%85/)
-  - [情報セキュリティマネジメント試験（4本）](https://manapick.app/genre/prog/%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A9%A6%E9%A8%93/)
+  - [情報セキュリティマネジメント試験（5本）](https://manapick.app/genre/prog/%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%A9%A6%E9%A8%93/)
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
   - [After Effects（9本）](https://manapick.app/genre/video/After%20Effects/)
   - [CapCut（11本）](https://manapick.app/genre/video/CapCut/)
@@ -574,7 +575,7 @@
 - [2026-07-20 列と折れ線を重ねる複合グラフに対応。Googleスプレッドシート、Excel取り込みも改善](https://manapick.app/news/2026-07-20-google-sheets-combo-charts/): 出典 Google Workspace Updates
 - [2026-07-16 ChatGPTデスクトップ版が画面を整理。ChatとCodexの切り替え、学習履歴への入口も更新](https://manapick.app/news/2026-07-16-chatgpt-desktop-workspaces/): 出典 OpenAI Help Center
 
-## 掲載動画（全1020本）
+## 掲載動画（全1023本）
 ### 生成AI
 - [【最新版】超初心者OK！ChatGPTの使い方・基礎をわかりやすく解説！(資料付き)](https://manapick.app/video/J9QdxiZb8P4/)（ChatGPT／31/35）
 - [【2026年版】ChatGPTの使い方完全ガイド｜1時間で初期設定・プロンプト・最新機能まで](https://manapick.app/video/4kAt5wXYckQ/)（ChatGPT／31/35）
@@ -896,6 +897,9 @@
 - [【2025年版/ずんだもん】情報セキュリティマネジメント試験 重要用語聞き流し【シラバス Ver.4.1】#情報セキュリティマネジメント試験 #voicevox #ずんだもん #ずんだもんと学ぶ](https://manapick.app/video/lZV5NTxvXks/)（情報セキュリティマネジメント試験／29/35）
 - [Python 3 エンジニア認定基礎試験 模擬試験の勉強法と問題解説【11/26キャリアセミナー２of２】](https://manapick.app/video/DntZIedP-hc/)（Python3エンジニア認定基礎試験／28/35）
 - [【Python入門完全版】AI時代に必須の知識50個をこれ1本で習得！](https://manapick.app/video/jigU7LQoDAw/)（Python／28/35）
+- [【GCP】Google Cloud Platform認定 Associate Cloud Engineer解説動画【Google Cloud】](https://manapick.app/video/7-IZv9o15t8/)（Google Cloud Associate Cloud Engineer／28/35）
+- [【試験対策】情報セキュリティマネジメント（SG）40分で、最重要用語を総まとめ！聞き流し編（前半Ver.）　テクノロジ系　セキュリティ用語編 #情報セキュリティマネジメント #資格 #合格](https://manapick.app/video/oM4rTI5w440/)（情報セキュリティマネジメント試験／28/35）
+- [インフラ未経験からAWSを学ぶ！私が実践した勉強方法を紹介  #DevelopersIO | クラスメソッド](https://manapick.app/video/01ndZrO7CDs/)（AWS認定 ソリューションアーキテクト／29/35）
 ### 動画編集・クリエイティブ
 - [【2025年最新】1本で丸わかり！初心者にも優しいYouTube動画編集のやり方を徹底解説！【Premiere Pro】](https://manapick.app/video/jSNPN5NnB_E/)（Premiere Pro／28/35）
 - [【Premie Pro初心者必見！】動画編集基礎編 2025年版 プレミアプロの始め方・シーケンス設定をわかりやすく解説](https://manapick.app/video/w2GE8Ix_8Dc/)（Premiere Pro／28/35）

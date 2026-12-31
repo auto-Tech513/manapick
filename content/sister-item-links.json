@@ -5506,5 +5506,29 @@
    "name": "Python3エンジニア認定基礎試験",
    "url": "https://license.manapick.app/license/python3-basic/"
   }
+ ],
+ "7-IZv9o15t8": [
+  {
+   "site": "license",
+   "slug": "gcp-ace",
+   "name": "Google Cloud Associate Cloud Engineer",
+   "url": "https://license.manapick.app/license/gcp-ace/"
+  }
+ ],
+ "oM4rTI5w440": [
+  {
+   "site": "license",
+   "slug": "sg",
+   "name": "情報セキュリティマネジメント試験（SG）",
+   "url": "https://license.manapick.app/license/sg/"
+  }
+ ],
+ "01ndZrO7CDs": [
+  {
+   "site": "license",
+   "slug": "aws-saa",
+   "name": "AWS認定 ソリューションアーキテクト – アソシエイト（SAA）",
+   "url": "https://license.manapick.app/license/aws-saa/"
+  }
  ]
 }
