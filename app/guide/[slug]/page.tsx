@@ -1,3 +1,4 @@
+import GuideRoute from "@/components/GuideRoute";
 import BridgeLinks from "@/components/BridgeLinks";
 import type { Metadata } from "next";
 import { Fragment } from "react";
@@ -300,6 +301,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               <li><a href="#guide-answer-title">{guide.answerTitle ?? "まず何をすればいい？"}</a></li>
               <li><a href="#guide-quick-faq-title">このページのQ&amp;A</a></li>
               <li><a href="#guide-reason-title">なぜこの順番か</a></li>
+              {guide.steps.filter((step) => guideStepVideos(step).length > 0).length >= 2 ? <li><a href="#guide-route-title">見る順の路線図</a></li> : null}
               <li><a href="#guide-videos-title">各STEPの厳選動画</a></li>
               <li><a href="#guide-next-title">つまずきポイントと回避策</a></li>
               <li><a href="#guide-plan-title">学習プラン例</a></li>
@@ -307,6 +309,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               <li><a href="#guide-cta-title">関連ロードマップ</a></li>
             </ol>
           </details>
+        <GuideRoute steps={guide.steps.map((step) => ({ title: step.title, items: guideStepVideos(step).map((item) => item.video) }))} />
         <section className="guide-section" aria-labelledby="guide-videos-title">
           <h2 id="guide-videos-title">各STEPの厳選動画</h2>
           <div className="guide-step-list">
