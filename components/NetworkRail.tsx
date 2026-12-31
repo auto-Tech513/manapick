@@ -1,5 +1,6 @@
 import RailMenuButton from "@/components/RailMenuButton";
 import { NETWORK_STATIONS } from "@/lib/network-stations";
+import NetSearchButton from "./NetSearchButton";
 
 // 全ページ最上部のネットワークレール（manapick network 共通部品）。
 // 駅データは lib/network-stations.ts の配列が正で、6駅目の追加はそちらへ1要素足すだけ。
@@ -40,6 +41,7 @@ export default function NetworkRail() {
           X @manapick_app
         </a>
       </div>
+      <NetSearchButton />
       <RailMenuButton />
     </div>
   );

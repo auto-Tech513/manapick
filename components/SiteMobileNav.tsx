@@ -94,12 +94,12 @@ export default function SiteMobileNav({
           <span>ホーム</span>
         </a>
         {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- 意図した全ページ読み直し（検索位置へ着地）。client遷移では前ページのスクロール位置を引き継ぐため <Link> にしない。 */}
-        <a href="/#search">
+        <a href="/#search" data-net-search="">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.8-3.8" />
           </svg>
-          <span>さがす</span>
+          <span>検索</span>
         </a>
         <a href="/my/#my-saved">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">

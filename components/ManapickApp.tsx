@@ -2091,12 +2091,12 @@ function MobileBottomNav({
         </svg>
         <span>ホーム</span>
       </button>
-      <button type="button" onClick={onExplore}>
+      <button type="button" data-net-search="" onClick={onExplore}>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <circle cx="11" cy="11" r="6" />
           <path d="M16 16l4 4" />
         </svg>
-        <span>さがす</span>
+        <span>検索</span>
       </button>
       <button type="button" aria-pressed={watchlistOnly} onClick={onWatchlist}>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">

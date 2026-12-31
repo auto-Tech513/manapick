@@ -12,3 +12,8 @@
 # OG 画像はファイル名が安定しているため、更新が伝わるよう7日にとどめる
 /og/*
   Cache-Control: public, max-age=604800
+
+# 7サイト横断検索の索引。姉妹サイトから読めるようにする（公開ページの題名だけで、個人の情報は入っていない）
+/x/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
