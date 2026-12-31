@@ -36,6 +36,7 @@ export const MENU_SECTIONS: MenuSection[] = [
       { label: "おすすめ動画", note: "何から始めるか迷ったときに", href: "/youtube-learning/" },
       { label: "学習テーマ", note: "興味のあるテーマから巡る", href: "/learn/" },
       { label: "7日学習プラン", note: "無料動画を、今週の予定にする", href: "/study-plan/" },
+      { label: "共通テストの自己採点", note: "点を入れると、合計と去年の平均との差が出る", href: "/tools/kyotsu-score/" },
       { label: "学習タイマー", note: "25分やって5分休む。記録も残る", href: "/tools/timer/" }
     ]
   },

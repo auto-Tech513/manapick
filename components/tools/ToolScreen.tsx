@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import AdSlot from "@/components/AdSlot";
+import ToolRunner from "@/components/tools/ToolRunner";
 import StudyTimer from "@/components/tools/StudyTimer";
 import { ToolBody, ToolIndex, toolJsonLd } from "@/components/tools/ToolBody";
 import { TOOLS } from "@/lib/tools/text";
@@ -25,7 +26,7 @@ const Json = ({ data }: { data: unknown }) => <script type="application/ld+json"
 
 export function ToolScreen({ slug }: { slug: string }) {
   const tool = find(slug);
-  return <Shell index={SITE.index} leaf={tool.name} path={`/tools/${slug}/`}><Json data={toolJsonLd(tool, SITE)} /><ToolBody tool={tool} all={TOOLS} look={LOOK} runner={slug === "timer" ? <StudyTimer /> : null} ad={<AdSlot slot="1438236565" placement="tool-after-how" />} /></Shell>;
+  return <Shell index={SITE.index} leaf={tool.name} path={`/tools/${slug}/`}><Json data={toolJsonLd(tool, SITE)} /><ToolBody tool={tool} all={TOOLS} look={LOOK} runner={slug === "timer" ? <StudyTimer /> : <ToolRunner slug={slug} today={TODAY} />} ad={<AdSlot slot="1438236565" placement="tool-after-how" />} /></Shell>;
 }
 export function ToolIndexScreen() {
   const data = { "@context": "https://schema.org", "@graph": [
