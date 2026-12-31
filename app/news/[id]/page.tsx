@@ -235,7 +235,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
 
           {item.sections.map((section, index) => (
             <Fragment key={section.heading}>
-              <FoldSection className="news-detail-fold" titleId={`news-section-${index + 1}`} title={section.heading}>
+              <FoldSection defaultOpen className="news-detail-fold" titleId={`news-section-${index + 1}`} title={section.heading}>
                 {zukaiFor(`/news/${item.id}/`).filter((entry) => entry.at === index).map((entry) => <ZukaiFigure key={entry.z.title} z={entry.z} />)}
                 {section.paragraphs.map((paragraph) => <ReadableP key={paragraph} text={paragraph} r={strongNumbers} />)}
                 {section.bullets?.length ? (
