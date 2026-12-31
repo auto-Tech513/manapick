@@ -21,6 +21,8 @@ const staticRoutes = [
   "/all/",
   "/start/",
   "/study-plan/",
+  "/tools/",
+  "/tools/timer/",
   "/network/",
   "/ranking/",
   "/new/",
@@ -70,6 +72,8 @@ const PAGE_REVIEW_DATES = new Map<string, string>([
   // ページの内容を変えたら、この日付もその日に更新すること（オーナー指示 2026-12-12：
   // 全URLに実際の更新日を出す。更新していないページの日付は動かさない）。
   ["/study-plan/", "2026-12-05"],
+  ["/tools/", "2026-12-31"],
+  ["/tools/timer/", "2026-12-31"],
   ["/start/", "2026-12-05"],
   ["/faq/", "2026-12-05"],
   ["/about-score/", "2026-12-05"],

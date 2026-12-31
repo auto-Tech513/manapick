@@ -35,7 +35,8 @@ export const MENU_SECTIONS: MenuSection[] = [
       { label: "今日の1本診断", note: "3つの質問で、今日見る1本を選ぶ", href: "/start/" },
       { label: "おすすめ動画", note: "何から始めるか迷ったときに", href: "/youtube-learning/" },
       { label: "学習テーマ", note: "興味のあるテーマから巡る", href: "/learn/" },
-      { label: "7日学習プラン", note: "無料動画を、今週の予定にする", href: "/study-plan/" }
+      { label: "7日学習プラン", note: "無料動画を、今週の予定にする", href: "/study-plan/" },
+      { label: "学習タイマー", note: "25分やって5分休む。記録も残る", href: "/tools/timer/" }
     ]
   },
   {
