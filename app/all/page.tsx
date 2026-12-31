@@ -105,9 +105,9 @@ export default function AllPagesIndex() {
                   <ul className="mp-sitemap-list">
                     {subs.map((item) => (
                       <li key={item.sub}>
-                        <Link href={eligibleSubPagePath(item)}>
+                        {/* 「Bolt.new」のように点が入る名前は、Link だと末尾の / が消えて転送になる */}<a href={eligibleSubPagePath(item)}>
                           <Phrase>{genreDisplayName(key)}：{item.sub}（{item.count}本）</Phrase>
-                        </Link>
+                        </a>
                       </li>
                     ))}
                   </ul>
