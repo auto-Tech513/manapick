@@ -104,7 +104,7 @@ export async function generateMetadata({ params }: NewsDetailPageProps): Promise
   if (!item) return {};
   const url = absoluteUrl(newsPath(item.id));
   const image = absoluteUrl(`/og/news/${item.id}.png`);
-  const title = `${item.headline} | Manapick 学びニュース`;
+  const title = item.headline.length > 44 ? item.headline : `${item.headline} | Manapick 学びニュース`;
   const description = newsMetaDescription(item);
 
   return {
