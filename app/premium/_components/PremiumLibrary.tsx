@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
+import { PremiumReader, readable } from "@/components/premium/PremiumApp";
 import { PREMIUM_API_ORIGIN, parsePaidBody, type PaidBlock } from "../_lib/premium-api";
 
 // 購入者ページの中身（/premium/library/）。ai の components/PremiumLibrary.tsx と同じ動き（rev2-1206 段階3）。
@@ -288,6 +289,7 @@ export default function PremiumLibrary({ names }: { names: Record<string, string
       ) : null}
       {phase === "library" && library ? (
         <>
+          {itemSlug ? null : (
           <section className={CARD} aria-label="ログイン中のアカウント">
             <p className="font-black">ログイン中</p>
             <p className="mt-2 leading-8" style={{ overflowWrap: "anywhere" }}>{library.email}</p>
@@ -300,6 +302,7 @@ export default function PremiumLibrary({ names }: { names: Record<string, string
               ログアウト
             </button>
           </section>
+          )}
           {itemSlug ? (
             <section className="min-w-0" aria-labelledby="premium-item-heading">
               <p>
@@ -310,7 +313,7 @@ export default function PremiumLibrary({ names }: { names: Record<string, string
                   <p className="text-sm font-bold text-primaryInk">{nameOf(item.product)}</p>
                   <p className="mt-1 text-sm">更新 {item.updatedAt}</p>
                   <h2 id="premium-item-heading" className="mt-3 text-2xl font-black">{item.title}</h2>
-                  <PaidBody blocks={parsePaidBody(item.body)} />
+                  <PremiumReader product={item.product} body={item.body}><PaidBody blocks={parsePaidBody(readable(item.body))} /></PremiumReader>
                 </article>
               ) : itemError ? (
                 <div className={`${CARD} mt-4`} role="alert" id="premium-item-heading"><p className="font-black">{itemError}</p></div>
