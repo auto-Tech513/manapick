@@ -1,0 +1,6 @@
+.band { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: 28px; max-width: 1120px; margin: 28px auto; padding: 24px 28px; border: 2px solid #15171d; border-radius: 18px; background: #fff; color: #15171d; }
+.band h2 { margin: 0; font-size: clamp(24px, 3.2vw, 34px); font-weight: 800; line-height: 1.45; } .band p { margin: 8px 0 0; font-size: 16px; line-height: 1.8; color: #4a4e5a; }
+.go { display: inline-flex; align-items: center; min-height: 50px; margin-top: 16px; padding: 10px 26px; border-radius: 26px; background: #15171d; color: #fff; font-size: 17px; font-weight: 800; text-decoration: none; }
+.go::before { content: ""; position: absolute; inset: 0; border-radius: 16px; } .go:focus-visible::before { outline: 3px solid #1b57e0; outline-offset: 3px; } .band:hover .go { background: #1f3a8a; }
+.band svg { width: 100%; height: auto; } .band text { font-family: inherit; font-weight: 800; fill: #15171d; }
+@media (max-width: 760px) { .band { grid-template-columns: 1fr; gap: 10px; margin: 20px 12px; padding: 18px 14px; } .band svg { order: -1; } .go { width: 100%; justify-content: center; } }

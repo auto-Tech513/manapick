@@ -41,7 +41,7 @@ export default function Joshiki() {
   return (
     <div className={css.root}>
       <div className={css.map}>
-        <svg viewBox="0 0 720 400" role="img" aria-label={`8つの駅のうち${lit.length}駅を通過。${asked}問中${sum}問正解`}>
+        <svg viewBox="-14 0 748 400" role="img" aria-label={`8つの駅のうち${lit.length}駅を通過。${asked}問中${sum}問正解`}>
           <path d="M150 72H570Q650 72 650 152V248Q650 328 570 328H150Q70 328 70 248V152Q70 72 150 72Z" fill="none" stroke="#15171d" strokeWidth="12" />
           {STATIONS.map((x, i) => {
             const [cx, cy] = AT[i], on = typeof done[x.key] === "number", side = i === 3 || i === 7, y = side ? cy + 56 : cy < 200 ? cy - 40 : cy + 58;

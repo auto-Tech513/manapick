@@ -200,9 +200,9 @@
 "/tools/timer/"
 ],
 "/guide/manabinaoshi/": [
-"25分だけ、いっしょに始めよう",
-"勉強と休みを自動で切り替え、記録も残るタイマーです",
-"/tools/timer/"
+"大人の常識、いくつわかる？",
+"お金・仕事・法律・AIの4択クイズ、全48問です",
+"/quiz/joshiki/"
 ],
 "/guide/bookkeeping/": [
 "25分だけ、いっしょに始めよう",
@@ -535,9 +535,9 @@
 "/tools/timer/"
 ],
 "/guide/koumuin-ippan/": [
-"25分だけ、いっしょに始めよう",
-"勉強と休みを自動で切り替え、記録も残るタイマーです",
-"/tools/timer/"
+"大人の常識、いくつわかる？",
+"お金・仕事・法律・AIの4択クイズ、全48問です",
+"/quiz/joshiki/"
 ],
 "/guide/iryo-jimu/": [
 "25分だけ、いっしょに始めよう",
@@ -1639,9 +1639,14 @@
 "ChatGPTにもClaudeにも、そのまま貼れます",
 "https://ai.manapick.app/tools/prompt/"
 ],
+"/news/2026-09-17-gemini-notebook-expert-intelligence-play-books/": [
+"大人の常識、いくつわかる？",
+"お金・仕事・法律・AIの4択クイズ、全48問です",
+"/quiz/joshiki/"
+],
 "/news/2026-07-30-use-gemini-in-google-forms-to-quickly-create-a-new-quiz-fae9c28f88/": [
-"AIへの頼み方を、選ぶだけで作る",
-"ChatGPTにもClaudeにも、そのまま貼れます",
-"https://ai.manapick.app/tools/prompt/"
+"大人の常識、いくつわかる？",
+"お金・仕事・法律・AIの4択クイズ、全48問です",
+"/quiz/joshiki/"
 ]
 }

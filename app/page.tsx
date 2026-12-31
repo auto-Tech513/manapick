@@ -1,3 +1,4 @@
+import JoshikiBand from "@/components/JoshikiBand";
 import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import ManapickApp from "@/components/ManapickApp";
@@ -235,6 +236,7 @@ export default function Home() {
           // rev-1204（2026-12-05）：manapi商店の入口。PC はヘッダーのナビにあるが、768px 以下ではナビが隠れてフッターにしか
           // 無かったため、ヒーロー直後の最初の節の切れ目に置く（既存の見出し帯 lb-eh とボタン lb-btn-ink だけで組む）
       <>
+      <JoshikiBand />
       <section className="lb-sec lb-shop-band" aria-labelledby="shop-band-title">
         <div className="lb-eh">
           <div className="lb-eh-stack">
