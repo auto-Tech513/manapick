@@ -56,7 +56,7 @@ export default function SiteMenu({
       key: "tool",
       title: "診断・学習プラン",
       icon: "find",
-      items: [item("/start/", "今日の1本診断", "3つの質問で、今日見る1本を選ぶ"), item("/study-plan/", "7日学習プラン", "無料動画を、今週の予定にする")]
+      items: [item("/start/", "今日の1本診断", "3つの質問で、今日見る1本を選ぶ"), item("/study-plan/", "7日学習プラン", "無料動画を、今週の予定にする"), item("/quiz/joshiki/", "大人の常識チェック", "お金・仕事・法律・AIの全48問")]
     },
     {
       key: "my",

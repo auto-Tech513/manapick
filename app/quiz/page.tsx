@@ -70,6 +70,9 @@ export default function QuizPage() {
           用語集の定義を読んで、正しい用語を4択で当てるクイズです。動画を見る前後の確認に使えます。分類は生成AI、資格、プログラミング、会計資格、Office・資料、お金・投資、英語、データ分析と総合から選べます。
         </p>
       </section>
+      <p style={{ maxWidth: 860, margin: "0 auto 20px", padding: "0 16px", fontSize: 17, fontWeight: 700 }}>
+        言葉だけでなく、お金・仕事・法律まで広くためしたい人は<Link href="/quiz/joshiki/" style={{ textDecoration: "underline", textUnderlineOffset: 4 }}>大人の常識チェック（全48問）</Link>へ。
+      </p>
       <GlossaryQuiz />
       <QuizQuestions />
       <section className="knowledge-section" aria-labelledby="quiz-more-title">

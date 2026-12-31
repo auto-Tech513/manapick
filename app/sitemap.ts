@@ -32,6 +32,7 @@ const staticRoutes = [
   "/glossary/",
   "/glossary/cards/",
   "/quiz/",
+  "/quiz/joshiki/",
   "/about-score/",
   "/operator/",
   "/affiliate/",
@@ -86,7 +87,8 @@ const PAGE_REVIEW_DATES = new Map<string, string>([
   ["/shop/", "2026-12-05"],
   ["/glossary/", "2026-12-11"],
   ["/glossary/cards/", "2026-12-11"],
-  ["/quiz/", "2026-12-11"],
+  ["/quiz/", "2026-12-31"],
+  ["/quiz/joshiki/", "2026-12-31"],
   ["/network/", "2026-12-11"]
 ]);
 
