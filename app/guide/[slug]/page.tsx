@@ -283,7 +283,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               ))}
             </ul>
             <p><strong>想定読者：</strong>{guide.audience ?? genreDisplayName(guide.genre) + "を無料動画で基礎から学びたい社会人向けです。"}</p>
-            <p><strong>合計視聴時間：</strong>{totalVideos}本・約{durationLabel(totalMinutes)}。動画カードの時間はvideos.jsonから自動で表示しています。</p>
+            <p><strong>合計視聴時間：</strong>{totalVideos}本・約{durationLabel(totalMinutes)}。時間は、それぞれの動画の長さを足した値です。</p>
           </div>
           </details>
         </section>
