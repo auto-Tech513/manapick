@@ -15490,3 +15490,6 @@ article li .text-sm {
 .guide-pr-more > summary { cursor: pointer; padding: 14px 16px; border: 1px solid #d5dcea; border-radius: 12px; background: #fff; color: #1a2233; font-weight: 700; font-size: 1rem; line-height: 1.6; }
 .guide-pr-more > summary:focus-visible { outline: 3px solid #1f3a8a; outline-offset: 2px; }
 .guide-pr-more[open] > summary { margin-bottom: 14px; }
+
+/* ニュースの終わりの「同じ題材」「おまかせ3本」：スマホで文字が画面の端にくっついていた（2026-12-31） */
+.news-gutter { box-sizing: border-box; width: min(100%, 1120px); margin-inline: auto; padding-inline: 16px; }

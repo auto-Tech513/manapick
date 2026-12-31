@@ -79,10 +79,21 @@ function NewsPrSection({ category }: { category: string }) {
         <span className="guide-pr-badge">PR</span>
       </div>
       <div className="guide-pr-grid">
-        {items.map((item) => (
+        {items.slice(0, 2).map((item) => (
           <GuidePrCard key={item.url} genre={genre} item={item} placement="news-detail" phrase />
         ))}
       </div>
+      {/* 本文の前に教材が5点続き、記事の中身までが遠かったため、2点を先に見せて残りは畳む（2026-12-31。点数は減らさない） */}
+      {items.length > 2 ? (
+        <details className="guide-pr-more">
+          <summary>ほかの教材も見る（あと{items.length - 2}点）</summary>
+          <div className="guide-pr-grid">
+            {items.slice(2).map((item) => (
+              <GuidePrCard key={item.url} genre={genre} item={item} placement="news-detail" phrase />
+            ))}
+          </div>
+        </details>
+      ) : null}
     </section>
   );
 }
@@ -301,7 +312,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
 
       <NetworkContextBand genreKey={NEWS_GENRE[item.category] ?? "biz"} skipHrefs={item.relatedLinks.map((link) => link.href)} />
 
-      <BridgeLinks path={`/news/${item.id}/`} />
+      <div className="news-gutter"><BridgeLinks path={`/news/${item.id}/`} /></div>
       <NewsShareBar title={item.headline} url={url} />
     </main>
   );
