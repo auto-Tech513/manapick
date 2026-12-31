@@ -128,8 +128,8 @@
     }
     b.querySelector("[data-close]").onclick = close;
     b.querySelector(".omk-after .omk-go").addEventListener("click", function () { ga("omikuji_go", { site: K, href: g[1] }); seen(); if (g[1].indexOf("#") > 0) close(); });
-    b.querySelector("[data-share]").onclick = function () {
-      var btn = this, text = T.name + "の「" + T.box + "」で" + RANK[v.r] + "が出ました！\n" + T.say[v.r], url = location.origin + "/";
+    b.querySelector("[data-share]").onclick = function (ev) {
+      var btn = ev.currentTarget, text = T.name + "の「" + T.box + "」で" + RANK[v.r] + "が出ました！\n" + T.say[v.r], url = location.origin + "/";
       ga("omikuji_share", { site: K });
       if (navigator.share) navigator.share({ text: text, url: url }).catch(function () { /* やめたとき */ });
       else if (navigator.clipboard) navigator.clipboard.writeText(text + "\n" + url).then(function () { btn.textContent = "コピーしました"; });
@@ -139,7 +139,9 @@
   function begin() {
     if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
     var s = false; try { s = sessionStorage.getItem(KEY + "-seen") === "1"; } catch (e) { /* 保存できない端末 */ }
-    if (s || read()) showChip(); else open();
+    if (s || read()) showChip(); else later();
   }
+  /* 別の案内（初回の説明など）が開いている間は待ち、閉じてから出す */
+  function later() { if (D.querySelector("dialog[open]")) setTimeout(later, 600); else open(); }
   if (D.readyState === "loading") D.addEventListener("DOMContentLoaded", begin); else begin();
 })();

@@ -15496,3 +15496,6 @@ article li .text-sm {
 
 /* 幅360pxのスマホで、下の帯の文字が2行に割れるのを防ぐ（2026-12-31） */
 @media (max-width: 400px) { .site-bottom-nav span { white-space: nowrap; letter-spacing: -0.03em; font-size: 11px; } }
+
+/* 2027-01-01 スマホの折れ・はみ出しを直す */
+@media (max-width: 400px) { .genre-hub-subpage-grid a > span { font-size: 0.86rem; } }
