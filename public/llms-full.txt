@@ -412,7 +412,10 @@
 - [社会人の学習｜働きながら続ける勉強法と無料動画の選び方](https://manapick.app/learn/shakaijin-gakushu/)
 - [勉強は何から始める？目的を決めて最初の1本を選ぶ手順](https://manapick.app/learn/benkyo-hajimekata/)
 
-## 学びニュース（全157件）
+## 学びニュース（全160件）
+- [2026-12-31 DocsやPDFが動画に化ける！ 30秒・1分・2〜3分から選べて、資料の画像も自動で入る](https://manapick.app/news/2026-12-31-google-vids-docs-pdf-video-options-a41c7e/): 出典 Google Workspace Updates
+- [2026-12-31 共有ドライブの上限が50万件から100万件に倍増！ ゴミ箱の中身も数に入る](https://manapick.app/news/2026-12-31-google-drive-shared-drive-1-million-items-c82d5b/): 出典 Google Workspace Updates
+- [2026-12-31 相手の時間で見たいだけなら設定は触らない！ Googleカレンダーが一時的な別タイムゾーン表示に](https://manapick.app/news/2026-12-31-google-calendar-view-another-time-zone-e57b09/): 出典 Google Workspace Updates
 - [2026-12-30 WorkspaceのBusinessプランにGeminiエージェント登場！ 既存契約は管理者がオプトインするまで使えない](https://manapick.app/news/2026-12-30-workspace-business-gemini-agent-opt-in-7d2e94/): 出典 Google Workspace Updates
 - [2026-12-30 AI会話の9割は仕事の外！ Googleが6,000万件を分析、学びは成人の利用の約17%で仕事より多い](https://manapick.app/news/2026-12-30-google-ai-economy-atlas-2-60-million-3f8a1c/): 出典 Google Blog
 - [2026-12-30 最長8時間の録音を文字起こし！ GoogleのGemini Transcribe 1は93言語に対応、YouTubeの自動字幕にも](https://manapick.app/news/2026-12-30-gemini-transcribe-1-8-hour-93-languages-b6c50d/): 出典 Google Blog
