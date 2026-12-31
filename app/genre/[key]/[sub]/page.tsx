@@ -29,6 +29,7 @@ import {
   subPageVideos
 } from "@/lib/sub-pages";
 import Phrase from "@/components/Phrase";
+import TopicMap from "@/components/TopicMap";
 import { fitMetaDescription } from "@/lib/meta-description";
 
 type SubGenrePageProps = {
@@ -233,6 +234,8 @@ export default async function SubGenrePage({ params }: SubGenrePageProps) {
         <AdSlot slot="1438236565" placement="genre-sub-after-hero" />
 
         <NetworkContextBand genreKey={key} sub={sub} pagePath={`/genre/${key}/${sub}/`} />
+
+        <TopicMap list={list} name={sub} firstId={roadmap.steps[0]?.videos[0]} />
 
         <section className="sub-topic-section" aria-labelledby="sub-roadmap-title">
           <div className="sub-topic-heading">

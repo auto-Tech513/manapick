@@ -25,6 +25,7 @@ import GuidePrCard from "@/components/GuidePrCard";
 import prLinksData from "@/content/pr-links.json";
 import type { GuidePrLink } from "@/lib/pr-links";
 import Phrase from "@/components/Phrase";
+import TopicMap from "@/components/TopicMap";
 import { fitMetaDescription } from "@/lib/meta-description";
 
 const guidePrLinks = prLinksData as Record<string, GuidePrLink[]>;
@@ -452,6 +453,7 @@ export default async function GenrePage({ params }: GenrePageProps) {
         </section>
       ) : null}
       <NetworkContextBand genreKey={key} pagePath={`/genre/${key}/`} />
+      <TopicMap list={list} name={label} />
       <FoldSection className="genre-hub-editorial" titleId="genre-editorial-title" eyebrow="編集部の選び方" title={`${label}で注意して見ていること`}>
         <p>{genreEditorialNote(key, label)}</p>
       </FoldSection>

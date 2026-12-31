@@ -1,0 +1,24 @@
+.box { margin: 0 0 28px; }
+.title { margin: 0 0 12px; font-size: 1.25rem; font-weight: 800; line-height: 1.5; color: var(--color-ink); }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+.card { margin: 0; padding: 16px; border: 1px solid var(--color-line); border-radius: 16px; background: #fff; min-width: 0; }
+.card figcaption { margin: 0 0 8px; font-size: 1.02rem; font-weight: 800; color: var(--color-primary); }
+.card p { margin: 8px 0 0; font-size: .92rem; line-height: 1.75; color: var(--color-ink); }
+.card svg { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+.web { fill: none; stroke: #d5dbe6; stroke-width: 1; }
+.avg { fill: none; stroke: #7a869a; stroke-width: 2; stroke-dasharray: 5 4; }
+.me { fill: rgb(15 169 139 / .22); stroke: #087463; stroke-width: 2.5; stroke-linejoin: round; }
+.label { font-size: 13.5px; fill: #3d4757; font-weight: 600; }
+.num { font-weight: 800; fill: #087463; font-size: 14.5px; }
+.card .key { display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; margin: 2px 0 0; font-size: .82rem; }
+.key span::before { content: ""; display: inline-block; width: 20px; margin-right: 6px; vertical-align: middle; border-top: 3px solid #087463; }
+.key .k2::before { border-top: 2px dashed #7a869a; }
+.bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.bars li { display: grid; grid-template-columns: 4.6em 1fr; align-items: center; gap: 8px; font-size: .88rem; position: relative; }
+.bars i { display: block; height: 26px; border-radius: 6px; min-width: 52px; }
+.bars b { position: absolute; left: calc(4.6em + 18px); color: #fff; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.b1 { background: var(--color-primary); }
+.b2 { background: #087463; }
+.qa { margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--color-line); display: grid; gap: 10px; }
+.qa dt { font-weight: 800; font-size: .92rem; color: var(--color-ink); }
+.qa dd { margin: 2px 0 0; font-size: .9rem; line-height: 1.7; color: var(--color-ink); }

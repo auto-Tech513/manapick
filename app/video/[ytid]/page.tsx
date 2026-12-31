@@ -10,6 +10,7 @@ import NetworkContextBand from "@/components/NetworkContextBand";
 import FoldSection from "@/components/FoldSection";
 import VideoActions from "@/components/VideoActions";
 import VideoEmbed from "@/components/VideoEmbed";
+import VideoGlance from "@/components/VideoGlance";
 import TrackedGaLink from "@/components/TrackedGaLink";
 import StampMark from "@/components/StampMark";
 import { externalRel } from "@/lib/network-links";
@@ -398,6 +399,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
         </nav>
 
         <div className="vd-content">
+          <VideoGlance video={video} stage={roadmapStage} />
           <section id="vd-summary" className="vd-sec" aria-labelledby="vd-summary-title">
             <header className="vd-sec-head">
               <span className="vd-sec-no">01</span>
@@ -600,6 +602,8 @@ export default async function VideoPage({ params }: VideoPageProps) {
               {video.genre === "money" ? (
                 <p className="guide-pr-note">※教材・講座の紹介です。特定の金融商品の推奨ではありません。</p>
               ) : null}
+            </section>
+          ) : null}
 
         <div id="vd-network" className="vd-anchor">
           <BridgeLinks path={`/video/${video.ytid}/`} />
@@ -626,9 +630,6 @@ export default async function VideoPage({ params }: VideoPageProps) {
                   </a>
                 ))}
               </div>
-            </section>
-          ) : null}
-
             </section>
           ) : null}
 
