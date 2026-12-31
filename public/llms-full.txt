@@ -208,7 +208,7 @@
   - [年末調整（3本）](https://manapick.app/genre/money/%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4/)
   - [保険の見直し（5本）](https://manapick.app/genre/money/%E4%BF%9D%E9%99%BA%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97/)
 
-## ガイド記事（全185本）
+## ガイド記事（全188本）
 - [After Effectsは文字と映像に動きをつけるソフト。基本操作から3Dカメラまで無料YouTube動画6本の独学ロードマップ](https://manapick.app/guide/after-effects/)
 - [アガルート行政書士特集：1年合格のロードマップと全科目攻略法から、行政法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-gyosei/)
 - [アガルート社労士特集：試験制度と戦略的ロードマップから全科目攻略法、労働基準法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-sharoshi/)
@@ -260,6 +260,7 @@
 - [Excelの独学、関数を暗記する前に「操作」を固める。基本機能→関数→時短→VBAで回す無料動画ロードマップ](https://manapick.app/guide/excel-basics/)
 - [エクセル統計、関数を覚える前に「使い方」を学ぶ。集計→分析→自動化まで進むロードマップ【無料YouTube動画4本】](https://manapick.app/guide/excel-data/)
 - [Excelのデータ整形入門。Power Queryを中心に分析まで進む動画3本のロードマップ](https://manapick.app/guide/excel-power-query/)
+- [Excelマクロ入門は「記録」から。VBAコードを読めるようになる無料動画2本のロードマップ](https://manapick.app/guide/excel-vba/)
 - [基本情報技術者は科目Bで差がつく。科目A60問の知識と科目B20問のアルゴリズムを分けて回す無料動画ロードマップ](https://manapick.app/guide/fe/)
 - [Figma入門。基本操作とAI機能を動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/figma/)
 - [何から学べばいいか分からない人のための、金融リテラシー入門を動画3本でつかむロードマップ](https://manapick.app/guide/financial-literacy/)
@@ -289,6 +290,7 @@
 - [Instagram運用は「型→30日計画→アルゴリズム」で伸ばすための入門ロードマップ](https://manapick.app/guide/instagram/)
 - [医療事務の始め方。診療報酬とレセプトの基本、動画2本で学ぶロードマップ](https://manapick.app/guide/iryo-jimu/)
 - [ITパスポートは、総合600点でも落ちることがある。3分野すべて300点以上から逆算する無料動画ロードマップ](https://manapick.app/guide/it-passport/)
+- [Java入門は「Webアプリの仕組み→基本文法→データベース」の順で。使う版は教材の前提にそろえる](https://manapick.app/guide/java/)
 - [JavaScript入門はこの順番。文法の基礎→DOM操作→ゲーム制作→Node.jsとReactへ進む無料動画ロードマップ](https://manapick.app/guide/javascript/)
 - [住宅ローン控除は2030年入居まで延長！でも省エネ基準が最低ラインの新築は、建築確認が2028年だと対象外に](https://manapick.app/guide/jutaku-loan-koujo/)
 - [介護福祉士は、13科目すべてで得点を積み上げる。第39回（2027年1月31日）から逆算する無料動画ロードマップ](https://manapick.app/guide/kaigo-fukushishi/)
@@ -328,6 +330,7 @@
 - [ネイリスト技能検定試験の始め方。級の違いと実技の進め方、動画2本で学ぶロードマップ](https://manapick.app/guide/nailist-kentei/)
 - [公的年金の始め方。2階建ての仕組みと年金制度の基本、動画2本で学ぶロードマップ](https://manapick.app/guide/nenkin/)
 - [年末調整の申告書、どこに何を書く？ 3つの申告書の書き方を動画3本で通すロードマップ](https://manapick.app/guide/nenmatsu-chosei/)
+- [年末調整の申告書はどれを出す？令和8年分は基礎控除（所得489万円以下で104万円）の引上げと「簡易な申告書」が要点](https://manapick.app/guide/nenmu-chosei/)
 - [新NISAは、年間360万円・非課税保有限度額1,800万円の枠から逆算する。無料動画4本の始め方ロードマップ](https://manapick.app/guide/nisa/)
 - [NotebookLM入門。資料を読み込ませて質問する使い方を動画3本で学ぶロードマップ](https://manapick.app/guide/notebooklm/)
 - [Notion入門。基本機能とタスク管理、動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/notion/)

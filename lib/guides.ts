@@ -183,6 +183,9 @@ import kyotsuTest2027Guide from "@/content/guides/kyotsu-test-2027";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
 import githubCopilotGuide from "@/content/guides/github-copilot";
+import nenmuChoseiGuide from "@/content/guides/nenmu-chosei";
+import javaGuide from "@/content/guides/java";
+import excelVbaGuide from "@/content/guides/excel-vba";
 import { videos, type Video } from "@/lib/manapick";
 
 export type Guide = {
@@ -382,6 +385,9 @@ export const guides: readonly Guide[] = [
   cursorGuide,
   perplexityGuide,
   githubCopilotGuide,
+  nenmuChoseiGuide,
+  javaGuide,
+  excelVbaGuide,
   promptEngineeringGuide,
   presentationGuide,
   notionGuide,
