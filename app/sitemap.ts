@@ -102,7 +102,10 @@ function safeDate(value: string | undefined) {
 // を使う。YouTube 公開日はページの更新日ではないため使わない
 // （SEO専門家レビュー 2026-11-04 の懸念はこの形で回避する）。
 function videoModifiedAt(video: Video) {
-  return safeDate(video.scoreConfirmedAt) ?? safeDate((videoAddedDates as Record<string, string>)[video.ytid]);
+  const own = safeDate(video.scoreConfirmedAt) ?? safeDate((videoAddedDates as Record<string, string>)[video.ytid]);
+  // 動画ページに「ひと目で分かる」（図・質問と答え）を足した日。中身が変わったので、最終更新日もそれより前にはしない
+  const added = safeDate("2026-12-31");
+  return own && added && own > added ? own : added ?? own;
 }
 
 function latestVideoDate(items: readonly Video[]) {

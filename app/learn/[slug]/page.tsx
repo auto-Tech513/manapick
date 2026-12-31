@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Phrase from "@/components/Phrase";
+import TopicMap from "@/components/TopicMap";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AdSlot from "@/components/AdSlot";
@@ -166,6 +167,8 @@ export default async function LearnIntentPage({ params }: LearnPageProps) {
           </div>
         </section>
       ) : null}
+
+      <TopicMap list={selectedVideos} name={intent.query} firstId={selectedVideos[0]?.ytid} />
 
       <section className="knowledge-section" aria-labelledby="intent-steps-title">
         <p className="section-eyebrow">見る順</p>
