@@ -76,6 +76,16 @@ export const NETWORK_STATIONS: NetworkStation[] = [
     description: "コミカルに易しく",
     url: MANAPICK_POLITICS_URL,
     color: "#6D28D9"
+  },
+  {
+    code: "PS",
+    number: "07",
+    name: "manapick psych",
+    shortName: "psych",
+    role: "心を知る",
+    description: "心理学の話の今",
+    url: "https://psych.manapick.app/",
+    color: "#1FB2C8"
   }
 ];
 
