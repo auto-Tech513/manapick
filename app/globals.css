@@ -15499,3 +15499,7 @@ article li .text-sm {
 
 /* 2027-01-01 スマホの折れ・はみ出しを直す */
 @media (max-width: 400px) { .genre-hub-subpage-grid a > span { font-size: 0.86rem; } }
+
+/* 折りたたみ見出し：長いカタカナの見出しがカードの外へはみ出さないよう、列の幅を枠の中に収める */
+.fold-section-heading { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+.fold-section-heading .fold-section-title .bx { overflow-wrap: anywhere; }
