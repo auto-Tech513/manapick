@@ -2300,7 +2300,7 @@ img {
   margin: 0;
   animation: hero-title-enter 640ms var(--ease-standard) both;
   color: var(--color-ink);
-  font-feature-settings: "palt" 1;
+  font-feature-settings: "palt" 0;
   font-size: clamp(2rem, 4.6vw, 3.4rem);
   font-weight: 800;
   letter-spacing: -0.02em;

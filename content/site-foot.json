@@ -164,6 +164,18 @@
     "ext": true
    }
   ],
-  "copy": "© 2026–2027 manapick"
+  "copy": "© 2026–2027 manapick",
+  "season": [
+   {
+    "until": "2027-02-04",
+    "path": "/guide/kyotsu-test-2027/",
+    "label": "共通テスト2027の時間割"
+   },
+   {
+    "until": "2027-02-04",
+    "path": "/tools/kyotsu-score/",
+    "label": "共通テストの自己採点"
+   }
+  ]
  }
 }

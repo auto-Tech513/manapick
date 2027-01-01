@@ -1,3 +1,4 @@
+import { fontFirstCss } from "../lib/font-first";
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import AdSenseScript from "@/components/AdSenseScript";
@@ -154,7 +155,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja">
-      <head>
+      <head><style dangerouslySetInnerHTML={{ __html: fontFirstCss }} />
         {adsenseId ? <meta name="google-adsense-account" content={adsenseId} /> : null}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
