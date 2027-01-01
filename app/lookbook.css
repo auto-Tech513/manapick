@@ -5248,3 +5248,9 @@ section[id], details[id], article[id] { scroll-margin-top: 16px; }
 .knowledge-breadcrumb.knowledge-breadcrumb, .guide-breadcrumb.guide-breadcrumb, .video-breadcrumb.video-breadcrumb { margin-top: 16px; }
 .mp-shop-page { padding-top: 4px; }
 .my-page .my-hero { margin-top: 20px; }
+
+/* スマホ：並んだボタンを同じ幅のます目にそろえる（2027-01-02） */
+@media (max-width: 640px) {
+  .roadmap-tabs { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .roadmap-tabs > .roadmap-tab { display: flex; align-items: center; justify-content: center; width: 100%; max-width: none; min-width: 0; margin: 0; padding-left: 6px; padding-right: 6px; text-align: center; white-space: normal; line-height: 1.35; } .roadmap-tabs > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .network-context-items { display: grid !important; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 8px; } .network-context-items a { display: flex; align-items: center; justify-content: center; width: 100%; max-width: none; min-width: 0; margin: 0; padding-left: 6px; padding-right: 6px; text-align: center; white-space: normal; line-height: 1.35; }
+}
