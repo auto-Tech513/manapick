@@ -5530,5 +5530,29 @@
    "name": "AWS認定 ソリューションアーキテクト – アソシエイト（SAA）",
    "url": "https://license.manapick.app/license/aws-saa/"
   }
+ ],
+ "753GrQJfd6I": [
+  {
+   "site": "ai",
+   "slug": "deepl",
+   "name": "DeepL",
+   "url": "https://ai.manapick.app/tool/deepl/"
+  }
+ ],
+ "DWHR0jJrAp4": [
+  {
+   "site": "ai",
+   "slug": "supabase",
+   "name": "Supabase",
+   "url": "https://ai.manapick.app/tool/supabase/"
+  }
+ ],
+ "e4PCga4JDg4": [
+  {
+   "site": "ai",
+   "slug": "replit",
+   "name": "Replit Agent",
+   "url": "https://ai.manapick.app/tool/replit/"
+  }
  ]
 }
