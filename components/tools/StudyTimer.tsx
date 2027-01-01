@@ -8,6 +8,7 @@ const KEY = "manapick-study-log", W = "日月火水木金土";
 type Log = Record<string, number>;
 const day = (back = 0) => new Date(Date.now() + 9 * 36e5 - back * 864e5).toISOString().slice(0, 10);
 const read = (): Log => { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { return {}; } };
+const setDocTitle = (t: string) => { document.title = t; };
 const streak = (log: Log) => { let k = log[day()] ? 0 : 1, c = 0; while (log[day(k)]) { c++; k++; } return c; };
 
 export default function StudyTimer() {
@@ -25,8 +26,8 @@ export default function StudyTimer() {
     }, 250);
     return () => clearInterval(t);
   }, [run, rest, set, ring, add]);
-  const start = () => { try { audio.current ??= new AudioContext(); void audio.current.resume(); } catch { /* 音が出せない環境では、画面だけで知らせる */ } end.current = Date.now() + left * 1000; setRun(true); };
-  const pause = () => { setRun(false); document.title = title.current; };
+  const start = () => { try { if (!audio.current) audio.current = new AudioContext(); void audio.current.resume(); } catch { /* 音が出せない環境では、画面だけで知らせる */ } end.current = Date.now() + left * 1000; setRun(true); };
+  const pause = () => { setRun(false); setDocTitle(title.current); };
   const reset = (k = set) => { pause(); if (!rest && left < full - 59) add(Math.floor((full - left) / 60)); setSet(k); setRest(false); setLeft(SETS[k][1] * 60); };
   const week = today ? Array.from({ length: 7 }, (_, i) => day(6 - i)) : [], top = Math.max(30, ...week.map((d) => log[d] || 0)), sum = week.reduce((a, d) => a + (log[d] || 0), 0), R = 46, C = 2 * Math.PI * R;
   return (
