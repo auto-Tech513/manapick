@@ -27,6 +27,7 @@
 ## 学びニュース
 - [一覧](https://manapick.app/news/)
 - Google Workspaceや生成AIなど、社会人の学びと仕事に関係する公式一次情報を確認し、変更点と実務への影響を整理します。
+- [2027-01-01 Googleが2026年12月のAIニュースを発表、高効率モデル「Gemini Helium」や「Gemini Titanium」等を公開](https://manapick.app/news/2027-01-01-the-latest-ai-news-we-announced-in-december-2026-e69ef195ac/): 出典 Google Blog
 - [2027-01-01 DriveのHTMLファイルが、ワンクリックでサイトの下書きに変身！ 元ファイルはそのまま、公開は自分で決める](https://manapick.app/news/2027-01-01-google-sites-edit-drive-html-file-d27e55/): 出典 Google Workspace Updates
 - [2027-01-01 Google Meetにダークモード登場！ 次の会議が一番上に、遅れそうな連絡もホームから](https://manapick.app/news/2027-01-01-google-meet-dark-mode-homepage-3f9a21/): 出典 Google Workspace Updates
 - [2027-01-01 AIが作ったHTMLが、Driveでそのまま動く！ ダウンロード不要、ただし外部の画像や別ファイルは読み込まれない](https://manapick.app/news/2027-01-01-google-drive-html-file-preview-8b4c70/): 出典 Google Workspace Updates
@@ -36,7 +37,6 @@
 - [2026-12-30 WorkspaceのBusinessプランにGeminiエージェント登場！ 既存契約は管理者がオプトインするまで使えない](https://manapick.app/news/2026-12-30-workspace-business-gemini-agent-opt-in-7d2e94/): 出典 Google Workspace Updates
 - [2026-12-30 AI会話の9割は仕事の外！ Googleが6,000万件を分析、学びは成人の利用の約17%で仕事より多い](https://manapick.app/news/2026-12-30-google-ai-economy-atlas-2-60-million-3f8a1c/): 出典 Google Blog
 - [2026-12-30 最長8時間の録音を文字起こし！ GoogleのGemini Transcribe 1は93言語に対応、YouTubeの自動字幕にも](https://manapick.app/news/2026-12-30-gemini-transcribe-1-8-hour-93-languages-b6c50d/): 出典 Google Blog
-- [2026-12-29 三日坊主をAIが止めてくれる!? Google検索のAIモードで新年の目標を続ける6つのワザ](https://manapick.app/news/2026-12-29-google-search-resolutions-2027-5d3e81/): 出典 Google Blog
 
 ## ジャンル別AEOインデックス
 ### 生成AI（240本）

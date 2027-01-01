@@ -1,5 +1,743 @@
 [
   {
+    "id": "2027-01-01-the-latest-ai-news-we-announced-in-december-2026-e69ef195ac",
+    "headline": "Googleが2026年12月のAIニュースを発表、高効率モデル「Gemini Helium」や「Gemini Titanium」等を公開",
+    "description": "Googleは2026年12月29日、同月に発表した最新AIニュースのまとめを公開しました。出力トークン数を削減しコスト効率を高めた「Gemini Helium」や、セキュリティ特化モデル「Gemini Titanium」、画像・音楽・音声に関する新モデルなど多岐にわたるアップデートが公表されています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "生成AIのアップデート情報を把握することは、最新のIT動向を理解し、業務効率化やスキルアップを目指す学び直しにおいて有効です。トークン効率の向上やセキュリティ・調査ツールの進化など、技術の進展に対応したツール選定や活用方法を検討する手がかりとなります。",
+    "facts": [
+      "Gemini HeliumはGemini Hydrogenと同等の知能スコアを維持しながら、出力トークン数を40%以上削減した。",
+      "Gemini Titaniumはテストにおいて、同クラスの他モデルと比較して5倍多くの検証済み脆弱性を発見した。",
+      "Gemini Notebookは最新モデルへの更新により、ハルシネーションを93%削減し、検索処理を最大33%高速化した。",
+      "Gentle MonsterおよびWarby Parker、Samsungと共同開発したスマートアイウェアがオンラインと店舗で販売開始された。"
+    ],
+    "sections": [
+      {
+        "heading": "高効率モデル「Gemini Helium」とセキュリティ向け「Gemini Titanium」",
+        "paragraphs": [
+          "Googleは2026年12月29日、2026年12月に発表した主要なAIニュースのまとめを公開しました。今回の発表では、効率性と速度を追求した新モデル「Gemini Helium」が披露されました。HeliumはGemini Hydrogenと同等の知能スコアを維持しつつ、出力トークン数を40%以上削減しており、社内テストではライブコーディングの推計コストを20%から30%削減したと報告されています。",
+          "サイバーセキュリティ分野では、フロンティアモデル「Gemini Titanium」が公表されました。本モデルはAI支援サイバー攻撃に対処すべく開発され、ChromeチームのCodeMenderによるテストで同クラスの他モデルの5倍の検証済み脆弱性を検出しました。さらにWizのRed Agent内テストでは、過去370時間で見つからなかった未認証アクセスバイパスの重大脆弱性を15分で特定したと記載されています。"
+        ]
+      },
+      {
+        "heading": "画像編集・音楽制作・音声会話における新規クリエイティブモデル",
+        "paragraphs": [
+          "画像分野では「Nano Banana 3」が発表され、特定のオブジェクトを分離して背景を乱さずに編集する機能や最大8Kのアップスケーリングに対応しています。音楽分野では「Lyria 4」が登場し、楽曲生成前にタイムスタンプ付きのセクションや楽器を指定することで、曲全体を作り直さずに特定パートの再編集を可能にしています。",
+          "音声・映像領域では、視覚・聴覚・発話を同時に行うフルデュプレックスモデル「Gemini Live Duplex 1」やモバイル向け「Gemini Live 1」が公開されました。また文字起こし用モデルとして、88言語のリアルタイム配信に対応する「Gemini Transcribe Live 1」と、最大8時間の録音音声を処理する「Gemini Transcribe 1」が発表されています。"
+        ]
+      },
+      {
+        "heading": "タスク自動化エージェントと「Gemini Notebook」の機能向上",
+        "paragraphs": [
+          "業務支援機能としては、アプリやWebを横断して背景処理を行う「Gemini agent」が発表されました。企業向けの「Gemini agent for work」では、1つのプロンプトから自社データへ接続できるほか、管理者の設定によりAnthropicやOpenAIのモデルも組み込んで利用できる仕組みが用意されています。",
+          "調査・分析ツール「Gemini Notebook」のアップグレードも実施され、ハルシネーションが93%削減されたほか、検索処理が最大33%高速化されました。またChrome内のGemini機能では、スタイルガイドなどの参照ファイルを添付し、保存したスキルを閲覧ページへ自動適用する拡張が行われています。"
+        ]
+      },
+      {
+        "heading": "創薬研究・医療向けオープンモデルとスマートアイウェア",
+        "paragraphs": [
+          "科学および医療分野では、Google DeepMindによる創薬向けオープン基盤モデル「CellGemma」が公開され、細胞の薬剤反応を仮想上でモデル化してスクリーニングできる機能が紹介されました。また、Gemma 4ベースで完全オフライン動作する医療向けモデル「MedGemma 2」も発表されています。",
+          "ハードウェアの取り組みとして、Gentle Monster、Warby Parker、Samsungと共同開発したスマートアイウェアがオンラインおよび店舗で販売開始されました。内蔵Geminiにより、70以上の言語に対応するリアルタイム翻訳やナビゲーション機能を音声やタッチで操作可能です。"
+        ]
+      },
+      {
+        "heading": "Manapick編集部によるデジタルスキル習得に向けた活用提案",
+        "paragraphs": [
+          "【編集部からの提案】今回の発表にあるトークン削減や処理速度向上などの技術動向は、生成AIを活用した業務プロセスの構築やITスキルの学び直しにおいて重要な視点となります。AIモデルの特性やコスト構造の変化を把握することは、効率的な開発や業務自動化の設計を行う際の参考になります。",
+          "【編集部からの提案】また、ブラウザ機能の拡張や調査ツールの精度向上は、日々の情報収集やデータ整理の効率化に貢献します。なお、ツールやモデルの導入によって特定の成果が保証されるわけではありません。自身の業務課題や学習目的に合わせて適切な機能を選択し、実務に役立てていくことが推奨されます。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AIガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "学び直しコンテンツ",
+        "href": "/learn/",
+        "kind": "intent"
+      },
+      {
+        "label": "Manapick AIプラットフォーム",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+  },
+  {
+    "id": "2027-01-01-google-sites-edit-drive-html-file-d27e55",
+    "headline": "DriveのHTMLファイルが、ワンクリックでサイトの下書きに変身！ 元ファイルはそのまま、公開は自分で決める",
+    "description": "Googleは12月10日、Google Driveに置いたHTMLファイルをGoogleサイトで開き、新しい非公開の下書きとして編集できるようにしたと案内しました。元のファイルは変わりません。",
+    "category": "work",
+    "categoryLabel": "仕事術",
+    "whyCare": "AIで作ったダッシュボードや記録表を、チームや生徒に見せたい人向けです。開き方、公開までの流れ、使える条件が分かります。",
+    "facts": [
+      "Googleは2026年12月10日、Google DriveのHTMLファイルをGoogleサイトで直接開けるようにしたと案内した。",
+      "開くと、新しい非公開のサイトの下書きにファイルが入り、操作できる状態のまま編集できる。",
+      "開き方は、DriveでHTMLファイルを開いて「Edit with Google Sites」を選ぶか、右クリックから「Open with > Google Sites」を選ぶ。",
+      "Driveにある元のファイルは変更されない。",
+      "利用にはGoogleサイトが有効で、サイトの作成・編集が許可されている必要がある。展開は2026年12月10日に始まり、見えるまで最大15日かかる。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか。HTMLが「サイトの下書き」になる",
+        "paragraphs": [
+          "Googleは2026年12月10日、Google Driveに保存したHTMLファイルを、Googleサイトで直接開けるようにしたと案内しました。ワンクリックで、ファイルが新しい非公開の下書きサイトに入ります。",
+          "たとえるなら、書き上げた原稿のコピーを、清書用のノートに貼り付ける作業をGoogleが代わりにやってくれるイメージです。原稿そのものは手元に残ります。"
+        ]
+      },
+      {
+        "heading": "使い方。2通りの開き方",
+        "paragraphs": [
+          "公式の手順は2つです。DriveでHTMLファイルを開いて「Edit with Google Sites」を選ぶ方法と、ファイルを右クリックして「Open with」から「Google Sites」を選ぶ方法です。",
+          "どちらも、新しい下書きとしてGoogleサイトで開きます。Driveの元ファイルには手が入りません。"
+        ],
+        "bullets": [
+          "手順1：DriveでHTMLファイルを開く",
+          "手順2：「Edit with Google Sites」を選ぶ（右クリックの「Open with > Google Sites」でも可）",
+          "手順3：新しい下書きで内容を足して、公開して共有する"
+        ]
+      },
+      {
+        "heading": "なぜ便利なのか。変換せずに共有できる",
+        "paragraphs": [
+          "公式は、AIツールで作ったダッシュボード、試作品、記録表を、チームや顧客や生徒と共有する場面を挙げています。ファイルを変換したり、見た目が崩れたりする心配なく、動く状態で取り込めます。",
+          "取り込んだあとは、ほかのコンテンツを足し、サイトとして公開し、通常のGoogleサイトと同じように共有できます。下書きは非公開から始まります。"
+        ]
+      },
+      {
+        "heading": "いつから・誰が使えるか。条件は2つ",
+        "paragraphs": [
+          "展開の対象はRapid ReleaseとScheduled Releaseの両方で、開始日は2026年12月10日です。見えるまで最大15日かかる段階的な展開です。",
+          "対象は、すべてのGoogle Workspaceのお客様、Workspace Individualの購読者、個人用Googleアカウントの利用者です。新しい管理者設定はありませんが、Googleサイトが有効で、サイトの作成・編集が許可されていることが条件です。"
+        ],
+        "bullets": [
+          "12月10日（木）：展開開始（Rapid Release・Scheduled Release）",
+          "条件1：自分のアカウントでGoogleサイトが有効",
+          "条件2：サイトの作成・編集が許可されている"
+        ]
+      },
+      {
+        "heading": "条件別に見ると",
+        "paragraphs": [
+          "学校や会社のアカウントで、サイトの作成が許可されていない場合：この機能は使えません。公式が条件として書いています。許可は管理者に確かめてください。",
+          "公開前に見た目を確かめたい場合：取り込み直後は非公開の下書きで、Driveの元ファイルも変わりません。公式は、公開して共有するのはそのあとの操作だと説明しています。",
+          "Driveの「プレビュー」との違いを知りたい場合：プレビューは見るための機能です。サイトに取り込むのは、編集して公開するための別の入口です。"
+        ],
+        "bullets": [
+          "向いている：動くHTMLを、サイトとして公開・共有したい",
+          "向いていない：見るだけならDriveのプレビューで足りる"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AIの使い方ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Office・資料作成ロードマップ",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "仕事に使うAIを比較する",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+    "figure": {
+      "type": "limits",
+      "title": "GoogleサイトでHTMLを開くときの条件",
+      "rows": [
+        {
+          "label": "取り込み先",
+          "value": "新しい非公開の下書き"
+        },
+        {
+          "label": "Driveの元ファイル",
+          "value": "変更されない"
+        },
+        {
+          "label": "必要な条件",
+          "value": "サイトの作成・編集の許可"
+        },
+        {
+          "label": "管理者向けの設定",
+          "value": "新しい設定なし"
+        }
+      ]
+    },
+    "publishedAt": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "sourceName": "Google Workspace Updates"
+  },
+  {
+    "id": "2027-01-01-google-meet-dark-mode-homepage-3f9a21",
+    "headline": "Google Meetにダークモード登場！ 次の会議が一番上に、遅れそうな連絡もホームから",
+    "description": "Googleは12月14日、Google Meetのウェブ版で、ダークモードの選択、次の会議を上に並べるホーム、予定カードからのメール・チャット連絡の3点を追加したと案内しました。",
+    "category": "work",
+    "categoryLabel": "仕事術",
+    "whyCare": "会議にGoogle Meetを使う人向けです。何が変わるか、自分の環境でいつ使えるか、Chatを使っていない場合にどうなるかが分かります。",
+    "facts": [
+      "Googleは2026年12月14日、Google Meetのウェブ版のホームについて3つの更新を案内した。",
+      "外観は「ブラウザの設定に合わせる」「ダーク」「ライト」から選べる。通話中の画面は、どの設定でも暗い表示のまま。",
+      "ホームの予定表では、進行中と今後の会議が上に、終わった会議がその下に並ぶ。",
+      "予定カードのメニュー（3つの点）から、参加者へメールまたはチャットで連絡できる。チャットはGoogle Chatが有効なときだけ使える。",
+      "展開は、Rapid Releaseのドメインが2026年12月14日、Scheduled Releaseのドメインが2027年1月4日から。見えるまで最大15日かかる。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか。ホームの3つの更新",
+        "paragraphs": [
+          "Googleは2026年12月14日、Workspace Updatesで、Google Meetのウェブ版ホームに3つの更新を加えたと案内しました。今年登場した新しいホームを、見やすく、好みに合わせやすく、すぐ動ける形にする内容です。",
+          "ホームとは、meet.google.comを開いたときに最初に出る画面のことです。公式は、その日の準備をして、会議の添付ファイルに届くための画面だと説明しています。"
+        ],
+        "bullets": [
+          "ダークモードと外観の設定：ホーム・会議前の確認画面・通話後の画面の見た目を選べる",
+          "次の会議が先頭：進行中と今後の会議が上、終わった会議は下に移る",
+          "参加者へ連絡：予定カードのメニューからメールやチャットを送れる"
+        ]
+      },
+      {
+        "heading": "ダークモードの選び方。通話中は変わらない",
+        "paragraphs": [
+          "設定のAppearance（外観）で、3つの中から選びます。初期値は「Browser default（ブラウザの設定に合わせる）」です。",
+          "たとえるなら、部屋の照明のスイッチです。ダークなら常に暗く、ライトなら常に明るく、ブラウザ任せなら家全体の設定に従います。通話中の画面は、どれを選んでも暗い表示のままです。"
+        ],
+        "bullets": [
+          "ブラウザの設定に合わせる：ブラウザの外観設定に自動で合わせる",
+          "ダーク：ブラウザの設定に関係なく、対応するMeetのページを暗い表示にする",
+          "ライト：ブラウザの設定に関係なく、対応するMeetのページを明るい表示にする"
+        ]
+      },
+      {
+        "heading": "遅れそうなときの連絡が、ホームで済む",
+        "paragraphs": [
+          "ホームの予定カードで「More options（その他のオプション）」を開き、「Email guests」か「Chat with guests」を選べるようになりました。",
+          "公式は「遅れそうなとき」「アジェンダの共有」「ちょっとしたフォローアップ」の場面を例に挙げています。Chat with guestsは、Google Chatが有効なユーザーだけが使えます。"
+        ]
+      },
+      {
+        "heading": "いつから使えるか。自分の環境で確かめる",
+        "paragraphs": [
+          "展開は段階的で、表示されるまで最大15日かかります。会社や学校のアカウントは、管理者が選ぶ新機能の受け取り方（早く受け取るRapid Release、決まった時期に受け取るScheduled Release）で始まる日が変わります。",
+          "対象は、すべてのGoogle Workspaceのお客様、Workspace Individualの購読者、個人用Googleアカウントの利用者です。この3つの更新に管理者向けの設定はありません。"
+        ],
+        "bullets": [
+          "12月14日（月）：Rapid Releaseのドメインで展開開始（見えるまで最大15日）",
+          "1月4日（月）：Scheduled Releaseのドメインで展開開始（見えるまで最大15日）",
+          "設定なし：管理者が機能を切り替える画面はない"
+        ]
+      },
+      {
+        "heading": "条件別に見ると",
+        "paragraphs": [
+          "会社のアカウントでGoogle Chatを止めている場合：メールで連絡する項目は使えますが、チャットで連絡する項目は無効になります。公式が書いています。",
+          "Scheduled Releaseの環境で、まだ新しいホームが出ていない場合：公式の開始日は2027年1月4日です。それより前に見えないのは想定どおりなので、設定を探す必要はありません。",
+          "スマホのMeetアプリで使いたい場合：公式が書いているのは、パソコンのウェブ版（meet.google.com）です。アプリについての記載はありません。"
+        ],
+        "bullets": [
+          "できる：ダークの選択／次の会議を上で確認／予定カードからメール連絡",
+          "条件つき：チャットでの連絡（Google Chatが有効なときだけ）",
+          "公式に記載なし：スマホアプリでの同じ機能"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Office・資料作成ロードマップ",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "Geminiの使い方ガイド",
+        "href": "/guide/gemini/",
+        "kind": "guide"
+      },
+      {
+        "label": "仕事に使うAIを比較する",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+    "figure": {
+      "type": "limits",
+      "title": "Meetのホーム更新の条件",
+      "rows": [
+        {
+          "label": "外観の選択肢",
+          "value": "ブラウザ設定・ダーク・ライトの3つ"
+        },
+        {
+          "label": "通話中の画面",
+          "value": "どの設定でも暗い表示"
+        },
+        {
+          "label": "チャットでの連絡",
+          "value": "Google Chatが有効なときだけ"
+        },
+        {
+          "label": "管理者向けの設定",
+          "value": "なし"
+        }
+      ]
+    },
+    "publishedAt": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "sourceName": "Google Workspace Updates"
+  },
+  {
+    "id": "2027-01-01-google-drive-html-file-preview-8b4c70",
+    "headline": "AIが作ったHTMLが、Driveでそのまま動く！ ダウンロード不要、ただし外部の画像や別ファイルは読み込まれない",
+    "description": "Googleは12月10日、Google DriveのウェブでHTMLファイルを文字の羅列ではなく描画した画面で見られると案内しました。画像やスクリプトは1ファイルに収める必要があります。",
+    "category": "work",
+    "categoryLabel": "仕事術",
+    "whyCare": "GeminiなどのAIでグラフ付きの資料やミニアプリを作った人、受け取った人向けです。Driveで何が見られるようになるか、表示されない条件は何かが分かります。",
+    "facts": [
+      "Googleは2026年12月10日、Google Driveのウェブで、HTML（.html）ファイルを描画した画面でプレビューできると案内した。",
+      "従来は、HTMLファイルを開くと描画前のコードが表示され、見るにはダウンロードするか外部ツールが必要だった。",
+      "公式は、HTMLファイルは「安全で隔離された」プレビューで表示されると説明している。",
+      "スタイルシート・スクリプト・画像などは、1つのHTMLファイルの中に入っている必要がある。別ファイルや外部に置かれたものは読み込まれない。",
+      "展開は2026年12月8日に始まり、見えるまで最大15日かかる。管理者・利用者向けの設定はない。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか。コードではなく「完成品」が見える",
+        "paragraphs": [
+          "Googleは2026年12月10日、Google DriveでHTMLファイルを、描画された状態でプレビューできるようにしたと案内しました。インタラクティブなダッシュボード、レポート、試作品が、Driveのファイルプレビューの中でそのまま動きます。",
+          "HTMLは、ウェブページの見た目と動きを書いたファイルです。料理にたとえると、これまでは「レシピ（コード）」しか見えず、今回から「できあがった料理（画面）」が見えるようになりました。"
+        ]
+      },
+      {
+        "heading": "なぜ今なのか。AIが作るHTMLが増えている",
+        "paragraphs": [
+          "公式は、Geminiなどのツールで、データ・見た目・動きを1つにまとめたHTMLファイルを作る人が増えていると説明しています。これまでDriveで開いても、描画されていないコードが出るだけでした。",
+          "そのため、ダウンロードするか、外部のツールを使う必要がありました。今回からは、Driveの共有や権限の管理を保ったまま、その場で見て、共有し、コメントできます。"
+        ]
+      },
+      {
+        "heading": "表示されるもの、されないもの",
+        "paragraphs": [
+          "公式は2つの注意を書いています。公式の説明では、プレビューは「安全で隔離された」形で表示されること、そして画像・スクリプト・スタイルシートなどがすべて1つのHTMLファイルの中に入っている必要があることです。",
+          "別のファイルとして置いた資料や、外のサイトにある素材は、読み込まれません。見た目が崩れたときは、まずこの条件を疑うとよいでしょう。"
+        ],
+        "bullets": [
+          "表示される：1つのファイルに、画像・スクリプト・スタイルがすべて入ったHTML",
+          "表示されない：別ファイルとして置いた素材／外部のサイトから読み込む素材"
+        ]
+      },
+      {
+        "heading": "いつから・誰が使えるか",
+        "paragraphs": [
+          "展開の対象はRapid ReleaseとScheduled Releaseの両方で、開始日は2026年12月8日です。見えるまで最大15日かかる段階的な展開です。公式の記事の日付は12月10日で、展開開始日のほうが前になっています。",
+          "対象は、すべてのGoogle Workspaceのお客様と、個人用Googleアカウントの利用者です。管理者の設定も、利用者側の設定もありません。HTMLファイルを開くだけです。"
+        ],
+        "bullets": [
+          "12月8日（火）：展開開始（Rapid Release・Scheduled Release）",
+          "12月10日（木）：Workspace Updatesで案内",
+          "設定なし：管理者・利用者とも切り替えは不要"
+        ]
+      },
+      {
+        "heading": "条件別に見ると",
+        "paragraphs": [
+          "AIが作ったグラフ入りのHTMLを同僚に渡す場合：Driveに置いて共有すれば、相手はダウンロードせずにブラウザで動きを見られます。公式は、Driveの既存の共有・アクセス管理が保たれると書いています。",
+          "画像を別フォルダに置いたHTMLの場合：別ファイルは読み込まれないため、画像が出ない可能性があります。画像を埋め込んだ1ファイルにしてから共有します。",
+          "スマホのDriveアプリで開きたい場合：公式が書いているのはDriveのウェブです。アプリについての記載はありません。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "生成AIの使い方ガイド",
+        "href": "/guide/generative-ai/",
+        "kind": "guide"
+      },
+      {
+        "label": "Office・資料作成ロードマップ",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "仕事に使うAIを比較する",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+    "figure": {
+      "type": "compare",
+      "title": "DriveでHTMLを開いたときの違い",
+      "rows": [
+        {
+          "label": "開いたときの画面",
+          "before": "描画されないコード",
+          "after": "描画された画面"
+        },
+        {
+          "label": "見るために必要なもの",
+          "before": "ダウンロードか外部ツール",
+          "after": "Driveのプレビューだけ"
+        }
+      ]
+    },
+    "publishedAt": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "sourceName": "Google Workspace Updates"
+  },
+  {
+    "id": "2026-12-31-google-vids-docs-pdf-video-options-a41c7e",
+    "headline": "DocsやPDFが動画に化ける！ 30秒・1分・2〜3分から選べて、資料の画像も自動で入る",
+    "description": "Googleは12月17日、Google DocsやPDFをGoogle Vidsで動画にする機能の強化を案内しました。動画の種類・長さ・見た目を選べ、資料内の画像も自動で入ります。管理者の設定はありません。",
+    "category": "work",
+    "categoryLabel": "仕事術",
+    "whyCare": "会議の報告書や授業のプリント、1枚の提案資料を、動画にして共有したい人向けです。どこまで選べるのか、どのプランで使えるのか、管理者に頼む必要があるのかが分かります。",
+    "facts": [
+      "Googleは2026年12月17日、Google Docs・PDFからGoogle Vidsで動画を作る機能を強化したと、Workspace Updatesで案内した。",
+      "動画の種類は、要約、ピッチ（提案）、ステップ・バイ・ステップのガイドから選べる。文書の本文をそのまま台本に使うこともできる。",
+      "長さは30秒、1分、2〜3分から選べる。見た目は3D illustration、graphic pop、mid-century minimalismなどから選べ、参照画像のアップロードもできる。",
+      "展開はRapid ReleaseとScheduled Releaseのドメインで2026年12月10日に始まった。機能が見えるまで最大15日かかる。",
+      "この機能に管理者向けの設定はなく、利用者側の設定もない。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか",
+        "paragraphs": [
+          "Googleは2026年12月17日、Workspace Updatesで、Google DocsやPDFをGoogle Vids（Googleの動画作成ツール）で動画にする機能を強化したと案内しました。公式は、作る動画の種類、長さ、見た目をより細かく選べるようになると説明しています。",
+          "もう1つの変更は画像です。Vidsが、DocsやPDFの中の関連する画像を自動で動画に取り込みます。元の資料に近い仕上がりになる、というのが公式の説明です。"
+        ]
+      },
+      {
+        "heading": "選べるのは「種類・長さ・見た目」の3つ",
+        "paragraphs": [
+          "公式が挙げる選択肢を整理すると次のとおりです。文書をそのまま台本にする使い方も残されているため、「要約にしたくない、書いた文章どおりに見せたい」という場合にも対応できます。",
+          "見た目は、更新されたスタイルの中から選びます。公式に例として書かれているのは3D illustration、graphic pop、mid-century minimalismです。自分で参照画像をアップロードして、それに寄せることもできます。"
+        ],
+        "bullets": [
+          "種類：要約、ピッチ（提案）、ステップ・バイ・ステップのガイド、文書の本文をそのまま台本に",
+          "長さ：30秒、1分、2〜3分",
+          "見た目：3D illustration、graphic pop、mid-century minimalismなど。参照画像の持ち込みも可",
+          "画像：DocsやPDFの中の関連画像を自動で動画に追加"
+        ]
+      },
+      {
+        "heading": "どんな場面で使えるか。公式が挙げる3つ",
+        "paragraphs": [
+          "公式は用途として3つを挙げています。1つ目はチームでの共有で、プロジェクトの進捗報告、ローンチ計画、振り返りを短い動画にする使い方です。2つ目は研修担当者や教育者で、ハウツーや授業内容を、手順を追う動画にします。3つ目は営業・マーケティングで、1枚の資料（one-pager）を数分でピッチ動画にします。",
+          "学ぶ側の視点では、配られたプリントや自分でまとめたノートを、30秒〜3分の動画に変えて復習に使う、という使い方が考えられます。ただしこれは公式が挙げた用途ではなく、本サイトの見立てです。"
+        ]
+      },
+      {
+        "heading": "いつから・どのプランで使えるか",
+        "paragraphs": [
+          "展開はRapid ReleaseとScheduled Releaseのドメインが対象で、段階的に進みます。開始日は2026年12月10日、機能がドメインに表示されるまで最大15日かかると書かれています。この記事を書いた2026年12月31日時点では、公式が示した期間は過ぎていますが、実際に各ドメインで見えるかどうかは公式からは確認できません。",
+          "対象プランは広く、Business Starter・Standard・Plus、Enterprise Starter・Standard・Plus、Education Plus、個人向けのGoogle AI Plus・Pro・Ultra、非営利団体、教育向けアドオンのGoogle AI Pro for EducationとTeaching and Learningが並んでいます。公式の一覧に載っていないプランでは、使えるとは書かれていません。"
+        ]
+      },
+      {
+        "heading": "条件別に見ると",
+        "paragraphs": [
+          "会社のBusiness Starterで、自分は管理者ではない場合：公式は、管理者向けの設定も利用者向けの設定もないと書いています。対象プランにStarterが入っているので、管理者に有効化を頼む必要はなく、展開が自分のドメインに届くのを待つ形です。使い始めはGoogle VidsまたはGoogle Docsからです。",
+          "個人のGoogleアカウントで、無料のまま使っている場合：公式の対象一覧に書かれている個人向けは、Google AI Plus・Pro・Ultraです。無料アカウントが対象かどうかは、公式の案内からは確認できませんでした。",
+          "動画の言語や、元の文書の長さの上限：公式の案内には、対応言語も制限事項も書かれていません。必要な場合は、案内にあるヘルプセンターで確かめてください。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Office・資料作成ロードマップ",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "動画編集ガイド",
+        "href": "/guide/video-editing/",
+        "kind": "guide"
+      },
+      {
+        "label": "仕事に使うAIを比較する",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html"
+  },
+  {
+    "id": "2026-12-31-google-drive-shared-drive-1-million-items-c82d5b",
+    "headline": "共有ドライブの上限が50万件から100万件に倍増！ ゴミ箱の中身も数に入る",
+    "description": "Googleは12月10日、Google Driveの共有ドライブ1つあたりの項目数の上限を50万件から100万件に引き上げると案内しました。ファイル・フォルダ・ショートカットに加え、ゴミ箱内も数えます。",
+    "category": "work",
+    "categoryLabel": "仕事術",
+    "whyCare": "部署の共有ドライブを長く使っていて、上限が気になる人向けです。何が数に入るのか、どのプランが対象か、管理者はどこで数を見られるのかが分かります。",
+    "facts": [
+      "Googleは2026年12月10日、共有ドライブ1つあたりの項目数の上限を50万件から100万件に倍増すると、Workspace Updatesで案内した。",
+      "上限に数えられるのは、ファイル、フォルダ、ショートカット、共有ドライブのゴミ箱内の項目。",
+      "展開は2026年12月9日にRapid ReleaseとScheduled Releaseのドメインで全面展開として始まり、機能が見えるまで1〜3日かかる。",
+      "この機能に管理者向けの設定も利用者向けの設定もない。管理者は管理コンソールの「Manage shared drives」で項目数を確認できる。",
+      "対象はBusiness、Enterprise、Education、Frontline Plus、Essentials系、非営利団体の各プラン。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか",
+        "paragraphs": [
+          "Googleは2026年12月10日、Workspace Updatesで、Google Driveの共有ドライブ1つに入れられる項目数の上限を、従来の50万件から100万件に倍増すると案内しました。共有ドライブは、個人ではなくチームや部署が所有するドライブです。",
+          "公式の説明では、大規模なファイルの移行、部署のライブラリ、長く続くプロジェクトを、一貫したアクセス管理のもとで1つの共有ドライブにまとめやすくなります。"
+        ]
+      },
+      {
+        "heading": "数えられるもの。ゴミ箱も入る",
+        "paragraphs": [
+          "ここが読み落としやすい点です。上限に含まれるのは、ファイルとフォルダだけではありません。ショートカットと、共有ドライブのゴミ箱の中にある項目も数に入ると、公式に書かれています。",
+          "つまり、ファイルを削除してもゴミ箱から消すまでは、項目数は減りません。上限に近づいたときは、ゴミ箱の中身も確認する必要があります。"
+        ],
+        "bullets": [
+          "従来の上限：1共有ドライブあたり50万件",
+          "新しい上限：1共有ドライブあたり100万件",
+          "数に入るもの：ファイル、フォルダ、ショートカット、共有ドライブのゴミ箱内の項目"
+        ]
+      },
+      {
+        "heading": "いつから・どのプランで使えるか",
+        "paragraphs": [
+          "展開はRapid ReleaseとScheduled Releaseのドメインで、2026年12月9日に全面展開として始まりました。機能が表示されるまで1〜3日かかると公式に書かれています。",
+          "対象は、Business Starter・Standard・Plus、Enterprise Starter・Standard・Plus、Education Fundamentals・Standard・Plus、Frontline Plus、Essentials、Enterprise Essentials、Enterprise Essentials Plus、Nonprofitsです。公式の一覧に載っていないプランについては、対象とは書かれていません。"
+        ]
+      },
+      {
+        "heading": "管理者と利用者がすること",
+        "paragraphs": [
+          "この機能に管理者向けの設定はなく、利用者向けの設定もありません。管理者は管理コンソールの「Manage shared drives」で、各共有ドライブの項目数を確認できます。",
+          "公式は、上限の詳しい扱いを「Shared drive limits in Google Drive」というヘルプで案内しています。既存の共有ドライブにそのまま新しい上限が適用されるかどうかは、今回の案内には明記されていません。気になる場合は、このヘルプで確かめてください。"
+        ]
+      },
+      {
+        "heading": "条件別に見ると",
+        "paragraphs": [
+          "部署の共有ドライブが50万件に近く、ファイルを消して空けようとしている場合：ゴミ箱の中身も数に入るため、削除しただけでは数が減りません。まず管理コンソールで項目数を確認し、そのうえで新しい上限の100万件が自分のドメインで見えているかを見る流れになります。",
+          "Education Fundamentalsの学校で使っている場合：対象一覧にEducation Fundamentalsが書かれています。ただし展開の対象はRapid ReleaseとScheduled Releaseのドメインです。リリースの種類は管理者が確認できます。",
+          "Frontline Starterなど、一覧にないプランの場合：公式の一覧にはFrontline Plusが書かれていますが、Frontline Starterは書かれていません。対象かどうかは、公式の案内からは確認できませんでした。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Office・資料作成ロードマップ",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "Geminiの使い方ガイド",
+        "href": "/guide/gemini/",
+        "kind": "guide"
+      },
+      {
+        "label": "仕事に使うAIを比較する",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html",
+    "figure": {
+      "type": "compare",
+      "title": "変更点の対比（共有ドライブ1つあたりの項目数の上限）",
+      "rows": [
+        {
+          "label": "項目数の上限",
+          "before": "50万件",
+          "after": "100万件"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-google-calendar-view-another-time-zone-e57b09",
+    "headline": "相手の時間で見たいだけなら設定は触らない！ Googleカレンダーが一時的な別タイムゾーン表示に",
+    "description": "Googleは12月14日、Googleカレンダー（Web版）で、主要タイムゾーンの設定を変えずに一時的に別のタイムゾーンで予定を見られるようにしたと案内しました。タブを閉じるとリセットされます。",
+    "category": "work",
+    "categoryLabel": "仕事術",
+    "whyCare": "海外の同僚との会議調整や、旅行先の時間での予定確認をする人向けです。設定を変えずに済む仕組み、戻し方、対象と展開の条件が分かります。",
+    "facts": [
+      "Googleは2026年12月14日、Googleカレンダー（Web版）で、一時的に別のタイムゾーンで予定を表示できる機能を案内した。",
+      "従来は、別のタイムゾーンで見るには設定で主要タイムゾーンを変える必要があり、通知や他の人から見た空き時間の表示にも影響していた。",
+      "新機能では、主要タイムゾーンは変わらず、カレンダーのグリッドの表示だけを切り替える。",
+      "一時的な表示は、タブを閉じるか再読み込みすると自動でリセットされる。",
+      "展開はRapid ReleaseとScheduled Releaseのドメインで2026年12月11日に始まり、見えるまで15日を超える場合がある。管理者向けの設定はない。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか",
+        "paragraphs": [
+          "Googleは2026年12月14日、Workspace Updatesで、GoogleカレンダーのWeb版で、主要タイムゾーンの設定を変えたりページを再読み込みしたりせずに、一時的に別のタイムゾーンで予定を表示できるようにしたと案内しました。",
+          "公式によると、従来は別のタイムゾーンで予定を見るには、設定で主要タイムゾーンを変更する必要がありました。これは通知や、他の人から見た空き時間の表示にも影響していました。新機能では、グリッドの表示だけを一時的に切り替えます。主要タイムゾーンはそのまま残ります。"
+        ]
+      },
+      {
+        "heading": "使い方。切り替え・保存・戻し方",
+        "paragraphs": [
+          "公式の説明を順に整理します。左側の主要タイムゾーンの列にマウスを乗せるかフォーカスを合わせると、「View in another time zone」の「+」ボタンが出ます。そこから任意のタイムゾーンを検索できます。すでに副次または第三のタイムゾーン列を設定している場合は、その列のラベルをクリックするとすぐに切り替わります。",
+          "新しいタイムゾーンを選ぶと、副次または第三の空きスロットがあれば、カレンダーが自動で保存します。グリッドのヘッダーから副次・第三のタイムゾーンを削除することもできます。",
+          "切り替え中のタイムゾーンは、グリッドの横に閉じる（×）ボタン付きで表示されます。主要タイムゾーンのラベルをクリックしても戻れます。月・スケジュール・年・検索の表示ではタイムゾーン列がないため、バナーに現在の表示タイムゾーンと主要タイムゾーンへ戻るボタンが出ます。"
+        ],
+        "bullets": [
+          "切り替え：主要タイムゾーン列の「+」から検索、または副次・第三の列のラベルをクリック",
+          "保存：空きスロットがあれば自動で副次・第三のタイムゾーンとして保存",
+          "戻す：×ボタン、主要タイムゾーンのラベル、またはバナーのボタン",
+          "自動リセット：タブを閉じるか再読み込みすると元に戻る"
+        ]
+      },
+      {
+        "heading": "役立つ場面。公式が挙げる3つ",
+        "paragraphs": [
+          "1つ目は、別のタイムゾーンにいる上司や同僚を支援する場合です。相手のタイムゾーンに切り替えて、その人の一日や一週間を確認し、ワンクリックで戻せます。2つ目は旅行の計画で、渡航先のタイムゾーンで予定がどう見えるかを事前に確認し、早朝、深夜、昼食の時間帯の重なりを把握できます。",
+          "3つ目は国際会議の調整です。参加者のタイムゾーンで自分のカレンダーを一時的に表示し、空き時間を確認しながら新しい予定を作れます。一時的な表示は、カレンダー内を移動しても維持されます。"
+        ]
+      },
+      {
+        "heading": "いつから・誰が使えるか",
+        "paragraphs": [
+          "展開の対象はRapid ReleaseとScheduled Releaseのドメインで、開始日は2026年12月11日です。機能が表示されるまで15日を超える場合がある拡張ロールアウトだと公式に書かれています。公式の記事の日付は12月14日で、展開開始日のほうが前になっています。原文のとおりに書いています。",
+          "対象は、すべてのGoogle Workspaceのお客様、Workspace Individualの購読者、個人用Googleアカウントの利用者です。この機能に管理者向けの設定はありません。公式が書いているのはWeb版のカレンダーで、モバイルアプリについての記載はありません。"
+        ]
+      },
+      {
+        "heading": "条件別に見ると",
+        "paragraphs": [
+          "ふだんはスマホのカレンダーアプリで予定を見ている場合：公式が書いているのはWeb版のGoogleカレンダーだけです。モバイルアプリで使えるかどうかは、公式の案内からは確認できませんでした。",
+          "海外の相手との会議を、ブラウザのタブを開いたまま何日もかけて調整する場合：一時的な表示はカレンダー内を移動しても維持されますが、タブを閉じるか再読み込みするとリセットされます。よく使う相手のタイムゾーンは、副次・第三のスロットに保存しておけば、毎回検索し直さずに済みます。",
+          "相手の空き時間に合わせて、自分の通知の時刻も変えたい場合：この機能は表示だけを変えます。主要タイムゾーンは変わらないため、通知や他の人から見た空き時間は、自分の主要タイムゾーンのままです。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Office・資料作成ロードマップ",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "Geminiの使い方ガイド",
+        "href": "/guide/gemini/",
+        "kind": "guide"
+      },
+      {
+        "label": "仕事に使うAIを比較する",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+    "figure": {
+      "type": "compare",
+      "title": "変更点の対比（別のタイムゾーンで予定を見る方法）",
+      "rows": [
+        {
+          "label": "見るために変えるもの",
+          "before": "主要タイムゾーンの設定",
+          "after": "表示だけを一時的に切り替え"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-workspace-business-gemini-agent-opt-in-7d2e94",
+    "headline": "WorkspaceのBusinessプランにGeminiエージェント登場！ 既存契約は管理者がオプトインするまで使えない",
+    "description": "Googleは12月16日、Gemini for businessを対象のGoogle Workspace Businessプランに含めると発表しました。新規は12月11日から、既存契約は管理者のオプトインで12月16日から順次です。",
+    "category": "work",
+    "categoryLabel": "仕事術",
+    "whyCare": "会社や自分のBusinessプランでGeminiのエージェントを使えるのか、誰が何をすれば使えるのかが分かります。プランごとに使える範囲が違い、既存契約はオプトインが必要なので、管理者に頼む前に確認できます。",
+    "facts": [
+      "Googleは2026年12月16日、Gemini for businessを対象のGoogle Workspace Businessプランに含めると、Workspace Updatesで案内した。",
+      "Business StarterはWebとモバイルでの利用。Business StandardとPlusは、WebとモバイルでGmail・Docs・Drive・Calendar・Chatの1対1メッセージ・Workspace Studioでも使える。",
+      "新規のWorkspace顧客には12月11日から段階展開が始まり、既存顧客には12月16日から管理者のオプトインによる展開が始まる。どちらも2027年1月まで広がる。",
+      "既存の直接セルフサービス契約では、管理者が1回オプトインするまでオフのまま。オプトインすると、別ライセンスなしで組織全体に有効になる。",
+      "サードパーティのモデルと従量課金の前払いクレジットは、すべての組織で最初はオフに設定される。"
+    ],
+    "sections": [
+      {
+        "heading": "何が発表されたか",
+        "paragraphs": [
+          "Googleは2026年12月16日、Workspace Updatesで、ビジネス向けのAIアシスタント兼エージェント「Gemini for business」を、対象のGoogle Workspace Businessプランに含めると案内しました。Geminiのエージェントを使うと、Gmailのスレッドやドライブのファイルからレポートを作る、Deep Researchを実行する、再利用できる「スキル」を作る、といった複数の手順にまたがる作業を任せられます。",
+          "公式の案内によると、組織のWorkspaceコンテンツは、許可なく人が確認したり、GoogleのAIモデルの学習に使われたりすることはありません。管理者が使い方を管理できる仕組みも同時に提供されます。"
+        ]
+      },
+      {
+        "heading": "プランごとの違い",
+        "paragraphs": [
+          "使える範囲はプランで違います。公式の案内を整理すると次のとおりです。アプリの中でエージェントが動くのは、StandardとPlusの項に書かれています。Starterの項に書かれているのはWebとモバイルでの利用のみで、Gmailなどの中で使えるとは書かれていません。",
+          "StandardとPlusでは、同じエージェントがアプリをまたいで文脈を共有し、複数の手順の作業や予定を決めた作業を実行し、管理者が承認した接続先（コネクタ）を1つの方針の下で使います。利用上限も、StandardとPlusはより高く設定されています。"
+        ],
+        "bullets": [
+          "Business Starter：WebとモバイルのGemini for business",
+          "Business Standard・Plus：WebとモバイルでGemini for businessを、より高い利用上限で",
+          "Standard・Plusのアプリ内：Gmail、Docs、Drive、Calendar、Chatの1対1メッセージ、Workspace Studio",
+          "Standard・Plusの機能：アプリ間の文脈共有、複数手順・予定した作業、管理者承認のコネクタ"
+        ]
+      },
+      {
+        "heading": "いつから使えるか。新規と既存で違う",
+        "paragraphs": [
+          "展開は段階的で、機能が見えるまでに15日を超える場合があると公式に書かれています。新規のWorkspace顧客（Business Starter・Standard・Plus）には12月11日から段階展開が始まり、2027年1月まで広がります。既存の顧客には12月16日から、管理者のオプトインによる展開が始まり、こちらも2027年1月まで広がります。",
+          "ここで違いが出ます。新規の直接セルフサービスのBusiness顧客は、展開が自分のドメインに届いた時点で最初からオンです。既存の直接セルフサービス顧客は、管理者が1回オプトインを済ませるまでオフのままです。オプトインすると別のライセンスなしで組織全体が有効になり、そのあと組織部門やグループ単位で調整できます。"
+        ]
+      },
+      {
+        "heading": "管理者が確認すること",
+        "paragraphs": [
+          "スーパー管理者は、admin.google.com から「AI and agents」「Settings」「Gemini for business」の順に進みます。オプトインの表示が出ればドメインの準備ができていて、「Manage service」と出ればすでに有効です。どちらも出ない場合は、展開がまだ届いていないか、ドメインが対象外です。オプトインしたアカウントは、従来のGeminiアプリの過去のチャットとGemsにもアクセスできます。",
+          "注意点も公式に書かれています。Gemini for businessはGoogle Cloud Platform利用規約に基づく追加のGoogleサービスとして提供されます。Google Vault、データ所在地の設定、セルフサービスのGoogle Takeoutは、開始時点では適用されません。必要な場合のデータの書き出しは、Google Workspaceサポートが手作業で対応します。スーパー管理者は、オプトインの前に規約を確認するよう案内されています。"
+        ]
+      },
+      {
+        "heading": "条件別に見ると",
+        "paragraphs": [
+          "Business Standardの既存契約で、あなたが一般の利用者で、管理者がまだオプトインしていない場合：公式の手順では、管理者が有効化したあとにGoogleアプリメニューからGemini for businessを開く流れなので、オプトインが先に必要です。管理者が自分の場合は、上の手順で確認できます。",
+          "Business Starterの新規契約で、Gmailの中でエージェントを使いたい場合：公式がStarterの内容として書いているのはWebとモバイルでの利用のみで、アプリ内での利用はStandardとPlusの項に書かれています。Starterでアプリ内利用ができるかは、公式の案内からは確認できませんでした。利用上限や提供対象の詳細は、公式のヘルプセンターで確かめてください。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Office・資料作成ロードマップ",
+        "href": "/guide/office-skills/",
+        "kind": "guide"
+      },
+      {
+        "label": "Geminiの使い方ガイド",
+        "href": "/guide/gemini/",
+        "kind": "guide"
+      },
+      {
+        "label": "仕事に使うAIを比較する",
+        "href": "https://ai.manapick.app/",
+        "kind": "ai"
+      }
+    ],
+    "publishedAt": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "sourceName": "Google Workspace Updates",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+  },
+  {
     "id": "2026-12-30-google-ai-economy-atlas-2-60-million-3f8a1c",
     "headline": "AI会話の9割は仕事の外！ Googleが6,000万件を分析、学びは成人の利用の約17%で仕事より多い",
     "description": "Googleは12月15日、AI利用6,000万件・151か国を分析した「ATLAS 2.0」の結果を公表しました。会話の9割は仕事の外で、学びは成人の約17%。18〜34歳は45〜64歳の2倍の利用率です。",
@@ -85,85 +823,6 @@
     "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
   },
   {
-    "id": "2026-12-30-workspace-business-gemini-agent-opt-in-7d2e94",
-    "headline": "WorkspaceのBusinessプランにGeminiエージェント登場！ 既存契約は管理者がオプトインするまで使えない",
-    "description": "Googleは12月16日、Gemini for businessを対象のGoogle Workspace Businessプランに含めると発表しました。新規は12月11日から、既存契約は管理者のオプトインで12月16日から順次です。",
-    "category": "work",
-    "categoryLabel": "仕事術",
-    "whyCare": "会社や自分のBusinessプランでGeminiのエージェントを使えるのか、誰が何をすれば使えるのかが分かります。プランごとに使える範囲が違い、既存契約はオプトインが必要なので、管理者に頼む前に確認できます。",
-    "facts": [
-      "Googleは2026年12月16日、Gemini for businessを対象のGoogle Workspace Businessプランに含めると、Workspace Updatesで案内した。",
-      "Business StarterはWebとモバイルでの利用。Business StandardとPlusは、WebとモバイルでGmail・Docs・Drive・Calendar・Chatの1対1メッセージ・Workspace Studioでも使える。",
-      "新規のWorkspace顧客には12月11日から段階展開が始まり、既存顧客には12月16日から管理者のオプトインによる展開が始まる。どちらも2027年1月まで広がる。",
-      "既存の直接セルフサービス契約では、管理者が1回オプトインするまでオフのまま。オプトインすると、別ライセンスなしで組織全体に有効になる。",
-      "サードパーティのモデルと従量課金の前払いクレジットは、すべての組織で最初はオフに設定される。"
-    ],
-    "sections": [
-      {
-        "heading": "何が発表されたか",
-        "paragraphs": [
-          "Googleは2026年12月16日、Workspace Updatesで、ビジネス向けのAIアシスタント兼エージェント「Gemini for business」を、対象のGoogle Workspace Businessプランに含めると案内しました。Geminiのエージェントを使うと、Gmailのスレッドやドライブのファイルからレポートを作る、Deep Researchを実行する、再利用できる「スキル」を作る、といった複数の手順にまたがる作業を任せられます。",
-          "公式の案内によると、組織のWorkspaceコンテンツは、許可なく人が確認したり、GoogleのAIモデルの学習に使われたりすることはありません。管理者が使い方を管理できる仕組みも同時に提供されます。"
-        ]
-      },
-      {
-        "heading": "プランごとの違い",
-        "paragraphs": [
-          "使える範囲はプランで違います。公式の案内を整理すると次のとおりです。アプリの中でエージェントが動くのは、StandardとPlusの項に書かれています。Starterの項に書かれているのはWebとモバイルでの利用のみで、Gmailなどの中で使えるとは書かれていません。",
-          "StandardとPlusでは、同じエージェントがアプリをまたいで文脈を共有し、複数の手順の作業や予定を決めた作業を実行し、管理者が承認した接続先（コネクタ）を1つの方針の下で使います。利用上限も、StandardとPlusはより高く設定されています。"
-        ],
-        "bullets": [
-          "Business Starter：WebとモバイルのGemini for business",
-          "Business Standard・Plus：WebとモバイルでGemini for businessを、より高い利用上限で",
-          "Standard・Plusのアプリ内：Gmail、Docs、Drive、Calendar、Chatの1対1メッセージ、Workspace Studio",
-          "Standard・Plusの機能：アプリ間の文脈共有、複数手順・予定した作業、管理者承認のコネクタ"
-        ]
-      },
-      {
-        "heading": "いつから使えるか。新規と既存で違う",
-        "paragraphs": [
-          "展開は段階的で、機能が見えるまでに15日を超える場合があると公式に書かれています。新規のWorkspace顧客（Business Starter・Standard・Plus）には12月11日から段階展開が始まり、2027年1月まで広がります。既存の顧客には12月16日から、管理者のオプトインによる展開が始まり、こちらも2027年1月まで広がります。",
-          "ここで違いが出ます。新規の直接セルフサービスのBusiness顧客は、展開が自分のドメインに届いた時点で最初からオンです。既存の直接セルフサービス顧客は、管理者が1回オプトインを済ませるまでオフのままです。オプトインすると別のライセンスなしで組織全体が有効になり、そのあと組織部門やグループ単位で調整できます。"
-        ]
-      },
-      {
-        "heading": "管理者が確認すること",
-        "paragraphs": [
-          "スーパー管理者は、admin.google.com から「AI and agents」「Settings」「Gemini for business」の順に進みます。オプトインの表示が出ればドメインの準備ができていて、「Manage service」と出ればすでに有効です。どちらも出ない場合は、展開がまだ届いていないか、ドメインが対象外です。オプトインしたアカウントは、従来のGeminiアプリの過去のチャットとGemsにもアクセスできます。",
-          "注意点も公式に書かれています。Gemini for businessはGoogle Cloud Platform利用規約に基づく追加のGoogleサービスとして提供されます。Google Vault、データ所在地の設定、セルフサービスのGoogle Takeoutは、開始時点では適用されません。必要な場合のデータの書き出しは、Google Workspaceサポートが手作業で対応します。スーパー管理者は、オプトインの前に規約を確認するよう案内されています。"
-        ]
-      },
-      {
-        "heading": "条件別に見ると",
-        "paragraphs": [
-          "Business Standardの既存契約で、あなたが一般の利用者で、管理者がまだオプトインしていない場合：公式の手順では、管理者が有効化したあとにGoogleアプリメニューからGemini for businessを開く流れなので、オプトインが先に必要です。管理者が自分の場合は、上の手順で確認できます。",
-          "Business Starterの新規契約で、Gmailの中でエージェントを使いたい場合：公式がStarterの内容として書いているのはWebとモバイルでの利用のみで、アプリ内での利用はStandardとPlusの項に書かれています。Starterでアプリ内利用ができるかは、公式の案内からは確認できませんでした。利用上限や提供対象の詳細は、公式のヘルプセンターで確かめてください。"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "Office・資料作成ロードマップ",
-        "href": "/guide/office-skills/",
-        "kind": "guide"
-      },
-      {
-        "label": "Geminiの使い方ガイド",
-        "href": "/guide/gemini/",
-        "kind": "guide"
-      },
-      {
-        "label": "仕事に使うAIを比較する",
-        "href": "https://ai.manapick.app/",
-        "kind": "ai"
-      }
-    ],
-    "publishedAt": "2026-12-30",
-    "lastChecked": "2026-12-30",
-    "sourceName": "Google Workspace Updates",
-    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
-  },
-  {
     "id": "2026-12-30-gemini-transcribe-1-8-hour-93-languages-b6c50d",
     "headline": "最長8時間の録音を文字起こし！ GoogleのGemini Transcribe 1は93言語に対応、YouTubeの自動字幕にも",
     "description": "Googleは12月10日、音声認識モデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開しました。録音は最長8時間・93言語、ライブ向けは88言語で、YouTubeの自動字幕にも使われます。",
@@ -243,75 +902,6 @@
     "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
   },
   {
-    "id": "2026-12-29-google-analytics-ask-advisor-google-trends-7c41d2",
-    "headline": "アクセス急減、原因は自分のサイト？ それとも世の中？ GoogleアナリティクスのAIがトレンドまで見て答える！",
-    "description": "Googleは12月21日、Googleアナリティクスの対話機能Ask Advisorに、Googleトレンドの検索関心度を加えたと公表しました。アクセス減が自サイトだけの問題か市場全体の動きかを、チャットで確かめられます。",
-    "category": "ai",
-    "categoryLabel": "生成AI",
-    "whyCare": "サイトのアクセスが急に減ったとき、原因が自分のサイトにあるのか、検索する人そのものが減ったのかを切り分けるのは分析の基本です。今回の追加で何が質問できるようになり、どんな条件があるのかを公式の記載どおりに確認できます。",
-    "facts": [
-      "Googleは2026年12月21日付のGoogle Marketing Platformブログで、GoogleアナリティクスのAsk Advisorに、Googleトレンドの検索関心度（Search interest）の指標が加わったと公表した。",
-      "公式ブログは質問の例として、「自分のカテゴリーのGoogle検索の関心が下がったのと同じ時期に、オーガニック流入が減ったか」「主力の商品カテゴリーの検索関心が前年と比べてどう変わったか」を挙げている。",
-      "同じ記事は、業界で直近30日に伸びている検索トレンドを尋ねて、次のコンテンツやキャンペーンの判断に使う例も示している。",
-      "Ask Advisorはベータ版で、公式ブログには、英語を言語に設定したプロパティで使えると書かれている。",
-      "ヘルプによると、Googleアナリティクスのデータに関する回答は、そのプロパティ内の情報だけに基づく。"
-    ],
-    "sections": [
-      {
-        "heading": "何が加わったのか",
-        "paragraphs": [
-          "Googleは2026年12月21日、Google Marketing Platformのブログで、GoogleアナリティクスのAsk Advisorに「Googleトレンド」の検索関心度の指標を取り込んだと公表しました。Ask Advisorは、アナリティクスの画面の中でチャット形式で質問できる機能です。自分のサイトのデータに加えて、検索全体の関心の動きも同じ会話の中で扱えるようになります。",
-          "ブログは、アクセスが急に増えたり減ったりしたときに、変化の理由が自分のサイトにあるのか、市場全体が動いているのかを知りたい、という場面を出発点にしています。検索全体の関心という外側の物差しを、サイトの数字の隣に置けるようにする追加です。"
-        ]
-      },
-      {
-        "heading": "公式が示した質問の例",
-        "paragraphs": [
-          "公式ブログが挙げている例は3つの型に分けられます。1つ目は、自分のカテゴリーのGoogle検索の関心が下がった時期と、オーガニック流入が減った時期が重なっているかを調べる質問です。2つ目は、主力の商品カテゴリーの検索関心が前年と比べてどう変わったかを尋ねる質問です。3つ目は、業界で直近30日に伸びている検索トレンドを尋ね、次のコンテンツやキャンペーンの判断に使う使い方です。",
-          "いずれも、サイト側の数字と検索全体の数字を並べて見るための質問です。同じ時期に両方が下がっていれば、市場全体の動きの影響を疑う材料になり、サイトだけが下がっていれば、サイト側の要因を調べる材料になります。ただし、これは分析の考え方の一例であり、公式ブログがこの読み方を保証しているわけではありません。"
-        ],
-        "bullets": [
-          "自分のカテゴリーの検索関心の低下と、オーガニック流入の減少が同時期か",
-          "主力の商品カテゴリーの検索関心が、前年と比べてどう変わったか",
-          "業界で直近30日に伸びている検索トレンドは何か"
-        ]
-      },
-      {
-        "heading": "使える条件と注意点",
-        "paragraphs": [
-          "公式ブログによると、Ask Advisorはベータ版で、英語を言語に設定したプロパティで使えます。ヘルプには、将来ほかの言語へ広げる予定があるとも書かれています。日本語に設定したプロパティで同じ機能が使えるかどうかは、ブログにもヘルプにも書かれていません。また、ヘルプには利用できるのはアカウントが対象の場合とあるものの、対象になる条件の説明はありません。",
-          "ヘルプによると、Ask Advisorの回答のうち、アナリティクスのデータに関するものは、そのプロパティの中にある情報だけに基づきます。検索関心度の取り込みの仕組みについて、ヘルプは詳しく書いていません。また、ヘルプは、Ask Advisorは改善の途中であり、機能に制限があったり、間違えたりすることがあると明記しています。回答は、数字そのものを元の画面で見直す前提で使うのが安全です。",
-          "ヘルプによると、Ask Advisorのアイコンはレポートを見ているときだけ表示され、レポートを編集している間は使えません。開き方は、プロパティの右上のアイコンを押すか、検索ボックスから選ぶ方法で、右側のパネルが開きます。グラフのカードの右上のアイコンから、そのカードに合った質問の候補を選ぶこともできます。"
-        ]
-      },
-      {
-        "heading": "データ分析を学ぶ人にとっての意味",
-        "paragraphs": [
-          "Webサイトの分析では、自分の数字の増減だけを見ても原因は決まりません。同じ時期に検索全体の関心がどう動いたかを並べて見ることで、原因を「サイト側」と「市場側」に切り分けやすくなります。今回の追加は、その切り分けを会話の形で試せるようにするものです。",
-          "ただし、ベータ版で対象が限られる以上、使える人は多くありません。使えない場合でも、切り分けの考え方そのものは学べます。公式のGoogleトレンドの画面で自分の分野のキーワードの関心の推移を見て、アナリティクスのオーガニック流入の推移と見比べる方法です。詳しい手順は、公式のヘルプで確認してください。"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "データ分析の進め方ガイド",
-        "href": "/guide/data-analysis-process/"
-      },
-      {
-        "label": "データリテラシーの学び方ガイド",
-        "href": "/guide/data-literacy/"
-      },
-      {
-        "label": "SEOの学び方ガイド",
-        "href": "/guide/seo/"
-      }
-    ],
-    "publishedAt": "2026-12-29",
-    "lastChecked": "2026-12-29",
-    "sourceName": "Google Marketing Platform Blog",
-    "sourceUrl": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
-  },
-  {
     "id": "2026-12-29-google-search-resolutions-2027-5d3e81",
     "headline": "三日坊主をAIが止めてくれる!? Google検索のAIモードで新年の目標を続ける6つのワザ",
     "description": "Googleは12月28日、AIモードやGoogle翻訳などで新年の目標を続けるための6つの使い方を公開しました。語学はGoogle翻訳の練習機能、家計の連携は米国でのオプトイン、といった条件が分かれます。",
@@ -385,6 +975,75 @@
     "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
   },
   {
+    "id": "2026-12-29-google-analytics-ask-advisor-google-trends-7c41d2",
+    "headline": "アクセス急減、原因は自分のサイト？ それとも世の中？ GoogleアナリティクスのAIがトレンドまで見て答える！",
+    "description": "Googleは12月21日、Googleアナリティクスの対話機能Ask Advisorに、Googleトレンドの検索関心度を加えたと公表しました。アクセス減が自サイトだけの問題か市場全体の動きかを、チャットで確かめられます。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "サイトのアクセスが急に減ったとき、原因が自分のサイトにあるのか、検索する人そのものが減ったのかを切り分けるのは分析の基本です。今回の追加で何が質問できるようになり、どんな条件があるのかを公式の記載どおりに確認できます。",
+    "facts": [
+      "Googleは2026年12月21日付のGoogle Marketing Platformブログで、GoogleアナリティクスのAsk Advisorに、Googleトレンドの検索関心度（Search interest）の指標が加わったと公表した。",
+      "公式ブログは質問の例として、「自分のカテゴリーのGoogle検索の関心が下がったのと同じ時期に、オーガニック流入が減ったか」「主力の商品カテゴリーの検索関心が前年と比べてどう変わったか」を挙げている。",
+      "同じ記事は、業界で直近30日に伸びている検索トレンドを尋ねて、次のコンテンツやキャンペーンの判断に使う例も示している。",
+      "Ask Advisorはベータ版で、公式ブログには、英語を言語に設定したプロパティで使えると書かれている。",
+      "ヘルプによると、Googleアナリティクスのデータに関する回答は、そのプロパティ内の情報だけに基づく。"
+    ],
+    "sections": [
+      {
+        "heading": "何が加わったのか",
+        "paragraphs": [
+          "Googleは2026年12月21日、Google Marketing Platformのブログで、GoogleアナリティクスのAsk Advisorに「Googleトレンド」の検索関心度の指標を取り込んだと公表しました。Ask Advisorは、アナリティクスの画面の中でチャット形式で質問できる機能です。自分のサイトのデータに加えて、検索全体の関心の動きも同じ会話の中で扱えるようになります。",
+          "ブログは、アクセスが急に増えたり減ったりしたときに、変化の理由が自分のサイトにあるのか、市場全体が動いているのかを知りたい、という場面を出発点にしています。検索全体の関心という外側の物差しを、サイトの数字の隣に置けるようにする追加です。"
+        ]
+      },
+      {
+        "heading": "公式が示した質問の例",
+        "paragraphs": [
+          "公式ブログが挙げている例は3つの型に分けられます。1つ目は、自分のカテゴリーのGoogle検索の関心が下がった時期と、オーガニック流入が減った時期が重なっているかを調べる質問です。2つ目は、主力の商品カテゴリーの検索関心が前年と比べてどう変わったかを尋ねる質問です。3つ目は、業界で直近30日に伸びている検索トレンドを尋ね、次のコンテンツやキャンペーンの判断に使う使い方です。",
+          "いずれも、サイト側の数字と検索全体の数字を並べて見るための質問です。同じ時期に両方が下がっていれば、市場全体の動きの影響を疑う材料になり、サイトだけが下がっていれば、サイト側の要因を調べる材料になります。ただし、これは分析の考え方の一例であり、公式ブログがこの読み方を保証しているわけではありません。"
+        ],
+        "bullets": [
+          "自分のカテゴリーの検索関心の低下と、オーガニック流入の減少が同時期か",
+          "主力の商品カテゴリーの検索関心が、前年と比べてどう変わったか",
+          "業界で直近30日に伸びている検索トレンドは何か"
+        ]
+      },
+      {
+        "heading": "使える条件と注意点",
+        "paragraphs": [
+          "公式ブログによると、Ask Advisorはベータ版で、英語を言語に設定したプロパティで使えます。ヘルプには、将来ほかの言語へ広げる予定があるとも書かれています。日本語に設定したプロパティで同じ機能が使えるかどうかは、ブログにもヘルプにも書かれていません。また、ヘルプには利用できるのはアカウントが対象の場合とあるものの、対象になる条件の説明はありません。",
+          "ヘルプによると、Ask Advisorの回答のうち、アナリティクスのデータに関するものは、そのプロパティの中にある情報だけに基づきます。検索関心度の取り込みの仕組みについて、ヘルプは詳しく書いていません。また、ヘルプは、Ask Advisorは改善の途中であり、機能に制限があったり、間違えたりすることがあると明記しています。回答は、数字そのものを元の画面で見直す前提で使うのが安全です。",
+          "ヘルプによると、Ask Advisorのアイコンはレポートを見ているときだけ表示され、レポートを編集している間は使えません。開き方は、プロパティの右上のアイコンを押すか、検索ボックスから選ぶ方法で、右側のパネルが開きます。グラフのカードの右上のアイコンから、そのカードに合った質問の候補を選ぶこともできます。"
+        ]
+      },
+      {
+        "heading": "データ分析を学ぶ人にとっての意味",
+        "paragraphs": [
+          "Webサイトの分析では、自分の数字の増減だけを見ても原因は決まりません。同じ時期に検索全体の関心がどう動いたかを並べて見ることで、原因を「サイト側」と「市場側」に切り分けやすくなります。今回の追加は、その切り分けを会話の形で試せるようにするものです。",
+          "ただし、ベータ版で対象が限られる以上、使える人は多くありません。使えない場合でも、切り分けの考え方そのものは学べます。公式のGoogleトレンドの画面で自分の分野のキーワードの関心の推移を見て、アナリティクスのオーガニック流入の推移と見比べる方法です。詳しい手順は、公式のヘルプで確認してください。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "データ分析の進め方ガイド",
+        "href": "/guide/data-analysis-process/"
+      },
+      {
+        "label": "データリテラシーの学び方ガイド",
+        "href": "/guide/data-literacy/"
+      },
+      {
+        "label": "SEOの学び方ガイド",
+        "href": "/guide/seo/"
+      }
+    ],
+    "publishedAt": "2026-12-29",
+    "lastChecked": "2026-12-29",
+    "sourceName": "Google Marketing Platform Blog",
+    "sourceUrl": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+  },
+  {
     "id": "2026-12-29-gemini-live-duplex-1-7b20f4",
     "headline": "話しながら同時に聞けるAIがついに登場！ GoogleのGemini Live Duplex 1と、アプリで使えるLive 1の違い",
     "description": "Googleは12月16日、音声AIの新モデル「Gemini Live 1」と、見て・聞いて・話すを同時に行う初の全二重モデル「Gemini Live Duplex 1」を公開しました。提供先とできることが両者で異なります。",
@@ -449,64 +1108,6 @@
     "lastChecked": "2026-12-29",
     "sourceName": "Google Blog",
     "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-  },
-  {
-    "id": "2026-12-27-deepmind-agent-security-1227c3",
-    "headline": "AIエージェントの行動を事前に検査する「見張り役」、DeepMindが初期評価を公表",
-    "description": "Google DeepMindは、AIエージェントの行動を実行前に検査するセキュリティ監視エージェントの初期評価を公表しました。テストではプロンプトインジェクションの成功を約3分の1に抑え、社内ワークフローの約99%の行動は中断なく通過したとしています。",
-    "category": "ai",
-    "categoryLabel": "生成AI",
-    "whyCare": "AIエージェントに作業を任せる場面が増える中で、悪意のある指示の紛れ込み（プロンプトインジェクション）への対策は、利用者にも関係するテーマです。防御の仕組みと実測値が公式に示されました。",
-    "facts": [
-      "Google DeepMindは、AIエージェントの行動を実行前に検査する、組み込み型のセキュリティ監視エージェントの初期評価を公表した。",
-      "監視は、ルールベースのコードとOpen Source InsightsなどのGoogleのツールを、選択的なAIの推論と組み合わせて行う。",
-      "Gray Swan AIによるGemini 3.8 Flashでのテストでは、既存の安全対策と併用して、プロンプトインジェクションの成功をほぼ3分の1に減らした。",
-      "Googleの社内の実ワークフローでは、ほぼ99%のアクションが中断なく通過した。"
-    ],
-    "sections": [
-      {
-        "heading": "何が公表されたか",
-        "paragraphs": [
-          "Google DeepMindは、AIエージェントの行動を実行前に検査するセキュリティ監視エージェントについて、初期評価の結果を公表しました。エージェントが自律的に作業を進める場面で、外部から紛れ込む悪意のある指示への能動的な防御を狙う仕組みです。",
-          "詳細はDeepMindの公式記事とホワイトペーパーで公開されています。"
-        ]
-      },
-      {
-        "heading": "監視の仕組み",
-        "paragraphs": [
-          "監視エージェントは、ルールベースのコードと、Open Source InsightsなどのGoogleのツールを組み合わせ、必要な場面ではAIの推論も選択的に使って、エージェントの行動を実行前に検査します。",
-          "常にAIで全件を深く見るのではなく、決まったルールで処理できる部分と、AIの判断が要る部分を分ける設計が、速さと確実さの両立を狙ったものと読めます。"
-        ]
-      },
-      {
-        "heading": "テストの結果",
-        "paragraphs": [
-          "Gray Swan AIによるテスト（対象はGemini 3.8 Flash）では、既存の安全対策とあわせて使うことで、プロンプトインジェクションの成功をほぼ3分の1に減らしたと報告されています。",
-          "一方で、Googleの社内の実ワークフローでは、ほぼ99%のアクションが中断なく通過しました。止める力と、通常の作業を妨げないことの両方が測られています。"
-        ]
-      },
-      {
-        "heading": "エージェントを使う人への見方",
-        "paragraphs": [
-          "AIエージェントに調べものや作業を任せる使い方が広がるほど、途中で紛れ込む指示への対策は重要になります。今回の公表は初期評価であり、対象モデルや条件が限られた結果として読むのが適切です。",
-          "利用者の立場では、エージェントに渡す資料や接続先の範囲を意識し、重要な操作の前には確認を挟む使い方が、引き続き基本になります。"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "ChatGPTの使い方ガイド",
-        "href": "/guide/chatgpt/"
-      },
-      {
-        "label": "プロンプトエンジニアリングのガイド",
-        "href": "/guide/prompt-engineering/"
-      }
-    ],
-    "publishedAt": "2026-12-27",
-    "lastChecked": "2026-12-27",
-    "sourceName": "Google Blog",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
   },
   {
     "id": "2026-12-27-japan-creators-ai-1227b2",
@@ -624,6 +1225,64 @@
     "lastChecked": "2026-12-27",
     "sourceName": "Google Workspace Updates",
     "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+  },
+  {
+    "id": "2026-12-27-deepmind-agent-security-1227c3",
+    "headline": "AIエージェントの行動を事前に検査する「見張り役」、DeepMindが初期評価を公表",
+    "description": "Google DeepMindは、AIエージェントの行動を実行前に検査するセキュリティ監視エージェントの初期評価を公表しました。テストではプロンプトインジェクションの成功を約3分の1に抑え、社内ワークフローの約99%の行動は中断なく通過したとしています。",
+    "category": "ai",
+    "categoryLabel": "生成AI",
+    "whyCare": "AIエージェントに作業を任せる場面が増える中で、悪意のある指示の紛れ込み（プロンプトインジェクション）への対策は、利用者にも関係するテーマです。防御の仕組みと実測値が公式に示されました。",
+    "facts": [
+      "Google DeepMindは、AIエージェントの行動を実行前に検査する、組み込み型のセキュリティ監視エージェントの初期評価を公表した。",
+      "監視は、ルールベースのコードとOpen Source InsightsなどのGoogleのツールを、選択的なAIの推論と組み合わせて行う。",
+      "Gray Swan AIによるGemini 3.8 Flashでのテストでは、既存の安全対策と併用して、プロンプトインジェクションの成功をほぼ3分の1に減らした。",
+      "Googleの社内の実ワークフローでは、ほぼ99%のアクションが中断なく通過した。"
+    ],
+    "sections": [
+      {
+        "heading": "何が公表されたか",
+        "paragraphs": [
+          "Google DeepMindは、AIエージェントの行動を実行前に検査するセキュリティ監視エージェントについて、初期評価の結果を公表しました。エージェントが自律的に作業を進める場面で、外部から紛れ込む悪意のある指示への能動的な防御を狙う仕組みです。",
+          "詳細はDeepMindの公式記事とホワイトペーパーで公開されています。"
+        ]
+      },
+      {
+        "heading": "監視の仕組み",
+        "paragraphs": [
+          "監視エージェントは、ルールベースのコードと、Open Source InsightsなどのGoogleのツールを組み合わせ、必要な場面ではAIの推論も選択的に使って、エージェントの行動を実行前に検査します。",
+          "常にAIで全件を深く見るのではなく、決まったルールで処理できる部分と、AIの判断が要る部分を分ける設計が、速さと確実さの両立を狙ったものと読めます。"
+        ]
+      },
+      {
+        "heading": "テストの結果",
+        "paragraphs": [
+          "Gray Swan AIによるテスト（対象はGemini 3.8 Flash）では、既存の安全対策とあわせて使うことで、プロンプトインジェクションの成功をほぼ3分の1に減らしたと報告されています。",
+          "一方で、Googleの社内の実ワークフローでは、ほぼ99%のアクションが中断なく通過しました。止める力と、通常の作業を妨げないことの両方が測られています。"
+        ]
+      },
+      {
+        "heading": "エージェントを使う人への見方",
+        "paragraphs": [
+          "AIエージェントに調べものや作業を任せる使い方が広がるほど、途中で紛れ込む指示への対策は重要になります。今回の公表は初期評価であり、対象モデルや条件が限られた結果として読むのが適切です。",
+          "利用者の立場では、エージェントに渡す資料や接続先の範囲を意識し、重要な操作の前には確認を挟む使い方が、引き続き基本になります。"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "ChatGPTの使い方ガイド",
+        "href": "/guide/chatgpt/"
+      },
+      {
+        "label": "プロンプトエンジニアリングのガイド",
+        "href": "/guide/prompt-engineering/"
+      }
+    ],
+    "publishedAt": "2026-12-27",
+    "lastChecked": "2026-12-27",
+    "sourceName": "Google Blog",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
   },
   {
     "id": "2026-12-25-70-of-our-most-helpful-tips-and-prompts-of-2026-f4ae655403",
@@ -10417,592 +11076,5 @@
         }
       ]
     }
-  },
-  {
-    "id": "2026-12-31-google-vids-docs-pdf-video-options-a41c7e",
-    "headline": "DocsやPDFが動画に化ける！ 30秒・1分・2〜3分から選べて、資料の画像も自動で入る",
-    "description": "Googleは12月17日、Google DocsやPDFをGoogle Vidsで動画にする機能の強化を案内しました。動画の種類・長さ・見た目を選べ、資料内の画像も自動で入ります。管理者の設定はありません。",
-    "category": "work",
-    "categoryLabel": "仕事術",
-    "whyCare": "会議の報告書や授業のプリント、1枚の提案資料を、動画にして共有したい人向けです。どこまで選べるのか、どのプランで使えるのか、管理者に頼む必要があるのかが分かります。",
-    "facts": [
-      "Googleは2026年12月17日、Google Docs・PDFからGoogle Vidsで動画を作る機能を強化したと、Workspace Updatesで案内した。",
-      "動画の種類は、要約、ピッチ（提案）、ステップ・バイ・ステップのガイドから選べる。文書の本文をそのまま台本に使うこともできる。",
-      "長さは30秒、1分、2〜3分から選べる。見た目は3D illustration、graphic pop、mid-century minimalismなどから選べ、参照画像のアップロードもできる。",
-      "展開はRapid ReleaseとScheduled Releaseのドメインで2026年12月10日に始まった。機能が見えるまで最大15日かかる。",
-      "この機能に管理者向けの設定はなく、利用者側の設定もない。"
-    ],
-    "sections": [
-      {
-        "heading": "何が発表されたか",
-        "paragraphs": [
-          "Googleは2026年12月17日、Workspace Updatesで、Google DocsやPDFをGoogle Vids（Googleの動画作成ツール）で動画にする機能を強化したと案内しました。公式は、作る動画の種類、長さ、見た目をより細かく選べるようになると説明しています。",
-          "もう1つの変更は画像です。Vidsが、DocsやPDFの中の関連する画像を自動で動画に取り込みます。元の資料に近い仕上がりになる、というのが公式の説明です。"
-        ]
-      },
-      {
-        "heading": "選べるのは「種類・長さ・見た目」の3つ",
-        "paragraphs": [
-          "公式が挙げる選択肢を整理すると次のとおりです。文書をそのまま台本にする使い方も残されているため、「要約にしたくない、書いた文章どおりに見せたい」という場合にも対応できます。",
-          "見た目は、更新されたスタイルの中から選びます。公式に例として書かれているのは3D illustration、graphic pop、mid-century minimalismです。自分で参照画像をアップロードして、それに寄せることもできます。"
-        ],
-        "bullets": [
-          "種類：要約、ピッチ（提案）、ステップ・バイ・ステップのガイド、文書の本文をそのまま台本に",
-          "長さ：30秒、1分、2〜3分",
-          "見た目：3D illustration、graphic pop、mid-century minimalismなど。参照画像の持ち込みも可",
-          "画像：DocsやPDFの中の関連画像を自動で動画に追加"
-        ]
-      },
-      {
-        "heading": "どんな場面で使えるか。公式が挙げる3つ",
-        "paragraphs": [
-          "公式は用途として3つを挙げています。1つ目はチームでの共有で、プロジェクトの進捗報告、ローンチ計画、振り返りを短い動画にする使い方です。2つ目は研修担当者や教育者で、ハウツーや授業内容を、手順を追う動画にします。3つ目は営業・マーケティングで、1枚の資料（one-pager）を数分でピッチ動画にします。",
-          "学ぶ側の視点では、配られたプリントや自分でまとめたノートを、30秒〜3分の動画に変えて復習に使う、という使い方が考えられます。ただしこれは公式が挙げた用途ではなく、本サイトの見立てです。"
-        ]
-      },
-      {
-        "heading": "いつから・どのプランで使えるか",
-        "paragraphs": [
-          "展開はRapid ReleaseとScheduled Releaseのドメインが対象で、段階的に進みます。開始日は2026年12月10日、機能がドメインに表示されるまで最大15日かかると書かれています。この記事を書いた2026年12月31日時点では、公式が示した期間は過ぎていますが、実際に各ドメインで見えるかどうかは公式からは確認できません。",
-          "対象プランは広く、Business Starter・Standard・Plus、Enterprise Starter・Standard・Plus、Education Plus、個人向けのGoogle AI Plus・Pro・Ultra、非営利団体、教育向けアドオンのGoogle AI Pro for EducationとTeaching and Learningが並んでいます。公式の一覧に載っていないプランでは、使えるとは書かれていません。"
-        ]
-      },
-      {
-        "heading": "条件別に見ると",
-        "paragraphs": [
-          "会社のBusiness Starterで、自分は管理者ではない場合：公式は、管理者向けの設定も利用者向けの設定もないと書いています。対象プランにStarterが入っているので、管理者に有効化を頼む必要はなく、展開が自分のドメインに届くのを待つ形です。使い始めはGoogle VidsまたはGoogle Docsからです。",
-          "個人のGoogleアカウントで、無料のまま使っている場合：公式の対象一覧に書かれている個人向けは、Google AI Plus・Pro・Ultraです。無料アカウントが対象かどうかは、公式の案内からは確認できませんでした。",
-          "動画の言語や、元の文書の長さの上限：公式の案内には、対応言語も制限事項も書かれていません。必要な場合は、案内にあるヘルプセンターで確かめてください。"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "Office・資料作成ロードマップ",
-        "href": "/guide/office-skills/",
-        "kind": "guide"
-      },
-      {
-        "label": "動画編集ガイド",
-        "href": "/guide/video-editing/",
-        "kind": "guide"
-      },
-      {
-        "label": "仕事に使うAIを比較する",
-        "href": "https://ai.manapick.app/",
-        "kind": "ai"
-      }
-    ],
-    "publishedAt": "2026-12-31",
-    "lastChecked": "2026-12-31",
-    "sourceName": "Google Workspace Updates",
-    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html"
-  },
-  {
-    "id": "2026-12-31-google-drive-shared-drive-1-million-items-c82d5b",
-    "headline": "共有ドライブの上限が50万件から100万件に倍増！ ゴミ箱の中身も数に入る",
-    "description": "Googleは12月10日、Google Driveの共有ドライブ1つあたりの項目数の上限を50万件から100万件に引き上げると案内しました。ファイル・フォルダ・ショートカットに加え、ゴミ箱内も数えます。",
-    "category": "work",
-    "categoryLabel": "仕事術",
-    "whyCare": "部署の共有ドライブを長く使っていて、上限が気になる人向けです。何が数に入るのか、どのプランが対象か、管理者はどこで数を見られるのかが分かります。",
-    "facts": [
-      "Googleは2026年12月10日、共有ドライブ1つあたりの項目数の上限を50万件から100万件に倍増すると、Workspace Updatesで案内した。",
-      "上限に数えられるのは、ファイル、フォルダ、ショートカット、共有ドライブのゴミ箱内の項目。",
-      "展開は2026年12月9日にRapid ReleaseとScheduled Releaseのドメインで全面展開として始まり、機能が見えるまで1〜3日かかる。",
-      "この機能に管理者向けの設定も利用者向けの設定もない。管理者は管理コンソールの「Manage shared drives」で項目数を確認できる。",
-      "対象はBusiness、Enterprise、Education、Frontline Plus、Essentials系、非営利団体の各プラン。"
-    ],
-    "sections": [
-      {
-        "heading": "何が発表されたか",
-        "paragraphs": [
-          "Googleは2026年12月10日、Workspace Updatesで、Google Driveの共有ドライブ1つに入れられる項目数の上限を、従来の50万件から100万件に倍増すると案内しました。共有ドライブは、個人ではなくチームや部署が所有するドライブです。",
-          "公式の説明では、大規模なファイルの移行、部署のライブラリ、長く続くプロジェクトを、一貫したアクセス管理のもとで1つの共有ドライブにまとめやすくなります。"
-        ]
-      },
-      {
-        "heading": "数えられるもの。ゴミ箱も入る",
-        "paragraphs": [
-          "ここが読み落としやすい点です。上限に含まれるのは、ファイルとフォルダだけではありません。ショートカットと、共有ドライブのゴミ箱の中にある項目も数に入ると、公式に書かれています。",
-          "つまり、ファイルを削除してもゴミ箱から消すまでは、項目数は減りません。上限に近づいたときは、ゴミ箱の中身も確認する必要があります。"
-        ],
-        "bullets": [
-          "従来の上限：1共有ドライブあたり50万件",
-          "新しい上限：1共有ドライブあたり100万件",
-          "数に入るもの：ファイル、フォルダ、ショートカット、共有ドライブのゴミ箱内の項目"
-        ]
-      },
-      {
-        "heading": "いつから・どのプランで使えるか",
-        "paragraphs": [
-          "展開はRapid ReleaseとScheduled Releaseのドメインで、2026年12月9日に全面展開として始まりました。機能が表示されるまで1〜3日かかると公式に書かれています。",
-          "対象は、Business Starter・Standard・Plus、Enterprise Starter・Standard・Plus、Education Fundamentals・Standard・Plus、Frontline Plus、Essentials、Enterprise Essentials、Enterprise Essentials Plus、Nonprofitsです。公式の一覧に載っていないプランについては、対象とは書かれていません。"
-        ]
-      },
-      {
-        "heading": "管理者と利用者がすること",
-        "paragraphs": [
-          "この機能に管理者向けの設定はなく、利用者向けの設定もありません。管理者は管理コンソールの「Manage shared drives」で、各共有ドライブの項目数を確認できます。",
-          "公式は、上限の詳しい扱いを「Shared drive limits in Google Drive」というヘルプで案内しています。既存の共有ドライブにそのまま新しい上限が適用されるかどうかは、今回の案内には明記されていません。気になる場合は、このヘルプで確かめてください。"
-        ]
-      },
-      {
-        "heading": "条件別に見ると",
-        "paragraphs": [
-          "部署の共有ドライブが50万件に近く、ファイルを消して空けようとしている場合：ゴミ箱の中身も数に入るため、削除しただけでは数が減りません。まず管理コンソールで項目数を確認し、そのうえで新しい上限の100万件が自分のドメインで見えているかを見る流れになります。",
-          "Education Fundamentalsの学校で使っている場合：対象一覧にEducation Fundamentalsが書かれています。ただし展開の対象はRapid ReleaseとScheduled Releaseのドメインです。リリースの種類は管理者が確認できます。",
-          "Frontline Starterなど、一覧にないプランの場合：公式の一覧にはFrontline Plusが書かれていますが、Frontline Starterは書かれていません。対象かどうかは、公式の案内からは確認できませんでした。"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "Office・資料作成ロードマップ",
-        "href": "/guide/office-skills/",
-        "kind": "guide"
-      },
-      {
-        "label": "Geminiの使い方ガイド",
-        "href": "/guide/gemini/",
-        "kind": "guide"
-      },
-      {
-        "label": "仕事に使うAIを比較する",
-        "href": "https://ai.manapick.app/",
-        "kind": "ai"
-      }
-    ],
-    "publishedAt": "2026-12-31",
-    "lastChecked": "2026-12-31",
-    "sourceName": "Google Workspace Updates",
-    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html",
-    "figure": {
-      "type": "compare",
-      "title": "変更点の対比（共有ドライブ1つあたりの項目数の上限）",
-      "rows": [
-        {
-          "label": "項目数の上限",
-          "before": "50万件",
-          "after": "100万件"
-        }
-      ]
-    }
-  },
-  {
-    "id": "2026-12-31-google-calendar-view-another-time-zone-e57b09",
-    "headline": "相手の時間で見たいだけなら設定は触らない！ Googleカレンダーが一時的な別タイムゾーン表示に",
-    "description": "Googleは12月14日、Googleカレンダー（Web版）で、主要タイムゾーンの設定を変えずに一時的に別のタイムゾーンで予定を見られるようにしたと案内しました。タブを閉じるとリセットされます。",
-    "category": "work",
-    "categoryLabel": "仕事術",
-    "whyCare": "海外の同僚との会議調整や、旅行先の時間での予定確認をする人向けです。設定を変えずに済む仕組み、戻し方、対象と展開の条件が分かります。",
-    "facts": [
-      "Googleは2026年12月14日、Googleカレンダー（Web版）で、一時的に別のタイムゾーンで予定を表示できる機能を案内した。",
-      "従来は、別のタイムゾーンで見るには設定で主要タイムゾーンを変える必要があり、通知や他の人から見た空き時間の表示にも影響していた。",
-      "新機能では、主要タイムゾーンは変わらず、カレンダーのグリッドの表示だけを切り替える。",
-      "一時的な表示は、タブを閉じるか再読み込みすると自動でリセットされる。",
-      "展開はRapid ReleaseとScheduled Releaseのドメインで2026年12月11日に始まり、見えるまで15日を超える場合がある。管理者向けの設定はない。"
-    ],
-    "sections": [
-      {
-        "heading": "何が発表されたか",
-        "paragraphs": [
-          "Googleは2026年12月14日、Workspace Updatesで、GoogleカレンダーのWeb版で、主要タイムゾーンの設定を変えたりページを再読み込みしたりせずに、一時的に別のタイムゾーンで予定を表示できるようにしたと案内しました。",
-          "公式によると、従来は別のタイムゾーンで予定を見るには、設定で主要タイムゾーンを変更する必要がありました。これは通知や、他の人から見た空き時間の表示にも影響していました。新機能では、グリッドの表示だけを一時的に切り替えます。主要タイムゾーンはそのまま残ります。"
-        ]
-      },
-      {
-        "heading": "使い方。切り替え・保存・戻し方",
-        "paragraphs": [
-          "公式の説明を順に整理します。左側の主要タイムゾーンの列にマウスを乗せるかフォーカスを合わせると、「View in another time zone」の「+」ボタンが出ます。そこから任意のタイムゾーンを検索できます。すでに副次または第三のタイムゾーン列を設定している場合は、その列のラベルをクリックするとすぐに切り替わります。",
-          "新しいタイムゾーンを選ぶと、副次または第三の空きスロットがあれば、カレンダーが自動で保存します。グリッドのヘッダーから副次・第三のタイムゾーンを削除することもできます。",
-          "切り替え中のタイムゾーンは、グリッドの横に閉じる（×）ボタン付きで表示されます。主要タイムゾーンのラベルをクリックしても戻れます。月・スケジュール・年・検索の表示ではタイムゾーン列がないため、バナーに現在の表示タイムゾーンと主要タイムゾーンへ戻るボタンが出ます。"
-        ],
-        "bullets": [
-          "切り替え：主要タイムゾーン列の「+」から検索、または副次・第三の列のラベルをクリック",
-          "保存：空きスロットがあれば自動で副次・第三のタイムゾーンとして保存",
-          "戻す：×ボタン、主要タイムゾーンのラベル、またはバナーのボタン",
-          "自動リセット：タブを閉じるか再読み込みすると元に戻る"
-        ]
-      },
-      {
-        "heading": "役立つ場面。公式が挙げる3つ",
-        "paragraphs": [
-          "1つ目は、別のタイムゾーンにいる上司や同僚を支援する場合です。相手のタイムゾーンに切り替えて、その人の一日や一週間を確認し、ワンクリックで戻せます。2つ目は旅行の計画で、渡航先のタイムゾーンで予定がどう見えるかを事前に確認し、早朝、深夜、昼食の時間帯の重なりを把握できます。",
-          "3つ目は国際会議の調整です。参加者のタイムゾーンで自分のカレンダーを一時的に表示し、空き時間を確認しながら新しい予定を作れます。一時的な表示は、カレンダー内を移動しても維持されます。"
-        ]
-      },
-      {
-        "heading": "いつから・誰が使えるか",
-        "paragraphs": [
-          "展開の対象はRapid ReleaseとScheduled Releaseのドメインで、開始日は2026年12月11日です。機能が表示されるまで15日を超える場合がある拡張ロールアウトだと公式に書かれています。公式の記事の日付は12月14日で、展開開始日のほうが前になっています。原文のとおりに書いています。",
-          "対象は、すべてのGoogle Workspaceのお客様、Workspace Individualの購読者、個人用Googleアカウントの利用者です。この機能に管理者向けの設定はありません。公式が書いているのはWeb版のカレンダーで、モバイルアプリについての記載はありません。"
-        ]
-      },
-      {
-        "heading": "条件別に見ると",
-        "paragraphs": [
-          "ふだんはスマホのカレンダーアプリで予定を見ている場合：公式が書いているのはWeb版のGoogleカレンダーだけです。モバイルアプリで使えるかどうかは、公式の案内からは確認できませんでした。",
-          "海外の相手との会議を、ブラウザのタブを開いたまま何日もかけて調整する場合：一時的な表示はカレンダー内を移動しても維持されますが、タブを閉じるか再読み込みするとリセットされます。よく使う相手のタイムゾーンは、副次・第三のスロットに保存しておけば、毎回検索し直さずに済みます。",
-          "相手の空き時間に合わせて、自分の通知の時刻も変えたい場合：この機能は表示だけを変えます。主要タイムゾーンは変わらないため、通知や他の人から見た空き時間は、自分の主要タイムゾーンのままです。"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "Office・資料作成ロードマップ",
-        "href": "/guide/office-skills/",
-        "kind": "guide"
-      },
-      {
-        "label": "Geminiの使い方ガイド",
-        "href": "/guide/gemini/",
-        "kind": "guide"
-      },
-      {
-        "label": "仕事に使うAIを比較する",
-        "href": "https://ai.manapick.app/",
-        "kind": "ai"
-      }
-    ],
-    "publishedAt": "2026-12-31",
-    "lastChecked": "2026-12-31",
-    "sourceName": "Google Workspace Updates",
-    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
-    "figure": {
-      "type": "compare",
-      "title": "変更点の対比（別のタイムゾーンで予定を見る方法）",
-      "rows": [
-        {
-          "label": "見るために変えるもの",
-          "before": "主要タイムゾーンの設定",
-          "after": "表示だけを一時的に切り替え"
-        }
-      ]
-    }
-  },
-  {
-    "id": "2027-01-01-google-meet-dark-mode-homepage-3f9a21",
-    "headline": "Google Meetにダークモード登場！ 次の会議が一番上に、遅れそうな連絡もホームから",
-    "description": "Googleは12月14日、Google Meetのウェブ版で、ダークモードの選択、次の会議を上に並べるホーム、予定カードからのメール・チャット連絡の3点を追加したと案内しました。",
-    "category": "work",
-    "categoryLabel": "仕事術",
-    "whyCare": "会議にGoogle Meetを使う人向けです。何が変わるか、自分の環境でいつ使えるか、Chatを使っていない場合にどうなるかが分かります。",
-    "facts": [
-      "Googleは2026年12月14日、Google Meetのウェブ版のホームについて3つの更新を案内した。",
-      "外観は「ブラウザの設定に合わせる」「ダーク」「ライト」から選べる。通話中の画面は、どの設定でも暗い表示のまま。",
-      "ホームの予定表では、進行中と今後の会議が上に、終わった会議がその下に並ぶ。",
-      "予定カードのメニュー（3つの点）から、参加者へメールまたはチャットで連絡できる。チャットはGoogle Chatが有効なときだけ使える。",
-      "展開は、Rapid Releaseのドメインが2026年12月14日、Scheduled Releaseのドメインが2027年1月4日から。見えるまで最大15日かかる。"
-    ],
-    "sections": [
-      {
-        "heading": "何が発表されたか。ホームの3つの更新",
-        "paragraphs": [
-          "Googleは2026年12月14日、Workspace Updatesで、Google Meetのウェブ版ホームに3つの更新を加えたと案内しました。今年登場した新しいホームを、見やすく、好みに合わせやすく、すぐ動ける形にする内容です。",
-          "ホームとは、meet.google.comを開いたときに最初に出る画面のことです。公式は、その日の準備をして、会議の添付ファイルに届くための画面だと説明しています。"
-        ],
-        "bullets": [
-          "ダークモードと外観の設定：ホーム・会議前の確認画面・通話後の画面の見た目を選べる",
-          "次の会議が先頭：進行中と今後の会議が上、終わった会議は下に移る",
-          "参加者へ連絡：予定カードのメニューからメールやチャットを送れる"
-        ]
-      },
-      {
-        "heading": "ダークモードの選び方。通話中は変わらない",
-        "paragraphs": [
-          "設定のAppearance（外観）で、3つの中から選びます。初期値は「Browser default（ブラウザの設定に合わせる）」です。",
-          "たとえるなら、部屋の照明のスイッチです。ダークなら常に暗く、ライトなら常に明るく、ブラウザ任せなら家全体の設定に従います。通話中の画面は、どれを選んでも暗い表示のままです。"
-        ],
-        "bullets": [
-          "ブラウザの設定に合わせる：ブラウザの外観設定に自動で合わせる",
-          "ダーク：ブラウザの設定に関係なく、対応するMeetのページを暗い表示にする",
-          "ライト：ブラウザの設定に関係なく、対応するMeetのページを明るい表示にする"
-        ]
-      },
-      {
-        "heading": "遅れそうなときの連絡が、ホームで済む",
-        "paragraphs": [
-          "ホームの予定カードで「More options（その他のオプション）」を開き、「Email guests」か「Chat with guests」を選べるようになりました。",
-          "公式は「遅れそうなとき」「アジェンダの共有」「ちょっとしたフォローアップ」の場面を例に挙げています。Chat with guestsは、Google Chatが有効なユーザーだけが使えます。"
-        ]
-      },
-      {
-        "heading": "いつから使えるか。自分の環境で確かめる",
-        "paragraphs": [
-          "展開は段階的で、表示されるまで最大15日かかります。会社や学校のアカウントは、管理者が選ぶ新機能の受け取り方（早く受け取るRapid Release、決まった時期に受け取るScheduled Release）で始まる日が変わります。",
-          "対象は、すべてのGoogle Workspaceのお客様、Workspace Individualの購読者、個人用Googleアカウントの利用者です。この3つの更新に管理者向けの設定はありません。"
-        ],
-        "bullets": [
-          "12月14日（月）：Rapid Releaseのドメインで展開開始（見えるまで最大15日）",
-          "1月4日（月）：Scheduled Releaseのドメインで展開開始（見えるまで最大15日）",
-          "設定なし：管理者が機能を切り替える画面はない"
-        ]
-      },
-      {
-        "heading": "条件別に見ると",
-        "paragraphs": [
-          "会社のアカウントでGoogle Chatを止めている場合：メールで連絡する項目は使えますが、チャットで連絡する項目は無効になります。公式が書いています。",
-          "Scheduled Releaseの環境で、まだ新しいホームが出ていない場合：公式の開始日は2027年1月4日です。それより前に見えないのは想定どおりなので、設定を探す必要はありません。",
-          "スマホのMeetアプリで使いたい場合：公式が書いているのは、パソコンのウェブ版（meet.google.com）です。アプリについての記載はありません。"
-        ],
-        "bullets": [
-          "できる：ダークの選択／次の会議を上で確認／予定カードからメール連絡",
-          "条件つき：チャットでの連絡（Google Chatが有効なときだけ）",
-          "公式に記載なし：スマホアプリでの同じ機能"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "Office・資料作成ロードマップ",
-        "href": "/guide/office-skills/",
-        "kind": "guide"
-      },
-      {
-        "label": "Geminiの使い方ガイド",
-        "href": "/guide/gemini/",
-        "kind": "guide"
-      },
-      {
-        "label": "仕事に使うAIを比較する",
-        "href": "https://ai.manapick.app/",
-        "kind": "ai"
-      }
-    ],
-    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
-    "figure": {
-      "type": "limits",
-      "title": "Meetのホーム更新の条件",
-      "rows": [
-        {
-          "label": "外観の選択肢",
-          "value": "ブラウザ設定・ダーク・ライトの3つ"
-        },
-        {
-          "label": "通話中の画面",
-          "value": "どの設定でも暗い表示"
-        },
-        {
-          "label": "チャットでの連絡",
-          "value": "Google Chatが有効なときだけ"
-        },
-        {
-          "label": "管理者向けの設定",
-          "value": "なし"
-        }
-      ]
-    },
-    "publishedAt": "2027-01-01",
-    "lastChecked": "2027-01-01",
-    "sourceName": "Google Workspace Updates"
-  },
-  {
-    "id": "2027-01-01-google-drive-html-file-preview-8b4c70",
-    "headline": "AIが作ったHTMLが、Driveでそのまま動く！ ダウンロード不要、ただし外部の画像や別ファイルは読み込まれない",
-    "description": "Googleは12月10日、Google DriveのウェブでHTMLファイルを文字の羅列ではなく描画した画面で見られると案内しました。画像やスクリプトは1ファイルに収める必要があります。",
-    "category": "work",
-    "categoryLabel": "仕事術",
-    "whyCare": "GeminiなどのAIでグラフ付きの資料やミニアプリを作った人、受け取った人向けです。Driveで何が見られるようになるか、表示されない条件は何かが分かります。",
-    "facts": [
-      "Googleは2026年12月10日、Google Driveのウェブで、HTML（.html）ファイルを描画した画面でプレビューできると案内した。",
-      "従来は、HTMLファイルを開くと描画前のコードが表示され、見るにはダウンロードするか外部ツールが必要だった。",
-      "公式は、HTMLファイルは「安全で隔離された」プレビューで表示されると説明している。",
-      "スタイルシート・スクリプト・画像などは、1つのHTMLファイルの中に入っている必要がある。別ファイルや外部に置かれたものは読み込まれない。",
-      "展開は2026年12月8日に始まり、見えるまで最大15日かかる。管理者・利用者向けの設定はない。"
-    ],
-    "sections": [
-      {
-        "heading": "何が発表されたか。コードではなく「完成品」が見える",
-        "paragraphs": [
-          "Googleは2026年12月10日、Google DriveでHTMLファイルを、描画された状態でプレビューできるようにしたと案内しました。インタラクティブなダッシュボード、レポート、試作品が、Driveのファイルプレビューの中でそのまま動きます。",
-          "HTMLは、ウェブページの見た目と動きを書いたファイルです。料理にたとえると、これまでは「レシピ（コード）」しか見えず、今回から「できあがった料理（画面）」が見えるようになりました。"
-        ]
-      },
-      {
-        "heading": "なぜ今なのか。AIが作るHTMLが増えている",
-        "paragraphs": [
-          "公式は、Geminiなどのツールで、データ・見た目・動きを1つにまとめたHTMLファイルを作る人が増えていると説明しています。これまでDriveで開いても、描画されていないコードが出るだけでした。",
-          "そのため、ダウンロードするか、外部のツールを使う必要がありました。今回からは、Driveの共有や権限の管理を保ったまま、その場で見て、共有し、コメントできます。"
-        ]
-      },
-      {
-        "heading": "表示されるもの、されないもの",
-        "paragraphs": [
-          "公式は2つの注意を書いています。公式の説明では、プレビューは「安全で隔離された」形で表示されること、そして画像・スクリプト・スタイルシートなどがすべて1つのHTMLファイルの中に入っている必要があることです。",
-          "別のファイルとして置いた資料や、外のサイトにある素材は、読み込まれません。見た目が崩れたときは、まずこの条件を疑うとよいでしょう。"
-        ],
-        "bullets": [
-          "表示される：1つのファイルに、画像・スクリプト・スタイルがすべて入ったHTML",
-          "表示されない：別ファイルとして置いた素材／外部のサイトから読み込む素材"
-        ]
-      },
-      {
-        "heading": "いつから・誰が使えるか",
-        "paragraphs": [
-          "展開の対象はRapid ReleaseとScheduled Releaseの両方で、開始日は2026年12月8日です。見えるまで最大15日かかる段階的な展開です。公式の記事の日付は12月10日で、展開開始日のほうが前になっています。",
-          "対象は、すべてのGoogle Workspaceのお客様と、個人用Googleアカウントの利用者です。管理者の設定も、利用者側の設定もありません。HTMLファイルを開くだけです。"
-        ],
-        "bullets": [
-          "12月8日（火）：展開開始（Rapid Release・Scheduled Release）",
-          "12月10日（木）：Workspace Updatesで案内",
-          "設定なし：管理者・利用者とも切り替えは不要"
-        ]
-      },
-      {
-        "heading": "条件別に見ると",
-        "paragraphs": [
-          "AIが作ったグラフ入りのHTMLを同僚に渡す場合：Driveに置いて共有すれば、相手はダウンロードせずにブラウザで動きを見られます。公式は、Driveの既存の共有・アクセス管理が保たれると書いています。",
-          "画像を別フォルダに置いたHTMLの場合：別ファイルは読み込まれないため、画像が出ない可能性があります。画像を埋め込んだ1ファイルにしてから共有します。",
-          "スマホのDriveアプリで開きたい場合：公式が書いているのはDriveのウェブです。アプリについての記載はありません。"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "生成AIの使い方ガイド",
-        "href": "/guide/generative-ai/",
-        "kind": "guide"
-      },
-      {
-        "label": "Office・資料作成ロードマップ",
-        "href": "/guide/office-skills/",
-        "kind": "guide"
-      },
-      {
-        "label": "仕事に使うAIを比較する",
-        "href": "https://ai.manapick.app/",
-        "kind": "ai"
-      }
-    ],
-    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
-    "figure": {
-      "type": "compare",
-      "title": "DriveでHTMLを開いたときの違い",
-      "rows": [
-        {
-          "label": "開いたときの画面",
-          "before": "描画されないコード",
-          "after": "描画された画面"
-        },
-        {
-          "label": "見るために必要なもの",
-          "before": "ダウンロードか外部ツール",
-          "after": "Driveのプレビューだけ"
-        }
-      ]
-    },
-    "publishedAt": "2027-01-01",
-    "lastChecked": "2027-01-01",
-    "sourceName": "Google Workspace Updates"
-  },
-  {
-    "id": "2027-01-01-google-sites-edit-drive-html-file-d27e55",
-    "headline": "DriveのHTMLファイルが、ワンクリックでサイトの下書きに変身！ 元ファイルはそのまま、公開は自分で決める",
-    "description": "Googleは12月10日、Google Driveに置いたHTMLファイルをGoogleサイトで開き、新しい非公開の下書きとして編集できるようにしたと案内しました。元のファイルは変わりません。",
-    "category": "work",
-    "categoryLabel": "仕事術",
-    "whyCare": "AIで作ったダッシュボードや記録表を、チームや生徒に見せたい人向けです。開き方、公開までの流れ、使える条件が分かります。",
-    "facts": [
-      "Googleは2026年12月10日、Google DriveのHTMLファイルをGoogleサイトで直接開けるようにしたと案内した。",
-      "開くと、新しい非公開のサイトの下書きにファイルが入り、操作できる状態のまま編集できる。",
-      "開き方は、DriveでHTMLファイルを開いて「Edit with Google Sites」を選ぶか、右クリックから「Open with > Google Sites」を選ぶ。",
-      "Driveにある元のファイルは変更されない。",
-      "利用にはGoogleサイトが有効で、サイトの作成・編集が許可されている必要がある。展開は2026年12月10日に始まり、見えるまで最大15日かかる。"
-    ],
-    "sections": [
-      {
-        "heading": "何が発表されたか。HTMLが「サイトの下書き」になる",
-        "paragraphs": [
-          "Googleは2026年12月10日、Google Driveに保存したHTMLファイルを、Googleサイトで直接開けるようにしたと案内しました。ワンクリックで、ファイルが新しい非公開の下書きサイトに入ります。",
-          "たとえるなら、書き上げた原稿のコピーを、清書用のノートに貼り付ける作業をGoogleが代わりにやってくれるイメージです。原稿そのものは手元に残ります。"
-        ]
-      },
-      {
-        "heading": "使い方。2通りの開き方",
-        "paragraphs": [
-          "公式の手順は2つです。DriveでHTMLファイルを開いて「Edit with Google Sites」を選ぶ方法と、ファイルを右クリックして「Open with」から「Google Sites」を選ぶ方法です。",
-          "どちらも、新しい下書きとしてGoogleサイトで開きます。Driveの元ファイルには手が入りません。"
-        ],
-        "bullets": [
-          "手順1：DriveでHTMLファイルを開く",
-          "手順2：「Edit with Google Sites」を選ぶ（右クリックの「Open with > Google Sites」でも可）",
-          "手順3：新しい下書きで内容を足して、公開して共有する"
-        ]
-      },
-      {
-        "heading": "なぜ便利なのか。変換せずに共有できる",
-        "paragraphs": [
-          "公式は、AIツールで作ったダッシュボード、試作品、記録表を、チームや顧客や生徒と共有する場面を挙げています。ファイルを変換したり、見た目が崩れたりする心配なく、動く状態で取り込めます。",
-          "取り込んだあとは、ほかのコンテンツを足し、サイトとして公開し、通常のGoogleサイトと同じように共有できます。下書きは非公開から始まります。"
-        ]
-      },
-      {
-        "heading": "いつから・誰が使えるか。条件は2つ",
-        "paragraphs": [
-          "展開の対象はRapid ReleaseとScheduled Releaseの両方で、開始日は2026年12月10日です。見えるまで最大15日かかる段階的な展開です。",
-          "対象は、すべてのGoogle Workspaceのお客様、Workspace Individualの購読者、個人用Googleアカウントの利用者です。新しい管理者設定はありませんが、Googleサイトが有効で、サイトの作成・編集が許可されていることが条件です。"
-        ],
-        "bullets": [
-          "12月10日（木）：展開開始（Rapid Release・Scheduled Release）",
-          "条件1：自分のアカウントでGoogleサイトが有効",
-          "条件2：サイトの作成・編集が許可されている"
-        ]
-      },
-      {
-        "heading": "条件別に見ると",
-        "paragraphs": [
-          "学校や会社のアカウントで、サイトの作成が許可されていない場合：この機能は使えません。公式が条件として書いています。許可は管理者に確かめてください。",
-          "公開前に見た目を確かめたい場合：取り込み直後は非公開の下書きで、Driveの元ファイルも変わりません。公式は、公開して共有するのはそのあとの操作だと説明しています。",
-          "Driveの「プレビュー」との違いを知りたい場合：プレビューは見るための機能です。サイトに取り込むのは、編集して公開するための別の入口です。"
-        ],
-        "bullets": [
-          "向いている：動くHTMLを、サイトとして公開・共有したい",
-          "向いていない：見るだけならDriveのプレビューで足りる"
-        ]
-      }
-    ],
-    "relatedLinks": [
-      {
-        "label": "生成AIの使い方ガイド",
-        "href": "/guide/generative-ai/",
-        "kind": "guide"
-      },
-      {
-        "label": "Office・資料作成ロードマップ",
-        "href": "/guide/office-skills/",
-        "kind": "guide"
-      },
-      {
-        "label": "仕事に使うAIを比較する",
-        "href": "https://ai.manapick.app/",
-        "kind": "ai"
-      }
-    ],
-    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
-    "figure": {
-      "type": "limits",
-      "title": "GoogleサイトでHTMLを開くときの条件",
-      "rows": [
-        {
-          "label": "取り込み先",
-          "value": "新しい非公開の下書き"
-        },
-        {
-          "label": "Driveの元ファイル",
-          "value": "変更されない"
-        },
-        {
-          "label": "必要な条件",
-          "value": "サイトの作成・編集の許可"
-        },
-        {
-          "label": "管理者向けの設定",
-          "value": "新しい設定なし"
-        }
-      ]
-    },
-    "publishedAt": "2027-01-01",
-    "lastChecked": "2027-01-01",
-    "sourceName": "Google Workspace Updates"
   }
 ]
