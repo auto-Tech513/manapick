@@ -1,3 +1,4 @@
+import Link from "next/link";
 import PointsEntryLink from "@/components/PointsEntryLink";
 import SiteFoot from "@/components/SiteFoot";
 
@@ -5,7 +6,7 @@ import SiteFoot from "@/components/SiteFoot";
 export default function SiteFooter() {
   return (
     <SiteFoot
-      brand={<p className="lb-wordmark ft-wordmark">manapick</p>}
+      brand={<Link href="/" prefetch={false} className="lb-wordmark" style={{ color: "#fff" }} aria-label="Manapick トップへ">manapick</Link>}
       points={(link) => <PointsEntryLink entry="footer" href={link.href}>{link.label}</PointsEntryLink>}
     />
   );
