@@ -1,7 +1,6 @@
 import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import { guidePath, guides } from "@/lib/guides";
 import { absoluteUrl, genreDisplayName } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
@@ -79,10 +78,6 @@ export default function GuideIndexPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link>
-        <Link className="knowledge-header-link" href="/start/">今日の1本診断</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link><span aria-hidden="true">/</span><span>学習ロードマップ</span>
       </nav>

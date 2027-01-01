@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import TrackedPrLink from "@/components/TrackedPrLink";
@@ -61,7 +60,6 @@ export default function ShopPage() {
     <main className="mp-shop-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, "\\u003c") }} />
-      <header className="mp-shop-topbar google-anno-skip"><Link href="/" aria-label="Manapickトップへ"><BrandLogo /></Link><Link href="/">学習動画へ戻る</Link></header>
       <nav className="mp-shop-breadcrumbs" aria-label="パンくず"><Link href="/">トップ</Link><span>/</span><span>manapi商店</span></nav>
       <header className="mp-shop-hero">
         <span aria-hidden="true">MP</span>

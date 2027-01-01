@@ -2,7 +2,6 @@ import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import Link from "next/link";
 import AdSlot from "@/components/AdSlot";
-import BrandLogo from "@/components/BrandLogo";
 import { absoluteUrl } from "@/lib/manapick";
 import { newsItems, newsPath, newsReadingMinutes } from "@/lib/news";
 import Phrase from "@/components/Phrase";
@@ -103,10 +102,6 @@ export default function NewsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link>
-        <Link className="knowledge-header-link" href="/new/">新着動画を見る</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link><span aria-hidden="true">›</span><span>学びニュース</span>
       </nav>

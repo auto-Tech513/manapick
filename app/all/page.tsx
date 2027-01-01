@@ -6,7 +6,6 @@ import { guides, guidePath } from "@/lib/guides";
 import { learningIntentPath, learningIntents } from "@/lib/learning-intents";
 import { MANAPICK_AI_URL, MANAPICK_CAREER_URL, MANAPICK_LICENSE_URL } from "@/lib/brand-links";
 import Phrase from "@/components/Phrase";
-import BrandLogo from "@/components/BrandLogo";
 import PrBand from "@/components/PrBand";
 import { shopProducts } from "@/lib/shop-products";
 import { fitMetaDescription } from "@/lib/meta-description";
@@ -72,12 +71,6 @@ export default function AllPagesIndex() {
   return (
     <main className="knowledge-page mp-sitemap-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="knowledge-header-link" href="/guide/">ロードマップ</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>
         <span aria-hidden="true">›</span>

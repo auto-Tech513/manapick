@@ -5241,3 +5241,10 @@ section[id], details[id], article[id] { scroll-margin-top: 16px; }
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* 上部メニュー（GlobalNav）と右上の☰（2027-01-01 作り直し） */
+@media (min-width: 1100px) { .lb-hd-inner { gap: 20px; } .lb-hd .top-search { max-width: 250px; } }
+/* 各ページのロゴの帯を共通のヘッダーにまとめた分、上の余白を足す */
+.knowledge-breadcrumb.knowledge-breadcrumb, .guide-breadcrumb.guide-breadcrumb, .video-breadcrumb.video-breadcrumb { margin-top: 16px; }
+.mp-shop-page { padding-top: 4px; }
+.my-page .my-hero { margin-top: 20px; }

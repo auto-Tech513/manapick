@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import StudyPlanBuilder, { type StudyPlanGenre } from "@/components/StudyPlanBuilder";
 import { buildPlanVideos } from "@/lib/study-plan";
 import roadmapsData from "@/content/roadmaps.json";
@@ -139,10 +138,6 @@ export default function StudyPlanPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link>
-        <Link className="knowledge-header-link" href="/start/">今日の1本診断</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link><span aria-hidden="true">›</span><span>7日学習プラン</span>
       </nav>

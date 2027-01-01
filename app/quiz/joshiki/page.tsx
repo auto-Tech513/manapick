@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AdSlot from "@/components/AdSlot";
-import BrandLogo from "@/components/BrandLogo";
 import Joshiki from "@/components/Joshiki";
 import css from "@/components/Joshiki.module.css";
 import Phrase from "@/components/Phrase";
@@ -25,7 +24,6 @@ export default function Page() {
   return (
     <main className="knowledge-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs).replace(/</g, "\\u003c") }} />
-      <header className="knowledge-header google-anno-skip"><Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link><Link className="knowledge-header-link" href="/quiz/">用語クイズ</Link></header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず"><Link href="/">ホーム</Link><span aria-hidden="true">›</span><Link href="/quiz/">用語クイズ</Link><span aria-hidden="true">›</span><span>大人の常識チェック</span></nav>
       <section className="knowledge-hero">
         <h1><Phrase>大人の常識チェック</Phrase></h1>

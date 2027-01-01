@@ -2,7 +2,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import AdSlot from "@/components/AdSlot";
 import ToolRunner from "@/components/tools/ToolRunner";
 import StudyTimer from "@/components/tools/StudyTimer";
@@ -20,7 +19,7 @@ export const indexMeta = (): Metadata => meta(`${SITE.index}｜${TOOLS.map((t) =
 
 function Shell({ index, leaf, path, children }: { index: string; leaf?: string; path: string; children: ReactNode }) {
   void path;
-  return <main className="study-plan-page"><header className="knowledge-header google-anno-skip"><Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link><Link className="knowledge-header-link" href="/start/">今日の1本診断</Link></header><nav className="knowledge-breadcrumb" aria-label="パンくず"><Link href="/">ホーム</Link><span aria-hidden="true">›</span>{leaf ? <><Link href="/tools/">{index}</Link><span aria-hidden="true">›</span><span>{leaf}</span></> : <span>{index}</span>}</nav><div className="study-plan-hero" style={{ display: "block", paddingTop: 18, paddingBottom: 60 }}>{children}</div></main>;
+  return <main className="study-plan-page"><nav className="knowledge-breadcrumb" aria-label="パンくず"><Link href="/">ホーム</Link><span aria-hidden="true">›</span>{leaf ? <><Link href="/tools/">{index}</Link><span aria-hidden="true">›</span><span>{leaf}</span></> : <span>{index}</span>}</nav><div className="study-plan-hero" style={{ display: "block", paddingTop: 18, paddingBottom: 60 }}>{children}</div></main>;
 }
 const Json = ({ data }: { data: unknown }) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;
 

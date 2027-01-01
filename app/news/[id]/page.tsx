@@ -8,7 +8,6 @@ import { notFound } from "next/navigation";
 import { Fragment } from "react";
 import AdSlot from "@/components/AdSlot";
 import ArticleTerms from "@/components/ArticleTerms";
-import BrandLogo from "@/components/BrandLogo";
 import NewsShareBar from "@/components/NewsShareBar";
 import { absoluteUrl } from "@/lib/manapick";
 import { findNews, newsItems, newsModifiedAt, newsPath, newsReadingMinutes, relatedNewsItems, type NewsItem } from "@/lib/news";
@@ -173,10 +172,6 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link>
-        <Link className="knowledge-header-link" href="/news/">ニュース一覧</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link><span aria-hidden="true">›</span>
         <Link href="/news/">学びニュース</Link><span aria-hidden="true">›</span>

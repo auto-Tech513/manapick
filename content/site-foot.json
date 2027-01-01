@@ -1,0 +1,169 @@
+{
+ "site": "mp",
+ "foot": {
+  "lead": "学び直しを、最短ルートに。YouTubeの学習動画を7つの軸で採点し、見る順番まで整理しています。",
+  "groups": [
+   {
+    "title": "探す",
+    "items": [
+     {
+      "href": "/#genre-picker",
+      "label": "10ジャンル一覧"
+     },
+     {
+      "href": "/guide/",
+      "label": "ロードマップ一覧"
+     },
+     {
+      "href": "/learn/",
+      "label": "検索で多い学習テーマ"
+     },
+     {
+      "href": "/youtube-learning/",
+      "label": "おすすめ動画"
+     },
+     {
+      "href": "/ranking/",
+      "label": "ランキング"
+     },
+     {
+      "href": "/new/",
+      "label": "新着動画"
+     },
+     {
+      "href": "/news/",
+      "label": "学びニュース"
+     },
+     {
+      "href": "/glossary/",
+      "label": "用語集"
+     }
+    ]
+   },
+   {
+    "title": "使う",
+    "items": [
+     {
+      "href": "/start/",
+      "label": "今日の1本診断"
+     },
+     {
+      "href": "/study-plan/",
+      "label": "7日学習プラン"
+     },
+     {
+      "href": "/tools/",
+      "label": "勉強に使える道具"
+     },
+     {
+      "href": "/quiz/",
+      "label": "用語クイズ"
+     },
+     {
+      "href": "/my/",
+      "label": "マイページ"
+     },
+     {
+      "href": "/my/#my-points",
+      "label": "ポイント・スタンプラリー"
+     },
+     {
+      "href": "/shop/",
+      "label": "manapi商店"
+     },
+     {
+      "href": "/premium/",
+      "label": "プレミアム"
+     }
+    ]
+   },
+   {
+    "title": "このサイトについて",
+    "items": [
+     {
+      "href": "/about-score/",
+      "label": "採点方法"
+     },
+     {
+      "href": "/research/youtube-learning-data/",
+      "label": "学習動画データ"
+     },
+     {
+      "href": "/faq/",
+      "label": "よくある質問"
+     },
+     {
+      "href": "/network/",
+      "label": "姉妹サイト案内"
+     },
+     {
+      "href": "/business/",
+      "label": "法人向けメニュー"
+     },
+     {
+      "href": "/all/",
+      "label": "すべてのページ"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "一部のリンクには広告・アフィリエイトを含む場合があります。"
+  ],
+  "legal": [
+   {
+    "href": "/operator/",
+    "label": "運営者情報"
+   },
+   {
+    "href": "/privacy/",
+    "label": "プライバシーポリシー"
+   },
+   {
+    "href": "/affiliate/",
+    "label": "広告・アフィリエイト"
+   },
+   {
+    "href": "/disclaimer/",
+    "label": "免責事項"
+   },
+   {
+    "href": "/contact/",
+    "label": "お問い合わせ"
+   },
+   {
+    "href": "https://www.google.com/preferences/favorites?q=manapick.app",
+    "label": "Googleでお気に入りに追加",
+    "ext": true
+   }
+  ],
+  "sns": [
+   {
+    "href": "https://x.com/manapick_app",
+    "label": "X",
+    "ext": true
+   },
+   {
+    "href": "https://www.youtube.com/@Manapick_app",
+    "label": "YouTube",
+    "ext": true
+   },
+   {
+    "href": "https://www.instagram.com/manapick_app/",
+    "label": "Instagram",
+    "ext": true
+   },
+   {
+    "href": "https://bsky.app/profile/manapick.bsky.social",
+    "label": "Bluesky",
+    "ext": true
+   },
+   {
+    "href": "https://lin.ee/5DpH9VV",
+    "label": "LINE",
+    "ext": true
+   }
+  ],
+  "copy": "© 2026–2027 manapick"
+ }
+}

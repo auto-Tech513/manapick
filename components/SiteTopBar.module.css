@@ -1,0 +1,15 @@
+.bar { position: relative; z-index: 40; background: var(--nw-paper, #fff); border-bottom: 1px solid rgba(20, 23, 31, .16); }
+.in { display: flex; align-items: center; gap: 20px; box-sizing: border-box; max-width: 1280px; height: 68px; margin: 0 auto; padding: 0 40px; }
+.logo { display: inline-flex; align-items: center; min-height: 44px; flex: none; }
+.side { display: flex; align-items: center; gap: 10px; margin-left: auto; flex: none; }
+.menu { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 44px; padding: 0 16px; border: 1.5px solid #14171f; border-radius: 999px; background: #fff; color: #14171f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.menu svg { width: 19px; height: 19px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; }
+.menu:hover { background: #e6ecf8; }
+.go { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; background: #14171f; color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; } .go:hover { background: #1f3a8a; }
+.menu { display: none; }
+.my { display: none; align-items: center; min-height: 44px; padding: 0 6px; color: #14171f; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; } .my:hover { text-decoration: underline; text-underline-offset: 5px; }
+/* PC は上の帯に検索とメニューがある */
+@media (min-width: 1024px) { .my { display: inline-flex; } }
+@media (max-width: 1023px) { .in { padding: 0 24px; } .menu { display: inline-flex; width: 44px; padding: 0; } }
+@media (max-width: 640px) { .in { height: 58px; padding: 0 14px 0 16px; gap: 10px; } .side { gap: 8px; } .go { padding: 0 14px; font-size: 13px; } }
+@media print { .bar { display: none; } }

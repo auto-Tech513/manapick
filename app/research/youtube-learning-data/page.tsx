@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import {
   absoluteUrl,
   genreDisplayName,
@@ -124,12 +123,6 @@ export default function YoutubeLearningDataPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="knowledge-header-link" href="/about-score/">採点方法</Link>
-      </header>
 
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>

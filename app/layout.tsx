@@ -6,6 +6,7 @@ import PointsTracker from "@/components/PointsTracker";
 import { MANAPICK_AI_URL, MANAPICK_CAREER_URL, MANAPICK_COMPANY_ORIGIN, MANAPICK_LICENSE_URL } from "@/lib/brand-links";
 import SiteFooter from "@/components/SiteFooter";
 import SiteBottomNav from "@/components/SiteBottomNav";
+import SiteTopBar from "@/components/SiteTopBar";
 import NetworkRail from "@/components/NetworkRail";
 import NetworkClickTracker from "@/components/NetworkClickTracker";
 import { absoluteUrl, SITE_URL } from "@/lib/manapick";
@@ -202,6 +203,7 @@ export default function RootLayout({
         <PointsTracker />
         <NetworkClickTracker />
         <NetworkRail />
+        <SiteTopBar />
         {children}
         <SiteFooter />
         <SiteBottomNav />

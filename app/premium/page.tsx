@@ -1,7 +1,6 @@
 /* 自動で配った物。正本は ops/kit/premium（直すときは正本を直して deploy.py） */
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import AdFreeScreen from "@/components/AdFreeScreen";
 import { HONKE_PRODUCTS, paymentLinkFor } from "./_lib/products";
 import { PremiumShelf } from "@/components/premium/PremiumShow";
@@ -43,5 +42,5 @@ const FOLDS = [
 
 export default function PremiumPage() {
   void PATH;
-  return <><AdFreeScreen /><main className="study-plan-page"><header className="knowledge-header google-anno-skip"><Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link><Link className="knowledge-header-link" href="/start/">今日の1本診断</Link></header><nav className="knowledge-breadcrumb" aria-label="パンくず"><Link href="/">ホーム</Link><span aria-hidden="true">›</span>{LEAF ? <><Link href="/premium/">{INDEX}</Link><span aria-hidden="true">›</span><span>{LEAF}</span></> : <span>{INDEX}</span>}</nav><div style={{ maxWidth: 1152, margin: "0 auto", padding: "14px 16px 72px" }}><PremiumShelf use={USE} lead={LEAD} products={PRODUCTS} folds={FOLDS} /></div></main></>;
+  return <><AdFreeScreen /><main className="study-plan-page"><nav className="knowledge-breadcrumb" aria-label="パンくず"><Link href="/">ホーム</Link><span aria-hidden="true">›</span>{LEAF ? <><Link href="/premium/">{INDEX}</Link><span aria-hidden="true">›</span><span>{LEAF}</span></> : <span>{INDEX}</span>}</nav><div style={{ maxWidth: 1152, margin: "0 auto", padding: "14px 16px 72px" }}><PremiumShelf use={USE} lead={LEAD} products={PRODUCTS} folds={FOLDS} /></div></main></>;
 }

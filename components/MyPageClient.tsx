@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import MetricHelp from "@/components/MetricHelp";
 import PwaInstallButton from "@/components/PwaInstallButton";
 import PointsPanel from "@/components/PointsPanel";
@@ -233,12 +232,6 @@ export default function MyPageClient() {
 
   return (
     <main className="my-page">
-      <header className="my-header">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link href="/" className="my-header-link">トップへ</Link>
-      </header>
 
       <section className="my-hero">
         <p className="section-eyebrow">My Manapick</p>

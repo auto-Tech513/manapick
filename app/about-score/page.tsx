@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import { absoluteUrl } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
 import { fitMetaDescription } from "@/lib/meta-description";
@@ -58,11 +57,6 @@ export default function AboutScorePage() {
   return (
     <>
       <main className="score-page">
-        <header className="score-page-header google-anno-skip">
-          <Link href="/" aria-label="Manapick トップへ">
-            <BrandLogo compact />
-          </Link>
-        </header>
 
       <section className="score-hero">
         <p className="section-eyebrow">Manapickスコア</p>

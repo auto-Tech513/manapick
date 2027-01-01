@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import GlossaryQuiz from "@/components/GlossaryQuiz";
 import QuizQuestions from "@/components/QuizQuestions";
 import Phrase from "@/components/Phrase";
@@ -52,12 +51,6 @@ export default function QuizPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="knowledge-header-link" href="/glossary/">用語集</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>
         <span aria-hidden="true">›</span>

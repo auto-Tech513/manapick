@@ -4,7 +4,6 @@ import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import BrandLogo from "@/components/BrandLogo";
 import LearningNote from "@/components/LearningNote";
 import NetworkContextBand from "@/components/NetworkContextBand";
 import FoldSection from "@/components/FoldSection";
@@ -233,12 +232,6 @@ export default async function VideoPage({ params }: VideoPageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="video-page-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="video-header-link" href="/about-score/">採点方法</Link>
-      </header>
 
       <nav className="video-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>

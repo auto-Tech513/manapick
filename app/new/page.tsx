@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import AdSlot from "@/components/AdSlot";
-import BrandLogo from "@/components/BrandLogo";
 import {
   absoluteUrl,
   genreDisplayName,
@@ -104,12 +103,6 @@ export default function NewPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="knowledge-header-link" href="/ranking/">ランキングを見る</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>
         <span aria-hidden="true">›</span>

@@ -8,7 +8,6 @@ import LinkText from "@/components/LinkText";
 import Phrase from "@/components/Phrase";
 import StampMark from "@/components/StampMark";
 import { notFound } from "next/navigation";
-import BrandLogo from "@/components/BrandLogo";
 import GuidePrCard from "@/components/GuidePrCard";
 import NetworkContextBand from "@/components/NetworkContextBand";
 import FoldSection from "@/components/FoldSection";
@@ -206,12 +205,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="guide-page-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="guide-header-link" href="/about-score/">採点方法</Link>
-      </header>
 
       <nav className="guide-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>

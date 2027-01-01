@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import FoldSection from "@/components/FoldSection";
 import AdSlot from "@/components/AdSlot";
-import BrandLogo from "@/components/BrandLogo";
 import { learningIntentPath, learningIntents } from "@/lib/learning-intents";
 import { absoluteUrl, genreDisplayName, genreLabel, scoreText, videoPath, youtubeThumbnail, type Video } from "@/lib/manapick";
 import { rankedVideos } from "@/lib/rankings";
@@ -201,12 +200,6 @@ export default function YoutubeLearningPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="knowledge-header-link" href="/start/">今日の1本診断</Link>
-      </header>
 
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>

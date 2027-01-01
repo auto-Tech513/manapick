@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BrandLogo from "@/components/BrandLogo";
 import { findGuide, guidePath } from "@/lib/guides";
 import { absoluteUrl, videos } from "@/lib/manapick";
 import Phrase from "@/components/Phrase";
@@ -88,10 +87,6 @@ export default function ChannelFeaturesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ"><BrandLogo compact /></Link>
-        <Link className="knowledge-header-link" href="/start/">今日の1本診断</Link>
-      </header>
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link><span aria-hidden="true">/</span><Link href="/guide/">学習ロードマップ</Link><span aria-hidden="true">/</span><span>チャンネル特集</span>
       </nav>

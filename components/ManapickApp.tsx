@@ -1,5 +1,7 @@
 "use client";
 
+import GlobalNav from "@/components/GlobalNav";
+import { MenuToggle } from "@/components/SiteTopBar";
 import Fuse from "fuse.js";
 import Image from "next/image";
 import Link from "next/link";
@@ -1254,17 +1256,7 @@ function ManapickAppMain({
           <a href="#top" className="lb-wordmark min-w-0 shrink-0" aria-label="Manapick トップ">
             manapick
           </a>
-          <nav className="lb-hd-nav" aria-label="サイト内リンク">
-            <a className="lb-nav-current" href="#search">
-              さがす
-            </a>
-            <a href="#roadmap">ロードマップ</a>
-            <a href="/ranking/">ランキング</a>
-            <a href="/new/">新着</a>
-            <Link href="/news/">ニュース</Link>
-            <a href="/glossary/">用語集</a>
-            <a href="/shop/">manapi商店</a>
-          </nav>
+          <GlobalNav />
           <div className={suggestionsOpen && suggestionsAnchor === "header" ? "top-search-wrap is-panel-open" : "top-search-wrap"}>
             <label className="top-search" aria-label="動画を検索">
               <span className="sr-only">動画を検索</span>
@@ -1325,6 +1317,7 @@ function ManapickAppMain({
           <a className="lb-me" href="/my/">
             マイページ
           </a>
+          <MenuToggle />
         </div>
       </header>
       {menuOpen ? (

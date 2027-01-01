@@ -5,7 +5,6 @@ import TopicMap from "@/components/TopicMap";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AdSlot from "@/components/AdSlot";
-import BrandLogo from "@/components/BrandLogo";
 import NetworkContextBand from "@/components/NetworkContextBand";
 import PrBand from "@/components/PrBand";
 import { externalRel } from "@/lib/network-links";
@@ -106,12 +105,6 @@ export default async function LearnIntentPage({ params }: LearnPageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <header className="knowledge-header google-anno-skip">
-        <Link href="/" aria-label="Manapick トップへ">
-          <BrandLogo compact />
-        </Link>
-        <Link className="knowledge-header-link" href="/learn/">学習テーマ一覧</Link>
-      </header>
 
       <nav className="knowledge-breadcrumb" aria-label="パンくず">
         <Link href="/">ホーム</Link>

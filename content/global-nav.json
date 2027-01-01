@@ -1,0 +1,352 @@
+{
+ "site": "mp",
+ "nav": [
+  {
+   "label": "動画を探す",
+   "href": "/youtube-learning/",
+   "match": [
+    "/youtube-learning/",
+    "/genre/",
+    "/learn/",
+    "/video/",
+    "/new/"
+   ],
+   "lead": "見るべき一本から、始めよう",
+   "all": "おすすめ動画を見る",
+   "groups": [
+    {
+     "title": "ジャンル",
+     "items": [
+      {
+       "href": "/genre/ai/",
+       "label": "生成AI"
+      },
+      {
+       "href": "/genre/prog/",
+       "label": "プログラミング"
+      },
+      {
+       "href": "/genre/video/",
+       "label": "動画編集"
+      },
+      {
+       "href": "/genre/english/",
+       "label": "英語"
+      },
+      {
+       "href": "/genre/data/",
+       "label": "データ分析・DX"
+      },
+      {
+       "href": "/genre/marke/",
+       "label": "Webマーケティング"
+      },
+      {
+       "href": "/genre/biz/",
+       "label": "Office・資料作成"
+      },
+      {
+       "href": "/genre/shikaku/",
+       "label": "資格試験"
+      },
+      {
+       "href": "/genre/kaikei/",
+       "label": "簿記・FP・会計"
+      },
+      {
+       "href": "/genre/money/",
+       "label": "お金・投資"
+      }
+     ]
+    },
+    {
+     "title": "探し方を変える",
+     "items": [
+      {
+       "href": "/start/",
+       "label": "今日の1本診断",
+       "note": "3つの質問で、今日見る1本を選ぶ"
+      },
+      {
+       "href": "/learn/",
+       "label": "学習テーマ",
+       "note": "検索で多いテーマから巡る"
+      },
+      {
+       "href": "/new/",
+       "label": "新着動画",
+       "note": "新しく載せた動画から見る"
+      },
+      {
+       "href": "/guide/channels/",
+       "label": "チャンネル特集",
+       "note": "教え方の合う先生を探す"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ロードマップ",
+   "href": "/guide/",
+   "match": [
+    "/guide/"
+   ],
+   "lead": "見る順番まで、決まっている",
+   "all": "ロードマップ一覧",
+   "groups": [
+    {
+     "title": "資格",
+     "items": [
+      {
+       "href": "/guide/boki3-plan/",
+       "label": "日商簿記3級"
+      },
+      {
+       "href": "/guide/fp3/",
+       "label": "FP3級"
+      },
+      {
+       "href": "/guide/takken/",
+       "label": "宅建"
+      },
+      {
+       "href": "/guide/it-passport/",
+       "label": "ITパスポート"
+      },
+      {
+       "href": "/guide/fe/",
+       "label": "基本情報技術者"
+      },
+      {
+       "href": "/guide/kikenbutsu-otsu4/",
+       "label": "危険物乙4"
+      },
+      {
+       "href": "/guide/gyoseishoshi/",
+       "label": "行政書士"
+      },
+      {
+       "href": "/guide/touroku-hanbaisha/",
+       "label": "登録販売者"
+      }
+     ]
+    },
+    {
+     "title": "仕事のスキル",
+     "items": [
+      {
+       "href": "/guide/excel-basics/",
+       "label": "Excel"
+      },
+      {
+       "href": "/guide/power-bi/",
+       "label": "Power BI"
+      },
+      {
+       "href": "/guide/python/",
+       "label": "Python"
+      },
+      {
+       "href": "/guide/generative-ai/",
+       "label": "生成AI"
+      },
+      {
+       "href": "/guide/office-skills/",
+       "label": "Word・PowerPoint"
+      },
+      {
+       "href": "/guide/web-marketing/",
+       "label": "マーケティング"
+      }
+     ]
+    },
+    {
+     "title": "英語・お金",
+     "items": [
+      {
+       "href": "/guide/english/",
+       "label": "英語の独学"
+      },
+      {
+       "href": "/guide/toeic/",
+       "label": "TOEIC"
+      },
+      {
+       "href": "/guide/eikaiwa/",
+       "label": "英会話"
+      },
+      {
+       "href": "/guide/nisa/",
+       "label": "新NISA"
+      },
+      {
+       "href": "/guide/ideco/",
+       "label": "iDeCo"
+      },
+      {
+       "href": "/guide/kakei/",
+       "label": "家計管理"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ランキング",
+   "href": "/ranking/",
+   "match": [
+    "/ranking/"
+   ],
+   "lead": "点数は、7つの軸で",
+   "all": "ランキングを見る",
+   "groups": [
+    {
+     "title": "順位と採点",
+     "items": [
+      {
+       "href": "/ranking/",
+       "label": "人気の動画ランキング",
+       "note": "人気・高スコア・新着の順位"
+      },
+      {
+       "href": "/about-score/",
+       "label": "採点方法",
+       "note": "7軸35点の付け方"
+      },
+      {
+       "href": "/research/youtube-learning-data/",
+       "label": "学習動画のデータ",
+       "note": "掲載動画を集計した数字"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "道具",
+   "href": "/tools/",
+   "match": [
+    "/tools/",
+    "/start/",
+    "/study-plan/",
+    "/quiz/",
+    "/my/"
+   ],
+   "lead": "続けるための、小さな道具",
+   "all": "道具の一覧",
+   "groups": [
+    {
+     "title": "勉強する",
+     "items": [
+      {
+       "href": "/tools/timer/",
+       "label": "学習タイマー",
+       "note": "25分やって5分休む"
+      },
+      {
+       "href": "/study-plan/",
+       "label": "7日学習プラン",
+       "note": "無料動画を、今週の予定にする"
+      },
+      {
+       "href": "/tools/kyotsu-score/",
+       "label": "共通テストの自己採点",
+       "note": "点を入れると、合計が出る"
+      }
+     ]
+    },
+    {
+     "title": "試す・残す",
+     "items": [
+      {
+       "href": "/quiz/",
+       "label": "用語クイズ",
+       "note": "言葉の意味を確かめる"
+      },
+      {
+       "href": "/quiz/joshiki/",
+       "label": "大人の常識チェック",
+       "note": "何問答えられる？"
+      },
+      {
+       "href": "/my/",
+       "label": "マイページ",
+       "note": "あとで見る動画と、学習の記録"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ニュース",
+   "href": "/news/",
+   "match": [
+    "/news/",
+    "/glossary/",
+    "/faq/"
+   ],
+   "lead": "発表を、学びに使える形へ",
+   "all": "学びニュース",
+   "groups": [
+    {
+     "title": "読む・調べる",
+     "items": [
+      {
+       "href": "/news/",
+       "label": "学びニュース",
+       "note": "公式発表から、使い方まで"
+      },
+      {
+       "href": "/glossary/",
+       "label": "用語集",
+       "note": "動画に出てくる言葉の意味"
+      },
+      {
+       "href": "/faq/",
+       "label": "よくある質問",
+       "note": "使い方と、採点の考え方"
+      },
+      {
+       "href": "/network/",
+       "label": "姉妹サイト案内",
+       "note": "AI・資格・仕事・企業・政治と法律"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "商店",
+   "href": "/shop/",
+   "match": [
+    "/shop/",
+    "/premium/"
+   ],
+   "lead": "学ぶ時間が、変わる道具と本",
+   "all": "manapi商店へ",
+   "groups": [
+    {
+     "title": "買う・ためる",
+     "items": [
+      {
+       "href": "/shop/",
+       "label": "manapi商店",
+       "note": "学習に使う道具と本"
+      },
+      {
+       "href": "/premium/",
+       "label": "プレミアム",
+       "note": "問題と手順で身につける教材"
+      },
+      {
+       "href": "/my/#my-points",
+       "label": "ポイント",
+       "note": "見るとたまる。500ptで交換"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
