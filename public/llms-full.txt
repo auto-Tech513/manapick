@@ -208,7 +208,7 @@
   - [年末調整（3本）](https://manapick.app/genre/money/%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4/)
   - [保険の見直し（5本）](https://manapick.app/genre/money/%E4%BF%9D%E9%99%BA%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97/)
 
-## ガイド記事（全188本）
+## ガイド記事（全191本）
 - [After Effectsは文字と映像に動きをつけるソフト。基本操作から3Dカメラまで無料YouTube動画6本の独学ロードマップ](https://manapick.app/guide/after-effects/)
 - [アガルート行政書士特集：1年合格のロードマップと全科目攻略法から、行政法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-gyosei/)
 - [アガルート社労士特集：試験制度と戦略的ロードマップから全科目攻略法、労働基準法の一問一答まで、6本を学ぶ順に並べる](https://manapick.app/guide/agaroot-sharoshi/)
@@ -244,6 +244,7 @@
 - [データサイエンス入門の始め方。全体像、統計と機械学習の基礎、統計検定データサイエンス基礎の目安を動画5本で学ぶロードマップ](https://manapick.app/guide/data-science/)
 - [グラフ選びで伝わり方が変わる。比べる・推移・割合で使い分ける動画3本のロードマップ](https://manapick.app/guide/data-visualization/)
 - [DaVinci Resolveは、無料版で編集・カラー・音声まで一つに集約する。無料動画4本の始め方ロードマップ](https://manapick.app/guide/davinci-resolve/)
+- [DeepL翻訳の始め方。完全解説→英語学習への活用→無料利用の確認、動画3本で進めるロードマップ](https://manapick.app/guide/deepl/)
 - [電験三種は理論・電力・機械・法規の4科目。科目合格を使いながら進める無料動画ロードマップ](https://manapick.app/guide/denken3/)
 - [第二種電気工事士は学科50問・120分と技能40分の2段階。学科の基礎から固める無料動画ロードマップ](https://manapick.app/guide/denkikoujishi-2shu/)
 - [独学で取れる国家資格4つ｜受験資格に制限がない宅建・行政書士・危険物乙4・ITパスポートの試験条件](https://manapick.app/guide/dokugaku-kokka-shikaku/)
@@ -335,6 +336,7 @@
 - [NotebookLM入門。資料を読み込ませて質問する使い方を動画3本で学ぶロードマップ](https://manapick.app/guide/notebooklm/)
 - [Notion入門。基本機能とタスク管理、動画3本で学ぶ始め方ロードマップ](https://manapick.app/guide/notion/)
 - [「資料が伝わらない」から卒業する。Word・PowerPoint独学ロードマップ、AI・Canva活用まで【無料YouTube動画9本】](https://manapick.app/guide/office-skills/)
+- [Ollamaの始め方。インストール→ローカルLLM実行→M3・16GB Macでの実測、動画3本で進めるロードマップ](https://manapick.app/guide/ollama/)
 - [応用情報技術者試験の始め方。CBT化の変更点と科目A・科目B対策、動画3本のロードマップ](https://manapick.app/guide/ouyou-jouhou/)
 - [PerplexityとCometの始め方。出典つき回答の仕組みと入門動画3本で進めるAI検索ロードマップ](https://manapick.app/guide/perplexity/)
 - [PIVOT 公式チャンネル特集：AI・英語・会議・資料作成の12本を、テーマごとに学ぶ順に並べる](https://manapick.app/guide/pivot/)
@@ -383,6 +385,7 @@
 - [てっちゃん先生特集：介護福祉士の「社会の理解」超入門から生活保護・介護保険、認知症の完全攻略まで、5本を学ぶ順に並べる](https://manapick.app/guide/tecchan-kaigo/)
 - [TOEFLが2026年1月に変わった。約2時間・スコア1〜6の新形式を動画3本でつかむロードマップ](https://manapick.app/guide/toefl/)
 - [TOEIC独学、単語帳から始めるとスコアが止まる。ロードマップ→教材→リスニングの無料動画ロードマップ【YouTube11本・2026年版】](https://manapick.app/guide/toeic/)
+- [統計検定2級の始め方。全知識の講座→仮説検定→統計学の全体像、動画3本で進めるロードマップ](https://manapick.app/guide/toukei-2/)
 - [登録販売者は、全体7割だけでは受からない。第3章40問と章ごとの足切りから逆算する無料動画ロードマップ](https://manapick.app/guide/touroku-hanbaisha/)
 - [投資信託とETFの違いの始め方。価格の決まり方と買い方、動画2本で学ぶロードマップ](https://manapick.app/guide/toushin-etf/)
 - [USCPA（米国公認会計士）の始め方。試験の仕組みと合格者の勉強法、動画2本で学ぶロードマップ](https://manapick.app/guide/uscpa/)

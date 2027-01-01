@@ -68,7 +68,10 @@ function renderSvg(item) {
 }
 
 await mkdir(outputDir, { recursive: true });
+// content/og-v3.json にある画像は共通のOG部品（Mac側 ops/kit/og）が描いたもの。ここでは上書きしない（2027-01-01）
+const ogV3 = JSON.parse(await readFile(path.join(repoRoot, "content/og-v3.json"), "utf8").catch(() => "{}"));
 for (const item of items) {
+  if (ogV3[`public/og/news/${item.id}.png`]) continue;
   await sharp(Buffer.from(renderSvg(item))).png({ compressionLevel: 9 }).toFile(path.join(outputDir, `${item.id}.png`));
 }
 console.log(`news OG: generated ${items.length} images with Japanese font fallback stack`);

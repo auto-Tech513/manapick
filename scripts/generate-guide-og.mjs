@@ -80,6 +80,8 @@ function renderSvg(guide) {
 const files = (await readdir(guidesDir)).filter((name) => name.endsWith(".ts"));
 await mkdir(outputDir, { recursive: true });
 let count = 0;
+// content/og-v3.json にある画像は共通のOG部品（Mac側 ops/kit/og）が描いたもの。ここでは上書きしない（2027-01-01）
+const ogV3 = JSON.parse(await readFile(path.join(repoRoot, "content/og-v3.json"), "utf8").catch(() => "{}"));
 for (const file of files) {
   const source = await readFile(path.join(guidesDir, file), "utf8");
   const guide = {
@@ -89,6 +91,7 @@ for (const file of files) {
     description: extractField(source, "description"),
     publishedAt: extractField(source, "publishedAt")
   };
+  if (ogV3[`public/og/guides/${guide.slug}.png`]) continue;
   await sharp(Buffer.from(renderSvg(guide))).png({ compressionLevel: 9 }).toFile(path.join(outputDir, `${guide.slug}.png`));
   count += 1;
 }
