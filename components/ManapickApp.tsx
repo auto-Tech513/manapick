@@ -8,6 +8,7 @@ import Link from "next/link";
 import { createContext, type CSSProperties, type ReactNode, type KeyboardEvent as ReactKeyboardEvent, type RefObject, useContext, useEffect, useMemo, useRef, useState } from "react";
 import BreakText from "@/components/BreakText";
 import LiveSearchPanel from "@/components/LiveSearchPanel";
+import SearchAsk from "@/components/SearchAsk";
 import SiteMenu from "@/components/SiteMenu";
 import { popularSearchKeywords } from "@/lib/search-keywords";
 import BrandLogo, { BrandMark } from "@/components/BrandLogo";
@@ -1681,6 +1682,7 @@ function ManapickAppMain({
             </div>
 
             <PopularKeywordChips onSelect={applySearchKeyword} />
+            <SearchAsk items={["20分以内の初級の動画", "合格率30%以上の国家資格"]} />
 
             <div className="lb-hits">
               <b>

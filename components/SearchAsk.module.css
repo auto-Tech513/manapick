@@ -1,0 +1,8 @@
+.ask { margin: 12px 0 14px; text-align: left; }
+.ask > span { display: block; margin-bottom: 7px; font-size: 14px; font-weight: 700; line-height: 1.4; }
+.ask > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.ask button { min-height: 44px; padding: 7px 14px; border: 1.5px solid #6d7280; border-radius: 10px; background: #fff; color: #17181d; font: inherit; font-size: 14.5px; font-weight: 700; line-height: 1.35; text-align: left; cursor: pointer; }
+.ask button:hover { background: #f3f4f7; text-decoration: underline; text-underline-offset: 4px; }
+.ask button:focus-visible { outline: 3px solid #17181d; outline-offset: 2px; }
+.dark > span { color: #fff; }
+@media (max-width: 767px) { .ask > div { display: grid; gap: 7px; } .ask button { width: 100%; } }
