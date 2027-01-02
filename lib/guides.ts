@@ -184,6 +184,9 @@ import kyotsu2026HeikintenGuide from "@/content/guides/kyotsu-2026-heikinten";
 import kyotsu2027ShiganshaGuide from "@/content/guides/kyotsu-2027-shigansha";
 import deeplGuide from "@/content/guides/deepl";
 import ollamaGuide from "@/content/guides/ollama";
+import zapierGuide from "@/content/guides/zapier";
+import klingAiGuide from "@/content/guides/kling-ai";
+import googleAiStudioGuide from "@/content/guides/google-ai-studio";
 import toukei2Guide from "@/content/guides/toukei-2";
 import cursorGuide from "@/content/guides/cursor";
 import perplexityGuide from "@/content/guides/perplexity";
@@ -441,7 +444,10 @@ export const guides: readonly Guide[] = [
   kyotsu2027ShiganshaGuide,
   deeplGuide,
   ollamaGuide,
-  toukei2Guide
+  toukei2Guide,
+  zapierGuide,
+  klingAiGuide,
+  googleAiStudioGuide
 ];
 
 export function guidePath(slug: string) {
