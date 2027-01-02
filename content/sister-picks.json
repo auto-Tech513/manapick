@@ -1,0 +1,45 @@
+{
+ "note": "~/llm-work/ops/bin/sister_picks.py が毎日作り直す。手で直さない。",
+ "items": [
+  {
+   "site": "AI",
+   "href": "https://ai.manapick.app/guide/local-llm-practical/",
+   "label": "ローカルLLM、まず何を試す？"
+  },
+  {
+   "site": "資格",
+   "href": "https://license.manapick.app/news/n-2026-07-06-ipa-cbt-score-timing/",
+   "label": "IPA高度試験CBT"
+  },
+  {
+   "site": "仕事",
+   "href": "https://career.manapick.app/career/web-marketer/",
+   "label": "Webマーケターの仕事内容・向いている人・資格・日本企…"
+  },
+  {
+   "site": "企業",
+   "href": "https://company.manapick.app/column/toyota-calendar-reading/",
+   "label": "トヨタカレンダーとは"
+  },
+  {
+   "site": "法律",
+   "href": "https://politics.manapick.app/guide/party-subsidy/",
+   "label": "政党交付金（政党助成金）とは？"
+  },
+  {
+   "site": "心理",
+   "href": "https://psych.manapick.app/field/learning/",
+   "label": "学習心理学とは？日常の例でわかる条件づけと、効く勉強法"
+  },
+  {
+   "site": "心理",
+   "href": "https://psych.manapick.app/field/organizational/",
+   "label": "産業・組織心理学とは？"
+  },
+  {
+   "site": "サウナ",
+   "href": "https://saincho.jp/find/h24/",
+   "label": "24時間営業のサウナの全国一覧"
+  }
+ ]
+}
