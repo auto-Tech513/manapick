@@ -248,7 +248,7 @@
 - [DeepL翻訳の始め方。完全解説→英語学習への活用→無料利用の確認、動画3本で進めるロードマップ](https://manapick.app/guide/deepl/)
 - [電験三種は理論・電力・機械・法規の4科目。科目合格を使いながら進める無料動画ロードマップ](https://manapick.app/guide/denken3/)
 - [第二種電気工事士は学科50問・120分と技能40分の2段階。学科の基礎から固める無料動画ロードマップ](https://manapick.app/guide/denkikoujishi-2shu/)
-- [独学で取れる国家資格4つ｜受験資格に制限がない宅建・行政書士・危険物乙4・ITパスポートの試験条件](https://manapick.app/guide/dokugaku-kokka-shikaku/)
+- [独学で取れる国家資格は4つ！受験資格なしの宅建・行政書士・危険物乙4・ITパスポートを試験時間と受験料で比べた](https://manapick.app/guide/dokugaku-kokka-shikaku/)
 - [動画編集の中の人特集：動画生成AIの比較から、Runway・Flow・アバター・音楽生成まで9本を学ぶ順に並べる](https://manapick.app/guide/douga-henshu-no-nakanohito/)
 - [「覚えてもすぐ忘れる」人のための、英単語の覚え方を動画でつかむロードマップ](https://manapick.app/guide/eigo-tango/)
 - [英会話は「順番→型→実践」で話せるようになるための独学ロードマップ](https://manapick.app/guide/eikaiwa/)
