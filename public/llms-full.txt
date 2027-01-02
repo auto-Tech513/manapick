@@ -419,7 +419,10 @@
 - [社会人の学習｜働きながら続ける勉強法と無料動画の選び方](https://manapick.app/learn/shakaijin-gakushu/)
 - [勉強は何から始める？目的を決めて最初の1本を選ぶ手順](https://manapick.app/learn/benkyo-hajimekata/)
 
-## 学びニュース（全164件）
+## 学びニュース（全167件）
+- [2027-01-02 Googleの試験環境に侵入！ Gemini 4の2モデルのコードを奪われたが、顧客データは「兆候なし」](https://manapick.app/news/2027-01-02-google-unauthorized-exfiltration-testing-environment-5b1c7e/): 出典 Google Blog
+- [2027-01-02 信号の調整で、停車が最大30%減・排出が最大10%減！ Googleの「Green Light」は世界100都市超で稼働](https://manapick.app/news/2027-01-02-google-green-light-traffic-signals-100-cities-3e9f05/): 出典 Google Blog
+- [2027-01-02 Google FinanceアプリがついにiOS版も世界で提供開始！ 株価が動いた理由も、AIへの質問も手のひらで](https://manapick.app/news/2027-01-02-google-finance-ios-app-global-launch-8d42a6/): 出典 Google Blog
 - [2027-01-01 Googleが2026年12月のAIニュースを発表、高効率モデル「Gemini Helium」や「Gemini Titanium」等を公開](https://manapick.app/news/2027-01-01-the-latest-ai-news-we-announced-in-december-2026-e69ef195ac/): 出典 Google Blog
 - [2027-01-01 DriveのHTMLファイルが、ワンクリックでサイトの下書きに変身！ 元ファイルはそのまま、公開は自分で決める](https://manapick.app/news/2027-01-01-google-sites-edit-drive-html-file-d27e55/): 出典 Google Workspace Updates
 - [2027-01-01 Google Meetにダークモード登場！ 次の会議が一番上に、遅れそうな連絡もホームから](https://manapick.app/news/2027-01-01-google-meet-dark-mode-homepage-3f9a21/): 出典 Google Workspace Updates
