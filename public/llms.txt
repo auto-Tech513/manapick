@@ -5,7 +5,7 @@
 
 ## 公開中の10ジャンル
 - [生成AI（245本）](https://manapick.app/genre/ai/)
-- [プログラミング・IT（82本）](https://manapick.app/genre/prog/)
+- [プログラミング・IT（85本）](https://manapick.app/genre/prog/)
 - [動画編集・クリエイティブ（70本）](https://manapick.app/genre/video/)
 - [語学・英語（62本）](https://manapick.app/genre/english/)
 - [データ分析・DX（59本）](https://manapick.app/genre/data/)
@@ -54,10 +54,10 @@
 4. 【完全版】Googleの最強AIツールGeminiの使い方徹底解説【初心者必見】（生成AI / Gemini / 33/35 / 31分 / publishedAt=2026-03-11T11:15:03Z） https://manapick.app/video/SfCNwzANbUY/
 5. 【初心者向け】Claudeで何ができる？概要がわかる完全入門／Claude Code／Claude Cowork【使い方・ChatGPTとの違いを解説】（生成AI / Claude / 33/35 / 32分 / publishedAt=2026-04-27T09:30:02Z） https://manapick.app/video/umTYQ1LKvVI/
 
-### プログラミング・IT（82本）
+### プログラミング・IT（85本）
 - [ジャンルページ](https://manapick.app/genre/prog/)
 - [ガイド](https://manapick.app/guide/python/)
-- 主なトピック: AWS認定 クラウドプラクティショナー / AWS認定 ソリューションアーキテクト / Git / Google Cloud Associate Cloud Engineer / Java / JavaScript / Python / Python3エンジニア認定基礎試験 / Python3エンジニア認定実践試験 / SQL / Web開発 / インフラ / 基本情報技術者 / 情報セキュリティマネジメント試験
+- 主なトピック: AWS認定 クラウドプラクティショナー / AWS認定 ソリューションアーキテクト / Git / Google Cloud Associate Cloud Engineer / Java / JavaScript / Python / Python3エンジニア認定基礎試験 / Python3エンジニア認定実践試験 / SQL / Web開発 / インフラ / 基本情報技術者 / 情報Ⅰ / 情報セキュリティマネジメント試験
 - ロードマップ: プログラミングロードマップ
   - STEP1（初級）: Pythonの環境と基本文法を一周し、学習の全体像をつかむ。｜動画: 【最新版】Python超入門講座（合併版）｜Pythonの超基本的な部分をたった1時間で学べます【プログラミング初心者向け入門講座】 / 【Python入門】8分で挫折知らず！プログラミングの基礎を完全攻略 / 【初心者でもわかる！】Gitの使い方講座
   - STEP2（中級）: 長尺で反復しながら、基礎を体系的に固める。｜動画: Python学習ロードマップを40分で徹底解説｜作りたいもの別のおすすめ学習方法、学習時間を初心者向けに解説 / 【プログラミング入門】SQLの基本を解説！データベース操作の学ぼう！〜VTuberと学習〜【初心者向け】 / 【Git入門講座 合併版】この動画1本でGitとGitHubの基礎をゼロからマスター！【初心者向け】
@@ -225,7 +225,7 @@
 ## 主要URL
 - [トップ](https://manapick.app/)
 - [YouTube学習動画おすすめ](https://manapick.app/youtube-learning/)
-- [YouTube学習動画1029本の独自集計](https://manapick.app/research/youtube-learning-data/)
+- [YouTube学習動画1032本の独自集計](https://manapick.app/research/youtube-learning-data/)
 - [7日学習プラン](https://manapick.app/study-plan/)
 - [Manapick Network（学ぶ・AI・資格・仕事・企業）](https://manapick.app/network/)
 - [学習ロードマップ一覧](https://manapick.app/guide/)
