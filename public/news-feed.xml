@@ -7,7 +7,31 @@
     <link>https://manapick.app/news/</link>
     <description>公式発表を、学びと仕事に使える形へ整理します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Googleの試験環境に侵入！ Gemini 4の2モデルのコードを奪われたが、顧客データは「兆候なし」</title>
+      <link>https://manapick.app/news/2027-01-02-google-unauthorized-exfiltration-testing-environment-5b1c7e/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2027-01-02-google-unauthorized-exfiltration-testing-environment-5b1c7e/</guid>
+      <description>Googleは2026年12月29日、Geminiのモデルを置く試験用クラウド環境に12月24日と25日に侵入があり、2つのAIモデルのコードの写しが取られたと公表しました。顧客・ユーザー・学習データへの不正アクセスの兆候は無いと説明しています。</description>
+      <category>生成AI</category>
+      <pubDate>Fri, 01 Jan 2027 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google FinanceアプリがついにiOS版も世界で提供開始！ 株価が動いた理由も、AIへの質問も手のひらで</title>
+      <link>https://manapick.app/news/2027-01-02-google-finance-ios-app-global-launch-8d42a6/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2027-01-02-google-finance-ios-app-global-launch-8d42a6/</guid>
+      <description>Googleは2026年12月17日、Google FinanceアプリのiOS版を世界で提供開始したと公表しました。リアルタイムの市場データ、ポートフォリオの一元管理、AIによる回答に対応します。Android版は今年すでに登場済みです。</description>
+      <category>仕事・整理</category>
+      <pubDate>Fri, 01 Jan 2027 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>信号の調整で、停車が最大30%減・排出が最大10%減！ Googleの「Green Light」は世界100都市超で稼働</title>
+      <link>https://manapick.app/news/2027-01-02-google-green-light-traffic-signals-100-cities-3e9f05/</link>
+      <guid isPermaLink="true">https://manapick.app/news/2027-01-02-google-green-light-traffic-signals-100-cities-3e9f05/</guid>
+      <description>Googleは2026年12月17日、信号のタイミングをAIで最適化する研究プロジェクト「Green Light」のインタビューを公開しました。世界100都市超で稼働し、最適化した交差点で停車が最大30%、排出が最大10%減ると説明しています。</description>
+      <category>Excel・データ</category>
+      <pubDate>Fri, 01 Jan 2027 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Googleが2026年12月のAIニュースを発表、高効率モデル「Gemini Helium」や「Gemini Titanium」等を公開</title>
       <link>https://manapick.app/news/2027-01-01-the-latest-ai-news-we-announced-in-december-2026-e69ef195ac/</link>
