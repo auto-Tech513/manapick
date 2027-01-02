@@ -5554,5 +5554,29 @@
    "name": "Replit Agent",
    "url": "https://ai.manapick.app/tool/replit/"
   }
+ ],
+ "3WyXyoXwun4": [
+  {
+   "site": "ai",
+   "slug": "zapier",
+   "name": "Zapier (AI)",
+   "url": "https://ai.manapick.app/tool/zapier/"
+  }
+ ],
+ "bKlHpTTybqg": [
+  {
+   "site": "ai",
+   "slug": "openclaw",
+   "name": "OpenClaw",
+   "url": "https://ai.manapick.app/tool/openclaw/"
+  }
+ ],
+ "MUGlPr0ENWE": [
+  {
+   "name": "測量士補",
+   "site": "license",
+   "slug": "sokuryo-ho",
+   "url": "https://license.manapick.app/license/sokuryo-ho/"
+  }
  ]
 }

@@ -31,7 +31,7 @@
 - [すべてのページ](https://manapick.app/all/)
 
 ## ジャンルとトピック別ページ
-- [生成AI（243本）](https://manapick.app/genre/ai/)
+- [生成AI（245本）](https://manapick.app/genre/ai/)
   - [Adobe Firefly（3本）](https://manapick.app/genre/ai/Adobe%20Firefly/)
   - [AI資格（2本）](https://manapick.app/genre/ai/AI%E8%B3%87%E6%A0%BC/)
   - [Bolt.new（2本）](https://manapick.app/genre/ai/Bolt.new/)
@@ -65,7 +65,7 @@
   - [Notta（3本）](https://manapick.app/genre/ai/Notta/)
   - [Ollama（3本）](https://manapick.app/genre/ai/Ollama/)
   - [OpenAI Codex（5本）](https://manapick.app/genre/ai/OpenAI%20Codex/)
-  - [OpenClaw（2本）](https://manapick.app/genre/ai/OpenClaw/)
+  - [OpenClaw（3本）](https://manapick.app/genre/ai/OpenClaw/)
   - [Perplexity（3本）](https://manapick.app/genre/ai/Perplexity/)
   - [PixVerse（1本）](https://manapick.app/genre/ai/PixVerse/)
   - [Qwen（3本）](https://manapick.app/genre/ai/Qwen/)
@@ -77,7 +77,7 @@
   - [Supabase（3本）](https://manapick.app/genre/ai/Supabase/)
   - [VOICEVOX（3本）](https://manapick.app/genre/ai/VOICEVOX/)
   - [Vrew（3本）](https://manapick.app/genre/ai/Vrew/)
-  - [Zapier（3本）](https://manapick.app/genre/ai/Zapier/)
+  - [Zapier（4本）](https://manapick.app/genre/ai/Zapier/)
   - [プロンプト（7本）](https://manapick.app/genre/ai/%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88/)
   - [画像生成（7本）](https://manapick.app/genre/ai/%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90/)
   - [自動化（17本）](https://manapick.app/genre/ai/%E8%87%AA%E5%8B%95%E5%8C%96/)
@@ -145,7 +145,7 @@
   - [会議・ファシリテーション（3本）](https://manapick.app/genre/biz/%E4%BC%9A%E8%AD%B0%E3%83%BB%E3%83%95%E3%82%A1%E3%82%B7%E3%83%AA%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/)
   - [業務効率化（2本）](https://manapick.app/genre/biz/%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96/)
   - [資料作成（13本）](https://manapick.app/genre/biz/%E8%B3%87%E6%96%99%E4%BD%9C%E6%88%90/)
-- [資格・検定（261本）](https://manapick.app/genre/shikaku/)
+- [資格・検定（262本）](https://manapick.app/genre/shikaku/)
   - [AI検定（6本）](https://manapick.app/genre/shikaku/AI%E6%A4%9C%E5%AE%9A/)
   - [CCNA（1本）](https://manapick.app/genre/shikaku/CCNA/)
   - [G検定（11本）](https://manapick.app/genre/shikaku/G%E6%A4%9C%E5%AE%9A/)
@@ -173,7 +173,7 @@
   - [社労士（23本）](https://manapick.app/genre/shikaku/%E7%A4%BE%E5%8A%B4%E5%A3%AB/)
   - [食生活アドバイザー（2本）](https://manapick.app/genre/shikaku/%E9%A3%9F%E7%94%9F%E6%B4%BB%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B6%E3%83%BC/)
   - [生成AIパスポート（6本）](https://manapick.app/genre/shikaku/%E7%94%9F%E6%88%90AI%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88/)
-  - [測量士補（2本）](https://manapick.app/genre/shikaku/%E6%B8%AC%E9%87%8F%E5%A3%AB%E8%A3%9C/)
+  - [測量士補（3本）](https://manapick.app/genre/shikaku/%E6%B8%AC%E9%87%8F%E5%A3%AB%E8%A3%9C/)
   - [第二種電気工事士（4本）](https://manapick.app/genre/shikaku/%E7%AC%AC%E4%BA%8C%E7%A8%AE%E9%9B%BB%E6%B0%97%E5%B7%A5%E4%BA%8B%E5%A3%AB/)
   - [宅建（48本）](https://manapick.app/genre/shikaku/%E5%AE%85%E5%BB%BA/)
   - [著作権（1本）](https://manapick.app/genre/shikaku/%E8%91%97%E4%BD%9C%E6%A8%A9/)
@@ -588,7 +588,7 @@
 - [2026-07-20 列と折れ線を重ねる複合グラフに対応。Googleスプレッドシート、Excel取り込みも改善](https://manapick.app/news/2026-07-20-google-sheets-combo-charts/): 出典 Google Workspace Updates
 - [2026-07-16 ChatGPTデスクトップ版が画面を整理。ChatとCodexの切り替え、学習履歴への入口も更新](https://manapick.app/news/2026-07-16-chatgpt-desktop-workspaces/): 出典 OpenAI Help Center
 
-## 掲載動画（全1026本）
+## 掲載動画（全1029本）
 ### 生成AI
 - [【最新版】超初心者OK！ChatGPTの使い方・基礎をわかりやすく解説！(資料付き)](https://manapick.app/video/J9QdxiZb8P4/)（ChatGPT／31/35）
 - [【2026年版】ChatGPTの使い方完全ガイド｜1時間で初期設定・プロンプト・最新機能まで](https://manapick.app/video/4kAt5wXYckQ/)（ChatGPT／31/35）
@@ -833,6 +833,8 @@
 - [【使わないと損】DeepLの翻訳が便利ですごい！　無料でも大満足できるはず](https://manapick.app/video/753GrQJfd6I/)（DeepL／30/35）
 - [全てがここに！Next.jsとSupabaseで構築する認証システム #nextjs13 #supabase #authentication](https://manapick.app/video/DWHR0jJrAp4/)（Supabase／30/35）
 - [自律型AIエンジニア「Replit Agent」が凄かった〜指示だけでシステムが出来た！](https://manapick.app/video/e4PCga4JDg4/)（Replit Agent／28/35）
+- [Zapierの概要と使い方【超入門 | 業務自動化ノーコードツール】](https://manapick.app/video/3WyXyoXwun4/)（Zapier／30/35）
+- [全世界で話題沸騰中のOpenClaw(旧Clawdbot)の概要と注意点](https://manapick.app/video/bKlHpTTybqg/)（OpenClaw／29/35）
 ### プログラミング・IT
 - [【最新版】Python超入門講座（合併版）｜Pythonの超基本的な部分をたった1時間で学べます【プログラミング初心者向け入門講座】](https://manapick.app/video/HCZNs3AyFM8/)（Python／28/35）
 - [【2026年最新】宇宙一簡単なPython入門講座！インストール〜全基礎文法【Windows/Mac対応】](https://manapick.app/video/iqNBNzlO_-4/)（Python／28/35）
@@ -1492,6 +1494,7 @@
 - [まるっとわかる！衛生管理者合格学習法](https://manapick.app/video/scrpDXab9c0/)（衛生管理者／29/35）
 - [調理師試験合格講座　70回目　食文化概論　7　独学合格をサポートします　#調理師　#調理師免許　#調理師免許の勉強　#食文化概論　#郷土料理](https://manapick.app/video/w8OwYohSrWE/)（調理師／26/35）
 - [【調理師免許】料理人に必要な資格を５つ厳選！京都調理師専門学校が解説](https://manapick.app/video/2Zn4ynXymZ4/)（調理師／31/35）
+- [【測量士補試験・土地家屋調査士試験】1年でダブル合格する秘訣を徹底解説！｜アガルートアカデミー](https://manapick.app/video/MUGlPr0ENWE/)（測量士補／29/35）
 ### 会計・経営系資格
 - [FP3級爆速講義 #5 難しい公的年金のしくみを初学者でも基礎からスッキリ理解（ライフ）](https://manapick.app/video/n3STyxX_Ixg/)（FP／30/35）
 - [【FP3級解説】 FP3級のライフ分野をたった1時間で完全攻略！【FP3級勝組道場 (ライフプランニングと資金計画編)】](https://manapick.app/video/2s4LHNuVhaU/)（FP／30/35）
