@@ -180,6 +180,8 @@ import jutakuLoanKoujoGuide from "@/content/guides/jutaku-loan-koujo";
 import shakaiFukushishiGuide from "@/content/guides/shakai-fukushishi";
 import chorishiGuide from "@/content/guides/chorishi";
 import kyotsuTest2027Guide from "@/content/guides/kyotsu-test-2027";
+import kyotsu2026HeikintenGuide from "@/content/guides/kyotsu-2026-heikinten";
+import kyotsu2027ShiganshaGuide from "@/content/guides/kyotsu-2027-shigansha";
 import deeplGuide from "@/content/guides/deepl";
 import ollamaGuide from "@/content/guides/ollama";
 import toukei2Guide from "@/content/guides/toukei-2";
@@ -435,6 +437,8 @@ export const guides: readonly Guide[] = [
   shakaiFukushishiGuide,
   chorishiGuide,
   kyotsuTest2027Guide,
+  kyotsu2026HeikintenGuide,
+  kyotsu2027ShiganshaGuide,
   deeplGuide,
   ollamaGuide,
   toukei2Guide
